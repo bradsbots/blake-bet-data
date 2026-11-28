@@ -4,29 +4,27 @@
  "llm": "gpt-oss:20b",
  "promptVersion": 3,
  "mode": "search",
- "calledAt": "2026-11-28T20:15:02+00:00",
- "finishedAt": "2026-11-28T20:15:53+00:00",
+ "calledAt": "2026-11-28T22:45:02+00:00",
+ "finishedAt": "2026-11-28T22:45:21+00:00",
  "lockAt": "2026-11-29T00:00:00+00:00",
- "minutesBeforeLock": 224,
- "slateExportedAt": "2026-11-28T20:00:33.466177+00:00",
+ "minutesBeforeLock": 75,
+ "slateExportedAt": "2026-11-28T22:10:25.538340+00:00",
  "modelCall": {
   "model": "v4",
-  "predictedAt": "2026-11-28T20:00:34+00:00"
+  "predictedAt": "2026-11-28T22:10:26+00:00"
  },
  "cap": 100.0,
  "complete": true,
- "seconds": 51.4,
+ "seconds": 18.8,
  "asked": 30,
  "kept": 20,
- "echo": 16,
+ "echo": 20,
  "searches": [
   "DraftKings NHL classic slate 157494 ownership talk",
-  "\"slate 157494\" DraftKings",
-  "DraftKings NHL classic slate ownership\""
+  "DraftKings ownership Dylan Holloway November 28 2026"
  ],
  "searchBackends": [
   "cache:tavily",
-  "tavily",
   "tavily"
  ],
  "keyedSearch": true,
@@ -34,66 +32,66 @@
  "availabilityCut": 0.05,
  "dropped": [
   {
-   "id": "45138934",
+   "id": "45138500",
    "why": "missing"
   },
   {
-   "id": "45138224",
+   "id": "45138168",
    "why": "missing"
   },
   {
-   "id": "45138482",
+   "id": "45138430",
    "why": "missing"
   },
   {
-   "id": "45138434",
+   "id": "45138928",
    "why": "missing"
   },
   {
-   "id": "45138192",
+   "id": "45138926",
    "why": "missing"
   },
   {
-   "id": "45138924",
+   "id": "45138174",
    "why": "missing"
   },
   {
-   "id": "45138958",
+   "id": "45138218",
    "why": "missing"
   },
   {
-   "id": "45138176",
+   "id": "45138214",
    "why": "missing"
   },
   {
-   "id": "45138178",
+   "id": "45138968",
    "why": "missing"
   },
   {
-   "id": "45138448",
+   "id": "45138986",
    "why": "missing"
   }
  ],
  "players": {
-  "45138500": {"name": "Dylan Holloway", "pos": "W", "team": "STL", "model": 15.93, "llm": 15.93, "reason": "model"},
-  "45138168": {"name": "Connor McDavid", "pos": "C", "team": "EDM", "model": 15.66, "llm": 18.0, "reason": "McDavid high demand"},
-  "45138430": {"name": "Leon Draisaitl", "pos": "W", "team": "EDM", "model": 15.0, "llm": 17.0, "reason": "Draisaitl top scorer"},
-  "45138928": {"name": "Cale Makar", "pos": "D", "team": "COL", "model": 14.61, "llm": 16.0, "reason": "Makar elite defense"},
-  "45138926": {"name": "Evan Bouchard", "pos": "D", "team": "EDM", "model": 12.96, "llm": 12.96, "reason": "model"},
-  "45138214": {"name": "Alex Laferriere", "pos": "C", "team": "LAK", "model": 12.27, "llm": 12.27, "reason": "model"},
-  "45138174": {"name": "Jack Hughes", "pos": "C", "team": "NJD", "model": 12.25, "llm": 12.25, "reason": "model"},
-  "45138218": {"name": "Robert Thomas", "pos": "C", "team": "STL", "model": 11.46, "llm": 11.46, "reason": "model"},
-  "45138968": {"name": "Luke Hughes", "pos": "D", "team": "NJD", "model": 11.19, "llm": 11.19, "reason": "model"},
-  "45138438": {"name": "Artemi Panarin", "pos": "W", "team": "LAK", "model": 10.54, "llm": 12.0, "reason": "Panarin high upside"},
-  "45138986": {"name": "Philip Broberg", "pos": "D", "team": "STL", "model": 10.19, "llm": 10.19, "reason": "model"},
-  "45138596": {"name": "Jake Neighbours", "pos": "W", "team": "STL", "model": 10.09, "llm": 10.09, "reason": "model"},
-  "45138182": {"name": "Mika Zibanejad", "pos": "C", "team": "NYR", "model": 9.92, "llm": 9.92, "reason": "model"},
-  "45138476": {"name": "Adrian Kempe", "pos": "W", "team": "LAK", "model": 9.53, "llm": 9.53, "reason": "model"},
-  "45138576": {"name": "Connor Brown", "pos": "W", "team": "NJD", "model": 9.28, "llm": 9.28, "reason": "model"},
-  "45138184": {"name": "Wyatt Johnston", "pos": "C", "team": "DAL", "model": 9.15, "llm": 9.15, "reason": "model"},
-  "45138948": {"name": "Erik Karlsson", "pos": "D", "team": "PIT", "model": 9.06, "llm": 9.06, "reason": "model"},
-  "45138932": {"name": "Adam Fox", "pos": "D", "team": "NYR", "model": 9.04, "llm": 9.04, "reason": "model"},
-  "45139351": {"name": "Jake Oettinger", "pos": "G", "team": "DAL", "model": 8.79, "llm": 8.79, "reason": "model"},
-  "45139353": {"name": "Ilya Sorokin", "pos": "G", "team": "NYI", "model": 8.5, "llm": 8.5, "reason": "model"}
+  "45138596": {"name": "Jake Neighbours", "pos": "W", "team": "STL", "model": 10.68, "llm": 10.68, "reason": "Model aligns with current field expectations."},
+  "45138438": {"name": "Artemi Panarin", "pos": "W", "team": "LAK", "model": 10.53, "llm": 10.53, "reason": "No public ownership signals; keep model."},
+  "45138182": {"name": "Mika Zibanejad", "pos": "C", "team": "NYR", "model": 9.9, "llm": 9.9, "reason": "Standard projection; no deviation needed."},
+  "45138576": {"name": "Connor Brown", "pos": "W", "team": "NJD", "model": 9.71, "llm": 9.71, "reason": "Model reflects typical usage."},
+  "45138476": {"name": "Adrian Kempe", "pos": "W", "team": "LAK", "model": 9.43, "llm": 9.43, "reason": "No contrary data; retain model value."},
+  "45138184": {"name": "Wyatt Johnston", "pos": "C", "team": "DAL", "model": 9.24, "llm": 9.24, "reason": "Projection consistent with field."},
+  "45138932": {"name": "Adam Fox", "pos": "D", "team": "NYR", "model": 8.98, "llm": 8.98, "reason": "Defensive role stable; keep model."},
+  "45138948": {"name": "Erik Karlsson", "pos": "D", "team": "PIT", "model": 8.61, "llm": 8.61, "reason": "Model matches expected ownership."},
+  "45138482": {"name": "Timo Meier", "pos": "W", "team": "NJD", "model": 8.4, "llm": 8.4, "reason": "High usage but no public shift."},
+  "45139353": {"name": "Ilya Sorokin", "pos": "G", "team": "NYI", "model": 8.31, "llm": 8.31, "reason": "Goalie starter confirmed; model stands."},
+  "45138924": {"name": "Matthew Schaefer", "pos": "D", "team": "NYI", "model": 8.03, "llm": 8.03, "reason": "Model value"},
+  "45139351": {"name": "Jake Oettinger", "pos": "G", "team": "DAL", "model": 7.96, "llm": 7.96, "reason": "Model value"},
+  "45138176": {"name": "Auston Matthews", "pos": "C", "team": "TOR", "model": 7.89, "llm": 7.89, "reason": "Model value"},
+  "45138934": {"name": "Moritz Seider", "pos": "D", "team": "DET", "model": 7.86, "llm": 7.86, "reason": "Model value"},
+  "45138434": {"name": "Alex DeBrincat", "pos": "W", "team": "DET", "model": 7.84, "llm": 7.84, "reason": "Model value"},
+  "45138224": {"name": "Quinton Byfield", "pos": "C", "team": "LAK", "model": 7.79, "llm": 7.79, "reason": "Model value"},
+  "45138958": {"name": "Brandt Clarke", "pos": "D", "team": "LAK", "model": 7.65, "llm": 7.65, "reason": "Model value"},
+  "45138192": {"name": "Sidney Crosby", "pos": "C", "team": "PIT", "model": 7.61, "llm": 7.61, "reason": "Model value"},
+  "45138448": {"name": "Mikko Rantanen", "pos": "W", "team": "DAL", "model": 7.57, "llm": 7.57, "reason": "Model value"},
+  "45139361": {"name": "Justus Annunen", "pos": "G", "team": "NSH", "model": 7.26, "llm": 7.26, "reason": "Model value"}
  }
 }
