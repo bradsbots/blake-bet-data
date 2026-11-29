@@ -1,0 +1,99 @@
+{
+ "sport": "nba",
+ "slate": "157439",
+ "llm": "gpt-oss:20b",
+ "promptVersion": 3,
+ "mode": "search",
+ "calledAt": "2026-11-29T14:00:53+00:00",
+ "finishedAt": "2026-11-29T14:01:32+00:00",
+ "lockAt": "2026-11-29T23:00:00+00:00",
+ "minutesBeforeLock": 538,
+ "slateExportedAt": "2026-11-29T00:00:32.828886+00:00",
+ "modelCall": {
+  "model": "v5",
+  "predictedAt": "2026-11-29T00:00:33+00:00"
+ },
+ "cap": 70.0,
+ "complete": true,
+ "seconds": 39.0,
+ "asked": 30,
+ "kept": 20,
+ "echo": 14,
+ "searches": [
+  "DraftKings NBA classic slate 157439 ownership talk November 29 2026",
+  "\"slate 157439\" DraftKings NBA",
+  "Nikola Jokic DraftKings ownership November 29 2026"
+ ],
+ "searchBackends": [
+  "tavily",
+  "tavily",
+  "tavily"
+ ],
+ "keyedSearch": true,
+ "refusedSearches": [],
+ "availabilityCut": 0.02,
+ "dropped": [
+  {
+   "id": "45144458",
+   "why": "missing"
+  },
+  {
+   "id": "45144454",
+   "why": "missing"
+  },
+  {
+   "id": "45144402",
+   "why": "missing"
+  },
+  {
+   "id": "45144348",
+   "why": "missing"
+  },
+  {
+   "id": "45144475",
+   "why": "missing"
+  },
+  {
+   "id": "45144410",
+   "why": "missing"
+  },
+  {
+   "id": "45144438",
+   "why": "missing"
+  },
+  {
+   "id": "45144496",
+   "why": "missing"
+  },
+  {
+   "id": "45144417",
+   "why": "missing"
+  },
+  {
+   "id": "45144444",
+   "why": "missing"
+  }
+ ],
+ "players": {
+  "45144302": {"name": "Nikola Jokic", "pos": "C", "team": "DEN", "model": 28.82, "llm": 28.82, "reason": "Model aligns with low stack potential and high salary"},
+  "45144304": {"name": "Karl-Anthony Towns", "pos": "PF", "team": "NYK", "model": 21.49, "llm": 21.49, "reason": "Moderate ownership justified by NYK home game but high cost limits picks"},
+  "45144312": {"name": "Franz Wagner", "pos": "SF", "team": "ORL", "model": 20.82, "llm": 20.82, "reason": "Higher ownership due to ORL\u2011DET matchup and stack upside"},
+  "45144319": {"name": "Scottie Barnes", "pos": "PG", "team": "TOR", "model": 20.29, "llm": 20.29, "reason": "Toronto\u2019s need for a versatile forward boosts ownership slightly"},
+  "45144330": {"name": "Jalen Johnson", "pos": "PF", "team": "ATL", "model": 17.78, "llm": 17.78, "reason": "Low stack potential and high salary keep ownership low"},
+  "45144327": {"name": "Jamal Murray", "pos": "PG", "team": "DEN", "model": 16.53, "llm": 16.53, "reason": "Moderate ownership due to Denver guard role but cost limits core picks"},
+  "45144324": {"name": "Jalen Brunson", "pos": "PG", "team": "NYK", "model": 14.82, "llm": 14.82, "reason": "NYK home game gives some upside, but mid\u2011tier salary keeps ownership moderate"},
+  "45144308": {"name": "Deni Avdija", "pos": "SF", "team": "POR", "model": 14.42, "llm": 14.42, "reason": "Low stack potential and high salary keep ownership low"},
+  "45144353": {"name": "Ausar Thompson", "pos": "PF", "team": "DET", "model": 14.08, "llm": 14.08, "reason": "Detroit home game offers stack upside but mid\u2011tier salary limits core picks"},
+  "45144342": {"name": "Jeremiah Fears", "pos": "PG", "team": "NOP", "model": 14.04, "llm": 14.04, "reason": "Jeremiah Fears\u2019 away status and moderate salary keep ownership low"},
+  "45144345": {"name": "Immanuel Quickley", "pos": "PG", "team": "TOR", "model": 13.79, "llm": 13.0, "reason": "High salary, no stack partner"},
+  "45144369": {"name": "Daniss Jenkins", "pos": "PG", "team": "DET", "model": 12.98, "llm": 12.0, "reason": "Low price but no obvious stack"},
+  "45144351": {"name": "Donovan Clingan", "pos": "C", "team": "POR", "model": 12.71, "llm": 13.0, "reason": "Mid\u2011tier center, low stack potential"},
+  "45144394": {"name": "Jrue Holiday", "pos": "PG", "team": "POR", "model": 12.29, "llm": 12.0, "reason": "Starter but no clear upside"},
+  "45144360": {"name": "Dyson Daniels", "pos": "SG", "team": "ATL", "model": 12.28, "llm": 11.0, "reason": "Away guard, limited role"},
+  "45144382": {"name": "Onyeka Okongwu", "pos": "C", "team": "ATL", "model": 12.01, "llm": 10.0, "reason": "Low price, no stack partner"},
+  "45144384": {"name": "Desmond Bane", "pos": "SG", "team": "ORL", "model": 11.72, "llm": 11.0, "reason": "Bench SG with modest upside"},
+  "45144365": {"name": "Nickeil Alexander-Walker", "pos": "PG", "team": "ATL", "model": 11.72, "llm": 12.0, "reason": "Back\u2011up PG, low ownership"},
+  "45144424": {"name": "Paul Reed", "pos": "C", "team": "DET", "model": 11.37, "llm": 11.0, "reason": "Center on a weak team, low stack"},
+  "45144500": {"name": "Jordan Poole", "pos": "PG", "team": "NOP", "model": 11.08, "llm": 10.0, "reason": "Bench guard, no stack partner"}
+ }
+}
