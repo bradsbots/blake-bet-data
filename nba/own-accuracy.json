@@ -2,6 +2,55 @@
  "sport": "nba",
  "slates": [
   {
+   "slate": "157365",
+   "date": "2026-11-28",
+   "label": "NBA $100K Fadeaway [$25K to 1st]",
+   "entries": 7843,
+   "source": "live",
+   "model": "v5",
+   "predictedAt": "2026-11-28T21:00:41+00:00",
+   "lockAt": "2026-11-28T22:00:00+00:00",
+   "minutesBeforeLock": 59,
+   "n": 140,
+   "mae": 3.911,
+   "mae5": 9.201,
+   "chalkMae": 19.749,
+   "spearman": 0.8888,
+   "top10": 0.5,
+   "chalk": {
+    "n": 14,
+    "caught": 11
+   },
+   "falseChalk": 1,
+   "misses": [
+    {
+     "name": "Anfernee Simons",
+     "pos": "ALL",
+     "team": "PHI",
+     "pred": 70.0,
+     "actual": 24.18
+    },
+    {
+     "name": "AJ Dybantsa",
+     "pos": "ALL",
+     "team": "WAS",
+     "pred": 19.59,
+     "actual": 54.82
+    },
+    {
+     "name": "Franz Wagner",
+     "pos": "ALL",
+     "team": "ORL",
+     "pred": 22.64,
+     "actual": 48.8
+    }
+   ],
+   "evenSplit": {
+    "mae": 7.602,
+    "chalkMae": 29.274
+   }
+  },
+  {
    "slate": "156303",
    "date": "2026-11-27",
    "label": "NBA $200K Fadeaway [$50K to 1st]",
@@ -1327,18 +1376,18 @@
  ],
  "recent": {
   "slates": 10,
-  "n": 1638,
-  "mae": 2.486,
-  "mae5": 6.162,
-  "chalkMae": 11.548,
+  "n": 1632,
+  "mae": 2.597,
+  "mae5": 6.478,
+  "chalkMae": 12.453,
   "chalk": {
-   "n": 126,
-   "caught": 101
+   "n": 129,
+   "caught": 104
   },
-  "falseChalk": 1,
+  "falseChalk": 2,
   "evenSplit": {
-   "mae": 6.118,
-   "chalkMae": 27.894
+   "mae": 6.185,
+   "chalkMae": 27.632
   }
  }
 }
