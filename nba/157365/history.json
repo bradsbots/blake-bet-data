@@ -1,0 +1,355 @@
+{
+  "sport": "nba",
+  "slate": "157365",
+  "date": "2026-11-28",
+  "contest": {
+    "id": 198301276,
+    "label": "NBA $100K Fadeaway [$25K to 1st]",
+    "entries": 7843
+  },
+  "generatedAt": "2026-11-29T09:40:16.887Z",
+  "winner": {
+    "rank": 1,
+    "points": 340.75,
+    "salary": 49900,
+    "players": [
+      {
+        "slot": "PG",
+        "id": 45135196,
+        "name": "Shai Gilgeous-Alexander",
+        "team": "OKC",
+        "pos": "PG",
+        "salary": 10500,
+        "fpts": 44.75,
+        "own": 18.53
+      },
+      {
+        "slot": "SG",
+        "id": 45135396,
+        "name": "Tre Jones",
+        "team": "CHI",
+        "pos": "PG",
+        "salary": 5000,
+        "fpts": 36.5,
+        "own": 68.8
+      },
+      {
+        "slot": "SF",
+        "id": 45135203,
+        "name": "Franz Wagner",
+        "team": "ORL",
+        "pos": "SF",
+        "salary": 9300,
+        "fpts": 37,
+        "own": 48.8
+      },
+      {
+        "slot": "PF",
+        "id": 45135270,
+        "name": "AJ Dybantsa",
+        "team": "WAS",
+        "pos": "SF",
+        "salary": 6800,
+        "fpts": 33,
+        "own": 54.82
+      },
+      {
+        "slot": "C",
+        "id": 45135674,
+        "name": "Ousmane Dieng",
+        "team": "MIL",
+        "pos": "C",
+        "salary": 3000,
+        "fpts": 44.75,
+        "own": 3.05
+      },
+      {
+        "slot": "G",
+        "id": 45135373,
+        "name": "Buddy Hield",
+        "team": "CHI",
+        "pos": "SG",
+        "salary": 5200,
+        "fpts": 44.5,
+        "own": 15.5
+      },
+      {
+        "slot": "F",
+        "id": 45135392,
+        "name": "Kel'el Ware",
+        "team": "MIL",
+        "pos": "PF",
+        "salary": 5000,
+        "fpts": 54.25,
+        "own": 25.29
+      },
+      {
+        "slot": "UTIL",
+        "id": 45135376,
+        "name": "Ryan Rollins",
+        "team": "MIL",
+        "pos": "PG",
+        "salary": 5100,
+        "fpts": 46,
+        "own": 45.85
+      }
+    ]
+  },
+  "optimal": {
+    "points": 376.75,
+    "salary": 44800,
+    "players": [
+      {
+        "slot": "PG",
+        "id": 45135376,
+        "name": "Ryan Rollins",
+        "team": "MIL",
+        "pos": "PG",
+        "salary": 5100,
+        "fpts": 46,
+        "own": 45.85
+      },
+      {
+        "slot": "SG",
+        "id": 45135336,
+        "name": "Coby White",
+        "team": "CHA",
+        "pos": "PG",
+        "salary": 6200,
+        "fpts": 56.75,
+        "own": 3.58
+      },
+      {
+        "slot": "SF",
+        "id": 45135292,
+        "name": "Ajay Mitchell",
+        "team": "OKC",
+        "pos": "PG",
+        "salary": 6600,
+        "fpts": 40,
+        "own": 9.16
+      },
+      {
+        "slot": "PF",
+        "id": 45135239,
+        "name": "Julius Randle",
+        "team": "BKN",
+        "pos": "PF",
+        "salary": 7800,
+        "fpts": 41,
+        "own": 5.4
+      },
+      {
+        "slot": "C",
+        "id": 45135345,
+        "name": "Day'Ron Sharpe",
+        "team": "BKN",
+        "pos": "C",
+        "salary": 5900,
+        "fpts": 49.5,
+        "own": 2
+      },
+      {
+        "slot": "G",
+        "id": 45135373,
+        "name": "Buddy Hield",
+        "team": "CHI",
+        "pos": "SG",
+        "salary": 5200,
+        "fpts": 44.5,
+        "own": 15.5
+      },
+      {
+        "slot": "F",
+        "id": 45135392,
+        "name": "Kel'el Ware",
+        "team": "MIL",
+        "pos": "PF",
+        "salary": 5000,
+        "fpts": 54.25,
+        "own": 25.29
+      },
+      {
+        "slot": "UTIL",
+        "id": 45135674,
+        "name": "Ousmane Dieng",
+        "team": "MIL",
+        "pos": "C",
+        "salary": 3000,
+        "fpts": 44.75,
+        "own": 3.05
+      }
+    ],
+    "assumedZero": 56
+  },
+  "paper": {
+    "variant": "defaults",
+    "lineup": 1,
+    "finish": 6247,
+    "pctile": 20.23,
+    "points": 226.25,
+    "salary": 49800,
+    "players": [
+      {
+        "slot": "PG",
+        "id": 45135347,
+        "name": "Brayden Burries",
+        "team": "MIL",
+        "pos": "PG",
+        "salary": 5800,
+        "fpts": 40.75,
+        "own": 26.01
+      },
+      {
+        "slot": "SG",
+        "id": 45135361,
+        "name": "Mikel Brown Jr.",
+        "team": "BKN",
+        "pos": "PG",
+        "salary": 5400,
+        "fpts": 17,
+        "own": 2.65
+      },
+      {
+        "slot": "SF",
+        "id": 45135304,
+        "name": "Desmond Bane",
+        "team": "ORL",
+        "pos": "SG",
+        "salary": 6500,
+        "fpts": 18.75,
+        "own": 22.28
+      },
+      {
+        "slot": "PF",
+        "id": 45135203,
+        "name": "Franz Wagner",
+        "team": "ORL",
+        "pos": "SF",
+        "salary": 9300,
+        "fpts": 37,
+        "own": 48.8
+      },
+      {
+        "slot": "C",
+        "id": 45135343,
+        "name": "Ivica Zubac",
+        "team": "IND",
+        "pos": "C",
+        "salary": 6100,
+        "fpts": 41,
+        "own": 11.85
+      },
+      {
+        "slot": "G",
+        "id": 45135475,
+        "name": "Anfernee Simons",
+        "team": "PHI",
+        "pos": "PG",
+        "salary": 4000,
+        "fpts": 11.75,
+        "own": 24.18
+      },
+      {
+        "slot": "F",
+        "id": 45135332,
+        "name": "Jalen Smith",
+        "team": "CHI",
+        "pos": "PF",
+        "salary": 6200,
+        "fpts": 30,
+        "own": 16.25
+      },
+      {
+        "slot": "UTIL",
+        "id": 45135300,
+        "name": "VJ Edgecombe",
+        "team": "PHI",
+        "pos": "PG",
+        "salary": 6500,
+        "fpts": 30,
+        "own": 37.6
+      }
+    ],
+    "money": {
+      "fee": 15,
+      "one": {
+        "won": 0,
+        "net": -15
+      },
+      "oneDefaults": {
+        "won": 0,
+        "net": -15
+      },
+      "portfolio": {
+        "n": 20,
+        "won": 50,
+        "net": -250,
+        "cashed": 2
+      }
+    }
+  },
+  "observationOnly": false,
+  "stacks": {
+    "winner": {
+      "teams": {
+        "MIL": 3,
+        "CHI": 2,
+        "OKC": 1,
+        "ORL": 1,
+        "WAS": 1
+      },
+      "games": {
+        "OKC@MIL": 4,
+        "IND@CHI": 2,
+        "ORL@WAS": 2
+      },
+      "nGames": 3,
+      "summary": [
+        "MIL 3 · CHI 2",
+        "3 games"
+      ]
+    },
+    "optimal": {
+      "teams": {
+        "MIL": 3,
+        "BKN": 2,
+        "CHA": 1,
+        "CHI": 1,
+        "OKC": 1
+      },
+      "games": {
+        "OKC@MIL": 4,
+        "BKN@CHA": 3,
+        "IND@CHI": 1
+      },
+      "nGames": 3,
+      "summary": [
+        "MIL 3 · BKN 2",
+        "3 games"
+      ]
+    },
+    "paper": {
+      "teams": {
+        "ORL": 2,
+        "PHI": 2,
+        "BKN": 1,
+        "CHI": 1,
+        "IND": 1,
+        "MIL": 1
+      },
+      "games": {
+        "IND@CHI": 2,
+        "ORL@WAS": 2,
+        "PHI@HOU": 2,
+        "BKN@CHA": 1,
+        "OKC@MIL": 1
+      },
+      "nGames": 5,
+      "summary": [
+        "ORL 2 · PHI 2",
+        "5 games"
+      ]
+    }
+  }
+}
