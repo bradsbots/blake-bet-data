@@ -19,10 +19,10 @@
   "numpy": "1.26.4",
   "scipy": "1.16.2"
  },
- "calledAt": "2026-11-29T16:35:01+00:00",
- "finishedAt": "2026-11-29T16:35:07+00:00",
+ "calledAt": "2026-11-29T17:00:01+00:00",
+ "finishedAt": "2026-11-29T17:00:07+00:00",
  "lockAt": "2026-11-29T18:00:00+00:00",
- "minutesBeforeLock": 85,
+ "minutesBeforeLock": 60,
  "slateExportedAt": "2026-11-29T16:31:04.945070+00:00",
  "players": {
   "45061804": {"name": "Jakobi Meyers", "pos": "WR", "team": "JAX", "sim": 60.837, "exposure": 40.4},
