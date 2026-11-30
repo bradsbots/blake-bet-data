@@ -2,6 +2,55 @@
  "sport": "nhl",
  "slates": [
   {
+   "slate": "157502",
+   "date": "2026-11-29",
+   "label": "NHL $10K Overload [$2K to 1st]",
+   "entries": 437,
+   "source": "live",
+   "model": "v4",
+   "predictedAt": "2026-11-29T18:50:17+00:00",
+   "lockAt": "2026-11-29T19:00:00+00:00",
+   "minutesBeforeLock": 10,
+   "n": 97,
+   "mae": 2.993,
+   "mae5": 6.008,
+   "chalkMae": 9.558,
+   "spearman": 0.9175,
+   "top10": 0.7,
+   "chalk": {
+    "n": 16,
+    "caught": 15
+   },
+   "falseChalk": 0,
+   "misses": [
+    {
+     "name": "Sam Rinzel",
+     "pos": "D",
+     "team": "CHI",
+     "pred": 39.06,
+     "actual": 23.11
+    },
+    {
+     "name": "Matt Boldy",
+     "pos": "W",
+     "team": "MIN",
+     "pred": 48.92,
+     "actual": 64.53
+    },
+    {
+     "name": "JJ Peterka",
+     "pos": "W",
+     "team": "BOS",
+     "pred": 53.75,
+     "actual": 38.44
+    }
+   ],
+   "evenSplit": {
+    "mae": 10.041,
+    "chalkMae": 24.797
+   }
+  },
+  {
    "slate": "157494",
    "date": "2026-11-28",
    "label": "NHL $30K Overload [$10K to 1st]",
@@ -2013,18 +2062,18 @@
  ],
  "recent": {
   "slates": 10,
-  "n": 4085,
-  "mae": 0.874,
-  "mae5": 3.399,
-  "chalkMae": 6.834,
+  "n": 4086,
+  "mae": 0.88,
+  "mae5": 3.486,
+  "chalkMae": 7.773,
   "chalk": {
-   "n": 70,
-   "caught": 58
+   "n": 69,
+   "caught": 57
   },
   "falseChalk": 0,
   "evenSplit": {
-   "mae": 2.631,
-   "chalkMae": 22.535
+   "mae": 2.633,
+   "chalkMae": 22.563
   }
  }
 }
