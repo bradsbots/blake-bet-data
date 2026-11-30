@@ -1,0 +1,357 @@
+{
+  "sport": "nba",
+  "slate": "157439",
+  "date": "2026-11-29",
+  "contest": {
+    "id": 198327588,
+    "label": "NBA $60K Fadeaway [$20K to 1st]",
+    "entries": 4705
+  },
+  "generatedAt": "2026-11-30T09:40:16.344Z",
+  "winner": {
+    "rank": 1,
+    "points": 336,
+    "salary": 50000,
+    "players": [
+      {
+        "slot": "PG",
+        "id": 45144345,
+        "name": "Immanuel Quickley",
+        "team": "TOR",
+        "pos": "PG",
+        "salary": 7600,
+        "fpts": 42.25,
+        "own": 24.46
+      },
+      {
+        "slot": "SG",
+        "id": 45144482,
+        "name": "Scoot Henderson",
+        "team": "POR",
+        "pos": "PG",
+        "salary": 5000,
+        "fpts": 35.25,
+        "own": 12.14
+      },
+      {
+        "slot": "SF",
+        "id": 45144543,
+        "name": "Luguentz Dort",
+        "team": "ATL",
+        "pos": "SF",
+        "salary": 3800,
+        "fpts": 27.5,
+        "own": 13.51
+      },
+      {
+        "slot": "PF",
+        "id": 45144304,
+        "name": "Karl-Anthony Towns",
+        "team": "NYK",
+        "pos": "PF",
+        "salary": 9800,
+        "fpts": 52.25,
+        "own": 23.83
+      },
+      {
+        "slot": "C",
+        "id": 45144567,
+        "name": "Goga Bitadze",
+        "team": "ORL",
+        "pos": "C",
+        "salary": 3400,
+        "fpts": 21,
+        "own": 55.88
+      },
+      {
+        "slot": "G",
+        "id": 45144319,
+        "name": "Scottie Barnes",
+        "team": "TOR",
+        "pos": "PG",
+        "salary": 9100,
+        "fpts": 64,
+        "own": 48.65
+      },
+      {
+        "slot": "F",
+        "id": 45144454,
+        "name": "Derik Queen",
+        "team": "NOP",
+        "pos": "PF",
+        "salary": 5400,
+        "fpts": 49,
+        "own": 21.4
+      },
+      {
+        "slot": "UTIL",
+        "id": 45144426,
+        "name": "Ja Morant",
+        "team": "POR",
+        "pos": "PG",
+        "salary": 5900,
+        "fpts": 44.75,
+        "own": 13.16
+      }
+    ]
+  },
+  "optimal": {
+    "points": 359.5,
+    "salary": 50000,
+    "players": [
+      {
+        "slot": "PG",
+        "id": 45144426,
+        "name": "Ja Morant",
+        "team": "POR",
+        "pos": "PG",
+        "salary": 5900,
+        "fpts": 44.75,
+        "own": 13.16
+      },
+      {
+        "slot": "SG",
+        "id": 45144527,
+        "name": "Sidy Cissoko",
+        "team": "POR",
+        "pos": "SG",
+        "salary": 4100,
+        "fpts": 34.5,
+        "own": 21.71
+      },
+      {
+        "slot": "SF",
+        "id": 45144598,
+        "name": "Corey Kispert",
+        "team": "ATL",
+        "pos": "SG",
+        "salary": 3200,
+        "fpts": 30.5,
+        "own": 4.55
+      },
+      {
+        "slot": "PF",
+        "id": 45144330,
+        "name": "Jalen Johnson",
+        "team": "ATL",
+        "pos": "PF",
+        "salary": 8800,
+        "fpts": 54,
+        "own": 21.63
+      },
+      {
+        "slot": "C",
+        "id": 45144454,
+        "name": "Derik Queen",
+        "team": "NOP",
+        "pos": "PF",
+        "salary": 5400,
+        "fpts": 49,
+        "own": 21.4
+      },
+      {
+        "slot": "G",
+        "id": 45144377,
+        "name": "Trey Murphy III",
+        "team": "NOP",
+        "pos": "SG",
+        "salary": 6800,
+        "fpts": 44.75,
+        "own": 16.85
+      },
+      {
+        "slot": "F",
+        "id": 45144384,
+        "name": "Desmond Bane",
+        "team": "ORL",
+        "pos": "SG",
+        "salary": 6700,
+        "fpts": 38,
+        "own": 6.83
+      },
+      {
+        "slot": "UTIL",
+        "id": 45144319,
+        "name": "Scottie Barnes",
+        "team": "TOR",
+        "pos": "PG",
+        "salary": 9100,
+        "fpts": 64,
+        "own": 48.65
+      }
+    ],
+    "assumedZero": 52
+  },
+  "paper": {
+    "variant": "defaults",
+    "lineup": 1,
+    "finish": 3038,
+    "pctile": 35.26,
+    "points": 242,
+    "salary": 49900,
+    "players": [
+      {
+        "slot": "PG",
+        "id": 45144369,
+        "name": "Daniss Jenkins",
+        "team": "DET",
+        "pos": "PG",
+        "salary": 6900,
+        "fpts": 18.5,
+        "own": 36.79
+      },
+      {
+        "slot": "SG",
+        "id": 45144527,
+        "name": "Sidy Cissoko",
+        "team": "POR",
+        "pos": "SG",
+        "salary": 4100,
+        "fpts": 34.5,
+        "own": 21.71
+      },
+      {
+        "slot": "SF",
+        "id": 45144394,
+        "name": "Jrue Holiday",
+        "team": "POR",
+        "pos": "PG",
+        "salary": 6400,
+        "fpts": 32.75,
+        "own": 33.1
+      },
+      {
+        "slot": "PF",
+        "id": 45144543,
+        "name": "Luguentz Dort",
+        "team": "ATL",
+        "pos": "SF",
+        "salary": 3800,
+        "fpts": 27.5,
+        "own": 13.51
+      },
+      {
+        "slot": "C",
+        "id": 45144480,
+        "name": "Yves Missi",
+        "team": "NOP",
+        "pos": "C",
+        "salary": 5100,
+        "fpts": 8.25,
+        "own": 15.22
+      },
+      {
+        "slot": "G",
+        "id": 45144327,
+        "name": "Jamal Murray",
+        "team": "DEN",
+        "pos": "PG",
+        "salary": 8900,
+        "fpts": 30.75,
+        "own": 10.13
+      },
+      {
+        "slot": "F",
+        "id": 45144319,
+        "name": "Scottie Barnes",
+        "team": "TOR",
+        "pos": "PG",
+        "salary": 9100,
+        "fpts": 64,
+        "own": 48.65
+      },
+      {
+        "slot": "UTIL",
+        "id": 45144444,
+        "name": "Jakob Poeltl",
+        "team": "TOR",
+        "pos": "C",
+        "salary": 5600,
+        "fpts": 25.75,
+        "own": 33.56
+      }
+    ],
+    "money": {
+      "fee": 15,
+      "one": {
+        "won": 0,
+        "net": -15
+      },
+      "oneDefaults": {
+        "won": 0,
+        "net": -15
+      },
+      "portfolio": {
+        "n": 20,
+        "won": 30,
+        "net": -270,
+        "cashed": 1
+      }
+    }
+  },
+  "observationOnly": false,
+  "stacks": {
+    "winner": {
+      "teams": {
+        "POR": 2,
+        "TOR": 2,
+        "ATL": 1,
+        "NOP": 1,
+        "NYK": 1,
+        "ORL": 1
+      },
+      "games": {
+        "NOP@POR": 3,
+        "ATL@NYK": 2,
+        "DEN@TOR": 2,
+        "ORL@DET": 1
+      },
+      "nGames": 4,
+      "summary": [
+        "POR 2 · TOR 2",
+        "4 games"
+      ]
+    },
+    "optimal": {
+      "teams": {
+        "ATL": 2,
+        "NOP": 2,
+        "POR": 2,
+        "ORL": 1,
+        "TOR": 1
+      },
+      "games": {
+        "NOP@POR": 4,
+        "ATL@NYK": 2,
+        "DEN@TOR": 1,
+        "ORL@DET": 1
+      },
+      "nGames": 4,
+      "summary": [
+        "ATL 2 · NOP 2 · POR 2",
+        "4 games"
+      ]
+    },
+    "paper": {
+      "teams": {
+        "POR": 2,
+        "TOR": 2,
+        "ATL": 1,
+        "DEN": 1,
+        "DET": 1,
+        "NOP": 1
+      },
+      "games": {
+        "DEN@TOR": 3,
+        "NOP@POR": 3,
+        "ATL@NYK": 1,
+        "ORL@DET": 1
+      },
+      "nGames": 4,
+      "summary": [
+        "POR 2 · TOR 2",
+        "4 games"
+      ]
+    }
+  }
+}

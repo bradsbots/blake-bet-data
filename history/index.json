@@ -1,6 +1,24 @@
 [
   {
     "sport": "nba",
+    "slate": "157439",
+    "date": "2026-11-29",
+    "label": "NBA $60K Fadeaway [$20K to 1st]",
+    "contestId": 198327588,
+    "entries": 4705,
+    "winnerPoints": 336,
+    "optimalPoints": 359.5,
+    "paperPoints": 242,
+    "paperPctile": 35.26,
+    "paperNet1": -15,
+    "paperNet1Defaults": -15,
+    "portfolioNet": -270,
+    "portfolioCashed": 1,
+    "portfolioN": 20,
+    "observationOnly": false
+  },
+  {
+    "sport": "nba",
     "slate": "157365",
     "date": "2026-11-28",
     "label": "NBA $100K Fadeaway [$25K to 1st]",
