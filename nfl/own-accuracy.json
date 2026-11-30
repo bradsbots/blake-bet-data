@@ -2,6 +2,55 @@
  "sport": "nfl",
  "slates": [
   {
+   "slate": "157066",
+   "date": "2026-11-29",
+   "label": "NFL $2.5M Fantasy Football Millionaire [$1M to 1st]",
+   "entries": 140853,
+   "source": "live",
+   "model": "v3",
+   "predictedAt": "2026-11-29T17:30:47+00:00",
+   "lockAt": "2026-11-29T18:00:00+00:00",
+   "minutesBeforeLock": 29,
+   "n": 387,
+   "mae": 1.212,
+   "mae5": 5.891,
+   "chalkMae": 14.437,
+   "spearman": 0.881,
+   "top10": 0.7,
+   "chalk": {
+    "n": 14,
+    "caught": 9
+   },
+   "falseChalk": 0,
+   "misses": [
+    {
+     "name": "Josh Cameron",
+     "pos": "WR",
+     "team": "JAX",
+     "pred": 53.77,
+     "actual": 22.48
+    },
+    {
+     "name": "Jakobi Meyers",
+     "pos": "WR",
+     "team": "JAX",
+     "pred": 75.0,
+     "actual": 44.76
+    },
+    {
+     "name": "Justin Jefferson",
+     "pos": "WR",
+     "team": "MIN",
+     "pred": 13.54,
+     "actual": 37.29
+    }
+   ],
+   "evenSplit": {
+    "mae": 3.339,
+    "chalkMae": 27.104
+   }
+  },
+  {
    "slate": "156561",
    "date": "2026-11-22",
    "label": "NFL $2.5M Fantasy Football Millionaire [$1M to 1st]",
@@ -297,19 +346,19 @@
   }
  ],
  "recent": {
-  "slates": 6,
-  "n": 2609,
-  "mae": 1.032,
-  "mae5": 4.465,
-  "chalkMae": 10.983,
+  "slates": 7,
+  "n": 2996,
+  "mae": 1.055,
+  "mae5": 4.643,
+  "chalkMae": 11.715,
   "chalk": {
-   "n": 52,
-   "caught": 27
+   "n": 66,
+   "caught": 36
   },
   "falseChalk": 1,
   "evenSplit": {
-   "mae": 2.902,
-   "chalkMae": 26.608
+   "mae": 2.958,
+   "chalkMae": 26.713
   }
  }
 }
