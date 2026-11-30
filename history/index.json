@@ -18,6 +18,24 @@
     "observationOnly": false
   },
   {
+    "sport": "nfl",
+    "slate": "157066",
+    "date": "2026-11-29",
+    "label": "NFL $2.5M Fantasy Football Millionaire [$1M to 1st]",
+    "contestId": 198107824,
+    "entries": 140853,
+    "winnerPoints": 217.64,
+    "optimalPoints": 252.64,
+    "paperPoints": 114.62,
+    "paperPctile": 43.37,
+    "paperNet1": -20,
+    "paperNet1Defaults": -20,
+    "portfolioNet": -270,
+    "portfolioCashed": 3,
+    "portfolioN": 20,
+    "observationOnly": false
+  },
+  {
     "sport": "nba",
     "slate": "157365",
     "date": "2026-11-28",

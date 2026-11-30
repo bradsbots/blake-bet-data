@@ -1,0 +1,420 @@
+{
+  "sport": "nfl",
+  "slate": "157066",
+  "date": "2026-11-29",
+  "contest": {
+    "id": 198107824,
+    "label": "NFL $2.5M Fantasy Football Millionaire [$1M to 1st]",
+    "entries": 140853
+  },
+  "generatedAt": "2026-11-30T09:40:33.690Z",
+  "winner": {
+    "rank": 1,
+    "points": 217.64,
+    "salary": 50000,
+    "players": [
+      {
+        "slot": "QB",
+        "id": 45061481,
+        "name": "C.J. Stroud",
+        "team": "HOU",
+        "pos": "QB",
+        "salary": 6500,
+        "fpts": 27.54,
+        "own": 12.77
+      },
+      {
+        "slot": "RB",
+        "id": 45061546,
+        "name": "Jonathan Taylor",
+        "team": "IND",
+        "pos": "RB",
+        "salary": 6900,
+        "fpts": 35.9,
+        "own": 6.73
+      },
+      {
+        "slot": "RB",
+        "id": 45061564,
+        "name": "Omarion Hampton",
+        "team": "LAC",
+        "pos": "RB",
+        "salary": 5600,
+        "fpts": 22.9,
+        "own": 5.82
+      },
+      {
+        "slot": "WR",
+        "id": 45061766,
+        "name": "Zay Flowers",
+        "team": "BAL",
+        "pos": "WR",
+        "salary": 7200,
+        "fpts": 25,
+        "own": 18.58
+      },
+      {
+        "slot": "WR",
+        "id": 45061768,
+        "name": "Nico Collins",
+        "team": "HOU",
+        "pos": "WR",
+        "salary": 7100,
+        "fpts": 19.2,
+        "own": 22.59
+      },
+      {
+        "slot": "WR",
+        "id": 45061862,
+        "name": "Josh Cameron",
+        "team": "JAX",
+        "pos": "WR",
+        "salary": 3400,
+        "fpts": 10.8,
+        "own": 22.48
+      },
+      {
+        "slot": "TE",
+        "id": 45062122,
+        "name": "T.J. Hockenson",
+        "team": "MIN",
+        "pos": "TE",
+        "salary": 4300,
+        "fpts": 18.3,
+        "own": 22.4
+      },
+      {
+        "slot": "FLEX",
+        "id": 45061558,
+        "name": "Rhamondre Stevenson",
+        "team": "NE",
+        "pos": "RB",
+        "salary": 5900,
+        "fpts": 45,
+        "own": 6.58
+      },
+      {
+        "slot": "DST",
+        "id": 45062330,
+        "name": "Jets",
+        "team": "NYJ",
+        "pos": "DST",
+        "salary": 3100,
+        "fpts": 13,
+        "own": 5.35
+      }
+    ]
+  },
+  "optimal": {
+    "points": 252.64,
+    "salary": 49800,
+    "players": [
+      {
+        "slot": "QB",
+        "id": 45061481,
+        "name": "C.J. Stroud",
+        "team": "HOU",
+        "pos": "QB",
+        "salary": 6500,
+        "fpts": 27.54,
+        "own": 12.77
+      },
+      {
+        "slot": "RB",
+        "id": 45061542,
+        "name": "Bijan Robinson",
+        "team": "ATL",
+        "pos": "RB",
+        "salary": 7700,
+        "fpts": 29.3,
+        "own": 14.22
+      },
+      {
+        "slot": "RB",
+        "id": 45061546,
+        "name": "Jonathan Taylor",
+        "team": "IND",
+        "pos": "RB",
+        "salary": 6900,
+        "fpts": 35.9,
+        "own": 6.73
+      },
+      {
+        "slot": "WR",
+        "id": 45061766,
+        "name": "Zay Flowers",
+        "team": "BAL",
+        "pos": "WR",
+        "salary": 7200,
+        "fpts": 25,
+        "own": 18.58
+      },
+      {
+        "slot": "WR",
+        "id": 45061782,
+        "name": "Carnell Tate",
+        "team": "TEN",
+        "pos": "WR",
+        "salary": 5700,
+        "fpts": 25.1,
+        "own": 6.95
+      },
+      {
+        "slot": "WR",
+        "id": 45061838,
+        "name": "Malachi Fields",
+        "team": "NYG",
+        "pos": "WR",
+        "salary": 3800,
+        "fpts": 27,
+        "own": 0.86
+      },
+      {
+        "slot": "TE",
+        "id": 45062152,
+        "name": "Greg Dulcich",
+        "team": "MIA",
+        "pos": "TE",
+        "salary": 2900,
+        "fpts": 17.8,
+        "own": 1.62
+      },
+      {
+        "slot": "FLEX",
+        "id": 45061558,
+        "name": "Rhamondre Stevenson",
+        "team": "NE",
+        "pos": "RB",
+        "salary": 5900,
+        "fpts": 45,
+        "own": 6.58
+      },
+      {
+        "slot": "DST",
+        "id": 45062329,
+        "name": "Commanders",
+        "team": "WAS",
+        "pos": "DST",
+        "salary": 3200,
+        "fpts": 20,
+        "own": 6.6
+      }
+    ],
+    "assumedZero": 196
+  },
+  "paper": {
+    "variant": "stack",
+    "lineup": 4,
+    "finish": 79740,
+    "pctile": 43.37,
+    "points": 114.62,
+    "salary": 50000,
+    "players": [
+      {
+        "slot": "QB",
+        "id": 45061480,
+        "name": "Trevor Lawrence",
+        "team": "JAX",
+        "pos": "QB",
+        "salary": 6700,
+        "fpts": 16.42,
+        "own": 19.38
+      },
+      {
+        "slot": "RB",
+        "id": 45061554,
+        "name": "Cam Skattebo",
+        "team": "NYG",
+        "pos": "RB",
+        "salary": 6100,
+        "fpts": 7.3,
+        "own": 37.59
+      },
+      {
+        "slot": "RB",
+        "id": 45061574,
+        "name": "Chris Rodriguez Jr.",
+        "team": "JAX",
+        "pos": "RB",
+        "salary": 5300,
+        "fpts": 21.8,
+        "own": 46.81
+      },
+      {
+        "slot": "WR",
+        "id": 45061758,
+        "name": "Ja'Marr Chase",
+        "team": "CIN",
+        "pos": "WR",
+        "salary": 8900,
+        "fpts": 2.5,
+        "own": 31.76
+      },
+      {
+        "slot": "WR",
+        "id": 45061760,
+        "name": "Justin Jefferson",
+        "team": "MIN",
+        "pos": "WR",
+        "salary": 7800,
+        "fpts": 15.4,
+        "own": 37.29
+      },
+      {
+        "slot": "WR",
+        "id": 45061804,
+        "name": "Jakobi Meyers",
+        "team": "JAX",
+        "pos": "WR",
+        "salary": 4500,
+        "fpts": 12,
+        "own": 44.76
+      },
+      {
+        "slot": "TE",
+        "id": 45062122,
+        "name": "T.J. Hockenson",
+        "team": "MIN",
+        "pos": "TE",
+        "salary": 4300,
+        "fpts": 18.3,
+        "own": 22.4
+      },
+      {
+        "slot": "FLEX",
+        "id": 45061840,
+        "name": "Chimere Dike",
+        "team": "TEN",
+        "pos": "WR",
+        "salary": 3700,
+        "fpts": 8.9,
+        "own": 2.79
+      },
+      {
+        "slot": "DST",
+        "id": 45062334,
+        "name": "Patriots",
+        "team": "NE",
+        "pos": "DST",
+        "salary": 2700,
+        "fpts": 12,
+        "own": 28.33
+      }
+    ],
+    "money": {
+      "fee": 20,
+      "one": {
+        "won": 0,
+        "net": -20
+      },
+      "oneDefaults": {
+        "won": 0,
+        "net": -20
+      },
+      "portfolio": {
+        "n": 20,
+        "won": 130,
+        "net": -270,
+        "cashed": 3
+      }
+    }
+  },
+  "observationOnly": false,
+  "stacks": {
+    "winner": {
+      "teams": {
+        "HOU": 2,
+        "BAL": 1,
+        "IND": 1,
+        "JAX": 1,
+        "LAC": 1,
+        "MIN": 1,
+        "NE": 1,
+        "NYJ": 1
+      },
+      "games": {
+        "BAL@HOU": 3,
+        "NE@LAC": 2,
+        "ATL@MIN": 1,
+        "NYG@IND": 1,
+        "NYJ@MIA": 1,
+        "TEN@JAX": 1
+      },
+      "nGames": 6,
+      "qb": {
+        "team": "HOU",
+        "catchers": 1,
+        "bringBack": 1
+      },
+      "rbDst": [],
+      "summary": [
+        "QB HOU + 1 · bring-back 1",
+        "HOU 2",
+        "6 games"
+      ]
+    },
+    "optimal": {
+      "teams": {
+        "ATL": 1,
+        "BAL": 1,
+        "HOU": 1,
+        "IND": 1,
+        "MIA": 1,
+        "NE": 1,
+        "NYG": 1,
+        "TEN": 1,
+        "WAS": 1
+      },
+      "games": {
+        "BAL@HOU": 2,
+        "NYG@IND": 2,
+        "ATL@MIN": 1,
+        "NE@LAC": 1,
+        "NYJ@MIA": 1,
+        "TEN@JAX": 1,
+        "WAS@ARI": 1
+      },
+      "nGames": 7,
+      "qb": {
+        "team": "HOU",
+        "catchers": 0,
+        "bringBack": 1
+      },
+      "rbDst": [],
+      "summary": [
+        "QB HOU · bring-back 1",
+        "no team stack",
+        "7 games"
+      ]
+    },
+    "paper": {
+      "teams": {
+        "JAX": 3,
+        "MIN": 2,
+        "CIN": 1,
+        "NE": 1,
+        "NYG": 1,
+        "TEN": 1
+      },
+      "games": {
+        "TEN@JAX": 4,
+        "ATL@MIN": 2,
+        "NE@LAC": 1,
+        "NO@CIN": 1,
+        "NYG@IND": 1
+      },
+      "nGames": 5,
+      "qb": {
+        "team": "JAX",
+        "catchers": 1,
+        "bringBack": 1
+      },
+      "rbDst": [],
+      "summary": [
+        "QB JAX + 1 · bring-back 1",
+        "JAX 3 · MIN 2",
+        "5 games"
+      ]
+    }
+  }
+}
