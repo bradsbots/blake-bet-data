@@ -1,0 +1,430 @@
+{
+  "sport": "nhl",
+  "slate": "157508",
+  "date": "2026-11-30",
+  "contest": {
+    "id": 198292828,
+    "label": "NHL $30K Overload [$10K to 1st]",
+    "entries": 1764
+  },
+  "generatedAt": "2026-12-01T09:40:29.781Z",
+  "winner": {
+    "rank": 1,
+    "points": 166,
+    "salary": 49900,
+    "players": [
+      {
+        "slot": "C",
+        "id": 45147929,
+        "name": "Adam Fantilli",
+        "team": "CBJ",
+        "pos": "C",
+        "salary": 5400,
+        "fpts": 7.6,
+        "own": 15.82
+      },
+      {
+        "slot": "C",
+        "id": 45147955,
+        "name": "Mark Jankowski",
+        "team": "CAR",
+        "pos": "C",
+        "salary": 3000,
+        "fpts": 18,
+        "own": 5.73
+      },
+      {
+        "slot": "W",
+        "id": 45148051,
+        "name": "Jackson Blake",
+        "team": "CAR",
+        "pos": "W",
+        "salary": 5400,
+        "fpts": 10,
+        "own": 10.49
+      },
+      {
+        "slot": "W",
+        "id": 45148071,
+        "name": "Matthew Knies",
+        "team": "CBJ",
+        "pos": "W",
+        "salary": 4400,
+        "fpts": 16.5,
+        "own": 7.2
+      },
+      {
+        "slot": "W",
+        "id": 45148101,
+        "name": "Taylor Hall",
+        "team": "CAR",
+        "pos": "W",
+        "salary": 3700,
+        "fpts": 22.5,
+        "own": 4.48
+      },
+      {
+        "slot": "D",
+        "id": 45148261,
+        "name": "Zach Werenski",
+        "team": "CBJ",
+        "pos": "D",
+        "salary": 7500,
+        "fpts": 33.3,
+        "own": 29.76
+      },
+      {
+        "slot": "D",
+        "id": 45148287,
+        "name": "Sean Walker",
+        "team": "CAR",
+        "pos": "D",
+        "salary": 4000,
+        "fpts": 12.6,
+        "own": 4.82
+      },
+      {
+        "slot": "G",
+        "id": 45148444,
+        "name": "Brandon Bussi",
+        "team": "CAR",
+        "pos": "G",
+        "salary": 8200,
+        "fpts": 31,
+        "own": 8.56
+      },
+      {
+        "slot": "UTIL",
+        "id": 45147907,
+        "name": "Auston Matthews",
+        "team": "TOR",
+        "pos": "C",
+        "salary": 8300,
+        "fpts": 14.5,
+        "own": 16.16
+      }
+    ]
+  },
+  "optimal": {
+    "points": 203,
+    "salary": 39600,
+    "players": [
+      {
+        "slot": "C",
+        "id": 45147955,
+        "name": "Mark Jankowski",
+        "team": "CAR",
+        "pos": "C",
+        "salary": 3000,
+        "fpts": 18,
+        "own": 5.73
+      },
+      {
+        "slot": "C",
+        "id": 45147959,
+        "name": "Jordan Staal",
+        "team": "CAR",
+        "pos": "C",
+        "salary": 2900,
+        "fpts": 20.5,
+        "own": 1.98
+      },
+      {
+        "slot": "W",
+        "id": 45148057,
+        "name": "Seth Jarvis",
+        "team": "CAR",
+        "pos": "W",
+        "salary": 5100,
+        "fpts": 24,
+        "own": 9.52
+      },
+      {
+        "slot": "W",
+        "id": 45148071,
+        "name": "Matthew Knies",
+        "team": "CBJ",
+        "pos": "W",
+        "salary": 4400,
+        "fpts": 16.5,
+        "own": 7.2
+      },
+      {
+        "slot": "W",
+        "id": 45148101,
+        "name": "Taylor Hall",
+        "team": "CAR",
+        "pos": "W",
+        "salary": 3700,
+        "fpts": 22.5,
+        "own": 4.48
+      },
+      {
+        "slot": "D",
+        "id": 45148261,
+        "name": "Zach Werenski",
+        "team": "CBJ",
+        "pos": "D",
+        "salary": 7500,
+        "fpts": 33.3,
+        "own": 29.76
+      },
+      {
+        "slot": "D",
+        "id": 45148371,
+        "name": "Wyatt Kaiser",
+        "team": "CHI",
+        "pos": "D",
+        "salary": 2500,
+        "fpts": 16.5,
+        "own": 0.17
+      },
+      {
+        "slot": "G",
+        "id": 45148448,
+        "name": "Karel Vejmelka",
+        "team": "UTA",
+        "pos": "G",
+        "salary": 7900,
+        "fpts": 31.7,
+        "own": 4.08
+      },
+      {
+        "slot": "UTIL",
+        "id": 45147969,
+        "name": "Luca Del Bel Belluz",
+        "team": "CBJ",
+        "pos": "C",
+        "salary": 2600,
+        "fpts": 20,
+        "own": 2.32
+      }
+    ],
+    "assumedZero": 115
+  },
+  "paper": {
+    "variant": "stack",
+    "lineup": 4,
+    "finish": 767,
+    "pctile": 56.41,
+    "points": 79.1,
+    "salary": 49900,
+    "players": [
+      {
+        "slot": "C",
+        "id": 45147937,
+        "name": "Ben Kindel",
+        "team": "PIT",
+        "pos": "C",
+        "salary": 4200,
+        "fpts": 3,
+        "own": 9.69
+      },
+      {
+        "slot": "C",
+        "id": 45147915,
+        "name": "Mark Scheifele",
+        "team": "WPG",
+        "pos": "C",
+        "salary": 6500,
+        "fpts": 9.5,
+        "own": 40.14
+      },
+      {
+        "slot": "W",
+        "id": 45148021,
+        "name": "Kyle Connor",
+        "team": "WPG",
+        "pos": "W",
+        "salary": 8000,
+        "fpts": 6,
+        "own": 46.14
+      },
+      {
+        "slot": "W",
+        "id": 45148059,
+        "name": "Gabriel Vilardi",
+        "team": "WPG",
+        "pos": "W",
+        "salary": 5000,
+        "fpts": 8,
+        "own": 30.73
+      },
+      {
+        "slot": "W",
+        "id": 45148093,
+        "name": "Anders Lee",
+        "team": "UTA",
+        "pos": "W",
+        "salary": 3900,
+        "fpts": 1.5,
+        "own": 11.5
+      },
+      {
+        "slot": "D",
+        "id": 45148261,
+        "name": "Zach Werenski",
+        "team": "CBJ",
+        "pos": "D",
+        "salary": 7500,
+        "fpts": 33.3,
+        "own": 29.76
+      },
+      {
+        "slot": "D",
+        "id": 45148351,
+        "name": "Zac Jones",
+        "team": "UTA",
+        "pos": "D",
+        "salary": 2700,
+        "fpts": 2.8,
+        "own": 15.82
+      },
+      {
+        "slot": "G",
+        "id": 45148459,
+        "name": "Joonas Korpisalo",
+        "team": "NYR",
+        "pos": "G",
+        "salary": 7200,
+        "fpts": 3.5,
+        "own": 17.52
+      },
+      {
+        "slot": "UTIL",
+        "id": 45147935,
+        "name": "Vincent Trocheck",
+        "team": "UTA",
+        "pos": "C",
+        "salary": 4900,
+        "fpts": 11.5,
+        "own": 16.89
+      }
+    ],
+    "money": {
+      "fee": 20,
+      "one": {
+        "won": 0,
+        "net": -20
+      },
+      "oneDefaults": {
+        "won": 0,
+        "net": -20
+      },
+      "portfolio": {
+        "n": 20,
+        "won": 0,
+        "net": -400,
+        "cashed": 0
+      }
+    }
+  },
+  "observationOnly": false,
+  "stacks": {
+    "winner": {
+      "teams": {
+        "CAR": 5,
+        "CBJ": 3,
+        "TOR": 1
+      },
+      "games": {
+        "CAR@NYR": 5,
+        "CBJ@PIT": 3,
+        "PHI@TOR": 1
+      },
+      "nGames": 3,
+      "lines": {
+        "CAR f2": 3
+      },
+      "pp": {
+        "CAR pp2": 3,
+        "CBJ pp1": 3
+      },
+      "goalie": {
+        "team": "CAR",
+        "opposing": 0
+      },
+      "summary": [
+        "CAR 5 · CBJ 3",
+        "CAR f2 ×3",
+        "CAR pp2 ×3",
+        "CBJ pp1 ×3",
+        "G CAR",
+        "3 games"
+      ]
+    },
+    "optimal": {
+      "teams": {
+        "CAR": 4,
+        "CBJ": 3,
+        "CHI": 1,
+        "UTA": 1
+      },
+      "games": {
+        "CAR@NYR": 4,
+        "CBJ@PIT": 3,
+        "CHI@WPG": 1,
+        "MTL@UTA": 1
+      },
+      "nGames": 4,
+      "lines": {
+        "CAR f2": 2,
+        "CAR f3": 2,
+        "CBJ f2": 2
+      },
+      "pp": {
+        "CAR pp2": 2,
+        "CBJ pp1": 2
+      },
+      "goalie": {
+        "team": "UTA",
+        "opposing": 0
+      },
+      "summary": [
+        "CAR 4 · CBJ 3",
+        "CAR f2 ×2",
+        "CAR f3 ×2",
+        "CBJ f2 ×2",
+        "CAR pp2 ×2",
+        "CBJ pp1 ×2",
+        "G UTA",
+        "4 games"
+      ]
+    },
+    "paper": {
+      "teams": {
+        "UTA": 3,
+        "WPG": 3,
+        "CBJ": 1,
+        "NYR": 1,
+        "PIT": 1
+      },
+      "games": {
+        "CHI@WPG": 3,
+        "MTL@UTA": 3,
+        "CBJ@PIT": 2,
+        "CAR@NYR": 1
+      },
+      "nGames": 4,
+      "lines": {
+        "WPG f1": 3
+      },
+      "pp": {
+        "UTA pp1": 3,
+        "WPG pp1": 3
+      },
+      "goalie": {
+        "team": "NYR",
+        "opposing": 0
+      },
+      "summary": [
+        "UTA 3 · WPG 3",
+        "WPG f1 ×3",
+        "UTA pp1 ×3",
+        "WPG pp1 ×3",
+        "G NYR",
+        "4 games"
+      ]
+    }
+  }
+}
