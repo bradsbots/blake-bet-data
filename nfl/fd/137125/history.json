@@ -1,0 +1,296 @@
+{
+  "sport": "nfl",
+  "site": "fd",
+  "slate": "137125",
+  "date": "2026-11-29",
+  "contest": {
+    "id": 281697814,
+    "label": "$1M Sun NFL Sunday Million ($200K to 1st, Bonus Back Offer!)",
+    "entries": 79365
+  },
+  "generatedAt": "2026-12-01T03:49:18.164Z",
+  "winner": null,
+  "optimal": {
+    "points": 241.44,
+    "salary": 59400,
+    "players": [
+      {
+        "slot": "QB",
+        "id": 129471,
+        "name": "C.J. Stroud",
+        "team": "HOU",
+        "pos": "QB",
+        "salary": 7500,
+        "fpts": 27.54,
+        "own": 16.45
+      },
+      {
+        "slot": "RB",
+        "id": 111540,
+        "name": "Rhamondre Stevenson",
+        "team": "NE",
+        "pos": "RB",
+        "salary": 6300,
+        "fpts": 43,
+        "own": 7.64
+      },
+      {
+        "slot": "RB",
+        "id": 136855,
+        "name": "Bijan Robinson",
+        "team": "ATL",
+        "pos": "RB",
+        "salary": 8700,
+        "fpts": 28.3,
+        "own": 14.85
+      },
+      {
+        "slot": "WR",
+        "id": 129458,
+        "name": "Jaxon Smith-Njigba",
+        "team": "SEA",
+        "pos": "WR",
+        "salary": 9300,
+        "fpts": 26.3,
+        "own": 34.18
+      },
+      {
+        "slot": "WR",
+        "id": 156740,
+        "name": "Malachi Fields",
+        "team": "NYG",
+        "pos": "WR",
+        "salary": 5300,
+        "fpts": 25,
+        "own": 0.26
+      },
+      {
+        "slot": "WR",
+        "id": 183756,
+        "name": "Carnell Tate",
+        "team": "TEN",
+        "pos": "WR",
+        "salary": 5700,
+        "fpts": 21.1,
+        "own": 9.45
+      },
+      {
+        "slot": "TE",
+        "id": 71706,
+        "name": "T.J. Hockenson",
+        "team": "MIN",
+        "pos": "TE",
+        "salary": 5300,
+        "fpts": 15.8,
+        "own": 20.73
+      },
+      {
+        "slot": "FLEX",
+        "id": 89675,
+        "name": "Jonathan Taylor",
+        "team": "IND",
+        "pos": "RB",
+        "salary": 7900,
+        "fpts": 34.4,
+        "own": 8.32
+      },
+      {
+        "slot": "DEF",
+        "id": 12552,
+        "name": "Washington Commanders",
+        "team": "WAS",
+        "pos": "DST",
+        "salary": 3400,
+        "fpts": 20,
+        "own": 23.24
+      }
+    ],
+    "assumedZero": 208
+  },
+  "paper": {
+    "variant": "stack",
+    "lineup": 4,
+    "finish": 42817,
+    "pctile": 45.97,
+    "points": 112.54,
+    "salary": 59400,
+    "players": [
+      {
+        "slot": "QB",
+        "id": 63336,
+        "name": "Joe Burrow",
+        "team": "CIN",
+        "pos": "QB",
+        "salary": 8500,
+        "fpts": 19.14,
+        "own": 19.63
+      },
+      {
+        "slot": "RB",
+        "id": 166112,
+        "name": "Ollie Gordon II",
+        "team": "MIA",
+        "pos": "RB",
+        "salary": 5700,
+        "fpts": 14.8,
+        "own": 24.67
+      },
+      {
+        "slot": "RB",
+        "id": 183240,
+        "name": "Cam Skattebo",
+        "team": "NYG",
+        "pos": "RB",
+        "salary": 6800,
+        "fpts": 6.8,
+        "own": 45.77
+      },
+      {
+        "slot": "WR",
+        "id": 63634,
+        "name": "Jakobi Meyers",
+        "team": "JAX",
+        "pos": "WR",
+        "salary": 5800,
+        "fpts": 9,
+        "own": 40.92
+      },
+      {
+        "slot": "WR",
+        "id": 85701,
+        "name": "Ja'Marr Chase",
+        "team": "CIN",
+        "pos": "WR",
+        "salary": 9000,
+        "fpts": 2,
+        "own": 44.89
+      },
+      {
+        "slot": "WR",
+        "id": 172675,
+        "name": "Jordyn Tyson",
+        "team": "NO",
+        "pos": "WR",
+        "salary": 5500,
+        "fpts": 5.3,
+        "own": 3.5
+      },
+      {
+        "slot": "TE",
+        "id": 91750,
+        "name": "Trey McBride",
+        "team": "ARI",
+        "pos": "TE",
+        "salary": 6900,
+        "fpts": 15.7,
+        "own": 22.67
+      },
+      {
+        "slot": "FLEX",
+        "id": 87127,
+        "name": "Chris Rodriguez Jr.",
+        "team": "JAX",
+        "pos": "RB",
+        "salary": 6200,
+        "fpts": 21.8,
+        "own": 51.06
+      },
+      {
+        "slot": "DEF",
+        "id": 12540,
+        "name": "Minnesota Vikings",
+        "team": "MIN",
+        "pos": "DST",
+        "salary": 5000,
+        "fpts": 18,
+        "own": 9.57
+      }
+    ],
+    "money": {
+      "fee": 15,
+      "one": {
+        "won": 0,
+        "net": -15
+      },
+      "oneDefaults": {
+        "won": 0,
+        "net": -15
+      },
+      "portfolio": {
+        "n": 6,
+        "won": 6210,
+        "net": 6120,
+        "cashed": 4
+      }
+    }
+  },
+  "observationOnly": false,
+  "stacks": {
+    "winner": null,
+    "optimal": {
+      "teams": {
+        "ATL": 1,
+        "HOU": 1,
+        "IND": 1,
+        "MIN": 1,
+        "NE": 1,
+        "NYG": 1,
+        "SEA": 1,
+        "TEN": 1,
+        "WAS": 1
+      },
+      "games": {
+        "ATL@MIN": 2,
+        "NYG@IND": 2,
+        "BAL@HOU": 1,
+        "NE@LAC": 1,
+        "SEA@SF": 1,
+        "TEN@JAX": 1,
+        "WAS@ARI": 1
+      },
+      "nGames": 7,
+      "qb": {
+        "team": "HOU",
+        "catchers": 0,
+        "bringBack": 0
+      },
+      "rbDst": [],
+      "summary": [
+        "QB HOU naked",
+        "no team stack",
+        "7 games"
+      ]
+    },
+    "paper": {
+      "teams": {
+        "CIN": 2,
+        "JAX": 2,
+        "ARI": 1,
+        "MIA": 1,
+        "MIN": 1,
+        "NO": 1,
+        "NYG": 1
+      },
+      "games": {
+        "NO@CIN": 3,
+        "TEN@JAX": 2,
+        "ATL@MIN": 1,
+        "NYG@IND": 1,
+        "NYJ@MIA": 1,
+        "WAS@ARI": 1
+      },
+      "nGames": 6,
+      "qb": {
+        "team": "CIN",
+        "catchers": 1,
+        "bringBack": 1
+      },
+      "rbDst": [],
+      "summary": [
+        "QB CIN + 1 · bring-back 1",
+        "CIN 2 · JAX 2",
+        "6 games"
+      ]
+    }
+  }
+}
