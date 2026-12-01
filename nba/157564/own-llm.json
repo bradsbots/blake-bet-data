@@ -1,0 +1,102 @@
+{
+ "sport": "nba",
+ "slate": "157564",
+ "llm": "gpt-oss:20b",
+ "promptVersion": 4,
+ "mode": "search",
+ "calledAt": "2026-12-01T14:00:37+00:00",
+ "finishedAt": "2026-12-01T14:01:03+00:00",
+ "lockAt": "2026-12-02T00:00:00+00:00",
+ "minutesBeforeLock": 599,
+ "slateExportedAt": "2026-12-01T00:00:44.607441+00:00",
+ "modelCall": {
+  "model": "v5",
+  "predictedAt": "2026-12-01T00:00:46+00:00"
+ },
+ "cap": 70.0,
+ "complete": true,
+ "seconds": 25.3,
+ "asked": 30,
+ "kept": 20,
+ "echo": 20,
+ "searches": [
+  "DraftKings NBA DFS picks top plays December 1, 2026",
+  "NBA DFS core plays chalk DraftKings 12/1/2026",
+  "DraftKings NBA DFS picks Tuesday December 1 2026",
+  "DraftKings NBA DFS picks Tuesday December 1 2026 \"Tuesday\""
+ ],
+ "seededSearches": 2,
+ "searchBackends": [
+  "tavily",
+  "tavily",
+  "tavily",
+  "tavily"
+ ],
+ "keyedSearch": true,
+ "refusedSearches": [],
+ "availabilityCut": 0.02,
+ "dropped": [
+  {
+   "id": "45163097",
+   "why": "missing"
+  },
+  {
+   "id": "45163007",
+   "why": "missing"
+  },
+  {
+   "id": "45163010",
+   "why": "missing"
+  },
+  {
+   "id": "45162959",
+   "why": "missing"
+  },
+  {
+   "id": "45163080",
+   "why": "missing"
+  },
+  {
+   "id": "45163044",
+   "why": "missing"
+  },
+  {
+   "id": "45163017",
+   "why": "missing"
+  },
+  {
+   "id": "45163041",
+   "why": "missing"
+  },
+  {
+   "id": "45163034",
+   "why": "missing"
+  },
+  {
+   "id": "45162989",
+   "why": "missing"
+  }
+ ],
+ "players": {
+  "45162966": {"name": "Alperen Sengun", "pos": "PF", "team": "HOU", "model": 16.08, "llm": 16.08, "reason": "Model aligns with current data"},
+  "45162962": {"name": "Karl-Anthony Towns", "pos": "PF", "team": "NYK", "model": 16.08, "llm": 16.08, "reason": "Model aligns with current data"},
+  "45162970": {"name": "Scottie Barnes", "pos": "PG", "team": "TOR", "model": 15.81, "llm": 15.81, "reason": "Model aligns with current data"},
+  "45162981": {"name": "Jalen Johnson", "pos": "PF", "team": "ATL", "model": 13.36, "llm": 13.36, "reason": "Model aligns with current data"},
+  "45162987": {"name": "Joel Embiid", "pos": "C", "team": "PHI", "model": 13.25, "llm": 13.25, "reason": "Model aligns with current data"},
+  "45162975": {"name": "Tyrese Maxey", "pos": "PG", "team": "PHI", "model": 12.81, "llm": 12.81, "reason": "Model aligns with current data"},
+  "45162984": {"name": "Donovan Mitchell", "pos": "SG", "team": "CLE", "model": 12.43, "llm": 12.43, "reason": "Model aligns with current data"},
+  "45162996": {"name": "LeBron James", "pos": "PF", "team": "PHI", "model": 12.21, "llm": 12.21, "reason": "Model aligns with current data"},
+  "45162978": {"name": "Jalen Brunson", "pos": "PG", "team": "NYK", "model": 10.28, "llm": 10.28, "reason": "Model aligns with current data"},
+  "45163026": {"name": "Immanuel Quickley", "pos": "PG", "team": "TOR", "model": 10.21, "llm": 10.21, "reason": "Model aligns with current data"},
+  "45163047": {"name": "Dyson Daniels", "pos": "SG", "team": "ATL", "model": 8.41, "llm": 8.41, "reason": "Model aligns with current data, no public signals to adjust."},
+  "45163020": {"name": "Darius Garland", "pos": "PG", "team": "LAC", "model": 8.32, "llm": 8.32, "reason": "No evidence of increased ownership; keep model."},
+  "45163056": {"name": "VJ Edgecombe", "pos": "PG", "team": "PHI", "model": 8.32, "llm": 8.32, "reason": "Model reflects typical GPP play; no contrary info."},
+  "45163091": {"name": "Brandon Ingram", "pos": "SG", "team": "LAC", "model": 8.29, "llm": 8.29, "reason": "Standard ownership, no public push."},
+  "45163052": {"name": "Nickeil Alexander-Walker", "pos": "PG", "team": "ATL", "model": 8.04, "llm": 8.04, "reason": "No indication of higher ownership; model stands."},
+  "45163075": {"name": "Onyeka Okongwu", "pos": "C", "team": "ATL", "model": 7.76, "llm": 7.76, "reason": "Model consistent with slate structure."},
+  "45163005": {"name": "Bam Adebayo", "pos": "C", "team": "MIA", "model": 7.57, "llm": 7.57, "reason": "No public stack or top play signals."},
+  "45163069": {"name": "Jarrett Allen", "pos": "C", "team": "CLE", "model": 7.42, "llm": 7.42, "reason": "Model reflects typical GPP usage."},
+  "45163113": {"name": "Cam Spencer", "pos": "PG", "team": "MEM", "model": 7.2, "llm": 7.2, "reason": "No public ownership trend detected."},
+  "45163071": {"name": "Andrew Nembhard", "pos": "PG", "team": "IND", "model": 7.16, "llm": 7.16, "reason": "Model aligns with expected ownership."}
+ }
+}
