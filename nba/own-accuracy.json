@@ -2,6 +2,55 @@
  "sport": "nba",
  "slates": [
   {
+   "slate": "157449",
+   "date": "2026-11-30",
+   "label": "NBA $150K Fadeaway [$50K to 1st]",
+   "entries": 9803,
+   "source": "live",
+   "model": "v5",
+   "predictedAt": "2026-11-30T23:45:50+00:00",
+   "lockAt": "2026-12-01T00:00:00+00:00",
+   "minutesBeforeLock": 14,
+   "n": 175,
+   "mae": 2.751,
+   "mae5": 7.109,
+   "chalkMae": 18.293,
+   "spearman": 0.8799,
+   "top10": 0.7,
+   "chalk": {
+    "n": 12,
+    "caught": 8
+   },
+   "falseChalk": 0,
+   "misses": [
+    {
+     "name": "Ryan Nembhard",
+     "pos": "ALL",
+     "team": "DEN",
+     "pred": 2.05,
+     "actual": 39.77
+    },
+    {
+     "name": "Nikola Jokic",
+     "pos": "ALL",
+     "team": "DEN",
+     "pred": 15.54,
+     "actual": 42.92
+    },
+    {
+     "name": "Isaiah Joe",
+     "pos": "ALL",
+     "team": "DET",
+     "pred": 11.6,
+     "actual": 36.98
+    }
+   ],
+   "evenSplit": {
+    "mae": 6.318,
+    "chalkMae": 33.469
+   }
+  },
+  {
    "slate": "157439",
    "date": "2026-11-29",
    "label": "NBA $60K Fadeaway [$20K to 1st]",
@@ -1425,18 +1474,18 @@
  ],
  "recent": {
   "slates": 10,
-  "n": 1492,
-  "mae": 2.821,
-  "mae5": 6.695,
-  "chalkMae": 12.208,
+  "n": 1553,
+  "mae": 2.724,
+  "mae5": 6.585,
+  "chalkMae": 12.75,
   "chalk": {
-   "n": 133,
-   "caught": 107
+   "n": 131,
+   "caught": 103
   },
   "falseChalk": 3,
   "evenSplit": {
-   "mae": 6.661,
-   "chalkMae": 27.182
+   "mae": 6.453,
+   "chalkMae": 27.459
   }
  }
 }
