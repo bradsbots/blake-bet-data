@@ -4,68 +4,99 @@
  "llm": "gpt-oss:20b",
  "promptVersion": 4,
  "mode": "search",
- "calledAt": "2026-12-01T20:00:03+00:00",
- "finishedAt": "2026-12-01T20:01:00+00:00",
+ "calledAt": "2026-12-01T22:45:02+00:00",
+ "finishedAt": "2026-12-01T22:45:44+00:00",
  "lockAt": "2026-12-02T00:00:00+00:00",
- "minutesBeforeLock": 239,
- "slateExportedAt": "2026-12-01T19:40:35.955099+00:00",
+ "minutesBeforeLock": 74,
+ "slateExportedAt": "2026-12-01T22:20:37.353845+00:00",
  "modelCall": {
   "model": "v4",
-  "predictedAt": "2026-12-01T19:40:37+00:00"
+  "predictedAt": "2026-12-01T22:20:38+00:00"
  },
  "cap": 100.0,
  "complete": true,
- "seconds": 57.5,
+ "seconds": 41.6,
  "asked": 30,
- "kept": 30,
- "echo": 29,
+ "kept": 20,
+ "echo": 11,
  "searches": [
-  "DraftKings NHL DFS picks top plays December 1, 2026",
-  "NHL DFS best stacks Capitals Devils Wild DraftKings 12/1/2026",
+  "DraftKings NHL DFS projected ownership chalk December 1, 2026",
+  "NHL DFS chalk stacks ownership Capitals Devils Wild DraftKings 12/1/2026",
   "DraftKings NHL DFS picks Tuesday December 1 2026",
-  "DraftKings NHL DFS picks Tuesday December 1 2026 \"December 1\""
+  "DraftKings NHL DFS chalk December 1 2026 WSH VAN stack"
  ],
  "seededSearches": 2,
  "searchBackends": [
+  "tavily",
+  "tavily",
   "cache:tavily",
-  "cache:tavily",
-  "cache:tavily",
-  "cache:tavily"
+  "tavily"
  ],
  "keyedSearch": true,
  "refusedSearches": [],
  "availabilityCut": 0.05,
- "dropped": [],
+ "dropped": [
+  {
+   "id": "45164508",
+   "why": "missing"
+  },
+  {
+   "id": "45164168",
+   "why": "missing"
+  },
+  {
+   "id": "45163946",
+   "why": "missing"
+  },
+  {
+   "id": "45163900",
+   "why": "missing"
+  },
+  {
+   "id": "45163896",
+   "why": "missing"
+  },
+  {
+   "id": "45163906",
+   "why": "missing"
+  },
+  {
+   "id": "45164108",
+   "why": "missing"
+  },
+  {
+   "id": "45164516",
+   "why": "missing"
+  },
+  {
+   "id": "45164104",
+   "why": "missing"
+  },
+  {
+   "id": "45163948",
+   "why": "missing"
+  }
+ ],
  "players": {
-  "45164508": {"name": "Cole Hutson", "pos": "D", "team": "WSH", "model": 33.24, "llm": 33.24, "reason": "Model aligns with expected ownership"},
-  "45164168": {"name": "Ryan Leonard", "pos": "W", "team": "WSH", "model": 30.31, "llm": 30.31, "reason": "Model aligns with expected ownership"},
-  "45163946": {"name": "Pierre-Luc Dubois", "pos": "C", "team": "WSH", "model": 22.15, "llm": 22.15, "reason": "Model aligns with expected ownership"},
-  "45164124": {"name": "Alex Tuch", "pos": "W", "team": "WSH", "model": 19.32, "llm": 19.32, "reason": "Model aligns with expected ownership"},
-  "45163900": {"name": "Jack Hughes", "pos": "C", "team": "NJD", "model": 18.53, "llm": 18.53, "reason": "Model aligns with expected ownership"},
-  "45163896": {"name": "Connor McDavid", "pos": "C", "team": "EDM", "model": 17.39, "llm": 17.39, "reason": "Model aligns with expected ownership"},
-  "45164516": {"name": "Luke Hughes", "pos": "D", "team": "NJD", "model": 15.68, "llm": 15.68, "reason": "Model aligns with expected ownership"},
-  "45163906": {"name": "Joel Eriksson Ek", "pos": "C", "team": "MIN", "model": 15.62, "llm": 15.62, "reason": "Model aligns with expected ownership"},
-  "45164104": {"name": "Matt Boldy", "pos": "W", "team": "MIN", "model": 14.73, "llm": 14.73, "reason": "Model aligns with expected ownership"},
-  "45164108": {"name": "Jason Robertson", "pos": "W", "team": "DAL", "model": 14.65, "llm": 14.65, "reason": "Model aligns with expected ownership"},
-  "45164096": {"name": "Kirill Kaprizov", "pos": "W", "team": "MIN", "model": 13.63, "llm": 13.63, "reason": "Model aligns with current data"},
-  "45164482": {"name": "Evan Bouchard", "pos": "D", "team": "EDM", "model": 13.55, "llm": 13.55, "reason": "Model aligns with current data"},
-  "45164100": {"name": "Leon Draisaitl", "pos": "W", "team": "EDM", "model": 13.39, "llm": 13.39, "reason": "Model aligns with current data"},
-  "45163948": {"name": "Roope Hintz", "pos": "C", "team": "DAL", "model": 13.2, "llm": 0.0, "reason": "Pipeline marked DTD, likely not playing"},
-  "45164490": {"name": "Brock Faber", "pos": "D", "team": "MIN", "model": 12.6, "llm": 12.6, "reason": "Model aligns with current data"},
-  "45163970": {"name": "Jiri Kulich", "pos": "C", "team": "BUF", "model": 12.5, "llm": 12.5, "reason": "Model aligns with current data"},
-  "45164825": {"name": "Ilya Sorokin", "pos": "G", "team": "NYI", "model": 12.35, "llm": 12.35, "reason": "Model aligns with current data"},
-  "45164214": {"name": "Connor Brown", "pos": "W", "team": "NJD", "model": 11.98, "llm": 11.98, "reason": "Model aligns with current data"},
-  "45164506": {"name": "Miro Heiskanen", "pos": "D", "team": "DAL", "model": 10.32, "llm": 10.32, "reason": "Model aligns with current data"},
-  "45164833": {"name": "Devin Cooley", "pos": "G", "team": "CGY", "model": 10.31, "llm": 10.31, "reason": "Model aligns with current data"},
-  "45163986": {"name": "Ilya Protas", "pos": "C", "team": "WSH", "model": 9.9, "llm": 9.9, "reason": "model"},
-  "45164130": {"name": "Timo Meier", "pos": "W", "team": "NJD", "model": 9.63, "llm": 9.63, "reason": "model"},
-  "45164228": {"name": "James Hagens", "pos": "W", "team": "BOS", "model": 9.2, "llm": 9.2, "reason": "model"},
-  "45164492": {"name": "Moritz Seider", "pos": "D", "team": "DET", "model": 8.71, "llm": 8.71, "reason": "model"},
-  "45164112": {"name": "Alex DeBrincat", "pos": "W", "team": "DET", "model": 8.56, "llm": 8.56, "reason": "model"},
-  "45163922": {"name": "Nico Hischier", "pos": "C", "team": "NJD", "model": 8.51, "llm": 8.51, "reason": "model"},
-  "45164812": {"name": "Daniil Tarasov", "pos": "G", "team": "DET", "model": 8.19, "llm": 8.19, "reason": "model"},
-  "45164496": {"name": "Rasmus Dahlin", "pos": "D", "team": "BUF", "model": 8.03, "llm": 8.03, "reason": "model"},
-  "45164526": {"name": "Shea Theodore", "pos": "D", "team": "VGK", "model": 7.79, "llm": 7.79, "reason": "model"},
-  "45164136": {"name": "Lucas Raymond", "pos": "W", "team": "DET", "model": 7.68, "llm": 7.68, "reason": "model"}
+  "45164100": {"name": "Leon Draisaitl", "pos": "W", "team": "EDM", "model": 13.77, "llm": 13.77, "reason": "Model value"},
+  "45164096": {"name": "Kirill Kaprizov", "pos": "W", "team": "MIN", "model": 13.56, "llm": 13.56, "reason": "Model value"},
+  "45164482": {"name": "Evan Bouchard", "pos": "D", "team": "EDM", "model": 13.48, "llm": 13.48, "reason": "Model value"},
+  "45164124": {"name": "Alex Tuch", "pos": "W", "team": "WSH", "model": 13.4, "llm": 13.4, "reason": "Model value"},
+  "45163970": {"name": "Jiri Kulich", "pos": "C", "team": "BUF", "model": 12.73, "llm": 12.73, "reason": "Model value"},
+  "45164490": {"name": "Brock Faber", "pos": "D", "team": "MIN", "model": 12.71, "llm": 12.71, "reason": "Model value"},
+  "45164214": {"name": "Connor Brown", "pos": "W", "team": "NJD", "model": 11.59, "llm": 11.59, "reason": "Model value"},
+  "45164506": {"name": "Miro Heiskanen", "pos": "D", "team": "DAL", "model": 10.82, "llm": 10.82, "reason": "Model value"},
+  "45164825": {"name": "Ilya Sorokin", "pos": "G", "team": "NYI", "model": 10.38, "llm": 10.38, "reason": "Model value"},
+  "45163986": {"name": "Ilya Protas", "pos": "C", "team": "WSH", "model": 9.93, "llm": 9.93, "reason": "Model value"},
+  "45164130": {"name": "Timo Meier", "pos": "W", "team": "NJD", "model": 9.5, "llm": 9.0, "reason": "Model low but Meier is a top winger; slight bump"},
+  "45164833": {"name": "Devin Cooley", "pos": "G", "team": "CGY", "model": 9.44, "llm": 8.0, "reason": "Cooley projected high but not heavily stacked"},
+  "45164228": {"name": "James Hagens", "pos": "W", "team": "BOS", "model": 9.06, "llm": 7.0, "reason": "Hagens solid but no stack push"},
+  "45164112": {"name": "Alex DeBrincat", "pos": "W", "team": "DET", "model": 8.59, "llm": 10.0, "reason": "DeBrincat is a top scorer; modest bump"},
+  "45164492": {"name": "Moritz Seider", "pos": "D", "team": "DET", "model": 8.5, "llm": 8.0, "reason": "Seider strong defense but not heavily owned"},
+  "45163922": {"name": "Nico Hischier", "pos": "C", "team": "NJD", "model": 8.23, "llm": 9.0, "reason": "Hischier is a key center; slight bump"},
+  "45164809": {"name": "Jesper Wallstedt", "pos": "G", "team": "MIN", "model": 8.19, "llm": 7.0, "reason": "Wallstedt good goalie but low ownership"},
+  "45164496": {"name": "Rasmus Dahlin", "pos": "D", "team": "BUF", "model": 8.09, "llm": 8.0, "reason": "Dahlin solid defense but not heavily stacked"},
+  "45163910": {"name": "Wyatt Johnston", "pos": "C", "team": "DAL", "model": 7.93, "llm": 9.0, "reason": "Johnston a top center; modest bump"},
+  "45164526": {"name": "Shea Theodore", "pos": "D", "team": "VGK", "model": 7.89, "llm": 6.0, "reason": "Theodore is a good goalie but low ownership"}
  }
 }
