@@ -4,21 +4,21 @@
  "llm": "gpt-oss:20b",
  "promptVersion": 4,
  "mode": "search",
- "calledAt": "2026-12-01T14:00:02+00:00",
- "finishedAt": "2026-12-01T14:00:36+00:00",
+ "calledAt": "2026-12-01T20:00:03+00:00",
+ "finishedAt": "2026-12-01T20:01:00+00:00",
  "lockAt": "2026-12-02T00:00:00+00:00",
- "minutesBeforeLock": 599,
- "slateExportedAt": "2026-12-01T04:00:36.699435+00:00",
+ "minutesBeforeLock": 239,
+ "slateExportedAt": "2026-12-01T19:40:35.955099+00:00",
  "modelCall": {
   "model": "v4",
-  "predictedAt": "2026-12-01T04:00:37+00:00"
+  "predictedAt": "2026-12-01T19:40:37+00:00"
  },
  "cap": 100.0,
  "complete": true,
- "seconds": 33.6,
+ "seconds": 57.5,
  "asked": 30,
- "kept": 20,
- "echo": 20,
+ "kept": 30,
+ "echo": 29,
  "searches": [
   "DraftKings NHL DFS picks top plays December 1, 2026",
   "NHL DFS best stacks Capitals Devils Wild DraftKings 12/1/2026",
@@ -27,76 +27,45 @@
  ],
  "seededSearches": 2,
  "searchBackends": [
-  "tavily",
-  "tavily",
-  "tavily",
-  "tavily"
+  "cache:tavily",
+  "cache:tavily",
+  "cache:tavily",
+  "cache:tavily"
  ],
  "keyedSearch": true,
  "refusedSearches": [],
  "availabilityCut": 0.05,
- "dropped": [
-  {
-   "id": "45164508",
-   "why": "missing"
-  },
-  {
-   "id": "45164100",
-   "why": "missing"
-  },
-  {
-   "id": "45164096",
-   "why": "missing"
-  },
-  {
-   "id": "45164124",
-   "why": "missing"
-  },
-  {
-   "id": "45164506",
-   "why": "missing"
-  },
-  {
-   "id": "45163910",
-   "why": "missing"
-  },
-  {
-   "id": "45164490",
-   "why": "missing"
-  },
-  {
-   "id": "45164812",
-   "why": "missing"
-  },
-  {
-   "id": "45164130",
-   "why": "missing"
-  },
-  {
-   "id": "45164228",
-   "why": "missing"
-  }
- ],
+ "dropped": [],
  "players": {
-  "45164168": {"name": "Ryan Leonard", "pos": "W", "team": "WSH", "model": 27.84, "llm": 27.84, "reason": "Model aligns with expected ownership"},
-  "45163946": {"name": "Pierre-Luc Dubois", "pos": "C", "team": "WSH", "model": 17.19, "llm": 17.19, "reason": "Model aligns with expected ownership"},
-  "45163906": {"name": "Joel Eriksson Ek", "pos": "C", "team": "MIN", "model": 16.98, "llm": 16.98, "reason": "Model aligns with expected ownership"},
-  "45163900": {"name": "Jack Hughes", "pos": "C", "team": "NJD", "model": 15.89, "llm": 15.89, "reason": "Model aligns with expected ownership"},
-  "45164482": {"name": "Evan Bouchard", "pos": "D", "team": "EDM", "model": 15.74, "llm": 15.74, "reason": "Model aligns with expected ownership"},
-  "45164104": {"name": "Matt Boldy", "pos": "W", "team": "MIN", "model": 15.65, "llm": 15.65, "reason": "Model aligns with expected ownership"},
-  "45163896": {"name": "Connor McDavid", "pos": "C", "team": "EDM", "model": 15.29, "llm": 15.29, "reason": "Model aligns with expected ownership"},
-  "45164516": {"name": "Luke Hughes", "pos": "D", "team": "NJD", "model": 15.04, "llm": 15.04, "reason": "Model aligns with expected ownership"},
-  "45164214": {"name": "Connor Brown", "pos": "W", "team": "NJD", "model": 14.72, "llm": 14.72, "reason": "Model aligns with expected ownership"},
-  "45163970": {"name": "Jiri Kulich", "pos": "C", "team": "BUF", "model": 14.53, "llm": 14.53, "reason": "Model aligns with expected ownership"},
-  "45164486": {"name": "Cale Makar", "pos": "D", "team": "COL", "model": 9.82, "llm": 9.82, "reason": "Model aligns with current data"},
-  "45163986": {"name": "Ilya Protas", "pos": "C", "team": "WSH", "model": 9.69, "llm": 9.69, "reason": "Model aligns with current data"},
-  "45164108": {"name": "Jason Robertson", "pos": "W", "team": "DAL", "model": 9.46, "llm": 9.46, "reason": "Model aligns with current data"},
-  "45164825": {"name": "Ilya Sorokin", "pos": "G", "team": "NYI", "model": 9.3, "llm": 9.3, "reason": "Model aligns with current data"},
-  "45164118": {"name": "Mikko Rantanen", "pos": "W", "team": "DAL", "model": 9.19, "llm": 9.19, "reason": "Model aligns with current data"},
-  "45163924": {"name": "Mikael Granlund", "pos": "C", "team": "ANA", "model": 9.05, "llm": 9.05, "reason": "Model aligns with current data"},
-  "45164492": {"name": "Moritz Seider", "pos": "D", "team": "DET", "model": 8.55, "llm": 8.55, "reason": "Model aligns with current data"},
-  "45164120": {"name": "Beckett Sennecke", "pos": "W", "team": "ANA", "model": 8.32, "llm": 8.32, "reason": "Model aligns with current data"},
-  "45164496": {"name": "Rasmus Dahlin", "pos": "D", "team": "BUF", "model": 8.14, "llm": 8.14, "reason": "Model aligns with current data"},
-  "45163958": {"name": "Matty Beniers", "pos": "C", "team": "SEA", "model": 7.8, "llm": 7.8, "reason": "Model aligns with current data"}
+  "45164508": {"name": "Cole Hutson", "pos": "D", "team": "WSH", "model": 33.24, "llm": 33.24, "reason": "Model aligns with expected ownership"},
+  "45164168": {"name": "Ryan Leonard", "pos": "W", "team": "WSH", "model": 30.31, "llm": 30.31, "reason": "Model aligns with expected ownership"},
+  "45163946": {"name": "Pierre-Luc Dubois", "pos": "C", "team": "WSH", "model": 22.15, "llm": 22.15, "reason": "Model aligns with expected ownership"},
+  "45164124": {"name": "Alex Tuch", "pos": "W", "team": "WSH", "model": 19.32, "llm": 19.32, "reason": "Model aligns with expected ownership"},
+  "45163900": {"name": "Jack Hughes", "pos": "C", "team": "NJD", "model": 18.53, "llm": 18.53, "reason": "Model aligns with expected ownership"},
+  "45163896": {"name": "Connor McDavid", "pos": "C", "team": "EDM", "model": 17.39, "llm": 17.39, "reason": "Model aligns with expected ownership"},
+  "45164516": {"name": "Luke Hughes", "pos": "D", "team": "NJD", "model": 15.68, "llm": 15.68, "reason": "Model aligns with expected ownership"},
+  "45163906": {"name": "Joel Eriksson Ek", "pos": "C", "team": "MIN", "model": 15.62, "llm": 15.62, "reason": "Model aligns with expected ownership"},
+  "45164104": {"name": "Matt Boldy", "pos": "W", "team": "MIN", "model": 14.73, "llm": 14.73, "reason": "Model aligns with expected ownership"},
+  "45164108": {"name": "Jason Robertson", "pos": "W", "team": "DAL", "model": 14.65, "llm": 14.65, "reason": "Model aligns with expected ownership"},
+  "45164096": {"name": "Kirill Kaprizov", "pos": "W", "team": "MIN", "model": 13.63, "llm": 13.63, "reason": "Model aligns with current data"},
+  "45164482": {"name": "Evan Bouchard", "pos": "D", "team": "EDM", "model": 13.55, "llm": 13.55, "reason": "Model aligns with current data"},
+  "45164100": {"name": "Leon Draisaitl", "pos": "W", "team": "EDM", "model": 13.39, "llm": 13.39, "reason": "Model aligns with current data"},
+  "45163948": {"name": "Roope Hintz", "pos": "C", "team": "DAL", "model": 13.2, "llm": 0.0, "reason": "Pipeline marked DTD, likely not playing"},
+  "45164490": {"name": "Brock Faber", "pos": "D", "team": "MIN", "model": 12.6, "llm": 12.6, "reason": "Model aligns with current data"},
+  "45163970": {"name": "Jiri Kulich", "pos": "C", "team": "BUF", "model": 12.5, "llm": 12.5, "reason": "Model aligns with current data"},
+  "45164825": {"name": "Ilya Sorokin", "pos": "G", "team": "NYI", "model": 12.35, "llm": 12.35, "reason": "Model aligns with current data"},
+  "45164214": {"name": "Connor Brown", "pos": "W", "team": "NJD", "model": 11.98, "llm": 11.98, "reason": "Model aligns with current data"},
+  "45164506": {"name": "Miro Heiskanen", "pos": "D", "team": "DAL", "model": 10.32, "llm": 10.32, "reason": "Model aligns with current data"},
+  "45164833": {"name": "Devin Cooley", "pos": "G", "team": "CGY", "model": 10.31, "llm": 10.31, "reason": "Model aligns with current data"},
+  "45163986": {"name": "Ilya Protas", "pos": "C", "team": "WSH", "model": 9.9, "llm": 9.9, "reason": "model"},
+  "45164130": {"name": "Timo Meier", "pos": "W", "team": "NJD", "model": 9.63, "llm": 9.63, "reason": "model"},
+  "45164228": {"name": "James Hagens", "pos": "W", "team": "BOS", "model": 9.2, "llm": 9.2, "reason": "model"},
+  "45164492": {"name": "Moritz Seider", "pos": "D", "team": "DET", "model": 8.71, "llm": 8.71, "reason": "model"},
+  "45164112": {"name": "Alex DeBrincat", "pos": "W", "team": "DET", "model": 8.56, "llm": 8.56, "reason": "model"},
+  "45163922": {"name": "Nico Hischier", "pos": "C", "team": "NJD", "model": 8.51, "llm": 8.51, "reason": "model"},
+  "45164812": {"name": "Daniil Tarasov", "pos": "G", "team": "DET", "model": 8.19, "llm": 8.19, "reason": "model"},
+  "45164496": {"name": "Rasmus Dahlin", "pos": "D", "team": "BUF", "model": 8.03, "llm": 8.03, "reason": "model"},
+  "45164526": {"name": "Shea Theodore", "pos": "D", "team": "VGK", "model": 7.79, "llm": 7.79, "reason": "model"},
+  "45164136": {"name": "Lucas Raymond", "pos": "W", "team": "DET", "model": 7.68, "llm": 7.68, "reason": "model"}
  }
 }
