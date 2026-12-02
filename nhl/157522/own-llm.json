@@ -1,0 +1,102 @@
+{
+ "sport": "nhl",
+ "slate": "157522",
+ "llm": "gpt-oss:20b",
+ "promptVersion": 4,
+ "mode": "search",
+ "calledAt": "2026-12-02T14:00:02+00:00",
+ "finishedAt": "2026-12-02T14:00:50+00:00",
+ "lockAt": "2026-12-03T00:30:00+00:00",
+ "minutesBeforeLock": 629,
+ "slateExportedAt": "2026-12-02T04:00:30.128985+00:00",
+ "modelCall": {
+  "model": "v4",
+  "predictedAt": "2026-12-02T04:00:31+00:00"
+ },
+ "cap": 100.0,
+ "complete": true,
+ "seconds": 47.5,
+ "asked": 30,
+ "kept": 20,
+ "echo": 19,
+ "searches": [
+  "DraftKings NHL DFS picks top plays December 2, 2026",
+  "NHL DFS best stacks Blues Canadiens Utah Mammoth DraftKings 12/2/2026",
+  "DraftKings NHL DFS picks Wednesday December 2 2026",
+  "DraftKings NHL DFS picks Wednesday December 2 2026 \"Wednesday\""
+ ],
+ "seededSearches": 2,
+ "searchBackends": [
+  "tavily",
+  "tavily",
+  "tavily",
+  "tavily"
+ ],
+ "keyedSearch": true,
+ "refusedSearches": [],
+ "availabilityCut": 0.05,
+ "dropped": [
+  {
+   "id": "45181337",
+   "why": "missing"
+  },
+  {
+   "id": "45181451",
+   "why": "missing"
+  },
+  {
+   "id": "45181339",
+   "why": "missing"
+  },
+  {
+   "id": "45181657",
+   "why": "missing"
+  },
+  {
+   "id": "45181411",
+   "why": "missing"
+  },
+  {
+   "id": "45181665",
+   "why": "missing"
+  },
+  {
+   "id": "45181435",
+   "why": "missing"
+  },
+  {
+   "id": "45181553",
+   "why": "missing"
+  },
+  {
+   "id": "45181431",
+   "why": "missing"
+  },
+  {
+   "id": "45181551",
+   "why": "missing"
+  }
+ ],
+ "players": {
+  "45181437": {"name": "Dylan Holloway", "pos": "W", "team": "STL", "model": 60.81, "llm": 60.81, "reason": "Model aligns with current public ownership"},
+  "45181345": {"name": "Robert Thomas", "pos": "C", "team": "STL", "model": 57.43, "llm": 57.43, "reason": "No contrary signals"},
+  "45181447": {"name": "Jake Neighbours", "pos": "W", "team": "STL", "model": 46.18, "llm": 46.18, "reason": "Model reflects typical usage"},
+  "45181557": {"name": "Philip Broberg", "pos": "D", "team": "STL", "model": 40.61, "llm": 40.61, "reason": "Standard projection"},
+  "45181661": {"name": "Jacob Fowler", "pos": "G", "team": "MTL", "model": 32.77, "llm": 32.77, "reason": "Unconfirmed starter, keep model"},
+  "45181543": {"name": "Lane Hutson", "pos": "D", "team": "MTL", "model": 26.57, "llm": 26.57, "reason": "No stack or chalk talk"},
+  "45181347": {"name": "Vincent Trocheck", "pos": "C", "team": "UTA", "model": 23.97, "llm": 23.97, "reason": "Model consistent with field"},
+  "45181571": {"name": "Logan Mailloux", "pos": "D", "team": "STL", "model": 22.35, "llm": 22.35, "reason": "Standard ownership"},
+  "45181353": {"name": "Mason McTavish", "pos": "C", "team": "STL", "model": 21.76, "llm": 21.76, "reason": "Low projection, model appropriate"},
+  "45181335": {"name": "Mark Scheifele", "pos": "C", "team": "WPG", "model": 21.02, "llm": 21.02, "reason": "No public stack signals"},
+  "45181341": {"name": "Sidney Crosby", "pos": "C", "team": "PIT", "model": 14.95, "llm": 14.95, "reason": "Model aligns with current field; no contrary signals."},
+  "45181445": {"name": "Anders Lee", "pos": "W", "team": "UTA", "model": 14.73, "llm": 14.73, "reason": "Model matches expected ownership; no stack or chalk talk."},
+  "45181549": {"name": "John Carlson", "pos": "D", "team": "TBL", "model": 13.31, "llm": 13.31, "reason": "Model reflects typical defense value; no evidence to adjust."},
+  "45181587": {"name": "Dmitri Simashev", "pos": "D", "team": "UTA", "model": 12.33, "llm": 12.33, "reason": "Model consistent with field expectations; no contrary data."},
+  "45181547": {"name": "Josh Morrissey", "pos": "D", "team": "WPG", "model": 12.29, "llm": 12.29, "reason": "Model aligns with standard ownership; no stack signals."},
+  "45181425": {"name": "Evgeni Malkin", "pos": "W", "team": "PIT", "model": 11.75, "llm": 11.75, "reason": "Model reflects high value but low projection; no reason to change."},
+  "45181655": {"name": "Karel Vejmelka", "pos": "G", "team": "UTA", "model": 11.54, "llm": 8.0, "reason": "Marked starter uncertainty lowers expected ownership vs model."},
+  "45181423": {"name": "Rickard Rakell", "pos": "W", "team": "PIT", "model": 11.38, "llm": 11.38, "reason": "Model matches typical field; no stack or chalk talk."},
+  "45181363": {"name": "Pavel Buchnevich", "pos": "C", "team": "STL", "model": 10.47, "llm": 10.47, "reason": "Model reflects standard ownership; no contrary signals."},
+  "45181419": {"name": "Clayton Keller", "pos": "W", "team": "UTA", "model": 10.46, "llm": 10.46, "reason": "Model aligns with expected ownership; no stack or chalk talk."}
+ }
+}
