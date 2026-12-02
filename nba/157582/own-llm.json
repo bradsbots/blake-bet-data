@@ -4,68 +4,99 @@
  "llm": "gpt-oss:20b",
  "promptVersion": 4,
  "mode": "search",
- "calledAt": "2026-12-02T20:16:28+00:00",
- "finishedAt": "2026-12-02T20:16:50+00:00",
+ "calledAt": "2026-12-02T22:45:03+00:00",
+ "finishedAt": "2026-12-02T22:46:07+00:00",
  "lockAt": "2026-12-03T00:00:00+00:00",
- "minutesBeforeLock": 223,
- "slateExportedAt": "2026-12-02T20:00:51.394959+00:00",
+ "minutesBeforeLock": 74,
+ "slateExportedAt": "2026-12-02T22:31:04.316811+00:00",
  "modelCall": {
   "model": "v5",
-  "predictedAt": "2026-12-02T20:00:53+00:00"
+  "predictedAt": "2026-12-02T22:31:06+00:00"
  },
  "cap": 70.0,
  "complete": true,
- "seconds": 22.0,
+ "seconds": 64.3,
  "asked": 30,
- "kept": 30,
- "echo": 29,
+ "kept": 20,
+ "echo": 11,
  "searches": [
-  "DraftKings NBA DFS picks top plays December 2, 2026",
-  "NBA DFS core plays chalk DraftKings 12/2/2026",
-  "NBA DFS picks Wednesday December 2 2026 DraftKings",
-  "DraftKings NBA DFS picks Wednesday December 2 2026 top plays"
+  "DraftKings NBA DFS projected ownership chalk December 2, 2026",
+  "NBA DFS chalk ownership top plays tonight DraftKings 12/2/2026",
+  "NBA DraftKings Wednesday December 2 2026 DFS picks",
+  "DraftKings NBA December 2 2026 ownership chalk"
  ],
  "seededSearches": 2,
  "searchBackends": [
-  "cache:tavily",
-  "cache:tavily",
+  "tavily",
+  "tavily",
   "tavily",
   "tavily"
  ],
  "keyedSearch": true,
  "refusedSearches": [],
  "availabilityCut": 0.02,
- "dropped": [],
+ "dropped": [
+  {
+   "id": "45179527",
+   "why": "missing"
+  },
+  {
+   "id": "45179659",
+   "why": "missing"
+  },
+  {
+   "id": "45179473",
+   "why": "missing"
+  },
+  {
+   "id": "45179397",
+   "why": "missing"
+  },
+  {
+   "id": "45179740",
+   "why": "missing"
+  },
+  {
+   "id": "45179564",
+   "why": "missing"
+  },
+  {
+   "id": "45179366",
+   "why": "missing"
+  },
+  {
+   "id": "45179523",
+   "why": "missing"
+  },
+  {
+   "id": "45179387",
+   "why": "missing"
+  },
+  {
+   "id": "45179455",
+   "why": "missing"
+  }
+ ],
  "players": {
-  "45179497": {"name": "VJ Edgecombe", "pos": "PG", "team": "PHI", "model": 33.47, "llm": 33.47, "reason": "Model aligns with expected field"},
-  "45179544": {"name": "Onyeka Okongwu", "pos": "C", "team": "ATL", "model": 32.42, "llm": 32.42, "reason": "Model reflects typical ownership"},
-  "45179394": {"name": "Jalen Johnson", "pos": "PF", "team": "ATL", "model": 26.16, "llm": 26.16, "reason": "Model consistent with projected value"},
-  "45179769": {"name": "Mikel Brown Jr.", "pos": "PG", "team": "BKN", "model": 24.44, "llm": 24.44, "reason": "Model matches lineup expectations"},
-  "45179492": {"name": "Dyson Daniels", "pos": "SG", "team": "ATL", "model": 23.79, "llm": 23.79, "reason": "Model fits current field dynamics"},
-  "45179360": {"name": "Luka Doncic", "pos": "PG", "team": "LAL", "model": 21.71, "llm": 21.71, "reason": "Model aligns with stack potential"},
-  "45179535": {"name": "Kel'el Ware", "pos": "PF", "team": "MIL", "model": 20.06, "llm": 20.06, "reason": "Model reflects typical ownership range"},
-  "45179581": {"name": "Ryan Rollins", "pos": "PG", "team": "MIL", "model": 19.5, "llm": 19.5, "reason": "Model consistent with projected value"},
-  "45179356": {"name": "Victor Wembanyama", "pos": "C", "team": "SAS", "model": 16.82, "llm": 16.82, "reason": "Model matches field expectations"},
-  "45179568": {"name": "Day'Ron Sharpe", "pos": "C", "team": "BKN", "model": 16.2, "llm": 16.2, "reason": "Model aligns with current ownership"},
-  "45179465": {"name": "Ausar Thompson", "pos": "PF", "team": "DET", "model": 16.18, "llm": 16.2, "reason": "model"},
-  "45179390": {"name": "Franz Wagner", "pos": "SF", "team": "ORL", "model": 15.9, "llm": 15.9, "reason": "model"},
-  "45179813": {"name": "Kingston Flemings", "pos": "PG", "team": "ATL", "model": 15.6, "llm": 15.6, "reason": "model"},
-  "45179370": {"name": "Karl-Anthony Towns", "pos": "PF", "team": "NYK", "model": 15.54, "llm": 15.5, "reason": "model"},
-  "45179397": {"name": "Jalen Brunson", "pos": "PG", "team": "NYK", "model": 14.03, "llm": 14.0, "reason": "model"},
-  "45179358": {"name": "Nikola Jokic", "pos": "C", "team": "DEN", "model": 13.42, "llm": 15.0, "reason": "slightly higher due to stack potential with Jokic"},
-  "45179374": {"name": "Cooper Flagg", "pos": "PG", "team": "DAL", "model": 13.32, "llm": 13.3, "reason": "model"},
-  "45179551": {"name": "OG Anunoby", "pos": "PF", "team": "NYK", "model": 13.22, "llm": 13.2, "reason": "model"},
-  "45179539": {"name": "Ajay Mitchell", "pos": "PG", "team": "OKC", "model": 12.89, "llm": 12.9, "reason": "model"},
-  "45179527": {"name": "Desmond Bane", "pos": "SG", "team": "ORL", "model": 11.99, "llm": 11.9, "reason": "model"},
-  "45179400": {"name": "Jamal Murray", "pos": "PG", "team": "DEN", "model": 11.13, "llm": 11.13, "reason": "Model aligns with current field"},
-  "45179659": {"name": "Ja'Kobe Walter", "pos": "SG", "team": "TOR", "model": 10.63, "llm": 10.63, "reason": "Model aligns with current field"},
-  "45179382": {"name": "Scottie Barnes", "pos": "PG", "team": "TOR", "model": 10.51, "llm": 10.51, "reason": "Model aligns with current field"},
-  "45179473": {"name": "Austin Reaves", "pos": "PG", "team": "LAL", "model": 10.39, "llm": 10.39, "reason": "Model aligns with current field"},
-  "45179619": {"name": "Isaiah Joe", "pos": "SG", "team": "DET", "model": 10.32, "llm": 10.32, "reason": "Model aligns with current field"},
-  "45179740": {"name": "Duncan Robinson", "pos": "SG", "team": "DET", "model": 10.14, "llm": 10.14, "reason": "Model aligns with current field"},
-  "45179366": {"name": "Jayson Tatum", "pos": "SF", "team": "BOS", "model": 9.83, "llm": 9.83, "reason": "Model aligns with current field"},
-  "45179455": {"name": "Kyrie Irving", "pos": "PG", "team": "DAL", "model": 9.76, "llm": 9.76, "reason": "Model aligns with current field"},
-  "45179523": {"name": "Daniss Jenkins", "pos": "PG", "team": "DET", "model": 9.6, "llm": 9.6, "reason": "Model aligns with current field"},
-  "45179710": {"name": "Kelly Oubre Jr.", "pos": "SG", "team": "IND", "model": 9.49, "llm": 9.49, "reason": "Model aligns with current field"}
+  "45179786": {"name": "Jamal Shead", "pos": "PG", "team": "TOR", "model": 70.0, "llm": 70.0, "reason": "Model maxed out, no reason to adjust"},
+  "45179358": {"name": "Nikola Jokic", "pos": "C", "team": "DEN", "model": 40.4, "llm": 55.0, "reason": "Jokic is a top play, likely higher ownership"},
+  "45179710": {"name": "Kelly Oubre Jr.", "pos": "SG", "team": "IND", "model": 30.75, "llm": 35.0, "reason": "Oubre Jr. is a solid mid\u2011tier pick, bump up"},
+  "45179497": {"name": "VJ Edgecombe", "pos": "PG", "team": "PHI", "model": 28.81, "llm": 32.0, "reason": "Edgecombe has upside, modest increase"},
+  "45179619": {"name": "Isaiah Joe", "pos": "SG", "team": "DET", "model": 25.42, "llm": 30.0, "reason": "Joe is a sleeper, ownership likely higher"},
+  "45179544": {"name": "Onyeka Okongwu", "pos": "C", "team": "ATL", "model": 22.05, "llm": 27.0, "reason": "Okongwu shows potential, raise slightly"},
+  "45179394": {"name": "Jalen Johnson", "pos": "PF", "team": "ATL", "model": 21.33, "llm": 26.0, "reason": "Johnson is a good mid\u2011tier option, bump up"},
+  "45179492": {"name": "Dyson Daniels", "pos": "SG", "team": "ATL", "model": 20.12, "llm": 24.0, "reason": "Daniels has upside, modest increase"},
+  "45179400": {"name": "Jamal Murray", "pos": "PG", "team": "DEN", "model": 19.4, "llm": 25.0, "reason": "Murray is a top pick, raise ownership"},
+  "45179769": {"name": "Mikel Brown Jr.", "pos": "PG", "team": "BKN", "model": 19.37, "llm": 23.0, "reason": "Brown Jr. is a low\u2011tier option, slight bump"},
+  "45179360": {"name": "Luka Doncic", "pos": "PG", "team": "LAL", "model": 17.89, "llm": 17.9, "reason": "Model aligns with current projections"},
+  "45179356": {"name": "Victor Wembanyama", "pos": "C", "team": "SAS", "model": 15.2, "llm": 15.2, "reason": "Model reflects expected ownership"},
+  "45179535": {"name": "Kel'el Ware", "pos": "PF", "team": "MIL", "model": 14.36, "llm": 14.4, "reason": "Model consistent with projected value"},
+  "45179581": {"name": "Ryan Rollins", "pos": "PG", "team": "MIL", "model": 13.47, "llm": 13.5, "reason": "Model matches public expectations"},
+  "45179568": {"name": "Day'Ron Sharpe", "pos": "C", "team": "BKN", "model": 13.21, "llm": 13.2, "reason": "Model aligns with stack potential"},
+  "45179465": {"name": "Ausar Thompson", "pos": "PF", "team": "DET", "model": 12.73, "llm": 12.7, "reason": "Model reflects current field"},
+  "45179390": {"name": "Franz Wagner", "pos": "SF", "team": "ORL", "model": 12.71, "llm": 12.7, "reason": "Model consistent with projections"},
+  "45179370": {"name": "Karl-Anthony Towns", "pos": "PF", "team": "NYK", "model": 12.49, "llm": 12.5, "reason": "Model matches expected ownership"},
+  "45179374": {"name": "Cooper Flagg", "pos": "PG", "team": "DAL", "model": 10.98, "llm": 11.0, "reason": "Model aligns with stack potential"},
+  "45179551": {"name": "OG Anunoby", "pos": "PF", "team": "NYK", "model": 10.76, "llm": 10.8, "reason": "Model reflects current field"}
  }
 }
