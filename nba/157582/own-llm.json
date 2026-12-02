@@ -4,99 +4,68 @@
  "llm": "gpt-oss:20b",
  "promptVersion": 4,
  "mode": "search",
- "calledAt": "2026-12-02T14:00:52+00:00",
- "finishedAt": "2026-12-02T14:01:16+00:00",
+ "calledAt": "2026-12-02T20:16:28+00:00",
+ "finishedAt": "2026-12-02T20:16:50+00:00",
  "lockAt": "2026-12-03T00:00:00+00:00",
- "minutesBeforeLock": 599,
- "slateExportedAt": "2026-12-02T00:00:53.640588+00:00",
+ "minutesBeforeLock": 223,
+ "slateExportedAt": "2026-12-02T20:00:51.394959+00:00",
  "modelCall": {
   "model": "v5",
-  "predictedAt": "2026-12-02T00:00:55+00:00"
+  "predictedAt": "2026-12-02T20:00:53+00:00"
  },
  "cap": 70.0,
  "complete": true,
- "seconds": 23.9,
+ "seconds": 22.0,
  "asked": 30,
- "kept": 20,
- "echo": 20,
+ "kept": 30,
+ "echo": 29,
  "searches": [
   "DraftKings NBA DFS picks top plays December 2, 2026",
   "NBA DFS core plays chalk DraftKings 12/2/2026",
-  "DraftKings NBA DFS picks Wednesday December 2 2026",
-  "Wednesday December 2 2026 DraftKings NBA DFS picks"
+  "NBA DFS picks Wednesday December 2 2026 DraftKings",
+  "DraftKings NBA DFS picks Wednesday December 2 2026 top plays"
  ],
  "seededSearches": 2,
  "searchBackends": [
-  "tavily",
-  "tavily",
+  "cache:tavily",
+  "cache:tavily",
   "tavily",
   "tavily"
  ],
  "keyedSearch": true,
  "refusedSearches": [],
  "availabilityCut": 0.02,
- "dropped": [
-  {
-   "id": "45179394",
-   "why": "missing"
-  },
-  {
-   "id": "45179403",
-   "why": "missing"
-  },
-  {
-   "id": "45179387",
-   "why": "missing"
-  },
-  {
-   "id": "45179414",
-   "why": "missing"
-  },
-  {
-   "id": "45179434",
-   "why": "missing"
-  },
-  {
-   "id": "45179400",
-   "why": "missing"
-  },
-  {
-   "id": "45179447",
-   "why": "missing"
-  },
-  {
-   "id": "45179427",
-   "why": "missing"
-  },
-  {
-   "id": "45179441",
-   "why": "missing"
-  },
-  {
-   "id": "45179444",
-   "why": "missing"
-  }
- ],
+ "dropped": [],
  "players": {
-  "45179360": {"name": "Luka Doncic", "pos": "PG", "team": "LAL", "model": 17.37, "llm": 17.37, "reason": "Model aligns with current field"},
-  "45179358": {"name": "Nikola Jokic", "pos": "C", "team": "DEN", "model": 17.06, "llm": 17.06, "reason": "Model aligns with current field"},
-  "45179356": {"name": "Victor Wembanyama", "pos": "C", "team": "SAS", "model": 16.91, "llm": 16.91, "reason": "Model aligns with current field"},
-  "45179363": {"name": "Shai Gilgeous-Alexander", "pos": "PG", "team": "OKC", "model": 13.4, "llm": 13.4, "reason": "Model aligns with current field"},
-  "45179366": {"name": "Jayson Tatum", "pos": "SF", "team": "BOS", "model": 13.02, "llm": 13.02, "reason": "Model aligns with current field"},
-  "45179370": {"name": "Karl-Anthony Towns", "pos": "PF", "team": "NYK", "model": 11.04, "llm": 11.04, "reason": "Model aligns with current field"},
-  "45179382": {"name": "Scottie Barnes", "pos": "PG", "team": "TOR", "model": 10.99, "llm": 10.99, "reason": "Model aligns with current field"},
-  "45179374": {"name": "Cooper Flagg", "pos": "PG", "team": "DAL", "model": 10.79, "llm": 10.79, "reason": "Model aligns with current field"},
-  "45179390": {"name": "Franz Wagner", "pos": "SF", "team": "ORL", "model": 10.48, "llm": 10.48, "reason": "Model aligns with current field"},
-  "45179417": {"name": "Tyrese Haliburton", "pos": "PG", "team": "IND", "model": 10.16, "llm": 10.16, "reason": "Model aligns with current field"},
-  "45179397": {"name": "Jalen Brunson", "pos": "PG", "team": "NYK", "model": 6.69, "llm": 6.69, "reason": "Model aligns with current field"},
-  "45179468": {"name": "Brandon Miller", "pos": "SG", "team": "CHA", "model": 6.51, "llm": 6.51, "reason": "Model aligns with current field"},
-  "45179465": {"name": "Ausar Thompson", "pos": "PF", "team": "DET", "model": 6.48, "llm": 6.48, "reason": "Model aligns with current field"},
-  "45179462": {"name": "Jeremiah Fears", "pos": "PG", "team": "NOP", "model": 6.42, "llm": 6.42, "reason": "Model aligns with current field"},
-  "45179473": {"name": "Austin Reaves", "pos": "PG", "team": "LAL", "model": 6.38, "llm": 6.38, "reason": "Model aligns with current field"},
-  "45179619": {"name": "Isaiah Joe", "pos": "SG", "team": "DET", "model": 6.21, "llm": 6.21, "reason": "Model aligns with current field"},
-  "45179431": {"name": "Pascal Siakam", "pos": "PF", "team": "IND", "model": 6.04, "llm": 6.04, "reason": "Model aligns with current field"},
-  "45179480": {"name": "Dylan Harper", "pos": "PG", "team": "SAS", "model": 6.04, "llm": 6.04, "reason": "Model aligns with current field"},
-  "45179423": {"name": "Ty Jerome", "pos": "PG", "team": "MEM", "model": 5.97, "llm": 5.97, "reason": "Model aligns with current field"},
-  "45179523": {"name": "Daniss Jenkins", "pos": "PG", "team": "DET", "model": 5.88, "llm": 5.88, "reason": "Model aligns with current field"}
+  "45179497": {"name": "VJ Edgecombe", "pos": "PG", "team": "PHI", "model": 33.47, "llm": 33.47, "reason": "Model aligns with expected field"},
+  "45179544": {"name": "Onyeka Okongwu", "pos": "C", "team": "ATL", "model": 32.42, "llm": 32.42, "reason": "Model reflects typical ownership"},
+  "45179394": {"name": "Jalen Johnson", "pos": "PF", "team": "ATL", "model": 26.16, "llm": 26.16, "reason": "Model consistent with projected value"},
+  "45179769": {"name": "Mikel Brown Jr.", "pos": "PG", "team": "BKN", "model": 24.44, "llm": 24.44, "reason": "Model matches lineup expectations"},
+  "45179492": {"name": "Dyson Daniels", "pos": "SG", "team": "ATL", "model": 23.79, "llm": 23.79, "reason": "Model fits current field dynamics"},
+  "45179360": {"name": "Luka Doncic", "pos": "PG", "team": "LAL", "model": 21.71, "llm": 21.71, "reason": "Model aligns with stack potential"},
+  "45179535": {"name": "Kel'el Ware", "pos": "PF", "team": "MIL", "model": 20.06, "llm": 20.06, "reason": "Model reflects typical ownership range"},
+  "45179581": {"name": "Ryan Rollins", "pos": "PG", "team": "MIL", "model": 19.5, "llm": 19.5, "reason": "Model consistent with projected value"},
+  "45179356": {"name": "Victor Wembanyama", "pos": "C", "team": "SAS", "model": 16.82, "llm": 16.82, "reason": "Model matches field expectations"},
+  "45179568": {"name": "Day'Ron Sharpe", "pos": "C", "team": "BKN", "model": 16.2, "llm": 16.2, "reason": "Model aligns with current ownership"},
+  "45179465": {"name": "Ausar Thompson", "pos": "PF", "team": "DET", "model": 16.18, "llm": 16.2, "reason": "model"},
+  "45179390": {"name": "Franz Wagner", "pos": "SF", "team": "ORL", "model": 15.9, "llm": 15.9, "reason": "model"},
+  "45179813": {"name": "Kingston Flemings", "pos": "PG", "team": "ATL", "model": 15.6, "llm": 15.6, "reason": "model"},
+  "45179370": {"name": "Karl-Anthony Towns", "pos": "PF", "team": "NYK", "model": 15.54, "llm": 15.5, "reason": "model"},
+  "45179397": {"name": "Jalen Brunson", "pos": "PG", "team": "NYK", "model": 14.03, "llm": 14.0, "reason": "model"},
+  "45179358": {"name": "Nikola Jokic", "pos": "C", "team": "DEN", "model": 13.42, "llm": 15.0, "reason": "slightly higher due to stack potential with Jokic"},
+  "45179374": {"name": "Cooper Flagg", "pos": "PG", "team": "DAL", "model": 13.32, "llm": 13.3, "reason": "model"},
+  "45179551": {"name": "OG Anunoby", "pos": "PF", "team": "NYK", "model": 13.22, "llm": 13.2, "reason": "model"},
+  "45179539": {"name": "Ajay Mitchell", "pos": "PG", "team": "OKC", "model": 12.89, "llm": 12.9, "reason": "model"},
+  "45179527": {"name": "Desmond Bane", "pos": "SG", "team": "ORL", "model": 11.99, "llm": 11.9, "reason": "model"},
+  "45179400": {"name": "Jamal Murray", "pos": "PG", "team": "DEN", "model": 11.13, "llm": 11.13, "reason": "Model aligns with current field"},
+  "45179659": {"name": "Ja'Kobe Walter", "pos": "SG", "team": "TOR", "model": 10.63, "llm": 10.63, "reason": "Model aligns with current field"},
+  "45179382": {"name": "Scottie Barnes", "pos": "PG", "team": "TOR", "model": 10.51, "llm": 10.51, "reason": "Model aligns with current field"},
+  "45179473": {"name": "Austin Reaves", "pos": "PG", "team": "LAL", "model": 10.39, "llm": 10.39, "reason": "Model aligns with current field"},
+  "45179619": {"name": "Isaiah Joe", "pos": "SG", "team": "DET", "model": 10.32, "llm": 10.32, "reason": "Model aligns with current field"},
+  "45179740": {"name": "Duncan Robinson", "pos": "SG", "team": "DET", "model": 10.14, "llm": 10.14, "reason": "Model aligns with current field"},
+  "45179366": {"name": "Jayson Tatum", "pos": "SF", "team": "BOS", "model": 9.83, "llm": 9.83, "reason": "Model aligns with current field"},
+  "45179455": {"name": "Kyrie Irving", "pos": "PG", "team": "DAL", "model": 9.76, "llm": 9.76, "reason": "Model aligns with current field"},
+  "45179523": {"name": "Daniss Jenkins", "pos": "PG", "team": "DET", "model": 9.6, "llm": 9.6, "reason": "Model aligns with current field"},
+  "45179710": {"name": "Kelly Oubre Jr.", "pos": "SG", "team": "IND", "model": 9.49, "llm": 9.49, "reason": "Model aligns with current field"}
  }
 }
