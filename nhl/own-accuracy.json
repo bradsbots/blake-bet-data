@@ -2,6 +2,55 @@
  "sport": "nhl",
  "slates": [
   {
+   "slate": "157514",
+   "date": "2026-12-01",
+   "label": "NHL $50K Overload [$10K to 1st]",
+   "entries": 2828,
+   "source": "live",
+   "model": "v4",
+   "predictedAt": "2026-12-01T23:45:58+00:00",
+   "lockAt": "2026-12-02T00:00:00+00:00",
+   "minutesBeforeLock": 14,
+   "n": 448,
+   "mae": 0.717,
+   "mae5": 3.312,
+   "chalkMae": 7.448,
+   "spearman": 0.9461,
+   "top10": 0.5,
+   "chalk": {
+    "n": 6,
+    "caught": 4
+   },
+   "falseChalk": 0,
+   "misses": [
+    {
+     "name": "Alex Tuch",
+     "pos": "W",
+     "team": "WSH",
+     "pred": 13.34,
+     "actual": 27.08
+    },
+    {
+     "name": "Ilya Protas",
+     "pos": "C",
+     "team": "WSH",
+     "pred": 9.96,
+     "actual": 21.78
+    },
+    {
+     "name": "Jack Hughes",
+     "pos": "C",
+     "team": "NJD",
+     "pred": 17.57,
+     "actual": 27.69
+    }
+   ],
+   "evenSplit": {
+    "mae": 2.425,
+    "chalkMae": 24.784
+   }
+  },
+  {
    "slate": "157508",
    "date": "2026-11-30",
    "label": "NHL $30K Overload [$10K to 1st]",
@@ -2111,18 +2160,18 @@
  ],
  "recent": {
   "slates": 10,
-  "n": 3778,
-  "mae": 0.91,
-  "mae5": 3.45,
-  "chalkMae": 7.488,
+  "n": 4088,
+  "mae": 0.849,
+  "mae5": 3.384,
+  "chalkMae": 7.844,
   "chalk": {
-   "n": 73,
-   "caught": 63
+   "n": 62,
+   "caught": 52
   },
   "falseChalk": 0,
   "evenSplit": {
-   "mae": 2.85,
-   "chalkMae": 23.121
+   "mae": 2.658,
+   "chalkMae": 24.373
   }
  }
 }
