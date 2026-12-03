@@ -2,6 +2,55 @@
  "sport": "nhl",
  "slates": [
   {
+   "slate": "157522",
+   "date": "2026-12-02",
+   "label": "NHL $30K Overload [$10K to 1st]",
+   "entries": 1764,
+   "source": "live",
+   "model": "v4",
+   "predictedAt": "2026-12-03T00:25:36+00:00",
+   "lockAt": "2026-12-03T00:30:00+00:00",
+   "minutesBeforeLock": 4,
+   "n": 145,
+   "mae": 1.782,
+   "mae5": 3.857,
+   "chalkMae": 6.288,
+   "spearman": 0.9321,
+   "top10": 0.7,
+   "chalk": {
+    "n": 15,
+    "caught": 14
+   },
+   "falseChalk": 0,
+   "misses": [
+    {
+     "name": "Dylan Guenther",
+     "pos": "W",
+     "team": "UTA",
+     "pred": 14.19,
+     "actual": 27.38
+    },
+    {
+     "name": "Jake Neighbours",
+     "pos": "W",
+     "team": "STL",
+     "pred": 36.59,
+     "actual": 24.71
+    },
+    {
+     "name": "Kyle Connor",
+     "pos": "W",
+     "team": "WPG",
+     "pred": 23.92,
+     "actual": 34.12
+    }
+   ],
+   "evenSplit": {
+    "mae": 7.309,
+    "chalkMae": 21.567
+   }
+  },
+  {
    "slate": "157514",
    "date": "2026-12-01",
    "label": "NHL $50K Overload [$10K to 1st]",
@@ -2160,18 +2209,18 @@
  ],
  "recent": {
   "slates": 10,
-  "n": 4088,
-  "mae": 0.849,
-  "mae5": 3.384,
-  "chalkMae": 7.844,
+  "n": 3629,
+  "mae": 0.915,
+  "mae5": 3.488,
+  "chalkMae": 7.505,
   "chalk": {
-   "n": 62,
-   "caught": 52
+   "n": 76,
+   "caught": 66
   },
   "falseChalk": 0,
   "evenSplit": {
-   "mae": 2.658,
-   "chalkMae": 24.373
+   "mae": 2.986,
+   "chalkMae": 23.878
   }
  }
 }
