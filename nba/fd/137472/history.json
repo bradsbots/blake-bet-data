@@ -1,0 +1,389 @@
+{
+  "sport": "nba",
+  "site": "fd",
+  "slate": "137472",
+  "date": "2026-12-01",
+  "contest": {
+    "id": 281838588,
+    "label": "$150K Tue NBA Shot ($30K to 1st)",
+    "entries": 27830
+  },
+  "generatedAt": "2026-12-03T19:29:28.523Z",
+  "winner": {
+    "rank": 1,
+    "points": 363.2,
+    "salary": 59800,
+    "players": [
+      {
+        "slot": "PG",
+        "id": 84690,
+        "name": "Jalen Brunson",
+        "team": "NYK",
+        "pos": "PG",
+        "salary": 8300,
+        "fpts": 39.8,
+        "own": 26.28
+      },
+      {
+        "slot": "SG",
+        "id": 84670,
+        "name": "Mikal Bridges",
+        "team": "NYK",
+        "pos": "SF/SG",
+        "salary": 4700,
+        "fpts": 36.3,
+        "own": 11.06
+      },
+      {
+        "slot": "SF",
+        "id": 203761,
+        "name": "Matas Buzelis",
+        "team": "CHI",
+        "pos": "SF/PF",
+        "salary": 6200,
+        "fpts": 42.5,
+        "own": 6.18
+      },
+      {
+        "slot": "PF",
+        "id": 60021,
+        "name": "Pascal Siakam",
+        "team": "IND",
+        "pos": "PF",
+        "salary": 7500,
+        "fpts": 48.4,
+        "own": 7.26
+      },
+      {
+        "slot": "C",
+        "id": 58462,
+        "name": "Karl-Anthony Towns",
+        "team": "NYK",
+        "pos": "C",
+        "salary": 9700,
+        "fpts": 47.1,
+        "own": 27.08
+      },
+      {
+        "slot": "G/F",
+        "id": 110342,
+        "name": "Darius Garland",
+        "team": "LAC",
+        "pos": "PG",
+        "salary": 6400,
+        "fpts": 41.9,
+        "own": 8.93
+      },
+      {
+        "slot": "F/C",
+        "id": 80821,
+        "name": "Jarrett Allen",
+        "team": "CLE",
+        "pos": "C/PF",
+        "salary": 6500,
+        "fpts": 31.9,
+        "own": 35.12
+      },
+      {
+        "slot": "UTIL",
+        "id": 66968,
+        "name": "Derrick Jones",
+        "team": "LAC",
+        "pos": "SF/PF",
+        "salary": 4100,
+        "fpts": 22.6,
+        "own": 2.06
+      },
+      {
+        "slot": "UTIL",
+        "id": 66048,
+        "name": "Brandon Ingram",
+        "team": "LAC",
+        "pos": "SF",
+        "salary": 6400,
+        "fpts": 52.7,
+        "own": 13.74
+      }
+    ]
+  },
+  "optimal": {
+    "points": 407.2,
+    "salary": 60000,
+    "players": [
+      {
+        "slot": "PG",
+        "id": 110342,
+        "name": "Darius Garland",
+        "team": "LAC",
+        "pos": "PG",
+        "salary": 6400,
+        "fpts": 41.9,
+        "own": 8.93
+      },
+      {
+        "slot": "SG",
+        "id": 145317,
+        "name": "Sam Merrill",
+        "team": "CLE",
+        "pos": "SG",
+        "salary": 3800,
+        "fpts": 33.5,
+        "own": 3.2
+      },
+      {
+        "slot": "SF",
+        "id": 203761,
+        "name": "Matas Buzelis",
+        "team": "CHI",
+        "pos": "SF/PF",
+        "salary": 6200,
+        "fpts": 42.5,
+        "own": 6.18
+      },
+      {
+        "slot": "PF",
+        "id": 157833,
+        "name": "Jalen Johnson",
+        "team": "ATL",
+        "pos": "PF",
+        "salary": 9500,
+        "fpts": 47.3,
+        "own": 18.34
+      },
+      {
+        "slot": "C",
+        "id": 145304,
+        "name": "Onyeka Okongwu",
+        "team": "ATL",
+        "pos": "C",
+        "salary": 6300,
+        "fpts": 41,
+        "own": 14.61
+      },
+      {
+        "slot": "G/F",
+        "id": 66048,
+        "name": "Brandon Ingram",
+        "team": "LAC",
+        "pos": "SF",
+        "salary": 6400,
+        "fpts": 52.7,
+        "own": 13.74
+      },
+      {
+        "slot": "F/C",
+        "id": 157822,
+        "name": "Scottie Barnes",
+        "team": "TOR",
+        "pos": "PF",
+        "salary": 10000,
+        "fpts": 64.3,
+        "own": 11.81
+      },
+      {
+        "slot": "UTIL",
+        "id": 18393,
+        "name": "T.J. McConnell",
+        "team": "IND",
+        "pos": "PG",
+        "salary": 3900,
+        "fpts": 35.6,
+        "own": 0.24
+      },
+      {
+        "slot": "UTIL",
+        "id": 60021,
+        "name": "Pascal Siakam",
+        "team": "IND",
+        "pos": "PF",
+        "salary": 7500,
+        "fpts": 48.4,
+        "own": 7.26
+      }
+    ],
+    "assumedZero": 59
+  },
+  "paper": {
+    "variant": "defaults",
+    "lineup": 1,
+    "finish": 20329,
+    "pctile": 26.78,
+    "points": 255,
+    "salary": 60000,
+    "players": [
+      {
+        "slot": "PG",
+        "id": 228159,
+        "name": "Tyrese Proctor",
+        "team": "CLE",
+        "pos": "SG/PG",
+        "salary": 3700,
+        "fpts": 9.7,
+        "own": 12.13
+      },
+      {
+        "slot": "SG",
+        "id": 66113,
+        "name": "Donovan Mitchell",
+        "team": "CLE",
+        "pos": "SG",
+        "salary": 8900,
+        "fpts": 33.7,
+        "own": 49.36
+      },
+      {
+        "slot": "SF",
+        "id": 228127,
+        "name": "Cedric Coward",
+        "team": "MEM",
+        "pos": "SG/SF",
+        "salary": 6900,
+        "fpts": 36.6,
+        "own": 21.58
+      },
+      {
+        "slot": "PF",
+        "id": 68090,
+        "name": "OG Anunoby",
+        "team": "NYK",
+        "pos": "PF/SF",
+        "salary": 6100,
+        "fpts": 28.7,
+        "own": 28.86
+      },
+      {
+        "slot": "C",
+        "id": 80817,
+        "name": "Bam Adebayo",
+        "team": "MIA",
+        "pos": "C",
+        "salary": 8200,
+        "fpts": 25.5,
+        "own": 36.28
+      },
+      {
+        "slot": "G/F",
+        "id": 171784,
+        "name": "Dyson Daniels",
+        "team": "ATL",
+        "pos": "SF/SG",
+        "salary": 7400,
+        "fpts": 26.3,
+        "own": 32.12
+      },
+      {
+        "slot": "F/C",
+        "id": 58462,
+        "name": "Karl-Anthony Towns",
+        "team": "NYK",
+        "pos": "C",
+        "salary": 9700,
+        "fpts": 47.1,
+        "own": 27.08
+      },
+      {
+        "slot": "UTIL",
+        "id": 157907,
+        "name": "Jalen Green",
+        "team": "PHX",
+        "pos": "SG",
+        "salary": 4900,
+        "fpts": 25.5,
+        "own": 8.39
+      },
+      {
+        "slot": "UTIL",
+        "id": 203780,
+        "name": "Oso Ighodaro",
+        "team": "PHX",
+        "pos": "C",
+        "salary": 4200,
+        "fpts": 21.9,
+        "own": 12.15
+      }
+    ],
+    "money": {
+      "fee": 6,
+      "one": {
+        "won": 0,
+        "net": -6
+      },
+      "oneDefaults": {
+        "won": 0,
+        "net": -6
+      },
+      "portfolio": {
+        "n": 3,
+        "won": 11,
+        "net": -7,
+        "cashed": 1
+      }
+    }
+  },
+  "observationOnly": false,
+  "stacks": {
+    "winner": {
+      "teams": {
+        "LAC": 3,
+        "NYK": 3,
+        "CHI": 1,
+        "CLE": 1,
+        "IND": 1
+      },
+      "games": {
+        "NYK@CHI": 4,
+        "LAC@PHX": 3,
+        "IND@CLE": 2
+      },
+      "nGames": 3,
+      "summary": [
+        "LAC 3 · NYK 3",
+        "3 games"
+      ]
+    },
+    "optimal": {
+      "teams": {
+        "ATL": 2,
+        "IND": 2,
+        "LAC": 2,
+        "CHI": 1,
+        "CLE": 1,
+        "TOR": 1
+      },
+      "games": {
+        "IND@CLE": 3,
+        "ATL@MIA": 2,
+        "LAC@PHX": 2,
+        "NYK@CHI": 1,
+        "TOR@HOU": 1
+      },
+      "nGames": 5,
+      "summary": [
+        "ATL 2 · IND 2 · LAC 2",
+        "5 games"
+      ]
+    },
+    "paper": {
+      "teams": {
+        "CLE": 2,
+        "NYK": 2,
+        "PHX": 2,
+        "ATL": 1,
+        "MEM": 1,
+        "MIA": 1
+      },
+      "games": {
+        "ATL@MIA": 2,
+        "IND@CLE": 2,
+        "LAC@PHX": 2,
+        "NYK@CHI": 2,
+        "MEM@PHI": 1
+      },
+      "nGames": 5,
+      "summary": [
+        "CLE 2 · NYK 2 · PHX 2",
+        "5 games"
+      ]
+    }
+  }
+}
