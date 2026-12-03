@@ -1,6 +1,25 @@
 [
   {
     "sport": "nba",
+    "site": "fd",
+    "slate": "137508",
+    "date": "2026-12-02",
+    "label": "$175K Wed NBA Shot ($30K to 1st)",
+    "contestId": 281861657,
+    "entries": 31518,
+    "winnerPoints": 463.1,
+    "optimalPoints": 497.5,
+    "paperPoints": 371.4,
+    "paperPctile": 84.88,
+    "paperNet1": 4,
+    "paperNet1Defaults": 4,
+    "portfolioNet": -8,
+    "portfolioCashed": 1,
+    "portfolioN": 3,
+    "observationOnly": false
+  },
+  {
+    "sport": "nba",
     "slate": "157582",
     "date": "2026-12-02",
     "label": "NBA $300K Zone Special [$100K to 1st]",
