@@ -1,6 +1,24 @@
 [
   {
     "sport": "nba",
+    "slate": "157582",
+    "date": "2026-12-02",
+    "label": "NBA $300K Zone Special [$100K to 1st]",
+    "contestId": 198439882,
+    "entries": 68868,
+    "winnerPoints": 411.5,
+    "optimalPoints": 432,
+    "paperPoints": 261.75,
+    "paperPctile": 29.13,
+    "paperNet1": -5,
+    "paperNet1Defaults": -5,
+    "portfolioNet": -100,
+    "portfolioCashed": 0,
+    "portfolioN": 20,
+    "observationOnly": false
+  },
+  {
+    "sport": "nba",
     "slate": "157564",
     "date": "2026-12-01",
     "label": "NBA $300K Fadeaway [$100K to 1st]",

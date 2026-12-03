@@ -1,0 +1,362 @@
+{
+  "sport": "nba",
+  "slate": "157582",
+  "date": "2026-12-02",
+  "contest": {
+    "id": 198439882,
+    "label": "NBA $300K Zone Special [$100K to 1st]",
+    "entries": 68868
+  },
+  "generatedAt": "2026-12-03T09:40:19.645Z",
+  "winner": {
+    "rank": 1,
+    "points": 411.5,
+    "salary": 49900,
+    "players": [
+      {
+        "slot": "PG",
+        "id": 45179769,
+        "name": "Mikel Brown Jr.",
+        "team": "BKN",
+        "pos": "PG",
+        "salary": 4500,
+        "fpts": 40,
+        "own": 16.12
+      },
+      {
+        "slot": "SG",
+        "id": 45179497,
+        "name": "VJ Edgecombe",
+        "team": "PHI",
+        "pos": "PG",
+        "salary": 6900,
+        "fpts": 43.25,
+        "own": 30.34
+      },
+      {
+        "slot": "SF",
+        "id": 45179677,
+        "name": "Kyle Kuzma",
+        "team": "MIL",
+        "pos": "SF",
+        "salary": 5100,
+        "fpts": 44,
+        "own": 3.52
+      },
+      {
+        "slot": "PF",
+        "id": 45179551,
+        "name": "OG Anunoby",
+        "team": "NYK",
+        "pos": "PF",
+        "salary": 6300,
+        "fpts": 55.5,
+        "own": 13.68
+      },
+      {
+        "slot": "C",
+        "id": 45179871,
+        "name": "Adem Bona",
+        "team": "PHI",
+        "pos": "PF",
+        "salary": 4100,
+        "fpts": 42.75,
+        "own": 16.78
+      },
+      {
+        "slot": "G",
+        "id": 45179786,
+        "name": "Jamal Shead",
+        "team": "TOR",
+        "pos": "PG",
+        "salary": 4400,
+        "fpts": 44.25,
+        "own": 65.67
+      },
+      {
+        "slot": "F",
+        "id": 45179485,
+        "name": "Michael Porter Jr.",
+        "team": "BKN",
+        "pos": "SG",
+        "salary": 7100,
+        "fpts": 48.75,
+        "own": 7.25
+      },
+      {
+        "slot": "UTIL",
+        "id": 45179360,
+        "name": "Luka Doncic",
+        "team": "LAL",
+        "pos": "PG",
+        "salary": 11500,
+        "fpts": 93,
+        "own": 25.21
+      }
+    ]
+  },
+  "optimal": {
+    "points": 432,
+    "salary": 49600,
+    "players": [
+      {
+        "slot": "PG",
+        "id": 45179374,
+        "name": "Cooper Flagg",
+        "team": "DAL",
+        "pos": "PG",
+        "salary": 9700,
+        "fpts": 67.5,
+        "own": 13.34
+      },
+      {
+        "slot": "SG",
+        "id": 45179786,
+        "name": "Jamal Shead",
+        "team": "TOR",
+        "pos": "PG",
+        "salary": 4400,
+        "fpts": 44.25,
+        "own": 65.67
+      },
+      {
+        "slot": "SF",
+        "id": 45180015,
+        "name": "Bryce McGowens",
+        "team": "NOP",
+        "pos": "SF",
+        "salary": 3500,
+        "fpts": 38.5,
+        "own": 1.35
+      },
+      {
+        "slot": "PF",
+        "id": 45179697,
+        "name": "Allen Graves",
+        "team": "TOR",
+        "pos": "SF",
+        "salary": 5000,
+        "fpts": 46.5,
+        "own": 6.23
+      },
+      {
+        "slot": "C",
+        "id": 45179871,
+        "name": "Adem Bona",
+        "team": "PHI",
+        "pos": "PF",
+        "salary": 4100,
+        "fpts": 42.75,
+        "own": 16.78
+      },
+      {
+        "slot": "G",
+        "id": 45179360,
+        "name": "Luka Doncic",
+        "team": "LAL",
+        "pos": "PG",
+        "salary": 11500,
+        "fpts": 93,
+        "own": 25.21
+      },
+      {
+        "slot": "F",
+        "id": 45179677,
+        "name": "Kyle Kuzma",
+        "team": "MIL",
+        "pos": "SF",
+        "salary": 5100,
+        "fpts": 44,
+        "own": 3.52
+      },
+      {
+        "slot": "UTIL",
+        "id": 45179551,
+        "name": "OG Anunoby",
+        "team": "NYK",
+        "pos": "PF",
+        "salary": 6300,
+        "fpts": 55.5,
+        "own": 13.68
+      }
+    ],
+    "assumedZero": 63
+  },
+  "paper": {
+    "variant": "defaults",
+    "lineup": 1,
+    "finish": 48632,
+    "pctile": 29.13,
+    "points": 261.75,
+    "salary": 50000,
+    "players": [
+      {
+        "slot": "PG",
+        "id": 45179786,
+        "name": "Jamal Shead",
+        "team": "TOR",
+        "pos": "PG",
+        "salary": 4400,
+        "fpts": 44.25,
+        "own": 65.67
+      },
+      {
+        "slot": "SG",
+        "id": 45179497,
+        "name": "VJ Edgecombe",
+        "team": "PHI",
+        "pos": "PG",
+        "salary": 6900,
+        "fpts": 43.25,
+        "own": 30.34
+      },
+      {
+        "slot": "SF",
+        "id": 45179619,
+        "name": "Isaiah Joe",
+        "team": "DET",
+        "pos": "SG",
+        "salary": 5700,
+        "fpts": 25,
+        "own": 23.57
+      },
+      {
+        "slot": "PF",
+        "id": 45179394,
+        "name": "Jalen Johnson",
+        "team": "ATL",
+        "pos": "PF",
+        "salary": 8800,
+        "fpts": 40,
+        "own": 42.37
+      },
+      {
+        "slot": "C",
+        "id": 45179544,
+        "name": "Onyeka Okongwu",
+        "team": "ATL",
+        "pos": "C",
+        "salary": 6400,
+        "fpts": 20.25,
+        "own": 10.91
+      },
+      {
+        "slot": "G",
+        "id": 45179710,
+        "name": "Kelly Oubre Jr.",
+        "team": "IND",
+        "pos": "SG",
+        "salary": 4800,
+        "fpts": 26.75,
+        "own": 10.71
+      },
+      {
+        "slot": "F",
+        "id": 45179492,
+        "name": "Dyson Daniels",
+        "team": "ATL",
+        "pos": "SG",
+        "salary": 7000,
+        "fpts": 38.75,
+        "own": 14.27
+      },
+      {
+        "slot": "UTIL",
+        "id": 45179581,
+        "name": "Ryan Rollins",
+        "team": "MIL",
+        "pos": "PG",
+        "salary": 6000,
+        "fpts": 23.5,
+        "own": 10.99
+      }
+    ],
+    "money": {
+      "fee": 5,
+      "one": {
+        "won": 0,
+        "net": -5
+      },
+      "oneDefaults": {
+        "won": 0,
+        "net": -5
+      },
+      "portfolio": {
+        "n": 20,
+        "won": 0,
+        "net": -100,
+        "cashed": 0
+      }
+    }
+  },
+  "observationOnly": false,
+  "stacks": {
+    "winner": {
+      "teams": {
+        "BKN": 2,
+        "PHI": 2,
+        "LAL": 1,
+        "MIL": 1,
+        "NYK": 1,
+        "TOR": 1
+      },
+      "games": {
+        "BKN@OKC": 2,
+        "DEN@PHI": 2,
+        "NYK@MIL": 2,
+        "LAL@NOP": 1,
+        "TOR@SAS": 1
+      },
+      "nGames": 5,
+      "summary": [
+        "BKN 2 · PHI 2",
+        "5 games"
+      ]
+    },
+    "optimal": {
+      "teams": {
+        "TOR": 2,
+        "DAL": 1,
+        "LAL": 1,
+        "MIL": 1,
+        "NOP": 1,
+        "NYK": 1,
+        "PHI": 1
+      },
+      "games": {
+        "LAL@NOP": 2,
+        "NYK@MIL": 2,
+        "TOR@SAS": 2,
+        "DEN@PHI": 1,
+        "ORL@DAL": 1
+      },
+      "nGames": 5,
+      "summary": [
+        "TOR 2",
+        "5 games"
+      ]
+    },
+    "paper": {
+      "teams": {
+        "ATL": 3,
+        "DET": 1,
+        "IND": 1,
+        "MIL": 1,
+        "PHI": 1,
+        "TOR": 1
+      },
+      "games": {
+        "IND@ATL": 4,
+        "DEN@PHI": 1,
+        "MEM@DET": 1,
+        "NYK@MIL": 1,
+        "TOR@SAS": 1
+      },
+      "nGames": 5,
+      "summary": [
+        "ATL 3",
+        "5 games"
+      ]
+    }
+  }
+}
