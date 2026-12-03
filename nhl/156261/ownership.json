@@ -3295,17 +3295,17 @@
   "top": [
     {
       "rank": 1,
-      "name": "pujolsjunkie (1/50)",
+      "entrant": "66977db209748e09",
       "points": 191.9
     },
     {
       "rank": 2,
-      "name": "OneDropKing (39/52)",
+      "entrant": "347fab712caad60c",
       "points": 183.3
     },
     {
       "rank": 3,
-      "name": "B_Heals152 (7/10)",
+      "entrant": "c383c2d4d0ff6b65",
       "points": 178.6
     }
   ],
@@ -3319,7 +3319,7 @@
   "winners": [
     {
       "rank": 1,
-      "name": "pujolsjunkie (1/50)",
+      "entrant": "66977db209748e09",
       "points": 191.9,
       "players": [
         {
@@ -3380,7 +3380,7 @@
     },
     {
       "rank": 2,
-      "name": "OneDropKing (39/52)",
+      "entrant": "347fab712caad60c",
       "points": 183.3,
       "players": [
         {
@@ -3441,7 +3441,7 @@
     },
     {
       "rank": 3,
-      "name": "B_Heals152 (7/10)",
+      "entrant": "c383c2d4d0ff6b65",
       "points": 178.6,
       "players": [
         {
@@ -3502,7 +3502,7 @@
     },
     {
       "rank": 4,
-      "name": "moods",
+      "entrant": "540e70be1f5d7d28",
       "points": 175.3,
       "players": [
         {
@@ -3563,7 +3563,7 @@
     },
     {
       "rank": 5,
-      "name": "RA-BeastMode (2/12)",
+      "entrant": "fd68944651854d29",
       "points": 175.00002,
       "players": [
         {

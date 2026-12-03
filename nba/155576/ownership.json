@@ -1358,17 +1358,17 @@
   "top": [
     {
       "rank": 1,
-      "name": "Jamendola0404",
+      "entrant": "35140afe792924eb",
       "points": 369.5
     },
     {
       "rank": 2,
-      "name": "taylor1610 (2/2)",
+      "entrant": "e4bc33b16e1be1c1",
       "points": 356.5
     },
     {
       "rank": 3,
-      "name": "Skibasher (48/150)",
+      "entrant": "3a317f4dd37921a4",
       "points": 353.75
     }
   ],
@@ -1382,7 +1382,7 @@
   "winners": [
     {
       "rank": 1,
-      "name": "Jamendola0404",
+      "entrant": "35140afe792924eb",
       "points": 369.5,
       "players": [
         {
@@ -1437,7 +1437,7 @@
     },
     {
       "rank": 2,
-      "name": "taylor1610 (2/2)",
+      "entrant": "e4bc33b16e1be1c1",
       "points": 356.5,
       "players": [
         {
@@ -1492,7 +1492,7 @@
     },
     {
       "rank": 3,
-      "name": "Skibasher (48/150)",
+      "entrant": "3a317f4dd37921a4",
       "points": 353.75,
       "players": [
         {
@@ -1547,7 +1547,7 @@
     },
     {
       "rank": 4,
-      "name": "mjfrye50 (19/35)",
+      "entrant": "681b9cf3525c6547",
       "points": 345.25,
       "players": [
         {
@@ -1602,7 +1602,7 @@
     },
     {
       "rank": 5,
-      "name": "dannyoms (24/150)",
+      "entrant": "6a36f4ec13ee22ad",
       "points": 345.0,
       "players": [
         {

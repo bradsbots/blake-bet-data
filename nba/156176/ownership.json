@@ -575,17 +575,17 @@
   "top": [
     {
       "rank": 1,
-      "name": "rdog (107/150)",
+      "entrant": "0babe44d41c4656e",
       "points": 300.75
     },
     {
       "rank": 2,
-      "name": "kmurda23 (3/9)",
+      "entrant": "d4ab9eb0223f61b0",
       "points": 298.5
     },
     {
       "rank": 3,
-      "name": "brugal (2/6)",
+      "entrant": "c07b2dcf3af5761e",
       "points": 297.0
     }
   ],
@@ -599,7 +599,7 @@
   "winners": [
     {
       "rank": 1,
-      "name": "rdog (107/150)",
+      "entrant": "0babe44d41c4656e",
       "points": 300.75,
       "players": [
         {
@@ -654,7 +654,7 @@
     },
     {
       "rank": 2,
-      "name": "kmurda23 (3/9)",
+      "entrant": "d4ab9eb0223f61b0",
       "points": 298.5,
       "players": [
         {
@@ -709,7 +709,7 @@
     },
     {
       "rank": 3,
-      "name": "brugal (2/6)",
+      "entrant": "c07b2dcf3af5761e",
       "points": 297.0,
       "players": [
         {
@@ -764,7 +764,7 @@
     },
     {
       "rank": 4,
-      "name": "Ctafaoimalo",
+      "entrant": "5a25071226a87a1e",
       "points": 292.25,
       "players": [
         {
@@ -819,7 +819,7 @@
     },
     {
       "rank": 5,
-      "name": "LeroyFantastico",
+      "entrant": "8bcc8422e1112fd0",
       "points": 292.0,
       "players": [
         {

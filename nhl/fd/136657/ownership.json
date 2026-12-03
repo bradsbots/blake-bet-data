@@ -723,17 +723,17 @@
   "top": [
     {
       "rank": 1,
-      "name": "lmfaoyourface (40/80)",
+      "entrant": "8819756c4d08c6f2",
       "points": 184.0
     },
     {
       "rank": 2,
-      "name": "levertical02 (32/80)",
+      "entrant": "8245d67a647d9531",
       "points": 180.8
     },
     {
       "rank": 3,
-      "name": "joeadamo81183 (14/20)",
+      "entrant": "ad6f3045499db456",
       "points": 177.3
     }
   ],
@@ -747,7 +747,7 @@
   "winners": [
     {
       "rank": 1,
-      "name": "lmfaoyourface (40/80)",
+      "entrant": "8819756c4d08c6f2",
       "points": 184.0,
       "players": [
         {
@@ -808,7 +808,7 @@
     },
     {
       "rank": 2,
-      "name": "levertical02 (32/80)",
+      "entrant": "8245d67a647d9531",
       "points": 180.8,
       "players": [
         {
@@ -869,7 +869,7 @@
     },
     {
       "rank": 3,
-      "name": "joeadamo81183 (14/20)",
+      "entrant": "ad6f3045499db456",
       "points": 177.3,
       "players": [
         {
@@ -930,7 +930,7 @@
     },
     {
       "rank": 3,
-      "name": "mb171717 (34/80)",
+      "entrant": "5fab8ce097243f35",
       "points": 177.3,
       "players": [
         {
@@ -991,7 +991,7 @@
     },
     {
       "rank": 3,
-      "name": "sicktight (29/80)",
+      "entrant": "b4f7db943abbbe45",
       "points": 177.3,
       "players": [
         {

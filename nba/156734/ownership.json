@@ -1366,17 +1366,17 @@
   "top": [
     {
       "rank": 1,
-      "name": "ruff_endz14 (6/11)",
+      "entrant": "c65228fc8db94d47",
       "points": 322.0
     },
     {
       "rank": 2,
-      "name": "bpcologna (115/150)",
+      "entrant": "0f1f81eaa2a7ce20",
       "points": 308.75
     },
     {
       "rank": 3,
-      "name": "tylerholland23",
+      "entrant": "993a717b5d423340",
       "points": 308.0
     }
   ],
@@ -1390,7 +1390,7 @@
   "winners": [
     {
       "rank": 1,
-      "name": "ruff_endz14 (6/11)",
+      "entrant": "c65228fc8db94d47",
       "points": 322.0,
       "players": [
         {
@@ -1445,7 +1445,7 @@
     },
     {
       "rank": 2,
-      "name": "bpcologna (115/150)",
+      "entrant": "0f1f81eaa2a7ce20",
       "points": 308.75,
       "players": [
         {
@@ -1500,7 +1500,7 @@
     },
     {
       "rank": 3,
-      "name": "tylerholland23",
+      "entrant": "993a717b5d423340",
       "points": 308.0,
       "players": [
         {
@@ -1555,7 +1555,7 @@
     },
     {
       "rank": 4,
-      "name": "Packattacker27 (91/150)",
+      "entrant": "fa716d1a735d7b56",
       "points": 304.0,
       "players": [
         {
@@ -1610,7 +1610,7 @@
     },
     {
       "rank": 5,
-      "name": "skijmb (51/150)",
+      "entrant": "b8ef3b2c81fd883b",
       "points": 303.75,
       "players": [
         {

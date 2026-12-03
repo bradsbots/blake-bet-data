@@ -1660,17 +1660,17 @@
   "top": [
     {
       "rank": 1,
-      "name": "astella2004 (14/20)",
+      "entrant": "3c0c387ba037bb30",
       "points": 339.75
     },
     {
       "rank": 2,
-      "name": "lozingitall (30/75)",
+      "entrant": "5a5cdca0bc299503",
       "points": 338.0
     },
     {
       "rank": 3,
-      "name": "ewsams (127/150)",
+      "entrant": "ade01d8a0151e5ee",
       "points": 336.75
     }
   ],
@@ -1684,7 +1684,7 @@
   "winners": [
     {
       "rank": 1,
-      "name": "astella2004 (14/20)",
+      "entrant": "3c0c387ba037bb30",
       "points": 339.75,
       "players": [
         {
@@ -1739,7 +1739,7 @@
     },
     {
       "rank": 2,
-      "name": "lozingitall (30/75)",
+      "entrant": "5a5cdca0bc299503",
       "points": 338.0,
       "players": [
         {
@@ -1794,7 +1794,7 @@
     },
     {
       "rank": 3,
-      "name": "ewsams (127/150)",
+      "entrant": "ade01d8a0151e5ee",
       "points": 336.75,
       "players": [
         {
@@ -1849,7 +1849,7 @@
     },
     {
       "rank": 4,
-      "name": "Hebrewcheetah (101/150)",
+      "entrant": "92ab572400784505",
       "points": 333.25,
       "players": [
         {
@@ -1904,7 +1904,7 @@
     },
     {
       "rank": 5,
-      "name": "rdog (118/150)",
+      "entrant": "0babe44d41c4656e",
       "points": 332.75,
       "players": [
         {

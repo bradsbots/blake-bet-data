@@ -4418,17 +4418,17 @@
   "top": [
     {
       "rank": 1,
-      "name": "Hunter4ever89 (32/52)",
+      "entrant": "11588b252961a5c8",
       "points": 162.1
     },
     {
       "rank": 2,
-      "name": "micheletmatt (2/2)",
+      "entrant": "0f3ffeb2c7549246",
       "points": 154.90001
     },
     {
       "rank": 3,
-      "name": "gottagetthiswiiin (4/6)",
+      "entrant": "3a4d7f05368fa4fc",
       "points": 154.49998
     }
   ],
@@ -4442,7 +4442,7 @@
   "winners": [
     {
       "rank": 1,
-      "name": "Hunter4ever89 (32/52)",
+      "entrant": "11588b252961a5c8",
       "points": 162.1,
       "players": [
         {
@@ -4503,7 +4503,7 @@
     },
     {
       "rank": 2,
-      "name": "micheletmatt (2/2)",
+      "entrant": "0f3ffeb2c7549246",
       "points": 154.90001,
       "players": [
         {
@@ -4564,7 +4564,7 @@
     },
     {
       "rank": 3,
-      "name": "gottagetthiswiiin (4/6)",
+      "entrant": "3a4d7f05368fa4fc",
       "points": 154.49998,
       "players": [
         {
@@ -4625,7 +4625,7 @@
     },
     {
       "rank": 4,
-      "name": "NextSignal (6/8)",
+      "entrant": "9163eefffc8e4b17",
       "points": 149.8,
       "players": [
         {
@@ -4686,7 +4686,7 @@
     },
     {
       "rank": 5,
-      "name": "cdumit (9/15)",
+      "entrant": "12d925058b11836b",
       "points": 149.5,
       "players": [
         {

@@ -5003,17 +5003,17 @@
   "top": [
     {
       "rank": 1,
-      "name": "kodyray91 (34/52)",
+      "entrant": "403554e3e6f25a0d",
       "points": 171.8
     },
     {
       "rank": 2,
-      "name": "LeVerticalDFS (19/52)",
+      "entrant": "f178db2c24428da0",
       "points": 166.9
     },
     {
       "rank": 3,
-      "name": "johnnyjack76 (9/19)",
+      "entrant": "c007b620079139fd",
       "points": 166.1
     }
   ],
@@ -5027,7 +5027,7 @@
   "winners": [
     {
       "rank": 1,
-      "name": "kodyray91 (34/52)",
+      "entrant": "403554e3e6f25a0d",
       "points": 171.8,
       "players": [
         {
@@ -5088,7 +5088,7 @@
     },
     {
       "rank": 2,
-      "name": "LeVerticalDFS (19/52)",
+      "entrant": "f178db2c24428da0",
       "points": 166.9,
       "players": [
         {
@@ -5149,7 +5149,7 @@
     },
     {
       "rank": 3,
-      "name": "johnnyjack76 (9/19)",
+      "entrant": "c007b620079139fd",
       "points": 166.1,
       "players": [
         {
@@ -5210,7 +5210,7 @@
     },
     {
       "rank": 4,
-      "name": "Swamper92 (21/25)",
+      "entrant": "77b70af7c5ebff62",
       "points": 161.7,
       "players": [
         {
@@ -5271,7 +5271,7 @@
     },
     {
       "rank": 5,
-      "name": "THESCHLAGGER (1/2)",
+      "entrant": "14f13c65c5e9002b",
       "points": 156.3,
       "players": [
         {

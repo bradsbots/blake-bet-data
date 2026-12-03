@@ -2069,17 +2069,17 @@
   "top": [
     {
       "rank": 1,
-      "name": "suprem (102/150)",
+      "entrant": "c73de05aec796d83",
       "points": 457.3
     },
     {
       "rank": 2,
-      "name": "invertedcheese (112/150)",
+      "entrant": "1d0b7d618cb461db",
       "points": 456.7
     },
     {
       "rank": 3,
-      "name": "jepst14 (1/2)",
+      "entrant": "5131376049fd2100",
       "points": 443.3
     }
   ],
@@ -2093,7 +2093,7 @@
   "winners": [
     {
       "rank": 1,
-      "name": "suprem (102/150)",
+      "entrant": "c73de05aec796d83",
       "points": 457.3,
       "players": [
         {
@@ -2154,7 +2154,7 @@
     },
     {
       "rank": 2,
-      "name": "invertedcheese (112/150)",
+      "entrant": "1d0b7d618cb461db",
       "points": 456.7,
       "players": [
         {
@@ -2215,7 +2215,7 @@
     },
     {
       "rank": 3,
-      "name": "jepst14 (1/2)",
+      "entrant": "5131376049fd2100",
       "points": 443.3,
       "players": [
         {
@@ -2276,7 +2276,7 @@
     },
     {
       "rank": 3,
-      "name": "opatlion (47/100)",
+      "entrant": "db5b4ec4e13ef824",
       "points": 443.3,
       "players": [
         {
@@ -2337,7 +2337,7 @@
     },
     {
       "rank": 3,
-      "name": "eitthegreat (71/150)",
+      "entrant": "2a32650dc99d8d53",
       "points": 443.3,
       "players": [
         {

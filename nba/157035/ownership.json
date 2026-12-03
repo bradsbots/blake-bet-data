@@ -1110,17 +1110,17 @@
   "top": [
     {
       "rank": 1,
-      "name": "bkreider (132/150)",
+      "entrant": "d6cf105c98f1c297",
       "points": 330.5
     },
     {
       "rank": 1,
-      "name": "operative007 (3/41)",
+      "entrant": "8159b8ec32c50102",
       "points": 330.5
     },
     {
       "rank": 1,
-      "name": "seabie123 (2/3)",
+      "entrant": "ba2aa4dac018158b",
       "points": 330.5
     }
   ],
@@ -1134,7 +1134,7 @@
   "winners": [
     {
       "rank": 1,
-      "name": "bkreider (132/150)",
+      "entrant": "d6cf105c98f1c297",
       "points": 330.5,
       "players": [
         {
@@ -1189,7 +1189,7 @@
     },
     {
       "rank": 1,
-      "name": "operative007 (3/41)",
+      "entrant": "8159b8ec32c50102",
       "points": 330.5,
       "players": [
         {
@@ -1244,7 +1244,7 @@
     },
     {
       "rank": 1,
-      "name": "seabie123 (2/3)",
+      "entrant": "ba2aa4dac018158b",
       "points": 330.5,
       "players": [
         {
@@ -1299,7 +1299,7 @@
     },
     {
       "rank": 1,
-      "name": "cheeky",
+      "entrant": "872d718ec32f554f",
       "points": 330.5,
       "players": [
         {
@@ -1354,7 +1354,7 @@
     },
     {
       "rank": 5,
-      "name": "DFSdonkeyW (43/150)",
+      "entrant": "205863c700b146ef",
       "points": 328.5,
       "players": [
         {

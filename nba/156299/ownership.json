@@ -1735,17 +1735,17 @@
   "top": [
     {
       "rank": 1,
-      "name": "samspadoni2011 (5/8)",
+      "entrant": "2d50fe6175ab2ada",
       "points": 365.75
     },
     {
       "rank": 2,
-      "name": "skijmb (118/150)",
+      "entrant": "b8ef3b2c81fd883b",
       "points": 360.0
     },
     {
       "rank": 3,
-      "name": "meyers2305 (108/150)",
+      "entrant": "9f09151293c5634b",
       "points": 359.75
     }
   ],
@@ -1759,7 +1759,7 @@
   "winners": [
     {
       "rank": 1,
-      "name": "samspadoni2011 (5/8)",
+      "entrant": "2d50fe6175ab2ada",
       "points": 365.75,
       "players": [
         {
@@ -1814,7 +1814,7 @@
     },
     {
       "rank": 2,
-      "name": "skijmb (118/150)",
+      "entrant": "b8ef3b2c81fd883b",
       "points": 360.0,
       "players": [
         {
@@ -1869,7 +1869,7 @@
     },
     {
       "rank": 3,
-      "name": "meyers2305 (108/150)",
+      "entrant": "9f09151293c5634b",
       "points": 359.75,
       "players": [
         {
@@ -1924,7 +1924,7 @@
     },
     {
       "rank": 4,
-      "name": "rino28 (1/6)",
+      "entrant": "d8e9ae13f6a7a902",
       "points": 358.75,
       "players": [
         {
@@ -1979,7 +1979,7 @@
     },
     {
       "rank": 5,
-      "name": "unclethang (5/5)",
+      "entrant": "9b1aa667df025a91",
       "points": 357.0,
       "players": [
         {

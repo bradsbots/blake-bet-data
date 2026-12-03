@@ -1402,17 +1402,17 @@
   "top": [
     {
       "rank": 1,
-      "name": "hockeyboysalami (2/3)",
+      "entrant": "6b87e192fbb87034",
       "points": 246.1
     },
     {
       "rank": 2,
-      "name": "jlj0214 (1/2)",
+      "entrant": "5c49ec2973068407",
       "points": 245.0
     },
     {
       "rank": 2,
-      "name": "jlj0214 (2/2)",
+      "entrant": "5c49ec2973068407",
       "points": 245.0
     }
   ],
@@ -1426,7 +1426,7 @@
   "winners": [
     {
       "rank": 1,
-      "name": "hockeyboysalami (2/3)",
+      "entrant": "6b87e192fbb87034",
       "points": 246.1,
       "players": [
         {
@@ -1487,7 +1487,7 @@
     },
     {
       "rank": 2,
-      "name": "jlj0214 (1/2)",
+      "entrant": "5c49ec2973068407",
       "points": 245.0,
       "players": [
         {
@@ -1548,7 +1548,7 @@
     },
     {
       "rank": 2,
-      "name": "jlj0214 (2/2)",
+      "entrant": "5c49ec2973068407",
       "points": 245.0,
       "players": [
         {
@@ -1609,7 +1609,7 @@
     },
     {
       "rank": 4,
-      "name": "asardinha (29/32)",
+      "entrant": "bf5f7a583a3bcfe2",
       "points": 233.3,
       "players": [
         {
@@ -1670,7 +1670,7 @@
     },
     {
       "rank": 5,
-      "name": "timagee46 (1/1)",
+      "entrant": "fc4b1a43fef2e39c",
       "points": 225.8,
       "players": [
         {

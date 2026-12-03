@@ -3629,17 +3629,17 @@
   "top": [
     {
       "rank": 1,
-      "name": "breezeproduction (48/146)",
+      "entrant": "ee0535fe30171dd6",
       "points": 221.2
     },
     {
       "rank": 2,
-      "name": "taco933 (3/3)",
+      "entrant": "2f3a0a5e4bbfbc6a",
       "points": 219.8
     },
     {
       "rank": 3,
-      "name": "spicegurl (8/20)",
+      "entrant": "920982e43b0800cd",
       "points": 219.3
     }
   ],
@@ -3653,31 +3653,31 @@
   "winners": [
     {
       "rank": 1,
-      "name": "breezeproduction (48/146)",
+      "entrant": "ee0535fe30171dd6",
       "points": 221.2,
       "players": []
     },
     {
       "rank": 2,
-      "name": "taco933 (3/3)",
+      "entrant": "2f3a0a5e4bbfbc6a",
       "points": 219.8,
       "players": []
     },
     {
       "rank": 3,
-      "name": "spicegurl (8/20)",
+      "entrant": "920982e43b0800cd",
       "points": 219.3,
       "players": []
     },
     {
       "rank": 4,
-      "name": "tacobellisbae (17/90)",
+      "entrant": "932b3e07caab4ba7",
       "points": 218.4,
       "players": []
     },
     {
       "rank": 5,
-      "name": "dudeoflife (139/149)",
+      "entrant": "5413db790384e186",
       "points": 217.2,
       "players": []
     }

@@ -1351,17 +1351,17 @@
   "top": [
     {
       "rank": 1,
-      "name": "opatlion (13/50)",
+      "entrant": "e73da0ed3eabee9b",
       "points": 364.0
     },
     {
       "rank": 1,
-      "name": "monkeyhuesser (117/150)",
+      "entrant": "3c02234985b6cd5c",
       "points": 364.0
     },
     {
       "rank": 1,
-      "name": "byrdjt24 (3/3)",
+      "entrant": "2ad4304b5a1b5552",
       "points": 364.0
     }
   ],
@@ -1375,7 +1375,7 @@
   "winners": [
     {
       "rank": 1,
-      "name": "opatlion (13/50)",
+      "entrant": "e73da0ed3eabee9b",
       "points": 364.0,
       "players": [
         {
@@ -1430,7 +1430,7 @@
     },
     {
       "rank": 1,
-      "name": "monkeyhuesser (117/150)",
+      "entrant": "3c02234985b6cd5c",
       "points": 364.0,
       "players": [
         {
@@ -1485,7 +1485,7 @@
     },
     {
       "rank": 1,
-      "name": "byrdjt24 (3/3)",
+      "entrant": "2ad4304b5a1b5552",
       "points": 364.0,
       "players": [
         {
@@ -1540,7 +1540,7 @@
     },
     {
       "rank": 1,
-      "name": "dehrlich22 (37/150)",
+      "entrant": "bed11bae248c3f62",
       "points": 364.0,
       "players": [
         {
@@ -1595,7 +1595,7 @@
     },
     {
       "rank": 1,
-      "name": "JadedOne1 (3/80)",
+      "entrant": "828cf763b2c7cfe1",
       "points": 364.0,
       "players": [
         {

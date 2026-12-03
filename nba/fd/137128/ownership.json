@@ -821,17 +821,17 @@
   "top": [
     {
       "rank": 1,
-      "name": "time2eat (3/8)",
+      "entrant": "26774eaf572c55c1",
       "points": 395.1
     },
     {
       "rank": 1,
-      "name": "suprem (142/150)",
+      "entrant": "c73de05aec796d83",
       "points": 395.1
     },
     {
       "rank": 1,
-      "name": "klebron26 (2/4)",
+      "entrant": "aa8d7c88ca5d5c20",
       "points": 395.1
     }
   ],
@@ -845,7 +845,7 @@
   "winners": [
     {
       "rank": 1,
-      "name": "time2eat (3/8)",
+      "entrant": "26774eaf572c55c1",
       "points": 395.1,
       "players": [
         {
@@ -906,7 +906,7 @@
     },
     {
       "rank": 1,
-      "name": "suprem (142/150)",
+      "entrant": "c73de05aec796d83",
       "points": 395.1,
       "players": [
         {
@@ -967,7 +967,7 @@
     },
     {
       "rank": 1,
-      "name": "klebron26 (2/4)",
+      "entrant": "aa8d7c88ca5d5c20",
       "points": 395.1,
       "players": [
         {
@@ -1028,7 +1028,7 @@
     },
     {
       "rank": 4,
-      "name": "bigmoe174 (2/3)",
+      "entrant": "ef540b861e19063a",
       "points": 392.6,
       "players": [
         {
@@ -1089,7 +1089,7 @@
     },
     {
       "rank": 5,
-      "name": "frozenchozen1 (1/2)",
+      "entrant": "7bc939635c2086a4",
       "points": 390.5,
       "players": [
         {

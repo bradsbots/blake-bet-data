@@ -3484,17 +3484,17 @@
   "top": [
     {
       "rank": 1,
-      "name": "mgm11 (1/2)",
+      "entrant": "7695c91c94dd62ea",
       "points": 270.26
     },
     {
       "rank": 1,
-      "name": "nerdytenor (129/150)",
+      "entrant": "2fd92792fed3d8f4",
       "points": 270.26
     },
     {
       "rank": 3,
-      "name": "Onepump",
+      "entrant": "9ad90f601226fa82",
       "points": 268.02
     }
   ],
@@ -3508,7 +3508,7 @@
   "winners": [
     {
       "rank": 1,
-      "name": "mgm11 (1/2)",
+      "entrant": "7695c91c94dd62ea",
       "points": 270.26,
       "players": [
         {
@@ -3569,7 +3569,7 @@
     },
     {
       "rank": 1,
-      "name": "nerdytenor (129/150)",
+      "entrant": "2fd92792fed3d8f4",
       "points": 270.26,
       "players": [
         {
@@ -3630,7 +3630,7 @@
     },
     {
       "rank": 3,
-      "name": "Onepump",
+      "entrant": "9ad90f601226fa82",
       "points": 268.02,
       "players": [
         {
@@ -3691,7 +3691,7 @@
     },
     {
       "rank": 4,
-      "name": "Cbass77 (4/11)",
+      "entrant": "539ff61fcfaf3447",
       "points": 267.52,
       "players": [
         {
@@ -3752,7 +3752,7 @@
     },
     {
       "rank": 5,
-      "name": "paul42882 (7/17)",
+      "entrant": "360e8616f406d529",
       "points": 267.31998,
       "players": [
         {

@@ -589,17 +589,17 @@
   "top": [
     {
       "rank": 1,
-      "name": "vdkelly005",
+      "entrant": "a350ede94ba50b14",
       "points": 313.75
     },
     {
       "rank": 1,
-      "name": "landrynsons",
+      "entrant": "65804648039b4f72",
       "points": 313.75
     },
     {
       "rank": 3,
-      "name": "rdog (24/50)",
+      "entrant": "0babe44d41c4656e",
       "points": 310.0
     }
   ],
@@ -613,7 +613,7 @@
   "winners": [
     {
       "rank": 1,
-      "name": "vdkelly005",
+      "entrant": "a350ede94ba50b14",
       "points": 313.75,
       "players": [
         {
@@ -668,7 +668,7 @@
     },
     {
       "rank": 1,
-      "name": "landrynsons",
+      "entrant": "65804648039b4f72",
       "points": 313.75,
       "players": [
         {
@@ -723,7 +723,7 @@
     },
     {
       "rank": 3,
-      "name": "rdog (24/50)",
+      "entrant": "0babe44d41c4656e",
       "points": 310.0,
       "players": [
         {
@@ -778,7 +778,7 @@
     },
     {
       "rank": 4,
-      "name": "Swidb (34/150)",
+      "entrant": "e57d1b630f1f7058",
       "points": 307.25,
       "players": [
         {
@@ -833,7 +833,7 @@
     },
     {
       "rank": 4,
-      "name": "DirtyDozer",
+      "entrant": "ed9d3106dd19b6a8",
       "points": 307.25,
       "players": [
         {

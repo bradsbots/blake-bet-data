@@ -1362,17 +1362,17 @@
   "top": [
     {
       "rank": 1,
-      "name": "bgreseth (2/150)",
+      "entrant": "2b4fb48d66945ea2",
       "points": 398.0
     },
     {
       "rank": 2,
-      "name": "bgreseth (37/150)",
+      "entrant": "2b4fb48d66945ea2",
       "points": 397.75
     },
     {
       "rank": 3,
-      "name": "westonselman (82/150)",
+      "entrant": "93c76d6a44e2d0bf",
       "points": 390.0
     }
   ],
@@ -1386,7 +1386,7 @@
   "winners": [
     {
       "rank": 1,
-      "name": "bgreseth (2/150)",
+      "entrant": "2b4fb48d66945ea2",
       "points": 398.0,
       "players": [
         {
@@ -1441,7 +1441,7 @@
     },
     {
       "rank": 2,
-      "name": "bgreseth (37/150)",
+      "entrant": "2b4fb48d66945ea2",
       "points": 397.75,
       "players": [
         {
@@ -1496,7 +1496,7 @@
     },
     {
       "rank": 3,
-      "name": "westonselman (82/150)",
+      "entrant": "93c76d6a44e2d0bf",
       "points": 390.0,
       "players": [
         {
@@ -1551,7 +1551,7 @@
     },
     {
       "rank": 4,
-      "name": "ImnotNavT (55/150)",
+      "entrant": "1d739268383b16b4",
       "points": 389.0,
       "players": [
         {
@@ -1606,7 +1606,7 @@
     },
     {
       "rank": 5,
-      "name": "ImnotNavT (44/150)",
+      "entrant": "1d739268383b16b4",
       "points": 383.75,
       "players": [
         {

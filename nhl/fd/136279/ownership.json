@@ -3707,17 +3707,17 @@
   "top": [
     {
       "rank": 1,
-      "name": "sicktight (31/96)",
+      "entrant": "b4f7db943abbbe45",
       "points": 243.9
     },
     {
       "rank": 2,
-      "name": "asardinha (82/96)",
+      "entrant": "bf5f7a583a3bcfe2",
       "points": 242.0
     },
     {
       "rank": 3,
-      "name": "mythicalrhymer01 (4/20)",
+      "entrant": "75a377605b482fa3",
       "points": 241.9
     }
   ],
@@ -3731,7 +3731,7 @@
   "winners": [
     {
       "rank": 1,
-      "name": "sicktight (31/96)",
+      "entrant": "b4f7db943abbbe45",
       "points": 243.9,
       "players": [
         {
@@ -3792,7 +3792,7 @@
     },
     {
       "rank": 2,
-      "name": "asardinha (82/96)",
+      "entrant": "bf5f7a583a3bcfe2",
       "points": 242.0,
       "players": [
         {
@@ -3853,7 +3853,7 @@
     },
     {
       "rank": 3,
-      "name": "mythicalrhymer01 (4/20)",
+      "entrant": "75a377605b482fa3",
       "points": 241.9,
       "players": [
         {
@@ -3914,7 +3914,7 @@
     },
     {
       "rank": 4,
-      "name": "bizzell (8/96)",
+      "entrant": "3ef3a0441a5db01f",
       "points": 241.7,
       "players": [
         {
@@ -3975,7 +3975,7 @@
     },
     {
       "rank": 5,
-      "name": "pgk8 (60/70)",
+      "entrant": "88d157fa04b2dde4",
       "points": 240.1,
       "players": [
         {

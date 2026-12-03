@@ -2386,17 +2386,17 @@
   "top": [
     {
       "rank": 1,
-      "name": "bcrimson10 (22/96)",
+      "entrant": "95774a76edef4a00",
       "points": 224.7
     },
     {
       "rank": 2,
-      "name": "battricks (4/8)",
+      "entrant": "d450a4c6acb15ffd",
       "points": 223.9
     },
     {
       "rank": 3,
-      "name": "redkacheek (15/20)",
+      "entrant": "cd0d537d93d8b5ed",
       "points": 215.9
     }
   ],
@@ -2410,7 +2410,7 @@
   "winners": [
     {
       "rank": 1,
-      "name": "bcrimson10 (22/96)",
+      "entrant": "95774a76edef4a00",
       "points": 224.7,
       "players": [
         {
@@ -2471,7 +2471,7 @@
     },
     {
       "rank": 2,
-      "name": "battricks (4/8)",
+      "entrant": "d450a4c6acb15ffd",
       "points": 223.9,
       "players": [
         {
@@ -2532,7 +2532,7 @@
     },
     {
       "rank": 3,
-      "name": "redkacheek (15/20)",
+      "entrant": "cd0d537d93d8b5ed",
       "points": 215.9,
       "players": [
         {
@@ -2593,7 +2593,7 @@
     },
     {
       "rank": 4,
-      "name": "asardinha (46/96)",
+      "entrant": "bf5f7a583a3bcfe2",
       "points": 213.5,
       "players": [
         {
@@ -2654,7 +2654,7 @@
     },
     {
       "rank": 5,
-      "name": "mpappas_9 (1/1)",
+      "entrant": "00e0707032c9f32e",
       "points": 212.7,
       "players": [
         {

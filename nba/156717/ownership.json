@@ -1358,17 +1358,17 @@
   "top": [
     {
       "rank": 1,
-      "name": "AaronCosta (84/150)",
+      "entrant": "cb25f29363a58154",
       "points": 390.25
     },
     {
       "rank": 1,
-      "name": "ewsams (140/150)",
+      "entrant": "ade01d8a0151e5ee",
       "points": 390.25
     },
     {
       "rank": 3,
-      "name": "masonplays2014 (1/7)",
+      "entrant": "17ed86e37793e880",
       "points": 386.75
     }
   ],
@@ -1382,7 +1382,7 @@
   "winners": [
     {
       "rank": 1,
-      "name": "AaronCosta (84/150)",
+      "entrant": "cb25f29363a58154",
       "points": 390.25,
       "players": [
         {
@@ -1437,7 +1437,7 @@
     },
     {
       "rank": 1,
-      "name": "ewsams (140/150)",
+      "entrant": "ade01d8a0151e5ee",
       "points": 390.25,
       "players": [
         {
@@ -1492,7 +1492,7 @@
     },
     {
       "rank": 3,
-      "name": "masonplays2014 (1/7)",
+      "entrant": "17ed86e37793e880",
       "points": 386.75,
       "players": [
         {
@@ -1547,7 +1547,7 @@
     },
     {
       "rank": 3,
-      "name": "ehafner (121/150)",
+      "entrant": "af1356bd33d52f84",
       "points": 386.75,
       "players": [
         {
@@ -1602,7 +1602,7 @@
     },
     {
       "rank": 5,
-      "name": "ckk-244ayk (101/150)",
+      "entrant": "ca4c5110a7f0b830",
       "points": 383.75,
       "players": [
         {

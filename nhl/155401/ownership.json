@@ -778,17 +778,17 @@
   "top": [
     {
       "rank": 1,
-      "name": "OneDropKing (53/70)",
+      "entrant": "347fab712caad60c",
       "points": 126.4
     },
     {
       "rank": 2,
-      "name": "DFS_HofbrauKing (20/25)",
+      "entrant": "ba9827ffd9237ba4",
       "points": 124.899994
     },
     {
       "rank": 3,
-      "name": "Felixxberg (52/70)",
+      "entrant": "953e78ad659d50f6",
       "points": 121.9
     }
   ],
@@ -802,7 +802,7 @@
   "winners": [
     {
       "rank": 1,
-      "name": "OneDropKing (53/70)",
+      "entrant": "347fab712caad60c",
       "points": 126.4,
       "players": [
         {
@@ -863,7 +863,7 @@
     },
     {
       "rank": 2,
-      "name": "DFS_HofbrauKing (20/25)",
+      "entrant": "ba9827ffd9237ba4",
       "points": 124.899994,
       "players": [
         {
@@ -924,7 +924,7 @@
     },
     {
       "rank": 3,
-      "name": "Felixxberg (52/70)",
+      "entrant": "953e78ad659d50f6",
       "points": 121.9,
       "players": [
         {
@@ -985,7 +985,7 @@
     },
     {
       "rank": 4,
-      "name": "ckk-244ayk (51/70)",
+      "entrant": "ca4c5110a7f0b830",
       "points": 120.1,
       "players": [
         {
@@ -1046,7 +1046,7 @@
     },
     {
       "rank": 5,
-      "name": "pgk8 (1/34)",
+      "entrant": "566341cf9f366c06",
       "points": 118.4,
       "players": [
         {

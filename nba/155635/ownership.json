@@ -1057,17 +1057,17 @@
   "top": [
     {
       "rank": 1,
-      "name": "ImnotNavT (87/100)",
+      "entrant": "1d739268383b16b4",
       "points": 334.75
     },
     {
       "rank": 2,
-      "name": "shrek4224 (76/150)",
+      "entrant": "fbe696f4f027af47",
       "points": 333.5
     },
     {
       "rank": 3,
-      "name": "mjfrye50 (18/40)",
+      "entrant": "681b9cf3525c6547",
       "points": 331.5
     }
   ],
@@ -1081,7 +1081,7 @@
   "winners": [
     {
       "rank": 1,
-      "name": "ImnotNavT (87/100)",
+      "entrant": "1d739268383b16b4",
       "points": 334.75,
       "players": [
         {
@@ -1136,7 +1136,7 @@
     },
     {
       "rank": 2,
-      "name": "shrek4224 (76/150)",
+      "entrant": "fbe696f4f027af47",
       "points": 333.5,
       "players": [
         {
@@ -1191,7 +1191,7 @@
     },
     {
       "rank": 3,
-      "name": "mjfrye50 (18/40)",
+      "entrant": "681b9cf3525c6547",
       "points": 331.5,
       "players": [
         {
@@ -1246,7 +1246,7 @@
     },
     {
       "rank": 4,
-      "name": "fborch",
+      "entrant": "0bdc031b5e3920f9",
       "points": 330.5,
       "players": [
         {
@@ -1301,7 +1301,7 @@
     },
     {
       "rank": 4,
-      "name": "djohnson101",
+      "entrant": "da32c683c4ac719a",
       "points": 330.5,
       "players": [
         {

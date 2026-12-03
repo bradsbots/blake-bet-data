@@ -1711,17 +1711,17 @@
   "top": [
     {
       "rank": 1,
-      "name": "lmfaoyourface (27/40)",
+      "entrant": "8819756c4d08c6f2",
       "points": 204.2
     },
     {
       "rank": 2,
-      "name": "lowkey88 (17/23)",
+      "entrant": "915a981faf4fac8a",
       "points": 203.9
     },
     {
       "rank": 3,
-      "name": "bizzell (3/40)",
+      "entrant": "3ef3a0441a5db01f",
       "points": 202.6
     }
   ],
@@ -1735,7 +1735,7 @@
   "winners": [
     {
       "rank": 1,
-      "name": "lmfaoyourface (27/40)",
+      "entrant": "8819756c4d08c6f2",
       "points": 204.2,
       "players": [
         {
@@ -1796,7 +1796,7 @@
     },
     {
       "rank": 2,
-      "name": "lowkey88 (17/23)",
+      "entrant": "915a981faf4fac8a",
       "points": 203.9,
       "players": [
         {
@@ -1857,7 +1857,7 @@
     },
     {
       "rank": 3,
-      "name": "bizzell (3/40)",
+      "entrant": "3ef3a0441a5db01f",
       "points": 202.6,
       "players": [
         {
@@ -1918,7 +1918,7 @@
     },
     {
       "rank": 4,
-      "name": "lexgo33 (5/25)",
+      "entrant": "250a667dc5e2d8c9",
       "points": 196.7,
       "players": [
         {
@@ -1979,7 +1979,7 @@
     },
     {
       "rank": 5,
-      "name": "pgk8 (10/40)",
+      "entrant": "88d157fa04b2dde4",
       "points": 189.8,
       "players": [
         {

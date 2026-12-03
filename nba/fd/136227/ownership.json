@@ -2125,17 +2125,17 @@
   "top": [
     {
       "rank": 1,
-      "name": "stoniner (62/150)",
+      "entrant": "561f37933c254180",
       "points": 404.0
     },
     {
       "rank": 2,
-      "name": "giantsquid (29/150)",
+      "entrant": "d3f23aca344456ea",
       "points": 402.2
     },
     {
       "rank": 3,
-      "name": "fields2855 (3/3)",
+      "entrant": "8923ccc010eaad0c",
       "points": 402.0
     }
   ],
@@ -2149,7 +2149,7 @@
   "winners": [
     {
       "rank": 1,
-      "name": "stoniner (62/150)",
+      "entrant": "561f37933c254180",
       "points": 404.0,
       "players": [
         {
@@ -2210,7 +2210,7 @@
     },
     {
       "rank": 2,
-      "name": "giantsquid (29/150)",
+      "entrant": "d3f23aca344456ea",
       "points": 402.2,
       "players": [
         {
@@ -2271,7 +2271,7 @@
     },
     {
       "rank": 3,
-      "name": "fields2855 (3/3)",
+      "entrant": "8923ccc010eaad0c",
       "points": 402.0,
       "players": [
         {
@@ -2332,7 +2332,7 @@
     },
     {
       "rank": 4,
-      "name": "akell35 (1/1)",
+      "entrant": "fb0eb46bc88499d8",
       "points": 401.8,
       "players": [
         {
@@ -2393,7 +2393,7 @@
     },
     {
       "rank": 5,
-      "name": "iwinsmoney (8/150)",
+      "entrant": "6aa2e37e6e654113",
       "points": 397.3,
       "players": [
         {

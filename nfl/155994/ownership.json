@@ -3868,17 +3868,17 @@
   "top": [
     {
       "rank": 1,
-      "name": "merlinh (9/51)",
+      "entrant": "e598cf26e38f1731",
       "points": 221.37999
     },
     {
       "rank": 2,
-      "name": "greolf (2/2)",
+      "entrant": "e6953f7716ebce66",
       "points": 215.78
     },
     {
       "rank": 3,
-      "name": "dbajanman40 (3/6)",
+      "entrant": "90c2609ab1ef3e08",
       "points": 213.98
     }
   ],
@@ -3892,7 +3892,7 @@
   "winners": [
     {
       "rank": 1,
-      "name": "merlinh (9/51)",
+      "entrant": "e598cf26e38f1731",
       "points": 221.37999,
       "players": [
         {
@@ -3953,7 +3953,7 @@
     },
     {
       "rank": 2,
-      "name": "greolf (2/2)",
+      "entrant": "e6953f7716ebce66",
       "points": 215.78,
       "players": [
         {
@@ -4014,7 +4014,7 @@
     },
     {
       "rank": 3,
-      "name": "dbajanman40 (3/6)",
+      "entrant": "90c2609ab1ef3e08",
       "points": 213.98,
       "players": [
         {
@@ -4075,7 +4075,7 @@
     },
     {
       "rank": 4,
-      "name": "Bayareaballer18 (10/13)",
+      "entrant": "0b7310eeeb5f79ba",
       "points": 211.68001,
       "players": [
         {
@@ -4136,7 +4136,7 @@
     },
     {
       "rank": 5,
-      "name": "DFSTUNNA (2/2)",
+      "entrant": "d295a19ff863d5de",
       "points": 211.37999,
       "players": [
         {

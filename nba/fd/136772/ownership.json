@@ -2059,17 +2059,17 @@
   "top": [
     {
       "rank": 1,
-      "name": "westbrook4mvp (8/150)",
+      "entrant": "eb85d1f5f5b667de",
       "points": 399.9
     },
     {
       "rank": 1,
-      "name": "tamaris (1/2)",
+      "entrant": "762896e5615ff2b8",
       "points": 399.9
     },
     {
       "rank": 3,
-      "name": "aaroncosta (24/150)",
+      "entrant": "8b0108586e659c19",
       "points": 399.7
     }
   ],
@@ -2083,7 +2083,7 @@
   "winners": [
     {
       "rank": 1,
-      "name": "westbrook4mvp (8/150)",
+      "entrant": "eb85d1f5f5b667de",
       "points": 399.9,
       "players": [
         {
@@ -2144,7 +2144,7 @@
     },
     {
       "rank": 1,
-      "name": "tamaris (1/2)",
+      "entrant": "762896e5615ff2b8",
       "points": 399.9,
       "players": [
         {
@@ -2205,7 +2205,7 @@
     },
     {
       "rank": 3,
-      "name": "aaroncosta (24/150)",
+      "entrant": "8b0108586e659c19",
       "points": 399.7,
       "players": [
         {
@@ -2266,7 +2266,7 @@
     },
     {
       "rank": 4,
-      "name": "bgreseth13 (56/150)",
+      "entrant": "91794c4753eff97b",
       "points": 399.3,
       "players": [
         {
@@ -2327,7 +2327,7 @@
     },
     {
       "rank": 5,
-      "name": "mcmurrayfantasy (56/150)",
+      "entrant": "91bfe63d01d3a152",
       "points": 396.9,
       "players": [
         {

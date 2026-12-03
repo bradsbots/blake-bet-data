@@ -1348,17 +1348,17 @@
   "top": [
     {
       "rank": 1,
-      "name": "grantgoupil (2/12)",
+      "entrant": "828cae67a42c6869",
       "points": 215.0
     },
     {
       "rank": 2,
-      "name": "yerik09 (4/10)",
+      "entrant": "52dca93cc179d48b",
       "points": 209.4
     },
     {
       "rank": 3,
-      "name": "lowkey88 (8/19)",
+      "entrant": "915a981faf4fac8a",
       "points": 207.5
     }
   ],
@@ -1372,7 +1372,7 @@
   "winners": [
     {
       "rank": 1,
-      "name": "grantgoupil (2/12)",
+      "entrant": "828cae67a42c6869",
       "points": 215.0,
       "players": [
         {
@@ -1433,7 +1433,7 @@
     },
     {
       "rank": 2,
-      "name": "yerik09 (4/10)",
+      "entrant": "52dca93cc179d48b",
       "points": 209.4,
       "players": [
         {
@@ -1494,7 +1494,7 @@
     },
     {
       "rank": 3,
-      "name": "lowkey88 (8/19)",
+      "entrant": "915a981faf4fac8a",
       "points": 207.5,
       "players": [
         {
@@ -1555,7 +1555,7 @@
     },
     {
       "rank": 4,
-      "name": "lmfaoyourface (18/32)",
+      "entrant": "8819756c4d08c6f2",
       "points": 206.7,
       "players": [
         {
@@ -1616,7 +1616,7 @@
     },
     {
       "rank": 5,
-      "name": "uncledrew977 (24/32)",
+      "entrant": "2ebf957bf684eb0b",
       "points": 206.5,
       "players": [
         {

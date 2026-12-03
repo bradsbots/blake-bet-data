@@ -1315,17 +1315,17 @@
   "top": [
     {
       "rank": 1,
-      "name": "dannylongisland (5/5)",
+      "entrant": "466e5085f75aebd2",
       "points": 372.6
     },
     {
       "rank": 2,
-      "name": "rdog7811 (84/150)",
+      "entrant": "6b4beed2a383b310",
       "points": 368.7
     },
     {
       "rank": 3,
-      "name": "titletown1327 (3/6)",
+      "entrant": "017c6540c436253a",
       "points": 368.4
     }
   ],
@@ -1339,7 +1339,7 @@
   "winners": [
     {
       "rank": 1,
-      "name": "dannylongisland (5/5)",
+      "entrant": "466e5085f75aebd2",
       "points": 372.6,
       "players": [
         {
@@ -1400,7 +1400,7 @@
     },
     {
       "rank": 2,
-      "name": "rdog7811 (84/150)",
+      "entrant": "6b4beed2a383b310",
       "points": 368.7,
       "players": [
         {
@@ -1461,7 +1461,7 @@
     },
     {
       "rank": 3,
-      "name": "titletown1327 (3/6)",
+      "entrant": "017c6540c436253a",
       "points": 368.4,
       "players": [
         {
@@ -1522,7 +1522,7 @@
     },
     {
       "rank": 4,
-      "name": "lawless318 (1/1)",
+      "entrant": "e5270fb1c2e5cf0f",
       "points": 365.5,
       "players": [
         {
@@ -1583,7 +1583,7 @@
     },
     {
       "rank": 5,
-      "name": "kisiah1 (1/8)",
+      "entrant": "74564c43c9d94585",
       "points": 364.6,
       "players": [
         {

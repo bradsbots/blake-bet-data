@@ -1893,17 +1893,17 @@
   "top": [
     {
       "rank": 1,
-      "name": "Felixxberg (2/26)",
+      "entrant": "953e78ad659d50f6",
       "points": 178.9
     },
     {
       "rank": 2,
-      "name": "Mirkolas",
+      "entrant": "17385df4900de904",
       "points": 174.0
     },
     {
       "rank": 3,
-      "name": "I_Slewfoot_U (23/26)",
+      "entrant": "170f9149db141054",
       "points": 162.9
     }
   ],
@@ -1917,7 +1917,7 @@
   "winners": [
     {
       "rank": 1,
-      "name": "Felixxberg (2/26)",
+      "entrant": "953e78ad659d50f6",
       "points": 178.9,
       "players": [
         {
@@ -1978,7 +1978,7 @@
     },
     {
       "rank": 2,
-      "name": "Mirkolas",
+      "entrant": "17385df4900de904",
       "points": 174.0,
       "players": [
         {
@@ -2039,7 +2039,7 @@
     },
     {
       "rank": 3,
-      "name": "I_Slewfoot_U (23/26)",
+      "entrant": "170f9149db141054",
       "points": 162.9,
       "players": [
         {
@@ -2100,7 +2100,7 @@
     },
     {
       "rank": 4,
-      "name": "Felixxberg (5/26)",
+      "entrant": "953e78ad659d50f6",
       "points": 160.7,
       "players": [
         {
@@ -2161,7 +2161,7 @@
     },
     {
       "rank": 5,
-      "name": "mtoomata (17/26)",
+      "entrant": "da6d3772f08931a4",
       "points": 159.99998,
       "players": [
         {

@@ -1027,17 +1027,17 @@
   "top": [
     {
       "rank": 1,
-      "name": "air007 (1/7)",
+      "entrant": "570dc900e48328ec",
       "points": 413.9
     },
     {
       "rank": 2,
-      "name": "batman39 (36/52)",
+      "entrant": "7e1e47671afbdbcb",
       "points": 413.3
     },
     {
       "rank": 3,
-      "name": "grogers1 (1/1)",
+      "entrant": "9304237660bb4021",
       "points": 412.4
     }
   ],
@@ -1051,7 +1051,7 @@
   "winners": [
     {
       "rank": 1,
-      "name": "air007 (1/7)",
+      "entrant": "570dc900e48328ec",
       "points": 413.9,
       "players": [
         {
@@ -1112,7 +1112,7 @@
     },
     {
       "rank": 2,
-      "name": "batman39 (36/52)",
+      "entrant": "7e1e47671afbdbcb",
       "points": 413.3,
       "players": [
         {
@@ -1173,7 +1173,7 @@
     },
     {
       "rank": 3,
-      "name": "grogers1 (1/1)",
+      "entrant": "9304237660bb4021",
       "points": 412.4,
       "players": [
         {
@@ -1234,7 +1234,7 @@
     },
     {
       "rank": 4,
-      "name": "with95tools (83/150)",
+      "entrant": "6530ab5d6adb38ce",
       "points": 412.2,
       "players": [
         {
@@ -1295,7 +1295,7 @@
     },
     {
       "rank": 5,
-      "name": "thatstunna (53/150)",
+      "entrant": "1c3531daecc7f1cb",
       "points": 411.9,
       "players": [
         {

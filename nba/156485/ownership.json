@@ -1421,17 +1421,17 @@
   "top": [
     {
       "rank": 1,
-      "name": "ajkdrfc (49/49)",
+      "entrant": "b779449cd26b5a43",
       "points": 308.75
     },
     {
       "rank": 2,
-      "name": "jseeley09 (2/2)",
+      "entrant": "f0d1a4f670a64730",
       "points": 306.75
     },
     {
       "rank": 3,
-      "name": "sedonjon",
+      "entrant": "d14a0bc14fbec557",
       "points": 302.75
     }
   ],
@@ -1445,7 +1445,7 @@
   "winners": [
     {
       "rank": 1,
-      "name": "ajkdrfc (49/49)",
+      "entrant": "b779449cd26b5a43",
       "points": 308.75,
       "players": [
         {
@@ -1500,7 +1500,7 @@
     },
     {
       "rank": 2,
-      "name": "jseeley09 (2/2)",
+      "entrant": "f0d1a4f670a64730",
       "points": 306.75,
       "players": [
         {
@@ -1555,7 +1555,7 @@
     },
     {
       "rank": 3,
-      "name": "sedonjon",
+      "entrant": "d14a0bc14fbec557",
       "points": 302.75,
       "players": [
         {
@@ -1610,7 +1610,7 @@
     },
     {
       "rank": 4,
-      "name": "fjbourne (120/150)",
+      "entrant": "690162c6ad854267",
       "points": 302.5,
       "players": [
         {
@@ -1665,7 +1665,7 @@
     },
     {
       "rank": 5,
-      "name": "landrynsons (1/8)",
+      "entrant": "65804648039b4f72",
       "points": 300.0,
       "players": [
         {

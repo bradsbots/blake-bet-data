@@ -3330,17 +3330,17 @@
   "top": [
     {
       "rank": 1,
-      "name": "giantsquid (79/120)",
+      "entrant": "d3f23aca344456ea",
       "points": 242.1
     },
     {
       "rank": 2,
-      "name": "mb171717 (15/120)",
+      "entrant": "5fab8ce097243f35",
       "points": 235.0
     },
     {
       "rank": 3,
-      "name": "ivymoose (39/64)",
+      "entrant": "e3a94c1a8257d444",
       "points": 232.7
     }
   ],
@@ -3354,7 +3354,7 @@
   "winners": [
     {
       "rank": 1,
-      "name": "giantsquid (79/120)",
+      "entrant": "d3f23aca344456ea",
       "points": 242.1,
       "players": [
         {
@@ -3415,7 +3415,7 @@
     },
     {
       "rank": 2,
-      "name": "mb171717 (15/120)",
+      "entrant": "5fab8ce097243f35",
       "points": 235.0,
       "players": [
         {
@@ -3476,7 +3476,7 @@
     },
     {
       "rank": 3,
-      "name": "ivymoose (39/64)",
+      "entrant": "e3a94c1a8257d444",
       "points": 232.7,
       "players": [
         {
@@ -3537,7 +3537,7 @@
     },
     {
       "rank": 4,
-      "name": "cb1umthal (104/120)",
+      "entrant": "a5123d82c72267e3",
       "points": 232.1,
       "players": [
         {
@@ -3598,7 +3598,7 @@
     },
     {
       "rank": 5,
-      "name": "misterpost (5/8)",
+      "entrant": "9cf40453bb43f42c",
       "points": 231.8,
       "players": [
         {

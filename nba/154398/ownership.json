@@ -2197,17 +2197,17 @@
   "top": [
     {
       "rank": 1,
-      "name": "jpm11 (61/150)",
+      "entrant": "9dcb76a969738dab",
       "points": 345.0
     },
     {
       "rank": 2,
-      "name": "melvco (55/150)",
+      "entrant": "a8bf317d37a56a69",
       "points": 341.25
     },
     {
       "rank": 3,
-      "name": "StealCityHall (47/80)",
+      "entrant": "4edc17bdce6f22c2",
       "points": 340.25
     }
   ],
@@ -2221,7 +2221,7 @@
   "winners": [
     {
       "rank": 1,
-      "name": "jpm11 (61/150)",
+      "entrant": "9dcb76a969738dab",
       "points": 345.0,
       "players": [
         {
@@ -2276,7 +2276,7 @@
     },
     {
       "rank": 2,
-      "name": "melvco (55/150)",
+      "entrant": "a8bf317d37a56a69",
       "points": 341.25,
       "players": [
         {
@@ -2331,7 +2331,7 @@
     },
     {
       "rank": 3,
-      "name": "StealCityHall (47/80)",
+      "entrant": "4edc17bdce6f22c2",
       "points": 340.25,
       "players": [
         {
@@ -2386,7 +2386,7 @@
     },
     {
       "rank": 4,
-      "name": "mbg1016 (146/150)",
+      "entrant": "f00298e4a4c44f60",
       "points": 339.75,
       "players": [
         {
@@ -2441,7 +2441,7 @@
     },
     {
       "rank": 5,
-      "name": "RichGreen4 (64/150)",
+      "entrant": "ee966de8e931189e",
       "points": 337.75,
       "players": [
         {

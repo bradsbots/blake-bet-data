@@ -1315,17 +1315,17 @@
   "top": [
     {
       "rank": 1,
-      "name": "bcrimson10 (31/150)",
+      "entrant": "95774a76edef4a00",
       "points": 442.6
     },
     {
       "rank": 2,
-      "name": "joshblond (116/150)",
+      "entrant": "1406d192268505dc",
       "points": 434.8
     },
     {
       "rank": 3,
-      "name": "champagnepapi97 (6/23)",
+      "entrant": "974f0c5b4caafd00",
       "points": 430.9
     }
   ],
@@ -1339,7 +1339,7 @@
   "winners": [
     {
       "rank": 1,
-      "name": "bcrimson10 (31/150)",
+      "entrant": "95774a76edef4a00",
       "points": 442.6,
       "players": [
         {
@@ -1400,7 +1400,7 @@
     },
     {
       "rank": 2,
-      "name": "joshblond (116/150)",
+      "entrant": "1406d192268505dc",
       "points": 434.8,
       "players": [
         {
@@ -1461,7 +1461,7 @@
     },
     {
       "rank": 3,
-      "name": "champagnepapi97 (6/23)",
+      "entrant": "974f0c5b4caafd00",
       "points": 430.9,
       "players": [
         {
@@ -1522,7 +1522,7 @@
     },
     {
       "rank": 4,
-      "name": "denssity (137/150)",
+      "entrant": "c091b14fe48260ac",
       "points": 429.3,
       "players": [
         {
@@ -1583,7 +1583,7 @@
     },
     {
       "rank": 4,
-      "name": "kingsofleon33 (125/150)",
+      "entrant": "89d92f008231d689",
       "points": 429.3,
       "players": [
         {

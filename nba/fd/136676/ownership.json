@@ -1307,17 +1307,17 @@
   "top": [
     {
       "rank": 1,
-      "name": "aaroncosta (126/150)",
+      "entrant": "8b0108586e659c19",
       "points": 443.9
     },
     {
       "rank": 2,
-      "name": "torcnto (47/150)",
+      "entrant": "cf1ab7a1441a113c",
       "points": 439.0
     },
     {
       "rank": 3,
-      "name": "cb1umthal (25/150)",
+      "entrant": "a5123d82c72267e3",
       "points": 438.9
     }
   ],
@@ -1331,7 +1331,7 @@
   "winners": [
     {
       "rank": 1,
-      "name": "aaroncosta (126/150)",
+      "entrant": "8b0108586e659c19",
       "points": 443.9,
       "players": [
         {
@@ -1392,7 +1392,7 @@
     },
     {
       "rank": 2,
-      "name": "torcnto (47/150)",
+      "entrant": "cf1ab7a1441a113c",
       "points": 439.0,
       "players": [
         {
@@ -1453,7 +1453,7 @@
     },
     {
       "rank": 3,
-      "name": "cb1umthal (25/150)",
+      "entrant": "a5123d82c72267e3",
       "points": 438.9,
       "players": [
         {
@@ -1514,7 +1514,7 @@
     },
     {
       "rank": 4,
-      "name": "mhrook (36/50)",
+      "entrant": "2b8acf0b91da0f19",
       "points": 438.7,
       "players": [
         {
@@ -1575,7 +1575,7 @@
     },
     {
       "rank": 5,
-      "name": "ehafner (124/150)",
+      "entrant": "36c645c82ae55d12",
       "points": 436.4,
       "players": [
         {

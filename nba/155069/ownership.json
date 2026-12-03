@@ -1644,17 +1644,17 @@
   "top": [
     {
       "rank": 1,
-      "name": "dbran4",
+      "entrant": "0a741142f6dc87f5",
       "points": 291.5
     },
     {
       "rank": 2,
-      "name": "Timj444 (1/2)",
+      "entrant": "3dad70667429c09e",
       "points": 284.25
     },
     {
       "rank": 3,
-      "name": "nicoh22 (6/14)",
+      "entrant": "c13c6a3ba6abfd92",
       "points": 282.75
     }
   ],
@@ -1668,7 +1668,7 @@
   "winners": [
     {
       "rank": 1,
-      "name": "dbran4",
+      "entrant": "0a741142f6dc87f5",
       "points": 291.5,
       "players": [
         {
@@ -1723,7 +1723,7 @@
     },
     {
       "rank": 2,
-      "name": "Timj444 (1/2)",
+      "entrant": "3dad70667429c09e",
       "points": 284.25,
       "players": [
         {
@@ -1778,7 +1778,7 @@
     },
     {
       "rank": 3,
-      "name": "nicoh22 (6/14)",
+      "entrant": "c13c6a3ba6abfd92",
       "points": 282.75,
       "players": [
         {
@@ -1833,7 +1833,7 @@
     },
     {
       "rank": 4,
-      "name": "anthonyowens (3/3)",
+      "entrant": "d0dc950fcec3a782",
       "points": 279.5,
       "players": [
         {
@@ -1888,7 +1888,7 @@
     },
     {
       "rank": 5,
-      "name": "kawhisenberg (1/14)",
+      "entrant": "8ecc8487087508ec",
       "points": 279.25,
       "players": [
         {

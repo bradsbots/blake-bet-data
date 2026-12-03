@@ -3196,17 +3196,17 @@
   "top": [
     {
       "rank": 1,
-      "name": "rodhyh61488 (10/20)",
+      "entrant": "a3f8f11a219388a8",
       "points": 340.5
     },
     {
       "rank": 2,
-      "name": "invertedcheese (139/150)",
+      "entrant": "e13e728cae84afd4",
       "points": 338.25
     },
     {
       "rank": 3,
-      "name": "vinylsneverdie (4/11)",
+      "entrant": "500413843f59dca7",
       "points": 336.5
     }
   ],
@@ -3220,7 +3220,7 @@
   "winners": [
     {
       "rank": 1,
-      "name": "rodhyh61488 (10/20)",
+      "entrant": "a3f8f11a219388a8",
       "points": 340.5,
       "players": [
         {
@@ -3275,7 +3275,7 @@
     },
     {
       "rank": 2,
-      "name": "invertedcheese (139/150)",
+      "entrant": "e13e728cae84afd4",
       "points": 338.25,
       "players": [
         {
@@ -3330,7 +3330,7 @@
     },
     {
       "rank": 3,
-      "name": "vinylsneverdie (4/11)",
+      "entrant": "500413843f59dca7",
       "points": 336.5,
       "players": [
         {
@@ -3385,7 +3385,7 @@
     },
     {
       "rank": 4,
-      "name": "ericmal23 (68/150)",
+      "entrant": "1aad725d3a58cdc7",
       "points": 336.0,
       "players": [
         {
@@ -3440,7 +3440,7 @@
     },
     {
       "rank": 5,
-      "name": "Termight (75/81)",
+      "entrant": "5c3ed7d83d92fc62",
       "points": 333.0,
       "players": [
         {

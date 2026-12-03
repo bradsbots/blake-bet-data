@@ -1873,17 +1873,17 @@
   "top": [
     {
       "rank": 1,
-      "name": "rynpak (45/100)",
+      "entrant": "b0198bd04091965f",
       "points": 397.8
     },
     {
       "rank": 2,
-      "name": "jourgensen (26/150)",
+      "entrant": "e90bb92763b0b6bf",
       "points": 394.3
     },
     {
       "rank": 3,
-      "name": "mholla44 (23/150)",
+      "entrant": "c1a544d69df7cfd8",
       "points": 388.7
     }
   ],
@@ -1897,7 +1897,7 @@
   "winners": [
     {
       "rank": 1,
-      "name": "rynpak (45/100)",
+      "entrant": "b0198bd04091965f",
       "points": 397.8,
       "players": [
         {
@@ -1958,7 +1958,7 @@
     },
     {
       "rank": 2,
-      "name": "jourgensen (26/150)",
+      "entrant": "e90bb92763b0b6bf",
       "points": 394.3,
       "players": [
         {
@@ -2019,7 +2019,7 @@
     },
     {
       "rank": 3,
-      "name": "mholla44 (23/150)",
+      "entrant": "c1a544d69df7cfd8",
       "points": 388.7,
       "players": [
         {
@@ -2080,7 +2080,7 @@
     },
     {
       "rank": 3,
-      "name": "bpcologna (65/150)",
+      "entrant": "24f0a645ddbb6cf5",
       "points": 388.7,
       "players": [
         {
@@ -2141,7 +2141,7 @@
     },
     {
       "rank": 5,
-      "name": "invertedcheese (61/150)",
+      "entrant": "1d0b7d618cb461db",
       "points": 388.0,
       "players": [
         {

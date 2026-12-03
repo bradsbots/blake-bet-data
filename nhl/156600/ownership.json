@@ -806,17 +806,17 @@
   "top": [
     {
       "rank": 1,
-      "name": "BreedloveBoxer (4/4)",
+      "entrant": "80b9976ed4465abb",
       "points": 145.2
     },
     {
       "rank": 2,
-      "name": "craftylefty (35/52)",
+      "entrant": "1f565676c369f239",
       "points": 143.9
     },
     {
       "rank": 3,
-      "name": "Felixxberg (8/52)",
+      "entrant": "953e78ad659d50f6",
       "points": 143.1
     }
   ],
@@ -830,7 +830,7 @@
   "winners": [
     {
       "rank": 1,
-      "name": "BreedloveBoxer (4/4)",
+      "entrant": "80b9976ed4465abb",
       "points": 145.2,
       "players": [
         {
@@ -891,7 +891,7 @@
     },
     {
       "rank": 2,
-      "name": "craftylefty (35/52)",
+      "entrant": "1f565676c369f239",
       "points": 143.9,
       "players": [
         {
@@ -952,7 +952,7 @@
     },
     {
       "rank": 3,
-      "name": "Felixxberg (8/52)",
+      "entrant": "953e78ad659d50f6",
       "points": 143.1,
       "players": [
         {
@@ -1013,7 +1013,7 @@
     },
     {
       "rank": 4,
-      "name": "bhess777 (6/11)",
+      "entrant": "0f3327533ecfc497",
       "points": 140.0,
       "players": [
         {
@@ -1074,7 +1074,7 @@
     },
     {
       "rank": 5,
-      "name": "ChazDonahue (4/5)",
+      "entrant": "634fd92aefe2c273",
       "points": 139.79999,
       "players": [
         {

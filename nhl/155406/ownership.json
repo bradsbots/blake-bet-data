@@ -4251,17 +4251,17 @@
   "top": [
     {
       "rank": 1,
-      "name": "thirlbyM14",
+      "entrant": "d770fa7ff59d5f09",
       "points": 187.2
     },
     {
       "rank": 2,
-      "name": "souperdg (12/15)",
+      "entrant": "4445fda0e58cc219",
       "points": 185.1
     },
     {
       "rank": 3,
-      "name": "vishy2773 (10/16)",
+      "entrant": "6773f4f54fdc32d1",
       "points": 183.09999
     }
   ],
@@ -4275,7 +4275,7 @@
   "winners": [
     {
       "rank": 1,
-      "name": "thirlbyM14",
+      "entrant": "d770fa7ff59d5f09",
       "points": 187.2,
       "players": [
         {
@@ -4336,7 +4336,7 @@
     },
     {
       "rank": 2,
-      "name": "souperdg (12/15)",
+      "entrant": "4445fda0e58cc219",
       "points": 185.1,
       "players": [
         {
@@ -4397,7 +4397,7 @@
     },
     {
       "rank": 3,
-      "name": "vishy2773 (10/16)",
+      "entrant": "6773f4f54fdc32d1",
       "points": 183.09999,
       "players": [
         {
@@ -4458,7 +4458,7 @@
     },
     {
       "rank": 4,
-      "name": "cantfademe (49/88)",
+      "entrant": "5786bd8cdde1cdff",
       "points": 180.3,
       "players": [
         {
@@ -4519,7 +4519,7 @@
     },
     {
       "rank": 5,
-      "name": "evan1237 (2/2)",
+      "entrant": "9b79ecab2b6025f7",
       "points": 179.3,
       "players": [
         {

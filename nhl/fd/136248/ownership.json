@@ -1389,17 +1389,17 @@
   "top": [
     {
       "rank": 1,
-      "name": "alexvansoelen (12/20)",
+      "entrant": "c226fab87be5283c",
       "points": 264.0
     },
     {
       "rank": 2,
-      "name": "chrispy2005 (13/20)",
+      "entrant": "78ced789c778ac01",
       "points": 261.3
     },
     {
       "rank": 3,
-      "name": "cb1umthal (45/96)",
+      "entrant": "a5123d82c72267e3",
       "points": 260.5
     }
   ],
@@ -1413,7 +1413,7 @@
   "winners": [
     {
       "rank": 1,
-      "name": "alexvansoelen (12/20)",
+      "entrant": "c226fab87be5283c",
       "points": 264.0,
       "players": [
         {
@@ -1474,7 +1474,7 @@
     },
     {
       "rank": 2,
-      "name": "chrispy2005 (13/20)",
+      "entrant": "78ced789c778ac01",
       "points": 261.3,
       "players": [
         {
@@ -1535,7 +1535,7 @@
     },
     {
       "rank": 3,
-      "name": "cb1umthal (45/96)",
+      "entrant": "a5123d82c72267e3",
       "points": 260.5,
       "players": [
         {
@@ -1596,7 +1596,7 @@
     },
     {
       "rank": 4,
-      "name": "wespassinault (1/1)",
+      "entrant": "efeb1df984d19f54",
       "points": 257.6,
       "players": [
         {
@@ -1657,7 +1657,7 @@
     },
     {
       "rank": 5,
-      "name": "sicktight (47/96)",
+      "entrant": "b4f7db943abbbe45",
       "points": 256.8,
       "players": [
         {

@@ -1431,17 +1431,17 @@
   "top": [
     {
       "rank": 1,
-      "name": "I_Slewfoot_U (2/26)",
+      "entrant": "170f9149db141054",
       "points": 192.8
     },
     {
       "rank": 2,
-      "name": "HubeiHammer (17/20)",
+      "entrant": "579fd3551ade09eb",
       "points": 186.8
     },
     {
       "rank": 3,
-      "name": "Philtiger21 (1/26)",
+      "entrant": "6be99dc242a754e3",
       "points": 184.9
     }
   ],
@@ -1455,7 +1455,7 @@
   "winners": [
     {
       "rank": 1,
-      "name": "I_Slewfoot_U (2/26)",
+      "entrant": "170f9149db141054",
       "points": 192.8,
       "players": [
         {
@@ -1516,7 +1516,7 @@
     },
     {
       "rank": 2,
-      "name": "HubeiHammer (17/20)",
+      "entrant": "579fd3551ade09eb",
       "points": 186.8,
       "players": [
         {
@@ -1577,7 +1577,7 @@
     },
     {
       "rank": 3,
-      "name": "Philtiger21 (1/26)",
+      "entrant": "6be99dc242a754e3",
       "points": 184.9,
       "players": [
         {
@@ -1638,7 +1638,7 @@
     },
     {
       "rank": 4,
-      "name": "baggers77 (1/5)",
+      "entrant": "52f67b6d43cb1e29",
       "points": 181.1,
       "players": [
         {
@@ -1699,7 +1699,7 @@
     },
     {
       "rank": 4,
-      "name": "baggers77 (2/5)",
+      "entrant": "52f67b6d43cb1e29",
       "points": 181.1,
       "players": [
         {

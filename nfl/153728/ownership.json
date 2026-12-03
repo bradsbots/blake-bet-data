@@ -3690,17 +3690,17 @@
   "top": [
     {
       "rank": 1,
-      "name": "Hebrewcheetah (88/150)",
+      "entrant": "92ab572400784505",
       "points": 259.08002
     },
     {
       "rank": 2,
-      "name": "mneube (3/5)",
+      "entrant": "5ee0281082931948",
       "points": 253.88002
     },
     {
       "rank": 3,
-      "name": "rogerbuzz99 (2/2)",
+      "entrant": "94c06f44bf333942",
       "points": 252.38
     }
   ],
@@ -3714,7 +3714,7 @@
   "winners": [
     {
       "rank": 1,
-      "name": "Hebrewcheetah (88/150)",
+      "entrant": "92ab572400784505",
       "points": 259.08002,
       "players": [
         {
@@ -3775,7 +3775,7 @@
     },
     {
       "rank": 2,
-      "name": "mneube (3/5)",
+      "entrant": "5ee0281082931948",
       "points": 253.88002,
       "players": [
         {
@@ -3836,7 +3836,7 @@
     },
     {
       "rank": 3,
-      "name": "rogerbuzz99 (2/2)",
+      "entrant": "94c06f44bf333942",
       "points": 252.38,
       "players": [
         {
@@ -3897,7 +3897,7 @@
     },
     {
       "rank": 4,
-      "name": "Nicrobinsports (3/3)",
+      "entrant": "4ff49f7894af9576",
       "points": 250.48,
       "players": [
         {
@@ -3958,7 +3958,7 @@
     },
     {
       "rank": 5,
-      "name": "Hedzup01 (10/33)",
+      "entrant": "0f5a8088c9130b00",
       "points": 248.68,
       "players": [
         {

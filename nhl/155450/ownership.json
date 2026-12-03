@@ -1528,17 +1528,17 @@
   "top": [
     {
       "rank": 1,
-      "name": "AJTruth33 (5/52)",
+      "entrant": "df00c0e454f1f4a2",
       "points": 198.90001
     },
     {
       "rank": 2,
-      "name": "jmkenney2626 (2/5)",
+      "entrant": "1a147d19c7bed9e7",
       "points": 186.8
     },
     {
       "rank": 2,
-      "name": "vishy2773 (16/18)",
+      "entrant": "6773f4f54fdc32d1",
       "points": 186.8
     }
   ],
@@ -1552,7 +1552,7 @@
   "winners": [
     {
       "rank": 1,
-      "name": "AJTruth33 (5/52)",
+      "entrant": "df00c0e454f1f4a2",
       "points": 198.90001,
       "players": [
         {
@@ -1613,7 +1613,7 @@
     },
     {
       "rank": 2,
-      "name": "jmkenney2626 (2/5)",
+      "entrant": "1a147d19c7bed9e7",
       "points": 186.8,
       "players": [
         {
@@ -1674,7 +1674,7 @@
     },
     {
       "rank": 2,
-      "name": "vishy2773 (16/18)",
+      "entrant": "6773f4f54fdc32d1",
       "points": 186.8,
       "players": [
         {
@@ -1735,7 +1735,7 @@
     },
     {
       "rank": 4,
-      "name": "gordylamb",
+      "entrant": "3597e7da37ec97ff",
       "points": 183.8,
       "players": [
         {
@@ -1796,7 +1796,7 @@
     },
     {
       "rank": 5,
-      "name": "jmbcub (2/2)",
+      "entrant": "e382fe95465ce2c8",
       "points": 183.50002,
       "players": [
         {

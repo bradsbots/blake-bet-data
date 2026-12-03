@@ -1093,17 +1093,17 @@
   "top": [
     {
       "rank": 1,
-      "name": "ImnotNavT (58/150)",
+      "entrant": "1d739268383b16b4",
       "points": 338.25
     },
     {
       "rank": 1,
-      "name": "beaker913 (104/148)",
+      "entrant": "be07a59c17b876d5",
       "points": 338.25
     },
     {
       "rank": 3,
-      "name": "bgreseth (131/150)",
+      "entrant": "2b4fb48d66945ea2",
       "points": 337.5
     }
   ],
@@ -1117,7 +1117,7 @@
   "winners": [
     {
       "rank": 1,
-      "name": "ImnotNavT (58/150)",
+      "entrant": "1d739268383b16b4",
       "points": 338.25,
       "players": [
         {
@@ -1172,7 +1172,7 @@
     },
     {
       "rank": 1,
-      "name": "beaker913 (104/148)",
+      "entrant": "be07a59c17b876d5",
       "points": 338.25,
       "players": [
         {
@@ -1227,7 +1227,7 @@
     },
     {
       "rank": 3,
-      "name": "bgreseth (131/150)",
+      "entrant": "2b4fb48d66945ea2",
       "points": 337.5,
       "players": [
         {
@@ -1282,7 +1282,7 @@
     },
     {
       "rank": 3,
-      "name": "ShipMyMoney (73/150)",
+      "entrant": "a887a8c3f981d3f0",
       "points": 337.5,
       "players": [
         {
@@ -1337,7 +1337,7 @@
     },
     {
       "rank": 3,
-      "name": "gregr1224 (74/150)",
+      "entrant": "f522f223affb0e7e",
       "points": 337.5,
       "players": [
         {

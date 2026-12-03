@@ -1106,17 +1106,17 @@
   "top": [
     {
       "rank": 1,
-      "name": "souperdg (3/20)",
+      "entrant": "4445fda0e58cc219",
       "points": 195.0
     },
     {
       "rank": 2,
-      "name": "tommienation1 (29/50)",
+      "entrant": "bb861ead5106e54c",
       "points": 194.1
     },
     {
       "rank": 3,
-      "name": "bmorela3",
+      "entrant": "7d6d443b48e5d34a",
       "points": 193.40001
     }
   ],
@@ -1130,7 +1130,7 @@
   "winners": [
     {
       "rank": 1,
-      "name": "souperdg (3/20)",
+      "entrant": "4445fda0e58cc219",
       "points": 195.0,
       "players": [
         {
@@ -1191,7 +1191,7 @@
     },
     {
       "rank": 2,
-      "name": "tommienation1 (29/50)",
+      "entrant": "bb861ead5106e54c",
       "points": 194.1,
       "players": [
         {
@@ -1252,7 +1252,7 @@
     },
     {
       "rank": 3,
-      "name": "bmorela3",
+      "entrant": "7d6d443b48e5d34a",
       "points": 193.40001,
       "players": [
         {
@@ -1313,7 +1313,7 @@
     },
     {
       "rank": 4,
-      "name": "dArKMaGiciAnGirl1 (26/52)",
+      "entrant": "fcffe79f14f71ed7",
       "points": 188.29999,
       "players": [
         {
@@ -1374,7 +1374,7 @@
     },
     {
       "rank": 5,
-      "name": "OneDropKing (11/52)",
+      "entrant": "347fab712caad60c",
       "points": 182.5,
       "players": [
         {

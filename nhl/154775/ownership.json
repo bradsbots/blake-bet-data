@@ -1496,17 +1496,17 @@
   "top": [
     {
       "rank": 1,
-      "name": "greenking23 (2/2)",
+      "entrant": "6c31b2c53e8aefde",
       "points": 156.2
     },
     {
       "rank": 2,
-      "name": "cw279",
+      "entrant": "0eeb3fcd20b6bc91",
       "points": 152.6
     },
     {
       "rank": 3,
-      "name": "thesportsfan (6/6)",
+      "entrant": "6b65ca6ca9d14e74",
       "points": 151.60002
     }
   ],
@@ -1520,7 +1520,7 @@
   "winners": [
     {
       "rank": 1,
-      "name": "greenking23 (2/2)",
+      "entrant": "6c31b2c53e8aefde",
       "points": 156.2,
       "players": [
         {
@@ -1581,7 +1581,7 @@
     },
     {
       "rank": 2,
-      "name": "cw279",
+      "entrant": "0eeb3fcd20b6bc91",
       "points": 152.6,
       "players": [
         {
@@ -1642,7 +1642,7 @@
     },
     {
       "rank": 3,
-      "name": "thesportsfan (6/6)",
+      "entrant": "6b65ca6ca9d14e74",
       "points": 151.60002,
       "players": [
         {
@@ -1703,7 +1703,7 @@
     },
     {
       "rank": 4,
-      "name": "dArKMaGiciAnGirl1 (32/47)",
+      "entrant": "fcffe79f14f71ed7",
       "points": 150.4,
       "players": [
         {
@@ -1764,7 +1764,7 @@
     },
     {
       "rank": 5,
-      "name": "brbloomy (71/82)",
+      "entrant": "3fb781f03492e3c3",
       "points": 148.1,
       "players": [
         {

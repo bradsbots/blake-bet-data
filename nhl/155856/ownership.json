@@ -4118,17 +4118,17 @@
   "top": [
     {
       "rank": 1,
-      "name": "cantfademe (59/150)",
+      "entrant": "5786bd8cdde1cdff",
       "points": 259.0
     },
     {
       "rank": 2,
-      "name": "cantfademe (32/150)",
+      "entrant": "5786bd8cdde1cdff",
       "points": 235.20001
     },
     {
       "rank": 3,
-      "name": "MessMasterJeMe (73/150)",
+      "entrant": "b3d402fae559fca9",
       "points": 233.90001
     }
   ],
@@ -4142,7 +4142,7 @@
   "winners": [
     {
       "rank": 1,
-      "name": "cantfademe (59/150)",
+      "entrant": "5786bd8cdde1cdff",
       "points": 259.0,
       "players": [
         {
@@ -4203,7 +4203,7 @@
     },
     {
       "rank": 2,
-      "name": "cantfademe (32/150)",
+      "entrant": "5786bd8cdde1cdff",
       "points": 235.20001,
       "players": [
         {
@@ -4264,7 +4264,7 @@
     },
     {
       "rank": 3,
-      "name": "MessMasterJeMe (73/150)",
+      "entrant": "b3d402fae559fca9",
       "points": 233.90001,
       "players": [
         {
@@ -4325,7 +4325,7 @@
     },
     {
       "rank": 4,
-      "name": "cantfademe (140/150)",
+      "entrant": "5786bd8cdde1cdff",
       "points": 230.70001,
       "players": [
         {
@@ -4386,7 +4386,7 @@
     },
     {
       "rank": 5,
-      "name": "cantfademe (105/150)",
+      "entrant": "5786bd8cdde1cdff",
       "points": 222.09999,
       "players": [
         {

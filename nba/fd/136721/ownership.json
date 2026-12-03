@@ -1539,17 +1539,17 @@
   "top": [
     {
       "rank": 1,
-      "name": "flip262 (1/1)",
+      "entrant": "c6a815faa4bf81dc",
       "points": 390.5
     },
     {
       "rank": 2,
-      "name": "chris__26 (9/50)",
+      "entrant": "4e8e4eb7525ff7ff",
       "points": 384.1
     },
     {
       "rank": 3,
-      "name": "chris__26 (11/50)",
+      "entrant": "4e8e4eb7525ff7ff",
       "points": 382.6
     }
   ],
@@ -1563,7 +1563,7 @@
   "winners": [
     {
       "rank": 1,
-      "name": "flip262 (1/1)",
+      "entrant": "c6a815faa4bf81dc",
       "points": 390.5,
       "players": [
         {
@@ -1624,7 +1624,7 @@
     },
     {
       "rank": 2,
-      "name": "chris__26 (9/50)",
+      "entrant": "4e8e4eb7525ff7ff",
       "points": 384.1,
       "players": [
         {
@@ -1685,7 +1685,7 @@
     },
     {
       "rank": 3,
-      "name": "chris__26 (11/50)",
+      "entrant": "4e8e4eb7525ff7ff",
       "points": 382.6,
       "players": [
         {
@@ -1746,7 +1746,7 @@
     },
     {
       "rank": 4,
-      "name": "levertical02 (26/150)",
+      "entrant": "8245d67a647d9531",
       "points": 382.4,
       "players": [
         {
@@ -1807,7 +1807,7 @@
     },
     {
       "rank": 5,
-      "name": "erik5858 (84/150)",
+      "entrant": "fd1ed495b8907782",
       "points": 382.3,
       "players": [
         {

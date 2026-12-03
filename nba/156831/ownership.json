@@ -2673,17 +2673,17 @@
   "top": [
     {
       "rank": 1,
-      "name": "mbhabes (46/150)",
+      "entrant": "100981df0f611c52",
       "points": 353.5
     },
     {
       "rank": 2,
-      "name": "MessMasterJeMe (131/150)",
+      "entrant": "b3d402fae559fca9",
       "points": 340.25
     },
     {
       "rank": 3,
-      "name": "broncos1975 (9/20)",
+      "entrant": "d88beb4ea426e8a9",
       "points": 337.0
     }
   ],
@@ -2697,7 +2697,7 @@
   "winners": [
     {
       "rank": 1,
-      "name": "mbhabes (46/150)",
+      "entrant": "100981df0f611c52",
       "points": 353.5,
       "players": [
         {
@@ -2752,7 +2752,7 @@
     },
     {
       "rank": 2,
-      "name": "MessMasterJeMe (131/150)",
+      "entrant": "b3d402fae559fca9",
       "points": 340.25,
       "players": [
         {
@@ -2807,7 +2807,7 @@
     },
     {
       "rank": 3,
-      "name": "broncos1975 (9/20)",
+      "entrant": "d88beb4ea426e8a9",
       "points": 337.0,
       "players": [
         {
@@ -2862,7 +2862,7 @@
     },
     {
       "rank": 4,
-      "name": "MessMasterJeMe (121/150)",
+      "entrant": "b3d402fae559fca9",
       "points": 335.5,
       "players": [
         {
@@ -2917,7 +2917,7 @@
     },
     {
       "rank": 5,
-      "name": "jdub.14 (1/6)",
+      "entrant": "3f74b085a97470b5",
       "points": 333.5,
       "players": [
         {

@@ -1433,17 +1433,17 @@
   "top": [
     {
       "rank": 1,
-      "name": "phils44 (89/100)",
+      "entrant": "5d94158f84f62bf4",
       "points": 381.75
     },
     {
       "rank": 2,
-      "name": "gswenson0607",
+      "entrant": "c36ba492ec175567",
       "points": 381.5
     },
     {
       "rank": 3,
-      "name": "Milos06",
+      "entrant": "08210adbe9c24e29",
       "points": 381.0
     }
   ],
@@ -1457,7 +1457,7 @@
   "winners": [
     {
       "rank": 1,
-      "name": "phils44 (89/100)",
+      "entrant": "5d94158f84f62bf4",
       "points": 381.75,
       "players": [
         {
@@ -1512,7 +1512,7 @@
     },
     {
       "rank": 2,
-      "name": "gswenson0607",
+      "entrant": "c36ba492ec175567",
       "points": 381.5,
       "players": [
         {
@@ -1567,7 +1567,7 @@
     },
     {
       "rank": 3,
-      "name": "Milos06",
+      "entrant": "08210adbe9c24e29",
       "points": 381.0,
       "players": [
         {
@@ -1622,7 +1622,7 @@
     },
     {
       "rank": 4,
-      "name": "sirhixalot (27/35)",
+      "entrant": "f9ecadca0ac351cd",
       "points": 378.25,
       "players": [
         {
@@ -1677,7 +1677,7 @@
     },
     {
       "rank": 5,
-      "name": "xmalachi (103/150)",
+      "entrant": "40be6e3717362810",
       "points": 374.5,
       "players": [
         {

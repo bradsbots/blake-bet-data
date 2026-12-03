@@ -3654,17 +3654,17 @@
   "top": [
     {
       "rank": 1,
-      "name": "abundance115 (9/11)",
+      "entrant": "6b05ca3607baa0ad",
       "points": 252.8
     },
     {
       "rank": 2,
-      "name": "seth1374 (1/19)",
+      "entrant": "d969d3127cc2ce9f",
       "points": 251.4
     },
     {
       "rank": 3,
-      "name": "mrclean913 (18/40)",
+      "entrant": "91c9a96df09b7475",
       "points": 250.6
     }
   ],
@@ -3678,7 +3678,7 @@
   "winners": [
     {
       "rank": 1,
-      "name": "abundance115 (9/11)",
+      "entrant": "6b05ca3607baa0ad",
       "points": 252.8,
       "players": [
         {
@@ -3739,7 +3739,7 @@
     },
     {
       "rank": 2,
-      "name": "seth1374 (1/19)",
+      "entrant": "d969d3127cc2ce9f",
       "points": 251.4,
       "players": [
         {
@@ -3800,7 +3800,7 @@
     },
     {
       "rank": 3,
-      "name": "mrclean913 (18/40)",
+      "entrant": "91c9a96df09b7475",
       "points": 250.6,
       "players": [
         {
@@ -3861,7 +3861,7 @@
     },
     {
       "rank": 4,
-      "name": "callmeshoe3 (6/40)",
+      "entrant": "a890e3053ddc81d0",
       "points": 249.1,
       "players": [
         {
@@ -3922,7 +3922,7 @@
     },
     {
       "rank": 5,
-      "name": "lmfaoyourface (7/40)",
+      "entrant": "8819756c4d08c6f2",
       "points": 246.7,
       "players": [
         {

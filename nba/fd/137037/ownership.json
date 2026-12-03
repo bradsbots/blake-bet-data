@@ -1513,17 +1513,17 @@
   "top": [
     {
       "rank": 1,
-      "name": "denssity (121/150)",
+      "entrant": "c091b14fe48260ac",
       "points": 468.0
     },
     {
       "rank": 2,
-      "name": "denssity (44/150)",
+      "entrant": "c091b14fe48260ac",
       "points": 461.9
     },
     {
       "rank": 3,
-      "name": "cb1umthal (75/150)",
+      "entrant": "a5123d82c72267e3",
       "points": 461.2
     }
   ],
@@ -1537,7 +1537,7 @@
   "winners": [
     {
       "rank": 1,
-      "name": "denssity (121/150)",
+      "entrant": "c091b14fe48260ac",
       "points": 468.0,
       "players": [
         {
@@ -1598,7 +1598,7 @@
     },
     {
       "rank": 2,
-      "name": "denssity (44/150)",
+      "entrant": "c091b14fe48260ac",
       "points": 461.9,
       "players": [
         {
@@ -1659,7 +1659,7 @@
     },
     {
       "rank": 3,
-      "name": "cb1umthal (75/150)",
+      "entrant": "a5123d82c72267e3",
       "points": 461.2,
       "players": [
         {
@@ -1720,7 +1720,7 @@
     },
     {
       "rank": 3,
-      "name": "suprem (14/150)",
+      "entrant": "c73de05aec796d83",
       "points": 461.2,
       "players": [
         {
@@ -1781,7 +1781,7 @@
     },
     {
       "rank": 5,
-      "name": "erik5858 (60/150)",
+      "entrant": "fd1ed495b8907782",
       "points": 456.8,
       "players": [
         {

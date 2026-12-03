@@ -1736,17 +1736,17 @@
   "top": [
     {
       "rank": 1,
-      "name": "judsotron (102/150)",
+      "entrant": "85c441b68171dce1",
       "points": 352.0
     },
     {
       "rank": 2,
-      "name": "talyang",
+      "entrant": "882b555c7464dbaf",
       "points": 349.5
     },
     {
       "rank": 3,
-      "name": "bhy101 (22/150)",
+      "entrant": "e226ae7a75c3bb75",
       "points": 346.5
     }
   ],
@@ -1760,7 +1760,7 @@
   "winners": [
     {
       "rank": 1,
-      "name": "judsotron (102/150)",
+      "entrant": "85c441b68171dce1",
       "points": 352.0,
       "players": [
         {
@@ -1815,7 +1815,7 @@
     },
     {
       "rank": 2,
-      "name": "talyang",
+      "entrant": "882b555c7464dbaf",
       "points": 349.5,
       "players": [
         {
@@ -1870,7 +1870,7 @@
     },
     {
       "rank": 3,
-      "name": "bhy101 (22/150)",
+      "entrant": "e226ae7a75c3bb75",
       "points": 346.5,
       "players": [
         {
@@ -1925,7 +1925,7 @@
     },
     {
       "rank": 4,
-      "name": "Xaque (9/100)",
+      "entrant": "b0bc77ab5d5435b3",
       "points": 346.25,
       "players": [
         {
@@ -1980,7 +1980,7 @@
     },
     {
       "rank": 5,
-      "name": "EricX (136/150)",
+      "entrant": "2b54b65cc091f845",
       "points": 345.5,
       "players": [
         {

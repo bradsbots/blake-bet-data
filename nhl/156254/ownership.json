@@ -1162,17 +1162,17 @@
   "top": [
     {
       "rank": 1,
-      "name": "VanChills",
+      "entrant": "ab3bf5b5162ae95e",
       "points": 181.4
     },
     {
       "rank": 2,
-      "name": "ChazDonahue",
+      "entrant": "634fd92aefe2c273",
       "points": 165.90001
     },
     {
       "rank": 2,
-      "name": "PopNfresh (2/5)",
+      "entrant": "527db83c0bb64cee",
       "points": 165.90001
     }
   ],
@@ -1186,7 +1186,7 @@
   "winners": [
     {
       "rank": 1,
-      "name": "VanChills",
+      "entrant": "ab3bf5b5162ae95e",
       "points": 181.4,
       "players": [
         {
@@ -1247,7 +1247,7 @@
     },
     {
       "rank": 2,
-      "name": "ChazDonahue",
+      "entrant": "634fd92aefe2c273",
       "points": 165.90001,
       "players": [
         {
@@ -1308,7 +1308,7 @@
     },
     {
       "rank": 2,
-      "name": "PopNfresh (2/5)",
+      "entrant": "527db83c0bb64cee",
       "points": 165.90001,
       "players": [
         {
@@ -1369,7 +1369,7 @@
     },
     {
       "rank": 4,
-      "name": "DFS_HofbrauKing (20/20)",
+      "entrant": "ba9827ffd9237ba4",
       "points": 162.8,
       "players": [
         {
@@ -1430,7 +1430,7 @@
     },
     {
       "rank": 5,
-      "name": "aweibley76",
+      "entrant": "f583c130fe4e84a0",
       "points": 157.5,
       "players": [
         {

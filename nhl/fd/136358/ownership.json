@@ -3071,17 +3071,17 @@
   "top": [
     {
       "rank": 1,
-      "name": "giantsquid (40/80)",
+      "entrant": "d3f23aca344456ea",
       "points": 279.6
     },
     {
       "rank": 2,
-      "name": "bambino55 (1/3)",
+      "entrant": "78f8d3d578783ee9",
       "points": 269.6
     },
     {
       "rank": 3,
-      "name": "pgk8 (47/50)",
+      "entrant": "88d157fa04b2dde4",
       "points": 269.0
     }
   ],
@@ -3095,7 +3095,7 @@
   "winners": [
     {
       "rank": 1,
-      "name": "giantsquid (40/80)",
+      "entrant": "d3f23aca344456ea",
       "points": 279.6,
       "players": [
         {
@@ -3156,7 +3156,7 @@
     },
     {
       "rank": 2,
-      "name": "bambino55 (1/3)",
+      "entrant": "78f8d3d578783ee9",
       "points": 269.6,
       "players": [
         {
@@ -3217,7 +3217,7 @@
     },
     {
       "rank": 3,
-      "name": "pgk8 (47/50)",
+      "entrant": "88d157fa04b2dde4",
       "points": 269.0,
       "players": [
         {
@@ -3278,7 +3278,7 @@
     },
     {
       "rank": 4,
-      "name": "nikz847 (13/45)",
+      "entrant": "44e501707f46c95f",
       "points": 267.0,
       "players": [
         {
@@ -3339,7 +3339,7 @@
     },
     {
       "rank": 5,
-      "name": "bizzell (40/80)",
+      "entrant": "3ef3a0441a5db01f",
       "points": 264.6,
       "players": [
         {

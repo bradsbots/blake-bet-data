@@ -1059,17 +1059,17 @@
   "top": [
     {
       "rank": 1,
-      "name": "metalsturm",
+      "entrant": "ffda6243e61bfc51",
       "points": 339.5
     },
     {
       "rank": 2,
-      "name": "lozingitall (27/150)",
+      "entrant": "5a5cdca0bc299503",
       "points": 333.0
     },
     {
       "rank": 3,
-      "name": "zainsta (2/4)",
+      "entrant": "dce343e69c08626f",
       "points": 332.75
     }
   ],
@@ -1083,7 +1083,7 @@
   "winners": [
     {
       "rank": 1,
-      "name": "metalsturm",
+      "entrant": "ffda6243e61bfc51",
       "points": 339.5,
       "players": [
         {
@@ -1138,7 +1138,7 @@
     },
     {
       "rank": 2,
-      "name": "lozingitall (27/150)",
+      "entrant": "5a5cdca0bc299503",
       "points": 333.0,
       "players": [
         {
@@ -1193,7 +1193,7 @@
     },
     {
       "rank": 3,
-      "name": "zainsta (2/4)",
+      "entrant": "dce343e69c08626f",
       "points": 332.75,
       "players": [
         {
@@ -1248,7 +1248,7 @@
     },
     {
       "rank": 4,
-      "name": "Pooman29",
+      "entrant": "18fd31c125a442e8",
       "points": 332.5,
       "players": [
         {
@@ -1303,7 +1303,7 @@
     },
     {
       "rank": 5,
-      "name": "saad10 (1/2)",
+      "entrant": "95106ded1714c9d1",
       "points": 327.5,
       "players": [
         {

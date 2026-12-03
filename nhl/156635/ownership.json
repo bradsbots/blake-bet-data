@@ -1115,17 +1115,17 @@
   "top": [
     {
       "rank": 1,
-      "name": "ckk-244ayk (51/52)",
+      "entrant": "ca4c5110a7f0b830",
       "points": 130.5
     },
     {
       "rank": 2,
-      "name": "landon69",
+      "entrant": "ed7c6bbd30782f36",
       "points": 130.40001
     },
     {
       "rank": 3,
-      "name": "brbloomy",
+      "entrant": "3fb781f03492e3c3",
       "points": 129.8
     }
   ],
@@ -1139,7 +1139,7 @@
   "winners": [
     {
       "rank": 1,
-      "name": "ckk-244ayk (51/52)",
+      "entrant": "ca4c5110a7f0b830",
       "points": 130.5,
       "players": [
         {
@@ -1200,7 +1200,7 @@
     },
     {
       "rank": 2,
-      "name": "landon69",
+      "entrant": "ed7c6bbd30782f36",
       "points": 130.40001,
       "players": [
         {
@@ -1261,7 +1261,7 @@
     },
     {
       "rank": 3,
-      "name": "brbloomy",
+      "entrant": "3fb781f03492e3c3",
       "points": 129.8,
       "players": [
         {
@@ -1322,7 +1322,7 @@
     },
     {
       "rank": 4,
-      "name": "ewsams (18/52)",
+      "entrant": "ade01d8a0151e5ee",
       "points": 129.6,
       "players": [
         {
@@ -1383,7 +1383,7 @@
     },
     {
       "rank": 5,
-      "name": "ewsams (2/52)",
+      "entrant": "ade01d8a0151e5ee",
       "points": 129.4,
       "players": [
         {

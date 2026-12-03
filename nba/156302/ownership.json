@@ -1628,17 +1628,17 @@
   "top": [
     {
       "rank": 1,
-      "name": "fjbourne (89/150)",
+      "entrant": "690162c6ad854267",
       "points": 322.25
     },
     {
       "rank": 1,
-      "name": "Hurliss (65/75)",
+      "entrant": "dae63682a3ae4794",
       "points": 322.25
     },
     {
       "rank": 3,
-      "name": "bgreseth (110/150)",
+      "entrant": "2b4fb48d66945ea2",
       "points": 320.75
     }
   ],
@@ -1652,7 +1652,7 @@
   "winners": [
     {
       "rank": 1,
-      "name": "fjbourne (89/150)",
+      "entrant": "690162c6ad854267",
       "points": 322.25,
       "players": [
         {
@@ -1707,7 +1707,7 @@
     },
     {
       "rank": 1,
-      "name": "Hurliss (65/75)",
+      "entrant": "dae63682a3ae4794",
       "points": 322.25,
       "players": [
         {
@@ -1762,7 +1762,7 @@
     },
     {
       "rank": 3,
-      "name": "bgreseth (110/150)",
+      "entrant": "2b4fb48d66945ea2",
       "points": 320.75,
       "players": [
         {
@@ -1817,7 +1817,7 @@
     },
     {
       "rank": 4,
-      "name": "jimmyo1499",
+      "entrant": "287d81c08b0ed0b7",
       "points": 318.0,
       "players": [
         {
@@ -1872,7 +1872,7 @@
     },
     {
       "rank": 5,
-      "name": "fjbourne (143/150)",
+      "entrant": "690162c6ad854267",
       "points": 317.75,
       "players": [
         {

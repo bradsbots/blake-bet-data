@@ -732,17 +732,17 @@
   "top": [
     {
       "rank": 1,
-      "name": "Felixxberg (43/70)",
+      "entrant": "953e78ad659d50f6",
       "points": 184.59999
     },
     {
       "rank": 2,
-      "name": "Felixxberg (16/70)",
+      "entrant": "953e78ad659d50f6",
       "points": 165.7
     },
     {
       "rank": 3,
-      "name": "nerdytenor (48/70)",
+      "entrant": "2fd92792fed3d8f4",
       "points": 158.59999
     }
   ],
@@ -756,7 +756,7 @@
   "winners": [
     {
       "rank": 1,
-      "name": "Felixxberg (43/70)",
+      "entrant": "953e78ad659d50f6",
       "points": 184.59999,
       "players": [
         {
@@ -817,7 +817,7 @@
     },
     {
       "rank": 2,
-      "name": "Felixxberg (16/70)",
+      "entrant": "953e78ad659d50f6",
       "points": 165.7,
       "players": [
         {
@@ -878,7 +878,7 @@
     },
     {
       "rank": 3,
-      "name": "nerdytenor (48/70)",
+      "entrant": "2fd92792fed3d8f4",
       "points": 158.59999,
       "players": [
         {
@@ -939,7 +939,7 @@
     },
     {
       "rank": 4,
-      "name": "alltimel0w (20/24)",
+      "entrant": "852f543a81fc576d",
       "points": 153.4,
       "players": [
         {
@@ -1000,7 +1000,7 @@
     },
     {
       "rank": 5,
-      "name": "Felixxberg (2/70)",
+      "entrant": "953e78ad659d50f6",
       "points": 151.5,
       "players": [
         {

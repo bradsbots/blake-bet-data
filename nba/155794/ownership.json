@@ -2561,17 +2561,17 @@
   "top": [
     {
       "rank": 1,
-      "name": "phd_aggie (118/150)",
+      "entrant": "bec519522ae66266",
       "points": 360.75
     },
     {
       "rank": 2,
-      "name": "JadedOne1 (103/150)",
+      "entrant": "828cf763b2c7cfe1",
       "points": 352.0
     },
     {
       "rank": 3,
-      "name": "astella2004 (74/150)",
+      "entrant": "3c0c387ba037bb30",
       "points": 350.5
     }
   ],
@@ -2585,7 +2585,7 @@
   "winners": [
     {
       "rank": 1,
-      "name": "phd_aggie (118/150)",
+      "entrant": "bec519522ae66266",
       "points": 360.75,
       "players": [
         {
@@ -2640,7 +2640,7 @@
     },
     {
       "rank": 2,
-      "name": "JadedOne1 (103/150)",
+      "entrant": "828cf763b2c7cfe1",
       "points": 352.0,
       "players": [
         {
@@ -2695,7 +2695,7 @@
     },
     {
       "rank": 3,
-      "name": "astella2004 (74/150)",
+      "entrant": "3c0c387ba037bb30",
       "points": 350.5,
       "players": [
         {
@@ -2750,7 +2750,7 @@
     },
     {
       "rank": 4,
-      "name": "zachngina (6/15)",
+      "entrant": "16385fc0a2695f7d",
       "points": 348.75,
       "players": [
         {
@@ -2805,7 +2805,7 @@
     },
     {
       "rank": 5,
-      "name": "Rubrik (3/10)",
+      "entrant": "d9c939681a0f4a12",
       "points": 347.75,
       "players": [
         {

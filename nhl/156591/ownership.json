@@ -3665,17 +3665,17 @@
   "top": [
     {
       "rank": 1,
-      "name": "Swamper92 (15/20)",
+      "entrant": "77b70af7c5ebff62",
       "points": 185.70001
     },
     {
       "rank": 2,
-      "name": "l4feh4cks (2/2)",
+      "entrant": "d65181640c9ab0b1",
       "points": 182.70001
     },
     {
       "rank": 3,
-      "name": "pgk8 (5/10)",
+      "entrant": "566341cf9f366c06",
       "points": 181.70001
     }
   ],
@@ -3689,7 +3689,7 @@
   "winners": [
     {
       "rank": 1,
-      "name": "Swamper92 (15/20)",
+      "entrant": "77b70af7c5ebff62",
       "points": 185.70001,
       "players": [
         {
@@ -3750,7 +3750,7 @@
     },
     {
       "rank": 2,
-      "name": "l4feh4cks (2/2)",
+      "entrant": "d65181640c9ab0b1",
       "points": 182.70001,
       "players": [
         {
@@ -3811,7 +3811,7 @@
     },
     {
       "rank": 3,
-      "name": "pgk8 (5/10)",
+      "entrant": "566341cf9f366c06",
       "points": 181.70001,
       "players": [
         {
@@ -3872,7 +3872,7 @@
     },
     {
       "rank": 4,
-      "name": "J_Segovia",
+      "entrant": "d08eb1b49402c228",
       "points": 176.4,
       "players": [
         {
@@ -3933,7 +3933,7 @@
     },
     {
       "rank": 5,
-      "name": "NaderHader (1/3)",
+      "entrant": "af701db1895047cf",
       "points": 173.1,
       "players": [
         {

@@ -1177,17 +1177,17 @@
   "top": [
     {
       "rank": 1,
-      "name": "chadf",
+      "entrant": "62f9284358be206a",
       "points": 133.40001
     },
     {
       "rank": 2,
-      "name": "tmaeder10",
+      "entrant": "5a99277510024e6c",
       "points": 131.59999
     },
     {
       "rank": 3,
-      "name": "jmkenney2626 (3/5)",
+      "entrant": "1a147d19c7bed9e7",
       "points": 128.2
     }
   ],
@@ -1201,7 +1201,7 @@
   "winners": [
     {
       "rank": 1,
-      "name": "chadf",
+      "entrant": "62f9284358be206a",
       "points": 133.40001,
       "players": [
         {
@@ -1262,7 +1262,7 @@
     },
     {
       "rank": 2,
-      "name": "tmaeder10",
+      "entrant": "5a99277510024e6c",
       "points": 131.59999,
       "players": [
         {
@@ -1323,7 +1323,7 @@
     },
     {
       "rank": 3,
-      "name": "jmkenney2626 (3/5)",
+      "entrant": "1a147d19c7bed9e7",
       "points": 128.2,
       "players": [
         {
@@ -1384,7 +1384,7 @@
     },
     {
       "rank": 4,
-      "name": "ArtfulPossum (18/18)",
+      "entrant": "40dc1beb66db956c",
       "points": 125.3,
       "players": [
         {
@@ -1445,7 +1445,7 @@
     },
     {
       "rank": 4,
-      "name": "Swidb (32/52)",
+      "entrant": "e57d1b630f1f7058",
       "points": 125.3,
       "players": [
         {

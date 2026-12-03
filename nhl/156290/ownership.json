@@ -2330,17 +2330,17 @@
   "top": [
     {
       "rank": 1,
-      "name": "kodyray91 (40/40)",
+      "entrant": "403554e3e6f25a0d",
       "points": 219.50002
     },
     {
       "rank": 2,
-      "name": "Swamper92 (1/12)",
+      "entrant": "77b70af7c5ebff62",
       "points": 211.40001
     },
     {
       "rank": 3,
-      "name": "different5",
+      "entrant": "e86d9a6781dc39ff",
       "points": 210.80002
     }
   ],
@@ -2354,7 +2354,7 @@
   "winners": [
     {
       "rank": 1,
-      "name": "kodyray91 (40/40)",
+      "entrant": "403554e3e6f25a0d",
       "points": 219.50002,
       "players": [
         {
@@ -2415,7 +2415,7 @@
     },
     {
       "rank": 2,
-      "name": "Swamper92 (1/12)",
+      "entrant": "77b70af7c5ebff62",
       "points": 211.40001,
       "players": [
         {
@@ -2476,7 +2476,7 @@
     },
     {
       "rank": 3,
-      "name": "different5",
+      "entrant": "e86d9a6781dc39ff",
       "points": 210.80002,
       "players": [
         {
@@ -2537,7 +2537,7 @@
     },
     {
       "rank": 4,
-      "name": "I_Slewfoot_U (14/61)",
+      "entrant": "170f9149db141054",
       "points": 205.00002,
       "players": [
         {
@@ -2598,7 +2598,7 @@
     },
     {
       "rank": 5,
-      "name": "JonnySkinz (4/5)",
+      "entrant": "64e7ef69b812f8ce",
       "points": 203.9,
       "players": [
         {

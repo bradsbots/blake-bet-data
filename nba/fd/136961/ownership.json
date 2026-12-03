@@ -1825,17 +1825,17 @@
   "top": [
     {
       "rank": 1,
-      "name": "aaroncosta (137/150)",
+      "entrant": "8b0108586e659c19",
       "points": 403.8
     },
     {
       "rank": 2,
-      "name": "thatstunna (29/150)",
+      "entrant": "1c3531daecc7f1cb",
       "points": 403.2
     },
     {
       "rank": 3,
-      "name": "seangeezy (6/150)",
+      "entrant": "148df7ac20667389",
       "points": 402.5
     }
   ],
@@ -1849,7 +1849,7 @@
   "winners": [
     {
       "rank": 1,
-      "name": "aaroncosta (137/150)",
+      "entrant": "8b0108586e659c19",
       "points": 403.8,
       "players": [
         {
@@ -1910,7 +1910,7 @@
     },
     {
       "rank": 2,
-      "name": "thatstunna (29/150)",
+      "entrant": "1c3531daecc7f1cb",
       "points": 403.2,
       "players": [
         {
@@ -1971,7 +1971,7 @@
     },
     {
       "rank": 3,
-      "name": "seangeezy (6/150)",
+      "entrant": "148df7ac20667389",
       "points": 402.5,
       "players": [
         {
@@ -2032,7 +2032,7 @@
     },
     {
       "rank": 4,
-      "name": "respiratory (5/10)",
+      "entrant": "5f33e583939a2d48",
       "points": 402.2,
       "players": [
         {
@@ -2093,7 +2093,7 @@
     },
     {
       "rank": 5,
-      "name": "scratchy11 (124/150)",
+      "entrant": "0717e9987f15ad36",
       "points": 400.0,
       "players": [
         {

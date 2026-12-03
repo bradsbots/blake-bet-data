@@ -3627,17 +3627,17 @@
   "top": [
     {
       "rank": 1,
-      "name": "jsirvent4 (9/30)",
+      "entrant": "41f8cf660e0102be",
       "points": 260.92
     },
     {
       "rank": 2,
-      "name": "npfarley (55/110)",
+      "entrant": "0695c730efc28639",
       "points": 259.62
     },
     {
       "rank": 3,
-      "name": "macman411 (28/150)",
+      "entrant": "d5e06d275dc9968f",
       "points": 259.12
     }
   ],
@@ -3651,31 +3651,31 @@
   "winners": [
     {
       "rank": 1,
-      "name": "jsirvent4 (9/30)",
+      "entrant": "41f8cf660e0102be",
       "points": 260.92,
       "players": []
     },
     {
       "rank": 2,
-      "name": "npfarley (55/110)",
+      "entrant": "0695c730efc28639",
       "points": 259.62,
       "players": []
     },
     {
       "rank": 3,
-      "name": "macman411 (28/150)",
+      "entrant": "d5e06d275dc9968f",
       "points": 259.12,
       "players": []
     },
     {
       "rank": 3,
-      "name": "thewrongguy (6/6)",
+      "entrant": "444b3bcf94438551",
       "points": 259.12,
       "players": []
     },
     {
       "rank": 3,
-      "name": "soeser6 (11/150)",
+      "entrant": "7a64bef02565b679",
       "points": 259.12,
       "players": []
     }

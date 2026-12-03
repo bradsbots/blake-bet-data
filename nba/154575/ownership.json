@@ -1056,17 +1056,17 @@
   "top": [
     {
       "rank": 1,
-      "name": "mfenn21 (3/3)",
+      "entrant": "9cb7be5fc2dcd56a",
       "points": 336.25
     },
     {
       "rank": 2,
-      "name": "Roll...Tide (1/2)",
+      "entrant": "438924712d370dfb",
       "points": 320.75
     },
     {
       "rank": 3,
-      "name": "Viking123 (23/64)",
+      "entrant": "5925851df707f3e7",
       "points": 319.5
     }
   ],
@@ -1080,7 +1080,7 @@
   "winners": [
     {
       "rank": 1,
-      "name": "mfenn21 (3/3)",
+      "entrant": "9cb7be5fc2dcd56a",
       "points": 336.25,
       "players": [
         {
@@ -1135,7 +1135,7 @@
     },
     {
       "rank": 2,
-      "name": "Roll...Tide (1/2)",
+      "entrant": "438924712d370dfb",
       "points": 320.75,
       "players": [
         {
@@ -1190,7 +1190,7 @@
     },
     {
       "rank": 3,
-      "name": "Viking123 (23/64)",
+      "entrant": "5925851df707f3e7",
       "points": 319.5,
       "players": [
         {
@@ -1245,7 +1245,7 @@
     },
     {
       "rank": 4,
-      "name": "awilson32214 (5/5)",
+      "entrant": "5e9e127719c9df17",
       "points": 318.5,
       "players": [
         {
@@ -1300,7 +1300,7 @@
     },
     {
       "rank": 5,
-      "name": "Xmanpike (1/2)",
+      "entrant": "53917e3a7ce88b93",
       "points": 315.75,
       "players": [
         {

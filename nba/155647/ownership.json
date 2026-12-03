@@ -1810,17 +1810,17 @@
   "top": [
     {
       "rank": 1,
-      "name": "sutogame (1/2)",
+      "entrant": "f6e14e17026cdb44",
       "points": 376.75
     },
     {
       "rank": 1,
-      "name": "sef610 (1/2)",
+      "entrant": "aeff0aca6c12b312",
       "points": 376.75
     },
     {
       "rank": 3,
-      "name": "jpm11 (150/150)",
+      "entrant": "9dcb76a969738dab",
       "points": 373.0
     }
   ],
@@ -1834,7 +1834,7 @@
   "winners": [
     {
       "rank": 1,
-      "name": "sutogame (1/2)",
+      "entrant": "f6e14e17026cdb44",
       "points": 376.75,
       "players": [
         {
@@ -1889,7 +1889,7 @@
     },
     {
       "rank": 1,
-      "name": "sef610 (1/2)",
+      "entrant": "aeff0aca6c12b312",
       "points": 376.75,
       "players": [
         {
@@ -1944,7 +1944,7 @@
     },
     {
       "rank": 3,
-      "name": "jpm11 (150/150)",
+      "entrant": "9dcb76a969738dab",
       "points": 373.0,
       "players": [
         {
@@ -1999,7 +1999,7 @@
     },
     {
       "rank": 4,
-      "name": "cheddabisque (36/150)",
+      "entrant": "aa90a1b6ca13ca22",
       "points": 371.0,
       "players": [
         {
@@ -2054,7 +2054,7 @@
     },
     {
       "rank": 5,
-      "name": "Bsgolfer7 (98/150)",
+      "entrant": "23b3e141f4d3ba7d",
       "points": 370.25,
       "players": [
         {

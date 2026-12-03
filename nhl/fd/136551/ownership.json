@@ -2074,17 +2074,17 @@
   "top": [
     {
       "rank": 1,
-      "name": "swidb (98/150)",
+      "entrant": "68ea7c491485d883",
       "points": 259.0
     },
     {
       "rank": 2,
-      "name": "joeadamo81183 (11/30)",
+      "entrant": "ad6f3045499db456",
       "points": 254.2
     },
     {
       "rank": 3,
-      "name": "kingsofleon33 (58/150)",
+      "entrant": "89d92f008231d689",
       "points": 253.4
     }
   ],
@@ -2098,7 +2098,7 @@
   "winners": [
     {
       "rank": 1,
-      "name": "swidb (98/150)",
+      "entrant": "68ea7c491485d883",
       "points": 259.0,
       "players": [
         {
@@ -2159,7 +2159,7 @@
     },
     {
       "rank": 2,
-      "name": "joeadamo81183 (11/30)",
+      "entrant": "ad6f3045499db456",
       "points": 254.2,
       "players": [
         {
@@ -2220,7 +2220,7 @@
     },
     {
       "rank": 3,
-      "name": "kingsofleon33 (58/150)",
+      "entrant": "89d92f008231d689",
       "points": 253.4,
       "players": [
         {
@@ -2281,7 +2281,7 @@
     },
     {
       "rank": 4,
-      "name": "redkacheek (35/50)",
+      "entrant": "cd0d537d93d8b5ed",
       "points": 253.1,
       "players": [
         {
@@ -2342,7 +2342,7 @@
     },
     {
       "rank": 5,
-      "name": "duhlean (25/42)",
+      "entrant": "71591c861e6660c4",
       "points": 250.5,
       "players": [
         {

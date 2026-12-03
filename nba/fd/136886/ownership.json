@@ -2345,17 +2345,17 @@
   "top": [
     {
       "rank": 1,
-      "name": "torcnto (123/150)",
+      "entrant": "cf1ab7a1441a113c",
       "points": 417.8
     },
     {
       "rank": 2,
-      "name": "torcnto (126/150)",
+      "entrant": "cf1ab7a1441a113c",
       "points": 387.2
     },
     {
       "rank": 3,
-      "name": "curt777 (65/150)",
+      "entrant": "fed61236b73853ef",
       "points": 385.6
     }
   ],
@@ -2369,7 +2369,7 @@
   "winners": [
     {
       "rank": 1,
-      "name": "torcnto (123/150)",
+      "entrant": "cf1ab7a1441a113c",
       "points": 417.8,
       "players": [
         {
@@ -2430,7 +2430,7 @@
     },
     {
       "rank": 2,
-      "name": "torcnto (126/150)",
+      "entrant": "cf1ab7a1441a113c",
       "points": 387.2,
       "players": [
         {
@@ -2491,7 +2491,7 @@
     },
     {
       "rank": 3,
-      "name": "curt777 (65/150)",
+      "entrant": "fed61236b73853ef",
       "points": 385.6,
       "players": [
         {
@@ -2552,7 +2552,7 @@
     },
     {
       "rank": 4,
-      "name": "whyiswileywylin (6/11)",
+      "entrant": "3fd869755dbe9a8d",
       "points": 385.4,
       "players": [
         {
@@ -2613,7 +2613,7 @@
     },
     {
       "rank": 5,
-      "name": "mhrook (24/100)",
+      "entrant": "2b8acf0b91da0f19",
       "points": 384.6,
       "players": [
         {

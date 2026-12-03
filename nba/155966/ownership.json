@@ -1344,17 +1344,17 @@
   "top": [
     {
       "rank": 1,
-      "name": "AaronCosta (29/150)",
+      "entrant": "cb25f29363a58154",
       "points": 355.25
     },
     {
       "rank": 1,
-      "name": "battlekat1",
+      "entrant": "90eafe69945a6760",
       "points": 355.25
     },
     {
       "rank": 3,
-      "name": "lynch303 (77/150)",
+      "entrant": "ca898ba78e0e1b43",
       "points": 350.75
     }
   ],
@@ -1368,7 +1368,7 @@
   "winners": [
     {
       "rank": 1,
-      "name": "AaronCosta (29/150)",
+      "entrant": "cb25f29363a58154",
       "points": 355.25,
       "players": [
         {
@@ -1423,7 +1423,7 @@
     },
     {
       "rank": 1,
-      "name": "battlekat1",
+      "entrant": "90eafe69945a6760",
       "points": 355.25,
       "players": [
         {
@@ -1478,7 +1478,7 @@
     },
     {
       "rank": 3,
-      "name": "lynch303 (77/150)",
+      "entrant": "ca898ba78e0e1b43",
       "points": 350.75,
       "players": [
         {
@@ -1533,7 +1533,7 @@
     },
     {
       "rank": 4,
-      "name": "awen419 (15/150)",
+      "entrant": "778ee70038504e7f",
       "points": 350.0,
       "players": [
         {
@@ -1588,7 +1588,7 @@
     },
     {
       "rank": 5,
-      "name": "omar25641 (139/150)",
+      "entrant": "b3b386db9dee0806",
       "points": 349.0,
       "players": [
         {

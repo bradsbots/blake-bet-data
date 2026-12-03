@@ -1057,17 +1057,17 @@
   "top": [
     {
       "rank": 1,
-      "name": "sbcousle (3/150)",
+      "entrant": "5ed0ebc533dd802a",
       "points": 374.5
     },
     {
       "rank": 2,
-      "name": "bgreseth (122/150)",
+      "entrant": "2b4fb48d66945ea2",
       "points": 364.0
     },
     {
       "rank": 3,
-      "name": "rdog (6/150)",
+      "entrant": "0babe44d41c4656e",
       "points": 363.25
     }
   ],
@@ -1081,7 +1081,7 @@
   "winners": [
     {
       "rank": 1,
-      "name": "sbcousle (3/150)",
+      "entrant": "5ed0ebc533dd802a",
       "points": 374.5,
       "players": [
         {
@@ -1136,7 +1136,7 @@
     },
     {
       "rank": 2,
-      "name": "bgreseth (122/150)",
+      "entrant": "2b4fb48d66945ea2",
       "points": 364.0,
       "players": [
         {
@@ -1191,7 +1191,7 @@
     },
     {
       "rank": 3,
-      "name": "rdog (6/150)",
+      "entrant": "0babe44d41c4656e",
       "points": 363.25,
       "players": [
         {
@@ -1246,7 +1246,7 @@
     },
     {
       "rank": 4,
-      "name": "mhankin (21/100)",
+      "entrant": "f22de97d215c9838",
       "points": 363.0,
       "players": [
         {
@@ -1301,7 +1301,7 @@
     },
     {
       "rank": 5,
-      "name": "gregr1224 (126/150)",
+      "entrant": "f522f223affb0e7e",
       "points": 355.75,
       "players": [
         {

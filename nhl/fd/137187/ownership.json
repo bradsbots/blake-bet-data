@@ -4683,17 +4683,17 @@
   "top": [
     {
       "rank": 1,
-      "name": "nfllovers83 (3/13)",
+      "entrant": "358b9f45872e9494",
       "points": 232.6
     },
     {
       "rank": 2,
-      "name": "beck59 (1/1)",
+      "entrant": "ee545384500dc499",
       "points": 224.0
     },
     {
       "rank": 3,
-      "name": "bcrimson10 (70/120)",
+      "entrant": "95774a76edef4a00",
       "points": 222.4
     }
   ],
@@ -4707,7 +4707,7 @@
   "winners": [
     {
       "rank": 1,
-      "name": "nfllovers83 (3/13)",
+      "entrant": "358b9f45872e9494",
       "points": 232.6,
       "players": [
         {
@@ -4768,7 +4768,7 @@
     },
     {
       "rank": 2,
-      "name": "beck59 (1/1)",
+      "entrant": "ee545384500dc499",
       "points": 224.0,
       "players": [
         {
@@ -4829,7 +4829,7 @@
     },
     {
       "rank": 3,
-      "name": "bcrimson10 (70/120)",
+      "entrant": "95774a76edef4a00",
       "points": 222.4,
       "players": [
         {
@@ -4890,7 +4890,7 @@
     },
     {
       "rank": 4,
-      "name": "bcrimson10 (41/120)",
+      "entrant": "95774a76edef4a00",
       "points": 220.1,
       "players": [
         {
@@ -4951,7 +4951,7 @@
     },
     {
       "rank": 5,
-      "name": "jackmullen47 (4/4)",
+      "entrant": "cb567d125a87f602",
       "points": 219.2,
       "players": [
         {

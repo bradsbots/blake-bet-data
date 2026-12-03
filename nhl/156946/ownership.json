@@ -4388,17 +4388,17 @@
   "top": [
     {
       "rank": 1,
-      "name": "ewsams (26/52)",
+      "entrant": "ade01d8a0151e5ee",
       "points": 235.00002
     },
     {
       "rank": 2,
-      "name": "ewsams (28/52)",
+      "entrant": "ade01d8a0151e5ee",
       "points": 230.40001
     },
     {
       "rank": 3,
-      "name": "cantfademe (1/52)",
+      "entrant": "5786bd8cdde1cdff",
       "points": 223.4
     }
   ],
@@ -4412,7 +4412,7 @@
   "winners": [
     {
       "rank": 1,
-      "name": "ewsams (26/52)",
+      "entrant": "ade01d8a0151e5ee",
       "points": 235.00002,
       "players": [
         {
@@ -4473,7 +4473,7 @@
     },
     {
       "rank": 2,
-      "name": "ewsams (28/52)",
+      "entrant": "ade01d8a0151e5ee",
       "points": 230.40001,
       "players": [
         {
@@ -4534,7 +4534,7 @@
     },
     {
       "rank": 3,
-      "name": "cantfademe (1/52)",
+      "entrant": "5786bd8cdde1cdff",
       "points": 223.4,
       "players": [
         {
@@ -4595,7 +4595,7 @@
     },
     {
       "rank": 4,
-      "name": "bizzell88 (16/52)",
+      "entrant": "59021dc86732acc4",
       "points": 220.1,
       "players": [
         {
@@ -4656,7 +4656,7 @@
     },
     {
       "rank": 5,
-      "name": "ewsams (52/52)",
+      "entrant": "ade01d8a0151e5ee",
       "points": 217.1,
       "players": [
         {

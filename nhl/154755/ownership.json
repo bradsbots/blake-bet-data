@@ -754,17 +754,17 @@
   "top": [
     {
       "rank": 1,
-      "name": "tommienation1 (29/100)",
+      "entrant": "bb861ead5106e54c",
       "points": 179.20001
     },
     {
       "rank": 2,
-      "name": "alltimel0w (1/24)",
+      "entrant": "852f543a81fc576d",
       "points": 168.5
     },
     {
       "rank": 3,
-      "name": "craftylefty (139/141)",
+      "entrant": "1f565676c369f239",
       "points": 166.6
     }
   ],
@@ -778,7 +778,7 @@
   "winners": [
     {
       "rank": 1,
-      "name": "tommienation1 (29/100)",
+      "entrant": "bb861ead5106e54c",
       "points": 179.20001,
       "players": [
         {
@@ -839,7 +839,7 @@
     },
     {
       "rank": 2,
-      "name": "alltimel0w (1/24)",
+      "entrant": "852f543a81fc576d",
       "points": 168.5,
       "players": [
         {
@@ -900,7 +900,7 @@
     },
     {
       "rank": 3,
-      "name": "craftylefty (139/141)",
+      "entrant": "1f565676c369f239",
       "points": 166.6,
       "players": [
         {
@@ -961,7 +961,7 @@
     },
     {
       "rank": 4,
-      "name": "ckk-244ayk (70/141)",
+      "entrant": "ca4c5110a7f0b830",
       "points": 166.49998,
       "players": [
         {
@@ -1022,7 +1022,7 @@
     },
     {
       "rank": 5,
-      "name": "MessMasterJeMe (69/141)",
+      "entrant": "b3d402fae559fca9",
       "points": 163.3,
       "players": [
         {

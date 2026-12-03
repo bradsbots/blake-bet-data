@@ -2138,17 +2138,17 @@
   "top": [
     {
       "rank": 1,
-      "name": "bgreseth (109/150)",
+      "entrant": "2b4fb48d66945ea2",
       "points": 336.5
     },
     {
       "rank": 2,
-      "name": "theklipschcave (15/20)",
+      "entrant": "7a1076cc618d6cc5",
       "points": 330.25
     },
     {
       "rank": 3,
-      "name": "Xaque (45/100)",
+      "entrant": "b0bc77ab5d5435b3",
       "points": 329.25
     }
   ],
@@ -2162,7 +2162,7 @@
   "winners": [
     {
       "rank": 1,
-      "name": "bgreseth (109/150)",
+      "entrant": "2b4fb48d66945ea2",
       "points": 336.5,
       "players": [
         {
@@ -2217,7 +2217,7 @@
     },
     {
       "rank": 2,
-      "name": "theklipschcave (15/20)",
+      "entrant": "7a1076cc618d6cc5",
       "points": 330.25,
       "players": [
         {
@@ -2272,7 +2272,7 @@
     },
     {
       "rank": 3,
-      "name": "Xaque (45/100)",
+      "entrant": "b0bc77ab5d5435b3",
       "points": 329.25,
       "players": [
         {
@@ -2327,7 +2327,7 @@
     },
     {
       "rank": 4,
-      "name": "CactusJack2 (33/150)",
+      "entrant": "1b6c753817db83d5",
       "points": 326.0,
       "players": [
         {
@@ -2382,7 +2382,7 @@
     },
     {
       "rank": 5,
-      "name": "jbwilliams3 (116/150)",
+      "entrant": "b2346d96efc315f1",
       "points": 323.25,
       "players": [
         {

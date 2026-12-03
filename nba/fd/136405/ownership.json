@@ -1549,17 +1549,17 @@
   "top": [
     {
       "rank": 1,
-      "name": "spagoni (1/1)",
+      "entrant": "1da0999431d5e300",
       "points": 372.0
     },
     {
       "rank": 2,
-      "name": "kenyandrake (32/150)",
+      "entrant": "ccbf98bfc81796fe",
       "points": 363.2
     },
     {
       "rank": 2,
-      "name": "kenyandrake (67/150)",
+      "entrant": "ccbf98bfc81796fe",
       "points": 363.2
     }
   ],
@@ -1573,7 +1573,7 @@
   "winners": [
     {
       "rank": 1,
-      "name": "spagoni (1/1)",
+      "entrant": "1da0999431d5e300",
       "points": 372.0,
       "players": [
         {
@@ -1634,7 +1634,7 @@
     },
     {
       "rank": 2,
-      "name": "kenyandrake (32/150)",
+      "entrant": "ccbf98bfc81796fe",
       "points": 363.2,
       "players": [
         {
@@ -1695,7 +1695,7 @@
     },
     {
       "rank": 2,
-      "name": "kenyandrake (67/150)",
+      "entrant": "ccbf98bfc81796fe",
       "points": 363.2,
       "players": [
         {
@@ -1756,7 +1756,7 @@
     },
     {
       "rank": 2,
-      "name": "kenyandrake (113/150)",
+      "entrant": "ccbf98bfc81796fe",
       "points": 363.2,
       "players": [
         {
@@ -1817,7 +1817,7 @@
     },
     {
       "rank": 5,
-      "name": "kenyandrake (28/150)",
+      "entrant": "ccbf98bfc81796fe",
       "points": 362.6,
       "players": [
         {

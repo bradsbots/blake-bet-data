@@ -1844,17 +1844,17 @@
   "top": [
     {
       "rank": 1,
-      "name": "cheddabisque (103/150)",
+      "entrant": "aa90a1b6ca13ca22",
       "points": 361.5
     },
     {
       "rank": 2,
-      "name": "mdb1732",
+      "entrant": "552101430c0fb4a4",
       "points": 352.75
     },
     {
       "rank": 3,
-      "name": "sef610 (5/20)",
+      "entrant": "aeff0aca6c12b312",
       "points": 349.0
     }
   ],
@@ -1868,7 +1868,7 @@
   "winners": [
     {
       "rank": 1,
-      "name": "cheddabisque (103/150)",
+      "entrant": "aa90a1b6ca13ca22",
       "points": 361.5,
       "players": [
         {
@@ -1923,7 +1923,7 @@
     },
     {
       "rank": 2,
-      "name": "mdb1732",
+      "entrant": "552101430c0fb4a4",
       "points": 352.75,
       "players": [
         {
@@ -1978,7 +1978,7 @@
     },
     {
       "rank": 3,
-      "name": "sef610 (5/20)",
+      "entrant": "aeff0aca6c12b312",
       "points": 349.0,
       "players": [
         {
@@ -2033,7 +2033,7 @@
     },
     {
       "rank": 4,
-      "name": "ckk-244ayk (21/70)",
+      "entrant": "ca4c5110a7f0b830",
       "points": 347.25,
       "players": [
         {
@@ -2088,7 +2088,7 @@
     },
     {
       "rank": 5,
-      "name": "jpm11 (45/150)",
+      "entrant": "9dcb76a969738dab",
       "points": 347.0,
       "players": [
         {

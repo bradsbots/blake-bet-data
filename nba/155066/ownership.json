@@ -561,17 +561,17 @@
   "top": [
     {
       "rank": 1,
-      "name": "josiemae66 (1/2)",
+      "entrant": "c23a56bb8530e3f0",
       "points": 246.25
     },
     {
       "rank": 2,
-      "name": "kawhisenberg (1/2)",
+      "entrant": "8ecc8487087508ec",
       "points": 244.25
     },
     {
       "rank": 2,
-      "name": "kawhisenberg (2/2)",
+      "entrant": "8ecc8487087508ec",
       "points": 244.25
     }
   ],
@@ -585,7 +585,7 @@
   "winners": [
     {
       "rank": 1,
-      "name": "josiemae66 (1/2)",
+      "entrant": "c23a56bb8530e3f0",
       "points": 246.25,
       "players": [
         {
@@ -640,7 +640,7 @@
     },
     {
       "rank": 2,
-      "name": "kawhisenberg (1/2)",
+      "entrant": "8ecc8487087508ec",
       "points": 244.25,
       "players": [
         {
@@ -695,7 +695,7 @@
     },
     {
       "rank": 2,
-      "name": "kawhisenberg (2/2)",
+      "entrant": "8ecc8487087508ec",
       "points": 244.25,
       "players": [
         {
@@ -750,7 +750,7 @@
     },
     {
       "rank": 4,
-      "name": "PapiWillyG (2/2)",
+      "entrant": "3cb00851c5379d48",
       "points": 243.0,
       "players": [
         {
@@ -805,7 +805,7 @@
     },
     {
       "rank": 5,
-      "name": "MarquisSiD",
+      "entrant": "f98ce74d32a70433",
       "points": 241.0,
       "players": [
         {

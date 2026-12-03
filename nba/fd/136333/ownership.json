@@ -1863,17 +1863,17 @@
   "top": [
     {
       "rank": 1,
-      "name": "ehafner (39/150)",
+      "entrant": "36c645c82ae55d12",
       "points": 425.2
     },
     {
       "rank": 2,
-      "name": "mookpook (84/150)",
+      "entrant": "f2d85b73644781a6",
       "points": 422.2
     },
     {
       "rank": 3,
-      "name": "chel8 (16/21)",
+      "entrant": "0ac1bafa243f9ae1",
       "points": 417.6
     }
   ],
@@ -1887,7 +1887,7 @@
   "winners": [
     {
       "rank": 1,
-      "name": "ehafner (39/150)",
+      "entrant": "36c645c82ae55d12",
       "points": 425.2,
       "players": [
         {
@@ -1948,7 +1948,7 @@
     },
     {
       "rank": 2,
-      "name": "mookpook (84/150)",
+      "entrant": "f2d85b73644781a6",
       "points": 422.2,
       "players": [
         {
@@ -2009,7 +2009,7 @@
     },
     {
       "rank": 3,
-      "name": "chel8 (16/21)",
+      "entrant": "0ac1bafa243f9ae1",
       "points": 417.6,
       "players": [
         {
@@ -2070,7 +2070,7 @@
     },
     {
       "rank": 3,
-      "name": "hpjj (96/150)",
+      "entrant": "a149cc48ffb50ec7",
       "points": 417.6,
       "players": [
         {
@@ -2131,7 +2131,7 @@
     },
     {
       "rank": 3,
-      "name": "mb171717 (83/150)",
+      "entrant": "5fab8ce097243f35",
       "points": 417.6,
       "players": [
         {

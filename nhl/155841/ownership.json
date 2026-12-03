@@ -1545,17 +1545,17 @@
   "top": [
     {
       "rank": 1,
-      "name": "UncleDrew1738 (25/26)",
+      "entrant": "797d2538a3ec94ad",
       "points": 171.00002
     },
     {
       "rank": 2,
-      "name": "jpeters6 (20/26)",
+      "entrant": "37682edfda1deeb0",
       "points": 167.5
     },
     {
       "rank": 3,
-      "name": "BongMasta420",
+      "entrant": "ae1a1fedd120eccb",
       "points": 160.2
     }
   ],
@@ -1569,7 +1569,7 @@
   "winners": [
     {
       "rank": 1,
-      "name": "UncleDrew1738 (25/26)",
+      "entrant": "797d2538a3ec94ad",
       "points": 171.00002,
       "players": [
         {
@@ -1630,7 +1630,7 @@
     },
     {
       "rank": 2,
-      "name": "jpeters6 (20/26)",
+      "entrant": "37682edfda1deeb0",
       "points": 167.5,
       "players": [
         {
@@ -1691,7 +1691,7 @@
     },
     {
       "rank": 3,
-      "name": "BongMasta420",
+      "entrant": "ae1a1fedd120eccb",
       "points": 160.2,
       "players": [
         {
@@ -1752,7 +1752,7 @@
     },
     {
       "rank": 4,
-      "name": "Boyd10stl (6/20)",
+      "entrant": "fad0d3b2c51e81ce",
       "points": 156.59999,
       "players": [
         {
@@ -1813,7 +1813,7 @@
     },
     {
       "rank": 5,
-      "name": "Jerometurner (2/6)",
+      "entrant": "c98b23ca044cc69a",
       "points": 150.40001,
       "players": [
         {

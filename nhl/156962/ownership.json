@@ -2322,17 +2322,17 @@
   "top": [
     {
       "rank": 1,
-      "name": "kodyray91 (8/15)",
+      "entrant": "403554e3e6f25a0d",
       "points": 163.3
     },
     {
       "rank": 2,
-      "name": "ENG70INE (5/7)",
+      "entrant": "46def059f8004f77",
       "points": 161.4
     },
     {
       "rank": 3,
-      "name": "Powell80",
+      "entrant": "f7ab8c3d5994c7f2",
       "points": 157.70001
     }
   ],
@@ -2346,7 +2346,7 @@
   "winners": [
     {
       "rank": 1,
-      "name": "kodyray91 (8/15)",
+      "entrant": "403554e3e6f25a0d",
       "points": 163.3,
       "players": [
         {
@@ -2407,7 +2407,7 @@
     },
     {
       "rank": 2,
-      "name": "ENG70INE (5/7)",
+      "entrant": "46def059f8004f77",
       "points": 161.4,
       "players": [
         {
@@ -2468,7 +2468,7 @@
     },
     {
       "rank": 3,
-      "name": "Powell80",
+      "entrant": "f7ab8c3d5994c7f2",
       "points": 157.70001,
       "players": [
         {
@@ -2529,7 +2529,7 @@
     },
     {
       "rank": 4,
-      "name": "Tarylicious (2/10)",
+      "entrant": "a56f700e09839f63",
       "points": 157.50002,
       "players": [
         {
@@ -2590,7 +2590,7 @@
     },
     {
       "rank": 5,
-      "name": "craftylefty (29/52)",
+      "entrant": "1f565676c369f239",
       "points": 157.4,
       "players": [
         {

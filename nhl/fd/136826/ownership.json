@@ -3697,17 +3697,17 @@
   "top": [
     {
       "rank": 1,
-      "name": "npl77 (55/150)",
+      "entrant": "51ca372b2ba5e058",
       "points": 278.7
     },
     {
       "rank": 2,
-      "name": "basedbobcat (3/10)",
+      "entrant": "728b2adc8bc691e5",
       "points": 260.3
     },
     {
       "rank": 2,
-      "name": "marcferreira85 (2/4)",
+      "entrant": "bb1412d5af6b6661",
       "points": 260.3
     }
   ],
@@ -3721,7 +3721,7 @@
   "winners": [
     {
       "rank": 1,
-      "name": "npl77 (55/150)",
+      "entrant": "51ca372b2ba5e058",
       "points": 278.7,
       "players": [
         {
@@ -3782,7 +3782,7 @@
     },
     {
       "rank": 2,
-      "name": "basedbobcat (3/10)",
+      "entrant": "728b2adc8bc691e5",
       "points": 260.3,
       "players": [
         {
@@ -3843,7 +3843,7 @@
     },
     {
       "rank": 2,
-      "name": "marcferreira85 (2/4)",
+      "entrant": "bb1412d5af6b6661",
       "points": 260.3,
       "players": [
         {
@@ -3904,7 +3904,7 @@
     },
     {
       "rank": 2,
-      "name": "captainshock48 (4/149)",
+      "entrant": "fb94d63c420e3a29",
       "points": 260.3,
       "players": [
         {
@@ -3965,7 +3965,7 @@
     },
     {
       "rank": 5,
-      "name": "swidb (136/150)",
+      "entrant": "68ea7c491485d883",
       "points": 256.3,
       "players": [
         {

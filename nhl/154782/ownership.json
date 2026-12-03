@@ -3879,17 +3879,17 @@
   "top": [
     {
       "rank": 1,
-      "name": "kashisking11",
+      "entrant": "365684cc2c1d4fdd",
       "points": 193.3
     },
     {
       "rank": 2,
-      "name": "greenking23 (6/12)",
+      "entrant": "6c31b2c53e8aefde",
       "points": 190.99998
     },
     {
       "rank": 3,
-      "name": "jettyray (5/8)",
+      "entrant": "96b9f2eb3bace513",
       "points": 187.30002
     }
   ],
@@ -3903,7 +3903,7 @@
   "winners": [
     {
       "rank": 1,
-      "name": "kashisking11",
+      "entrant": "365684cc2c1d4fdd",
       "points": 193.3,
       "players": [
         {
@@ -3964,7 +3964,7 @@
     },
     {
       "rank": 2,
-      "name": "greenking23 (6/12)",
+      "entrant": "6c31b2c53e8aefde",
       "points": 190.99998,
       "players": [
         {
@@ -4025,7 +4025,7 @@
     },
     {
       "rank": 3,
-      "name": "jettyray (5/8)",
+      "entrant": "96b9f2eb3bace513",
       "points": 187.30002,
       "players": [
         {
@@ -4086,7 +4086,7 @@
     },
     {
       "rank": 4,
-      "name": "HubeiHammer (9/32)",
+      "entrant": "579fd3551ade09eb",
       "points": 185.70001,
       "players": [
         {
@@ -4147,7 +4147,7 @@
     },
     {
       "rank": 5,
-      "name": "HubeiHammer (3/32)",
+      "entrant": "579fd3551ade09eb",
       "points": 182.40001,
       "players": [
         {

@@ -758,17 +758,17 @@
   "top": [
     {
       "rank": 1,
-      "name": "DFS_HofbrauKing (4/35)",
+      "entrant": "ba9827ffd9237ba4",
       "points": 129.3
     },
     {
       "rank": 2,
-      "name": "sunsemparchi (2/2)",
+      "entrant": "648642d35d6acf35",
       "points": 124.100006
     },
     {
       "rank": 3,
-      "name": "craftylefty (16/35)",
+      "entrant": "1f565676c369f239",
       "points": 121.0
     }
   ],
@@ -782,7 +782,7 @@
   "winners": [
     {
       "rank": 1,
-      "name": "DFS_HofbrauKing (4/35)",
+      "entrant": "ba9827ffd9237ba4",
       "points": 129.3,
       "players": [
         {
@@ -843,7 +843,7 @@
     },
     {
       "rank": 2,
-      "name": "sunsemparchi (2/2)",
+      "entrant": "648642d35d6acf35",
       "points": 124.100006,
       "players": [
         {
@@ -904,7 +904,7 @@
     },
     {
       "rank": 3,
-      "name": "craftylefty (16/35)",
+      "entrant": "1f565676c369f239",
       "points": 121.0,
       "players": [
         {
@@ -965,7 +965,7 @@
     },
     {
       "rank": 4,
-      "name": "Nadroj311 (10/35)",
+      "entrant": "d08b8d2192df0fe7",
       "points": 118.3,
       "players": [
         {
@@ -1026,7 +1026,7 @@
     },
     {
       "rank": 5,
-      "name": "tommienation1 (34/35)",
+      "entrant": "bb861ead5106e54c",
       "points": 115.0,
       "players": [
         {

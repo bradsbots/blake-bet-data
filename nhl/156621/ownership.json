@@ -799,17 +799,17 @@
   "top": [
     {
       "rank": 1,
-      "name": "Roach713 (2/3)",
+      "entrant": "5e309c58e5c4891d",
       "points": 150.2
     },
     {
       "rank": 2,
-      "name": "Roach713 (3/3)",
+      "entrant": "5e309c58e5c4891d",
       "points": 149.3
     },
     {
       "rank": 3,
-      "name": "GregR10",
+      "entrant": "3fbe5d81ffa6eb0f",
       "points": 141.8
     }
   ],
@@ -823,7 +823,7 @@
   "winners": [
     {
       "rank": 1,
-      "name": "Roach713 (2/3)",
+      "entrant": "5e309c58e5c4891d",
       "points": 150.2,
       "players": [
         {
@@ -884,7 +884,7 @@
     },
     {
       "rank": 2,
-      "name": "Roach713 (3/3)",
+      "entrant": "5e309c58e5c4891d",
       "points": 149.3,
       "players": [
         {
@@ -945,7 +945,7 @@
     },
     {
       "rank": 3,
-      "name": "GregR10",
+      "entrant": "3fbe5d81ffa6eb0f",
       "points": 141.8,
       "players": [
         {
@@ -1006,7 +1006,7 @@
     },
     {
       "rank": 4,
-      "name": "Philtiger21 (23/35)",
+      "entrant": "6be99dc242a754e3",
       "points": 140.4,
       "players": [
         {
@@ -1067,7 +1067,7 @@
     },
     {
       "rank": 5,
-      "name": "brandyn907",
+      "entrant": "68e30d41a262cf21",
       "points": 137.8,
       "players": [
         {

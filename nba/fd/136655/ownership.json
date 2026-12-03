@@ -1849,17 +1849,17 @@
   "top": [
     {
       "rank": 1,
-      "name": "sroberto (32/50)",
+      "entrant": "e969a4e19ad7f3ac",
       "points": 447.0
     },
     {
       "rank": 2,
-      "name": "cryptoking0x (123/150)",
+      "entrant": "b37d16889497cf2a",
       "points": 445.7
     },
     {
       "rank": 3,
-      "name": "the_phantom_1 (113/150)",
+      "entrant": "c45fff35e77b7ef5",
       "points": 443.9
     }
   ],
@@ -1873,7 +1873,7 @@
   "winners": [
     {
       "rank": 1,
-      "name": "sroberto (32/50)",
+      "entrant": "e969a4e19ad7f3ac",
       "points": 447.0,
       "players": [
         {
@@ -1934,7 +1934,7 @@
     },
     {
       "rank": 2,
-      "name": "cryptoking0x (123/150)",
+      "entrant": "b37d16889497cf2a",
       "points": 445.7,
       "players": [
         {
@@ -1995,7 +1995,7 @@
     },
     {
       "rank": 3,
-      "name": "the_phantom_1 (113/150)",
+      "entrant": "c45fff35e77b7ef5",
       "points": 443.9,
       "players": [
         {
@@ -2056,7 +2056,7 @@
     },
     {
       "rank": 4,
-      "name": "thatstunna (109/150)",
+      "entrant": "1c3531daecc7f1cb",
       "points": 442.6,
       "players": [
         {
@@ -2117,7 +2117,7 @@
     },
     {
       "rank": 5,
-      "name": "dieltxx (19/19)",
+      "entrant": "2b6bc57202ffcf63",
       "points": 441.7,
       "players": [
         {

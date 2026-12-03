@@ -1359,17 +1359,17 @@
   "top": [
     {
       "rank": 1,
-      "name": "Italopg5 (2/2)",
+      "entrant": "41918c5515f6780f",
       "points": 310.5
     },
     {
       "rank": 2,
-      "name": "ShipMyMoney (39/50)",
+      "entrant": "a887a8c3f981d3f0",
       "points": 309.0
     },
     {
       "rank": 3,
-      "name": "bd6626 (1/2)",
+      "entrant": "7580f129ceb4b37d",
       "points": 308.0
     }
   ],
@@ -1383,7 +1383,7 @@
   "winners": [
     {
       "rank": 1,
-      "name": "Italopg5 (2/2)",
+      "entrant": "41918c5515f6780f",
       "points": 310.5,
       "players": [
         {
@@ -1438,7 +1438,7 @@
     },
     {
       "rank": 2,
-      "name": "ShipMyMoney (39/50)",
+      "entrant": "a887a8c3f981d3f0",
       "points": 309.0,
       "players": [
         {
@@ -1493,7 +1493,7 @@
     },
     {
       "rank": 3,
-      "name": "bd6626 (1/2)",
+      "entrant": "7580f129ceb4b37d",
       "points": 308.0,
       "players": [
         {
@@ -1548,7 +1548,7 @@
     },
     {
       "rank": 3,
-      "name": "badassbaylass",
+      "entrant": "d9bdcf97a427261f",
       "points": 308.0,
       "players": [
         {
@@ -1603,7 +1603,7 @@
     },
     {
       "rank": 5,
-      "name": "sbcousle (38/50)",
+      "entrant": "5ed0ebc533dd802a",
       "points": 304.0,
       "players": [
         {

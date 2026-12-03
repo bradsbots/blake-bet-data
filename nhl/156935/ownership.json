@@ -4465,17 +4465,17 @@
   "top": [
     {
       "rank": 1,
-      "name": "prettihunter3",
+      "entrant": "d5fa809cbef804af",
       "points": 177.0
     },
     {
       "rank": 2,
-      "name": "edavis44 (2/2)",
+      "entrant": "8aaca78634700152",
       "points": 174.0
     },
     {
       "rank": 3,
-      "name": "LesterNygaard",
+      "entrant": "f28a2eb7fe2e52f9",
       "points": 173.50002
     }
   ],
@@ -4489,7 +4489,7 @@
   "winners": [
     {
       "rank": 1,
-      "name": "prettihunter3",
+      "entrant": "d5fa809cbef804af",
       "points": 177.0,
       "players": [
         {
@@ -4550,7 +4550,7 @@
     },
     {
       "rank": 2,
-      "name": "edavis44 (2/2)",
+      "entrant": "8aaca78634700152",
       "points": 174.0,
       "players": [
         {
@@ -4611,7 +4611,7 @@
     },
     {
       "rank": 3,
-      "name": "LesterNygaard",
+      "entrant": "f28a2eb7fe2e52f9",
       "points": 173.50002,
       "players": [
         {
@@ -4672,7 +4672,7 @@
     },
     {
       "rank": 4,
-      "name": "RedFern2012",
+      "entrant": "c2dda62eb30a714e",
       "points": 172.80002,
       "players": [
         {
@@ -4733,7 +4733,7 @@
     },
     {
       "rank": 5,
-      "name": "zachdillon (1/5)",
+      "entrant": "584ffc85df4fe141",
       "points": 171.30002,
       "players": [
         {

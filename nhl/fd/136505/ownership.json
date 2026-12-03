@@ -2363,17 +2363,17 @@
   "top": [
     {
       "rank": 1,
-      "name": "ivymoose (31/46)",
+      "entrant": "e3a94c1a8257d444",
       "points": 225.6
     },
     {
       "rank": 2,
-      "name": "spongebob_squarepants (148/150)",
+      "entrant": "6f5b49200d65ba20",
       "points": 215.2
     },
     {
       "rank": 3,
-      "name": "tron1982 (4/6)",
+      "entrant": "0d32173fcaa3e1ff",
       "points": 209.8
     }
   ],
@@ -2387,7 +2387,7 @@
   "winners": [
     {
       "rank": 1,
-      "name": "ivymoose (31/46)",
+      "entrant": "e3a94c1a8257d444",
       "points": 225.6,
       "players": [
         {
@@ -2448,7 +2448,7 @@
     },
     {
       "rank": 2,
-      "name": "spongebob_squarepants (148/150)",
+      "entrant": "6f5b49200d65ba20",
       "points": 215.2,
       "players": [
         {
@@ -2509,7 +2509,7 @@
     },
     {
       "rank": 3,
-      "name": "tron1982 (4/6)",
+      "entrant": "0d32173fcaa3e1ff",
       "points": 209.8,
       "players": [
         {
@@ -2570,7 +2570,7 @@
     },
     {
       "rank": 4,
-      "name": "redkacheek (17/50)",
+      "entrant": "cd0d537d93d8b5ed",
       "points": 199.2,
       "players": [
         {
@@ -2631,7 +2631,7 @@
     },
     {
       "rank": 5,
-      "name": "levertical02 (77/150)",
+      "entrant": "8245d67a647d9531",
       "points": 191.1,
       "players": [
         {

@@ -3527,17 +3527,17 @@
   "top": [
     {
       "rank": 1,
-      "name": "CMACXIMUS (2/17)",
+      "entrant": "50a1247ec2a651f7",
       "points": 210.5
     },
     {
       "rank": 2,
-      "name": "CodyJJohnson (3/3)",
+      "entrant": "7a2d663a99f7978b",
       "points": 209.2
     },
     {
       "rank": 3,
-      "name": "Simplechef (73/150)",
+      "entrant": "d757b17d39cbe595",
       "points": 203.72
     }
   ],
@@ -3551,7 +3551,7 @@
   "winners": [
     {
       "rank": 1,
-      "name": "CMACXIMUS (2/17)",
+      "entrant": "50a1247ec2a651f7",
       "points": 210.5,
       "players": [
         {
@@ -3612,7 +3612,7 @@
     },
     {
       "rank": 2,
-      "name": "CodyJJohnson (3/3)",
+      "entrant": "7a2d663a99f7978b",
       "points": 209.2,
       "players": [
         {
@@ -3673,7 +3673,7 @@
     },
     {
       "rank": 3,
-      "name": "Simplechef (73/150)",
+      "entrant": "d757b17d39cbe595",
       "points": 203.72,
       "players": [
         {
@@ -3734,7 +3734,7 @@
     },
     {
       "rank": 4,
-      "name": "weatherman172 (17/150)",
+      "entrant": "f9ca8644595aa5e7",
       "points": 203.51999,
       "players": [
         {
@@ -3795,7 +3795,7 @@
     },
     {
       "rank": 5,
-      "name": "skywalka2000 (1/4)",
+      "entrant": "d342ba95de2f4dbe",
       "points": 202.95999,
       "players": [
         {

@@ -1400,17 +1400,17 @@
   "top": [
     {
       "rank": 1,
-      "name": "gators070 (3/3)",
+      "entrant": "7376bd2bb8dad75e",
       "points": 267.25
     },
     {
       "rank": 2,
-      "name": "jsindos2 (8/14)",
+      "entrant": "3739d231d1009617",
       "points": 262.25
     },
     {
       "rank": 3,
-      "name": "jsindos2 (11/14)",
+      "entrant": "3739d231d1009617",
       "points": 260.0
     }
   ],
@@ -1424,7 +1424,7 @@
   "winners": [
     {
       "rank": 1,
-      "name": "gators070 (3/3)",
+      "entrant": "7376bd2bb8dad75e",
       "points": 267.25,
       "players": [
         {
@@ -1479,7 +1479,7 @@
     },
     {
       "rank": 2,
-      "name": "jsindos2 (8/14)",
+      "entrant": "3739d231d1009617",
       "points": 262.25,
       "players": [
         {
@@ -1534,7 +1534,7 @@
     },
     {
       "rank": 3,
-      "name": "jsindos2 (11/14)",
+      "entrant": "3739d231d1009617",
       "points": 260.0,
       "players": [
         {
@@ -1589,7 +1589,7 @@
     },
     {
       "rank": 4,
-      "name": "msatch24",
+      "entrant": "9b7605626596b8e6",
       "points": 256.75,
       "players": [
         {
@@ -1644,7 +1644,7 @@
     },
     {
       "rank": 5,
-      "name": "chard888 (10/14)",
+      "entrant": "4b31a2041a71b535",
       "points": 256.0,
       "players": [
         {

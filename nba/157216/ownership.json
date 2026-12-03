@@ -2146,17 +2146,17 @@
   "top": [
     {
       "rank": 1,
-      "name": "hishboo (50/150)",
+      "entrant": "14b5338ae3387b31",
       "points": 349.0
     },
     {
       "rank": 2,
-      "name": "brolle75 (30/50)",
+      "entrant": "33f82fd68db82161",
       "points": 343.5
     },
     {
       "rank": 3,
-      "name": "cjackson82",
+      "entrant": "047f12403b3e903e",
       "points": 340.5
     }
   ],
@@ -2170,7 +2170,7 @@
   "winners": [
     {
       "rank": 1,
-      "name": "hishboo (50/150)",
+      "entrant": "14b5338ae3387b31",
       "points": 349.0,
       "players": [
         {
@@ -2225,7 +2225,7 @@
     },
     {
       "rank": 2,
-      "name": "brolle75 (30/50)",
+      "entrant": "33f82fd68db82161",
       "points": 343.5,
       "players": [
         {
@@ -2280,7 +2280,7 @@
     },
     {
       "rank": 3,
-      "name": "cjackson82",
+      "entrant": "047f12403b3e903e",
       "points": 340.5,
       "players": [
         {
@@ -2335,7 +2335,7 @@
     },
     {
       "rank": 4,
-      "name": "DFSdonkeyW (71/150)",
+      "entrant": "205863c700b146ef",
       "points": 336.75,
       "players": [
         {
@@ -2390,7 +2390,7 @@
     },
     {
       "rank": 5,
-      "name": "Hurliss (37/70)",
+      "entrant": "dae63682a3ae4794",
       "points": 334.0,
       "players": [
         {

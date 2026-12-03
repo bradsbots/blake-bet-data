@@ -1328,17 +1328,17 @@
   "top": [
     {
       "rank": 1,
-      "name": "tojoas (5/5)",
+      "entrant": "36ae9cdd05a9e110",
       "points": 286.4
     },
     {
       "rank": 2,
-      "name": "jabberjaww (11/20)",
+      "entrant": "26cf7698e8c601db",
       "points": 267.5
     },
     {
       "rank": 3,
-      "name": "t_vecchia9 (6/40)",
+      "entrant": "75e575573e3b3e26",
       "points": 265.1
     }
   ],
@@ -1352,7 +1352,7 @@
   "winners": [
     {
       "rank": 1,
-      "name": "tojoas (5/5)",
+      "entrant": "36ae9cdd05a9e110",
       "points": 286.4,
       "players": [
         {
@@ -1413,7 +1413,7 @@
     },
     {
       "rank": 2,
-      "name": "jabberjaww (11/20)",
+      "entrant": "26cf7698e8c601db",
       "points": 267.5,
       "players": [
         {
@@ -1474,7 +1474,7 @@
     },
     {
       "rank": 3,
-      "name": "t_vecchia9 (6/40)",
+      "entrant": "75e575573e3b3e26",
       "points": 265.1,
       "players": [
         {
@@ -1535,7 +1535,7 @@
     },
     {
       "rank": 4,
-      "name": "collins2285 (1/1)",
+      "entrant": "b7ba0e26b2dd30ec",
       "points": 263.2,
       "players": [
         {
@@ -1596,7 +1596,7 @@
     },
     {
       "rank": 5,
-      "name": "nikz847 (13/22)",
+      "entrant": "44e501707f46c95f",
       "points": 258.7,
       "players": [
         {

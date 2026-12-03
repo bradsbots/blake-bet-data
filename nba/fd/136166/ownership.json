@@ -3031,17 +3031,17 @@
   "top": [
     {
       "rank": 1,
-      "name": "bgreseth13 (150/150)",
+      "entrant": "91794c4753eff97b",
       "points": 437.6
     },
     {
       "rank": 2,
-      "name": "squirrelpatrol (90/150)",
+      "entrant": "cd199ce87cd2bdec",
       "points": 431.7
     },
     {
       "rank": 3,
-      "name": "mcmuncher (53/150)",
+      "entrant": "d5afae0111ea361d",
       "points": 429.4
     }
   ],
@@ -3055,7 +3055,7 @@
   "winners": [
     {
       "rank": 1,
-      "name": "bgreseth13 (150/150)",
+      "entrant": "91794c4753eff97b",
       "points": 437.6,
       "players": [
         {
@@ -3116,7 +3116,7 @@
     },
     {
       "rank": 2,
-      "name": "squirrelpatrol (90/150)",
+      "entrant": "cd199ce87cd2bdec",
       "points": 431.7,
       "players": [
         {
@@ -3177,7 +3177,7 @@
     },
     {
       "rank": 3,
-      "name": "mcmuncher (53/150)",
+      "entrant": "d5afae0111ea361d",
       "points": 429.4,
       "players": [
         {
@@ -3238,7 +3238,7 @@
     },
     {
       "rank": 4,
-      "name": "squirrelpatrol (52/150)",
+      "entrant": "cd199ce87cd2bdec",
       "points": 429.1,
       "players": [
         {
@@ -3299,7 +3299,7 @@
     },
     {
       "rank": 4,
-      "name": "lonehixx (120/150)",
+      "entrant": "58615afce101b76d",
       "points": 429.1,
       "players": [
         {

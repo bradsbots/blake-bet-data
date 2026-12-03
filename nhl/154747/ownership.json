@@ -3959,17 +3959,17 @@
   "top": [
     {
       "rank": 1,
-      "name": "wiseowl00 (44/64)",
+      "entrant": "eb63f96b62cf4f92",
       "points": 215.0
     },
     {
       "rank": 2,
-      "name": "ruff_endz14 (5/10)",
+      "entrant": "c65228fc8db94d47",
       "points": 209.9
     },
     {
       "rank": 3,
-      "name": "souperdg (15/35)",
+      "entrant": "4445fda0e58cc219",
       "points": 207.9
     }
   ],
@@ -3983,7 +3983,7 @@
   "winners": [
     {
       "rank": 1,
-      "name": "wiseowl00 (44/64)",
+      "entrant": "eb63f96b62cf4f92",
       "points": 215.0,
       "players": [
         {
@@ -4044,7 +4044,7 @@
     },
     {
       "rank": 2,
-      "name": "ruff_endz14 (5/10)",
+      "entrant": "c65228fc8db94d47",
       "points": 209.9,
       "players": [
         {
@@ -4105,7 +4105,7 @@
     },
     {
       "rank": 3,
-      "name": "souperdg (15/35)",
+      "entrant": "4445fda0e58cc219",
       "points": 207.9,
       "players": [
         {
@@ -4166,7 +4166,7 @@
     },
     {
       "rank": 4,
-      "name": "micheletmatt (7/7)",
+      "entrant": "0f3ffeb2c7549246",
       "points": 204.29999,
       "players": [
         {
@@ -4227,7 +4227,7 @@
     },
     {
       "rank": 5,
-      "name": "scorpionv (1/20)",
+      "entrant": "232f65c4addbeab1",
       "points": 203.4,
       "players": [
         {

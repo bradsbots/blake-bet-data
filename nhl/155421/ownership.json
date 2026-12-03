@@ -3547,17 +3547,17 @@
   "top": [
     {
       "rank": 1,
-      "name": "papas1175",
+      "entrant": "8781bfee4fcb3619",
       "points": 189.70001
     },
     {
       "rank": 2,
-      "name": "souperdg (9/20)",
+      "entrant": "4445fda0e58cc219",
       "points": 183.79999
     },
     {
       "rank": 3,
-      "name": "bizzell88 (46/52)",
+      "entrant": "59021dc86732acc4",
       "points": 175.79999
     }
   ],
@@ -3571,7 +3571,7 @@
   "winners": [
     {
       "rank": 1,
-      "name": "papas1175",
+      "entrant": "8781bfee4fcb3619",
       "points": 189.70001,
       "players": [
         {
@@ -3632,7 +3632,7 @@
     },
     {
       "rank": 2,
-      "name": "souperdg (9/20)",
+      "entrant": "4445fda0e58cc219",
       "points": 183.79999,
       "players": [
         {
@@ -3693,7 +3693,7 @@
     },
     {
       "rank": 3,
-      "name": "bizzell88 (46/52)",
+      "entrant": "59021dc86732acc4",
       "points": 175.79999,
       "players": [
         {
@@ -3754,7 +3754,7 @@
     },
     {
       "rank": 4,
-      "name": "HossDaBeast (4/17)",
+      "entrant": "0de5afdceaaabfa2",
       "points": 174.40001,
       "players": [
         {
@@ -3815,7 +3815,7 @@
     },
     {
       "rank": 5,
-      "name": "ArtfulPossum (28/38)",
+      "entrant": "40dc1beb66db956c",
       "points": 173.0,
       "players": [
         {

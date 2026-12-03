@@ -2728,17 +2728,17 @@
   "top": [
     {
       "rank": 1,
-      "name": "mbhabes (38/100)",
+      "entrant": "100981df0f611c52",
       "points": 161.5
     },
     {
       "rank": 2,
-      "name": "bkreider (19/123)",
+      "entrant": "d6cf105c98f1c297",
       "points": 159.4
     },
     {
       "rank": 3,
-      "name": "kjr32 (2/4)",
+      "entrant": "e4cc6d131818bd51",
       "points": 158.0
     }
   ],
@@ -2752,7 +2752,7 @@
   "winners": [
     {
       "rank": 1,
-      "name": "mbhabes (38/100)",
+      "entrant": "100981df0f611c52",
       "points": 161.5,
       "players": [
         {
@@ -2813,7 +2813,7 @@
     },
     {
       "rank": 2,
-      "name": "bkreider (19/123)",
+      "entrant": "d6cf105c98f1c297",
       "points": 159.4,
       "players": [
         {
@@ -2874,7 +2874,7 @@
     },
     {
       "rank": 3,
-      "name": "kjr32 (2/4)",
+      "entrant": "e4cc6d131818bd51",
       "points": 158.0,
       "players": [
         {
@@ -2935,7 +2935,7 @@
     },
     {
       "rank": 4,
-      "name": "ShwayneFlanagan3 (30/30)",
+      "entrant": "6706f2cb3b5e74ca",
       "points": 150.9,
       "players": [
         {
@@ -2996,7 +2996,7 @@
     },
     {
       "rank": 5,
-      "name": "tommienation1 (13/100)",
+      "entrant": "bb861ead5106e54c",
       "points": 150.6,
       "players": [
         {
