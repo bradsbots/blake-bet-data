@@ -1,1 +1,1 @@
-[]
+[{"at":"2026-12-03T00:20:05+00:00","team":"MTL","player":{"name":"Alexandre Texier","dkId":45181465,"salary":3200},"kind":"demotion","from":{"group":"f3","pp":"pp2"},"to":{"group":"f4","pp":"pp2"},"minutesToPuckDrop":9},{"at":"2026-12-03T00:20:05+00:00","team":"MTL","player":{"name":"Josh Anderson","dkId":45181467,"salary":3100},"kind":"promotion","from":{"group":"f4","pp":null},"to":{"group":"f3","pp":null},"minutesToPuckDrop":9}]
