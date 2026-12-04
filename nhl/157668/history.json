@@ -1,0 +1,433 @@
+{
+  "sport": "nhl",
+  "slate": "157668",
+  "date": "2026-12-03",
+  "contest": {
+    "id": 198463381,
+    "label": "NHL $30K Overload [$10K to 1st]",
+    "entries": 1764
+  },
+  "generatedAt": "2026-12-04T09:40:32.852Z",
+  "winner": {
+    "rank": 1,
+    "entrant": "170f9149db141054",
+    "points": 231.9,
+    "salary": 49800,
+    "players": [
+      {
+        "slot": "C",
+        "id": 45197835,
+        "name": "Mika Zibanejad",
+        "team": "NYR",
+        "pos": "C",
+        "salary": 6500,
+        "fpts": 29.3,
+        "own": 8.61
+      },
+      {
+        "slot": "C",
+        "id": 45197857,
+        "name": "J.T. Miller",
+        "team": "NYR",
+        "pos": "C",
+        "salary": 5300,
+        "fpts": 39.3,
+        "own": 10.6
+      },
+      {
+        "slot": "W",
+        "id": 45198139,
+        "name": "Alexis Lafreniere",
+        "team": "NYR",
+        "pos": "W",
+        "salary": 5800,
+        "fpts": 37.5,
+        "own": 8.73
+      },
+      {
+        "slot": "W",
+        "id": 45198263,
+        "name": "Will Cuylle",
+        "team": "NYR",
+        "pos": "W",
+        "salary": 3700,
+        "fpts": 28,
+        "own": 6.63
+      },
+      {
+        "slot": "W",
+        "id": 45198265,
+        "name": "Tye Kartye",
+        "team": "NYR",
+        "pos": "W",
+        "salary": 3700,
+        "fpts": 19.3,
+        "own": 5.5
+      },
+      {
+        "slot": "D",
+        "id": 45198639,
+        "name": "Adam Fox",
+        "team": "NYR",
+        "pos": "D",
+        "salary": 6200,
+        "fpts": 10,
+        "own": 9.75
+      },
+      {
+        "slot": "D",
+        "id": 45198677,
+        "name": "Shea Theodore",
+        "team": "VGK",
+        "pos": "D",
+        "salary": 4400,
+        "fpts": 28.8,
+        "own": 9.19
+      },
+      {
+        "slot": "G",
+        "id": 45199071,
+        "name": "Scott Wedgewood",
+        "team": "COL",
+        "pos": "G",
+        "salary": 8100,
+        "fpts": 31.7,
+        "own": 5.05
+      },
+      {
+        "slot": "UTIL",
+        "id": 45198127,
+        "name": "Filip Forsberg",
+        "team": "NSH",
+        "pos": "W",
+        "salary": 6100,
+        "fpts": 8,
+        "own": 14.57
+      }
+    ]
+  },
+  "optimal": {
+    "points": 293,
+    "salary": 49500,
+    "players": [
+      {
+        "slot": "C",
+        "id": 45197857,
+        "name": "J.T. Miller",
+        "team": "NYR",
+        "pos": "C",
+        "salary": 5300,
+        "fpts": 39.3,
+        "own": 10.6
+      },
+      {
+        "slot": "C",
+        "id": 45197817,
+        "name": "Connor McDavid",
+        "team": "EDM",
+        "pos": "C",
+        "salary": 9200,
+        "fpts": 33.3,
+        "own": 16.5
+      },
+      {
+        "slot": "W",
+        "id": 45198139,
+        "name": "Alexis Lafreniere",
+        "team": "NYR",
+        "pos": "W",
+        "salary": 5800,
+        "fpts": 37.5,
+        "own": 8.73
+      },
+      {
+        "slot": "W",
+        "id": 45198163,
+        "name": "Steven Stamkos",
+        "team": "NSH",
+        "pos": "W",
+        "salary": 5100,
+        "fpts": 31,
+        "own": 16.05
+      },
+      {
+        "slot": "W",
+        "id": 45198183,
+        "name": "Vasily Podkolzin",
+        "team": "EDM",
+        "pos": "W",
+        "salary": 4700,
+        "fpts": 30.8,
+        "own": 6.46
+      },
+      {
+        "slot": "D",
+        "id": 45198705,
+        "name": "Mattias Samuelsson",
+        "team": "BUF",
+        "pos": "D",
+        "salary": 3700,
+        "fpts": 24.3,
+        "own": 4.31
+      },
+      {
+        "slot": "D",
+        "id": 45198677,
+        "name": "Shea Theodore",
+        "team": "VGK",
+        "pos": "D",
+        "salary": 4400,
+        "fpts": 28.8,
+        "own": 9.19
+      },
+      {
+        "slot": "G",
+        "id": 45199080,
+        "name": "Ukko-Pekka Luukkonen",
+        "team": "BUF",
+        "pos": "G",
+        "salary": 8000,
+        "fpts": 37.5,
+        "own": 4.25
+      },
+      {
+        "slot": "UTIL",
+        "id": 45198305,
+        "name": "Jonathan Marchessault",
+        "team": "NSH",
+        "pos": "W",
+        "salary": 3300,
+        "fpts": 30.5,
+        "own": 4.59
+      }
+    ],
+    "assumedZero": 313
+  },
+  "paper": {
+    "variant": "stack",
+    "lineup": 4,
+    "finish": 940,
+    "pctile": 46.71,
+    "points": 92,
+    "salary": 49800,
+    "players": [
+      {
+        "slot": "C",
+        "id": 45197905,
+        "name": "Jiri Kulich",
+        "team": "BUF",
+        "pos": "C",
+        "salary": 3800,
+        "fpts": 9.5,
+        "own": 15.47
+      },
+      {
+        "slot": "C",
+        "id": 45197827,
+        "name": "Jack Eichel",
+        "team": "VGK",
+        "pos": "C",
+        "salary": 7400,
+        "fpts": 17.1,
+        "own": 12.02
+      },
+      {
+        "slot": "W",
+        "id": 45198119,
+        "name": "Timo Meier",
+        "team": "NJD",
+        "pos": "W",
+        "salary": 6300,
+        "fpts": 12.6,
+        "own": 2.44
+      },
+      {
+        "slot": "W",
+        "id": 45198207,
+        "name": "Connor Brown",
+        "team": "NJD",
+        "pos": "W",
+        "salary": 4300,
+        "fpts": 14.3,
+        "own": 2.72
+      },
+      {
+        "slot": "W",
+        "id": 45198151,
+        "name": "Jack Quinn",
+        "team": "BUF",
+        "pos": "W",
+        "salary": 5400,
+        "fpts": 5.6,
+        "own": 8.96
+      },
+      {
+        "slot": "D",
+        "id": 45198671,
+        "name": "Dougie Hamilton",
+        "team": "NJD",
+        "pos": "D",
+        "salary": 4600,
+        "fpts": 4.1,
+        "own": 0.63
+      },
+      {
+        "slot": "D",
+        "id": 45198647,
+        "name": "Rasmus Dahlin",
+        "team": "BUF",
+        "pos": "D",
+        "salary": 5800,
+        "fpts": 6.3,
+        "own": 15.93
+      },
+      {
+        "slot": "G",
+        "id": 45199088,
+        "name": "Jesper Wallstedt",
+        "team": "MIN",
+        "pos": "G",
+        "salary": 7900,
+        "fpts": 19.5,
+        "own": 6.52
+      },
+      {
+        "slot": "UTIL",
+        "id": 45198211,
+        "name": "Matt Coronato",
+        "team": "CGY",
+        "pos": "W",
+        "salary": 4300,
+        "fpts": 3,
+        "own": 7.76
+      }
+    ],
+    "money": {
+      "fee": 20,
+      "one": {
+        "won": 0,
+        "net": -20
+      },
+      "oneDefaults": {
+        "won": 0,
+        "net": -20
+      },
+      "portfolio": {
+        "n": 20,
+        "won": 30,
+        "net": -370,
+        "cashed": 1
+      }
+    }
+  },
+  "observationOnly": false,
+  "stacks": {
+    "winner": {
+      "teams": {
+        "NYR": 6,
+        "COL": 1,
+        "NSH": 1,
+        "VGK": 1
+      },
+      "games": {
+        "SJS@NYR": 6,
+        "CHI@NSH": 1,
+        "COL@DET": 1,
+        "UTA@VGK": 1
+      },
+      "nGames": 4,
+      "lines": {
+        "NYR f2": 3,
+        "NYR f1": 2
+      },
+      "pp": {
+        "NYR pp1": 4
+      },
+      "goalie": {
+        "team": "COL",
+        "opposing": 0
+      },
+      "summary": [
+        "NYR 6",
+        "NYR f2 ×3",
+        "NYR f1 ×2",
+        "NYR pp1 ×4",
+        "G COL",
+        "4 games"
+      ]
+    },
+    "optimal": {
+      "teams": {
+        "BUF": 2,
+        "EDM": 2,
+        "NSH": 2,
+        "NYR": 2,
+        "VGK": 1
+      },
+      "games": {
+        "BUF@CGY": 2,
+        "CHI@NSH": 2,
+        "SJS@NYR": 2,
+        "WSH@EDM": 2,
+        "UTA@VGK": 1
+      },
+      "nGames": 5,
+      "lines": {
+        "EDM f1": 2,
+        "NYR f2": 2
+      },
+      "pp": {
+        "NSH pp1": 2,
+        "NYR pp1": 2
+      },
+      "goalie": {
+        "team": "BUF",
+        "opposing": 0
+      },
+      "summary": [
+        "BUF 2 · EDM 2 · NSH 2 · NYR 2",
+        "EDM f1 ×2",
+        "NYR f2 ×2",
+        "NSH pp1 ×2",
+        "NYR pp1 ×2",
+        "G BUF",
+        "5 games"
+      ]
+    },
+    "paper": {
+      "teams": {
+        "BUF": 3,
+        "NJD": 3,
+        "CGY": 1,
+        "MIN": 1,
+        "VGK": 1
+      },
+      "games": {
+        "BUF@CGY": 4,
+        "NJD@OTT": 3,
+        "MIN@LAK": 1,
+        "UTA@VGK": 1
+      },
+      "nGames": 4,
+      "lines": {
+        "NJD f1": 2
+      },
+      "pp": {
+        "BUF pp1": 3,
+        "NJD pp1": 2
+      },
+      "goalie": {
+        "team": "MIN",
+        "opposing": 0
+      },
+      "summary": [
+        "BUF 3 · NJD 3",
+        "NJD f1 ×2",
+        "BUF pp1 ×3",
+        "NJD pp1 ×2",
+        "G MIN",
+        "4 games"
+      ]
+    }
+  }
+}
