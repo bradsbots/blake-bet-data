@@ -1,0 +1,383 @@
+{
+  "sport": "nba",
+  "site": "fd",
+  "slate": "137533",
+  "date": "2026-12-03",
+  "contest": {
+    "id": 281868864,
+    "label": "$100K Thu NBA Shot ($20K to 1st)",
+    "entries": 11692
+  },
+  "generatedAt": "2026-12-04T23:09:39.838Z",
+  "winner": {
+    "rank": 1,
+    "entrant": "db5c15f7458c0ba6",
+    "points": 397.6,
+    "salary": 59900,
+    "players": [
+      {
+        "slot": "PG",
+        "id": 157812,
+        "name": "Davion Mitchell",
+        "team": "MIA",
+        "pos": "PG",
+        "salary": 6700,
+        "fpts": 43.4,
+        "own": 30.92
+      },
+      {
+        "slot": "SG",
+        "id": 248938,
+        "name": "Darryn Peterson",
+        "team": "UTA",
+        "pos": "SG",
+        "salary": 6500,
+        "fpts": 47.9,
+        "own": 29.19
+      },
+      {
+        "slot": "SF",
+        "id": 145539,
+        "name": "Deni Avdija",
+        "team": "POR",
+        "pos": "PF/SF",
+        "salary": 9400,
+        "fpts": 49.6,
+        "own": 34.07
+      },
+      {
+        "slot": "PF",
+        "id": 80821,
+        "name": "Jarrett Allen",
+        "team": "CLE",
+        "pos": "C/PF",
+        "salary": 6800,
+        "fpts": 43.9,
+        "own": 41.24
+      },
+      {
+        "slot": "C",
+        "id": 80817,
+        "name": "Bam Adebayo",
+        "team": "MIA",
+        "pos": "C",
+        "salary": 8300,
+        "fpts": 55.1,
+        "own": 40.04
+      },
+      {
+        "slot": "G/F",
+        "id": 9644,
+        "name": "James Harden",
+        "team": "CLE",
+        "pos": "PG",
+        "salary": 7300,
+        "fpts": 36.5,
+        "own": 30.22
+      },
+      {
+        "slot": "F/C",
+        "id": 110340,
+        "name": "Jaxson Hayes",
+        "team": "UTA",
+        "pos": "C",
+        "salary": 4500,
+        "fpts": 41.5,
+        "own": 5.88
+      },
+      {
+        "slot": "UTIL",
+        "id": 228119,
+        "name": "Ace Bailey",
+        "team": "UTA",
+        "pos": "SF/SG",
+        "salary": 5600,
+        "fpts": 38.6,
+        "own": 22.48
+      },
+      {
+        "slot": "UTIL",
+        "id": 188447,
+        "name": "Toumani Camara",
+        "team": "POR",
+        "pos": "SF/PF",
+        "salary": 4800,
+        "fpts": 41.1,
+        "own": 21.58
+      }
+    ]
+  },
+  "optimal": {
+    "points": 407.4,
+    "salary": 59700,
+    "players": [
+      {
+        "slot": "PG",
+        "id": 157812,
+        "name": "Davion Mitchell",
+        "team": "MIA",
+        "pos": "PG",
+        "salary": 6700,
+        "fpts": 43.4,
+        "own": 30.92
+      },
+      {
+        "slot": "SG",
+        "id": 248938,
+        "name": "Darryn Peterson",
+        "team": "UTA",
+        "pos": "SG",
+        "salary": 6500,
+        "fpts": 47.9,
+        "own": 29.19
+      },
+      {
+        "slot": "SF",
+        "id": 228119,
+        "name": "Ace Bailey",
+        "team": "UTA",
+        "pos": "SF/SG",
+        "salary": 5600,
+        "fpts": 38.6,
+        "own": 22.48
+      },
+      {
+        "slot": "PF",
+        "id": 248945,
+        "name": "AJ Dybantsa",
+        "team": "WAS",
+        "pos": "SF/PF",
+        "salary": 7100,
+        "fpts": 46.3,
+        "own": 20.51
+      },
+      {
+        "slot": "C",
+        "id": 110340,
+        "name": "Jaxson Hayes",
+        "team": "UTA",
+        "pos": "C",
+        "salary": 4500,
+        "fpts": 41.5,
+        "own": 5.88
+      },
+      {
+        "slot": "G/F",
+        "id": 145539,
+        "name": "Deni Avdija",
+        "team": "POR",
+        "pos": "PF/SF",
+        "salary": 9400,
+        "fpts": 49.6,
+        "own": 34.07
+      },
+      {
+        "slot": "F/C",
+        "id": 188447,
+        "name": "Toumani Camara",
+        "team": "POR",
+        "pos": "SF/PF",
+        "salary": 4800,
+        "fpts": 41.1,
+        "own": 21.58
+      },
+      {
+        "slot": "UTIL",
+        "id": 80817,
+        "name": "Bam Adebayo",
+        "team": "MIA",
+        "pos": "C",
+        "salary": 8300,
+        "fpts": 55.1,
+        "own": 40.04
+      },
+      {
+        "slot": "UTIL",
+        "id": 80821,
+        "name": "Jarrett Allen",
+        "team": "CLE",
+        "pos": "C/PF",
+        "salary": 6800,
+        "fpts": 43.9,
+        "own": 41.24
+      }
+    ],
+    "assumedZero": 33
+  },
+  "paper": {
+    "variant": "defaults",
+    "lineup": 1,
+    "finish": 8901,
+    "pctile": 23.76,
+    "points": 294.3,
+    "salary": 60000,
+    "players": [
+      {
+        "slot": "PG",
+        "id": 157905,
+        "name": "Josh Giddey",
+        "team": "CHI",
+        "pos": "PG",
+        "salary": 6900,
+        "fpts": 29.9,
+        "own": 46.63
+      },
+      {
+        "slot": "SG",
+        "id": 14509,
+        "name": "Klay Thompson",
+        "team": "MIA",
+        "pos": "SG",
+        "salary": 4400,
+        "fpts": 23.3,
+        "own": 24.61
+      },
+      {
+        "slot": "SF",
+        "id": 203761,
+        "name": "Matas Buzelis",
+        "team": "CHI",
+        "pos": "SF/PF",
+        "salary": 6200,
+        "fpts": 30.3,
+        "own": 38.09
+      },
+      {
+        "slot": "PF",
+        "id": 40199,
+        "name": "Giannis Antetokounmpo",
+        "team": "MIA",
+        "pos": "PF",
+        "salary": 11600,
+        "fpts": 51.1,
+        "own": 41.9
+      },
+      {
+        "slot": "C",
+        "id": 145322,
+        "name": "Jalen Smith",
+        "team": "CHI",
+        "pos": "C",
+        "salary": 5800,
+        "fpts": 33,
+        "own": 52.03
+      },
+      {
+        "slot": "G/F",
+        "id": 66113,
+        "name": "Donovan Mitchell",
+        "team": "CLE",
+        "pos": "SG",
+        "salary": 9000,
+        "fpts": 45.2,
+        "own": 40.22
+      },
+      {
+        "slot": "F/C",
+        "id": 171761,
+        "name": "Peyton Watson",
+        "team": "CLE",
+        "pos": "SF/PF",
+        "salary": 5300,
+        "fpts": 34.8,
+        "own": 23.94
+      },
+      {
+        "slot": "UTIL",
+        "id": 110344,
+        "name": "Ja Morant",
+        "team": "POR",
+        "pos": "PG/SG",
+        "salary": 6500,
+        "fpts": 19.2,
+        "own": 35.09
+      },
+      {
+        "slot": "UTIL",
+        "id": 188413,
+        "name": "Brice Sensabaugh",
+        "team": "UTA",
+        "pos": "SF/PF",
+        "salary": 4300,
+        "fpts": 27.5,
+        "own": 46.51
+      }
+    ],
+    "money": {
+      "fee": 9,
+      "one": {
+        "won": 0,
+        "net": -9
+      },
+      "oneDefaults": {
+        "won": 0,
+        "net": -9
+      },
+      "portfolio": {
+        "n": 3,
+        "won": 17,
+        "net": -10,
+        "cashed": 1
+      }
+    }
+  },
+  "observationOnly": true,
+  "stacks": {
+    "winner": {
+      "teams": {
+        "UTA": 3,
+        "CLE": 2,
+        "MIA": 2,
+        "POR": 2
+      },
+      "games": {
+        "UTA@POR": 5,
+        "CLE@CHI": 2,
+        "WAS@MIA": 2
+      },
+      "nGames": 3,
+      "summary": [
+        "UTA 3 · CLE 2 · MIA 2 · POR 2",
+        "3 games"
+      ]
+    },
+    "optimal": {
+      "teams": {
+        "UTA": 3,
+        "MIA": 2,
+        "POR": 2,
+        "CLE": 1,
+        "WAS": 1
+      },
+      "games": {
+        "UTA@POR": 5,
+        "WAS@MIA": 3,
+        "CLE@CHI": 1
+      },
+      "nGames": 3,
+      "summary": [
+        "UTA 3 · MIA 2 · POR 2",
+        "3 games"
+      ]
+    },
+    "paper": {
+      "teams": {
+        "CHI": 3,
+        "CLE": 2,
+        "MIA": 2,
+        "POR": 1,
+        "UTA": 1
+      },
+      "games": {
+        "CLE@CHI": 5,
+        "UTA@POR": 2,
+        "WAS@MIA": 2
+      },
+      "nGames": 3,
+      "summary": [
+        "CHI 3 · CLE 2 · MIA 2",
+        "3 games"
+      ]
+    }
+  }
+}

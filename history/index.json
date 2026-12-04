@@ -1,6 +1,25 @@
 [
   {
     "sport": "nba",
+    "site": "fd",
+    "slate": "137533",
+    "date": "2026-12-03",
+    "label": "$100K Thu NBA Shot ($20K to 1st)",
+    "contestId": 281868864,
+    "entries": 11692,
+    "winnerPoints": 397.6,
+    "optimalPoints": 407.4,
+    "paperPoints": 294.3,
+    "paperPctile": 23.76,
+    "paperNet1": -9,
+    "paperNet1Defaults": -9,
+    "portfolioNet": -10,
+    "portfolioCashed": 1,
+    "portfolioN": 3,
+    "observationOnly": true
+  },
+  {
+    "sport": "nba",
     "slate": "157741",
     "date": "2026-12-03",
     "label": "NBA $150K Fadeaway [$50K to 1st]",
