@@ -1,0 +1,350 @@
+{
+  "sport": "nba",
+  "slate": "157741",
+  "date": "2026-12-03",
+  "contest": {
+    "id": 198473306,
+    "label": "NBA $150K Fadeaway [$50K to 1st]",
+    "entries": 9803
+  },
+  "generatedAt": "2026-12-04T09:40:19.625Z",
+  "winner": {
+    "rank": 1,
+    "entrant": "5ed0ebc533dd802a",
+    "points": 327.5,
+    "salary": 50000,
+    "players": [
+      {
+        "slot": "PG",
+        "id": 45196521,
+        "name": "James Harden",
+        "team": "CLE",
+        "pos": "PG",
+        "salary": 7500,
+        "fpts": 40.25,
+        "own": 24.17
+      },
+      {
+        "slot": "SG",
+        "id": 45196614,
+        "name": "Klay Thompson",
+        "team": "MIA",
+        "pos": "SG",
+        "salary": 5000,
+        "fpts": 25.5,
+        "own": 24.65
+      },
+      {
+        "slot": "SF",
+        "id": 45196545,
+        "name": "AJ Dybantsa",
+        "team": "WAS",
+        "pos": "SF",
+        "salary": 6800,
+        "fpts": 49.5,
+        "own": 27.47
+      },
+      {
+        "slot": "PF",
+        "id": 45196586,
+        "name": "Jalen Smith",
+        "team": "CHI",
+        "pos": "PF",
+        "salary": 5800,
+        "fpts": 36,
+        "own": 55.14
+      },
+      {
+        "slot": "C",
+        "id": 45196514,
+        "name": "Bam Adebayo",
+        "team": "MIA",
+        "pos": "C",
+        "salary": 8100,
+        "fpts": 57.25,
+        "own": 20.53
+      },
+      {
+        "slot": "G",
+        "id": 45196557,
+        "name": "Kyshawn George",
+        "team": "WAS",
+        "pos": "SG",
+        "salary": 6500,
+        "fpts": 46.5,
+        "own": 20.02
+      },
+      {
+        "slot": "F",
+        "id": 45196604,
+        "name": "Buddy Hield",
+        "team": "CHI",
+        "pos": "SG",
+        "salary": 5400,
+        "fpts": 32,
+        "own": 16.55
+      },
+      {
+        "slot": "UTIL",
+        "id": 45196619,
+        "name": "Jaxson Hayes",
+        "team": "UTA",
+        "pos": "C",
+        "salary": 4900,
+        "fpts": 40.5,
+        "own": 2.12
+      }
+    ]
+  },
+  "optimal": {
+    "points": 349.25,
+    "salary": 49700,
+    "players": [
+      {
+        "slot": "PG",
+        "id": 45196701,
+        "name": "Tre Johnson",
+        "team": "WAS",
+        "pos": "PG",
+        "salary": 3500,
+        "fpts": 29.25,
+        "own": 0.14
+      },
+      {
+        "slot": "SG",
+        "id": 45196557,
+        "name": "Kyshawn George",
+        "team": "WAS",
+        "pos": "SG",
+        "salary": 6500,
+        "fpts": 46.5,
+        "own": 20.02
+      },
+      {
+        "slot": "SF",
+        "id": 45196545,
+        "name": "AJ Dybantsa",
+        "team": "WAS",
+        "pos": "SF",
+        "salary": 6800,
+        "fpts": 49.5,
+        "own": 27.47
+      },
+      {
+        "slot": "PF",
+        "id": 45196510,
+        "name": "Anthony Davis",
+        "team": "WAS",
+        "pos": "PF",
+        "salary": 8700,
+        "fpts": 51,
+        "own": 26.78
+      },
+      {
+        "slot": "C",
+        "id": 45196514,
+        "name": "Bam Adebayo",
+        "team": "MIA",
+        "pos": "C",
+        "salary": 8100,
+        "fpts": 57.25,
+        "own": 20.53
+      },
+      {
+        "slot": "G",
+        "id": 45196597,
+        "name": "Scoot Henderson",
+        "team": "POR",
+        "pos": "PG",
+        "salary": 5500,
+        "fpts": 35.25,
+        "own": 7.48
+      },
+      {
+        "slot": "F",
+        "id": 45196590,
+        "name": "Toumani Camara",
+        "team": "POR",
+        "pos": "SF",
+        "salary": 5700,
+        "fpts": 40,
+        "own": 5.59
+      },
+      {
+        "slot": "UTIL",
+        "id": 45196619,
+        "name": "Jaxson Hayes",
+        "team": "UTA",
+        "pos": "C",
+        "salary": 4900,
+        "fpts": 40.5,
+        "own": 2.12
+      }
+    ],
+    "assumedZero": 33
+  },
+  "paper": {
+    "variant": "defaults",
+    "lineup": 1,
+    "finish": 6261,
+    "pctile": 35.69,
+    "points": 245.75,
+    "salary": 50000,
+    "players": [
+      {
+        "slot": "PG",
+        "id": 45196521,
+        "name": "James Harden",
+        "team": "CLE",
+        "pos": "PG",
+        "salary": 7500,
+        "fpts": 40.25,
+        "own": 24.17
+      },
+      {
+        "slot": "SG",
+        "id": 45196614,
+        "name": "Klay Thompson",
+        "team": "MIA",
+        "pos": "SG",
+        "salary": 5000,
+        "fpts": 25.5,
+        "own": 24.65
+      },
+      {
+        "slot": "SF",
+        "id": 45196621,
+        "name": "Pelle Larsson",
+        "team": "MIA",
+        "pos": "SG",
+        "salary": 4600,
+        "fpts": 5.75,
+        "own": 21.81
+      },
+      {
+        "slot": "PF",
+        "id": 45196586,
+        "name": "Jalen Smith",
+        "team": "CHI",
+        "pos": "PF",
+        "salary": 5800,
+        "fpts": 36,
+        "own": 55.14
+      },
+      {
+        "slot": "C",
+        "id": 45196563,
+        "name": "Jarrett Allen",
+        "team": "CLE",
+        "pos": "C",
+        "salary": 6400,
+        "fpts": 44,
+        "own": 33.43
+      },
+      {
+        "slot": "G",
+        "id": 45196507,
+        "name": "Donovan Mitchell",
+        "team": "CLE",
+        "pos": "SG",
+        "salary": 8800,
+        "fpts": 43.5,
+        "own": 25.37
+      },
+      {
+        "slot": "F",
+        "id": 45196579,
+        "name": "Matas Buzelis",
+        "team": "CHI",
+        "pos": "PF",
+        "salary": 6000,
+        "fpts": 29.5,
+        "own": 40.13
+      },
+      {
+        "slot": "UTIL",
+        "id": 45196582,
+        "name": "Ja Morant",
+        "team": "POR",
+        "pos": "PG",
+        "salary": 5900,
+        "fpts": 21.25,
+        "own": 60.89
+      }
+    ],
+    "money": {
+      "fee": 18,
+      "one": {
+        "won": 0,
+        "net": -18
+      },
+      "oneDefaults": {
+        "won": 0,
+        "net": -18
+      },
+      "portfolio": {
+        "n": 20,
+        "won": 100,
+        "net": -260,
+        "cashed": 3
+      }
+    }
+  },
+  "observationOnly": true,
+  "stacks": {
+    "winner": {
+      "teams": {
+        "CHI": 2,
+        "MIA": 2,
+        "WAS": 2,
+        "CLE": 1,
+        "UTA": 1
+      },
+      "games": {
+        "WAS@MIA": 4,
+        "CLE@CHI": 3,
+        "UTA@POR": 1
+      },
+      "nGames": 3,
+      "summary": [
+        "CHI 2 · MIA 2 · WAS 2",
+        "3 games"
+      ]
+    },
+    "optimal": {
+      "teams": {
+        "WAS": 4,
+        "POR": 2,
+        "MIA": 1,
+        "UTA": 1
+      },
+      "games": {
+        "WAS@MIA": 5,
+        "UTA@POR": 3
+      },
+      "nGames": 2,
+      "summary": [
+        "WAS 4 · POR 2",
+        "2 games"
+      ]
+    },
+    "paper": {
+      "teams": {
+        "CLE": 3,
+        "CHI": 2,
+        "MIA": 2,
+        "POR": 1
+      },
+      "games": {
+        "CLE@CHI": 5,
+        "WAS@MIA": 2,
+        "UTA@POR": 1
+      },
+      "nGames": 3,
+      "summary": [
+        "CLE 3 · CHI 2 · MIA 2",
+        "3 games"
+      ]
+    }
+  }
+}
