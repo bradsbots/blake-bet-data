@@ -1,0 +1,897 @@
+{
+  "sport": "nba",
+  "site": "fd",
+  "slate": "137550",
+  "contestId": 281880115,
+  "label": "$175K Fri NBA Shot ($50K to 1st)",
+  "importedAt": "2026-12-05T15:29:17+00:00",
+  "entries": 32077,
+  "emptyEntries": 130,
+  "source": "fd_standings_csv",
+  "final": true,
+  "absentAsZero": true,
+  "players": {
+    "137550-171925": {
+      "drafted": 53.9,
+      "fpts": 20.0,
+      "slots": {
+        "PF": 53.9
+      },
+      "salary": 4300
+    },
+    "137550-49111": {
+      "drafted": 49.93,
+      "fpts": 56.9,
+      "slots": {
+        "C": 49.93
+      },
+      "salary": 8900
+    },
+    "137550-110352": {
+      "drafted": 47.08,
+      "fpts": 28.6,
+      "slots": {
+        "PF": 47.08
+      },
+      "salary": 5400
+    },
+    "137550-171784": {
+      "drafted": 43.69,
+      "fpts": 30.5,
+      "slots": {
+        "SF": 43.69
+      },
+      "salary": 7600
+    },
+    "137550-188414": {
+      "drafted": 42.5,
+      "fpts": 57.2,
+      "slots": {
+        "C": 42.5
+      },
+      "salary": 13100
+    },
+    "137550-145304": {
+      "drafted": 41.73,
+      "fpts": 21.8,
+      "slots": {
+        "C": 41.73
+      },
+      "salary": 6400
+    },
+    "137550-111273": {
+      "drafted": 41.23,
+      "fpts": 3.0,
+      "slots": {
+        "SF": 41.23
+      },
+      "salary": 3800
+    },
+    "137550-110325": {
+      "drafted": 40.45,
+      "fpts": 63.7,
+      "slots": {
+        "C": 40.45
+      },
+      "salary": 4800
+    },
+    "137550-228126": {
+      "drafted": 40.22,
+      "fpts": 38.6,
+      "slots": {
+        "SG": 40.22
+      },
+      "salary": 6600
+    },
+    "137550-9488": {
+      "drafted": 39.63,
+      "fpts": 40.8,
+      "slots": {
+        "PF": 39.63
+      },
+      "salary": 8200
+    },
+    "137550-110356": {
+      "drafted": 38.91,
+      "fpts": 28.6,
+      "slots": {
+        "SG": 38.91
+      },
+      "salary": 6400
+    },
+    "137550-157833": {
+      "drafted": 38.57,
+      "fpts": 39.8,
+      "slots": {
+        "PF": 38.57
+      },
+      "salary": 9500
+    },
+    "137550-14498": {
+      "drafted": 38.38,
+      "fpts": 32.8,
+      "slots": {
+        "PG": 38.38
+      },
+      "salary": 7400
+    },
+    "137550-145331": {
+      "drafted": 34.34,
+      "fpts": 34.8,
+      "slots": {
+        "PG": 34.34
+      },
+      "salary": 8600
+    },
+    "137550-203723": {
+      "drafted": 33.64,
+      "fpts": 37.8,
+      "slots": {
+        "SG": 33.64
+      },
+      "salary": 7500
+    },
+    "137550-145324": {
+      "drafted": 32.04,
+      "fpts": 15.4,
+      "slots": {
+        "SF": 32.04
+      },
+      "salary": 5500
+    },
+    "137550-80810": {
+      "drafted": 29.3,
+      "fpts": 50.5,
+      "slots": {
+        "PG": 29.3
+      },
+      "salary": 5900
+    },
+    "137550-228133": {
+      "drafted": 28.67,
+      "fpts": 34.2,
+      "slots": {
+        "SG": 28.67
+      },
+      "salary": 6900
+    },
+    "137550-228113": {
+      "drafted": 26.53,
+      "fpts": 57.4,
+      "slots": {
+        "SF": 26.53
+      },
+      "salary": 10200
+    },
+    "137550-248937": {
+      "drafted": 24.61,
+      "fpts": 28.7,
+      "slots": {
+        "PG": 24.61
+      },
+      "salary": 4200
+    },
+    "137550-157829": {
+      "drafted": 24.51,
+      "fpts": 34.9,
+      "slots": {
+        "SF": 24.51
+      },
+      "salary": 4400
+    },
+    "137550-172098": {
+      "drafted": 21.95,
+      "fpts": 28.4,
+      "slots": {
+        "SF": 21.95
+      },
+      "salary": 4800
+    },
+    "137550-203767": {
+      "drafted": 20.29,
+      "fpts": 14.8,
+      "slots": {
+        "SF": 20.29
+      },
+      "salary": 4300
+    },
+    "137550-145819": {
+      "drafted": 19.48,
+      "fpts": 1.2,
+      "slots": {
+        "SF": 19.48
+      },
+      "salary": 4500
+    },
+    "137550-110347": {
+      "drafted": 8.5,
+      "fpts": 18.5,
+      "slots": {
+        "SF": 8.5
+      },
+      "salary": 4000
+    },
+    "137550-248942": {
+      "drafted": 8.05,
+      "fpts": 7.9,
+      "slots": {
+        "PF": 8.05
+      },
+      "salary": 3900
+    },
+    "137550-15636": {
+      "drafted": 5.07,
+      "fpts": 4.0,
+      "slots": {
+        "SG": 5.07
+      },
+      "salary": 3700
+    },
+    "137550-84717": {
+      "drafted": 3.54,
+      "fpts": 6.0,
+      "slots": {
+        "SG": 3.54
+      },
+      "salary": 4100
+    },
+    "137550-228125": {
+      "drafted": 2.77,
+      "fpts": 3.0,
+      "slots": {
+        "SF": 2.77
+      },
+      "salary": 3900
+    },
+    "137550-171764": {
+      "drafted": 2.34,
+      "fpts": 8.8,
+      "slots": {
+        "C": 2.34
+      },
+      "salary": 4200
+    },
+    "137550-171751": {
+      "drafted": 2.25,
+      "fpts": 5.4,
+      "slots": {
+        "SG": 2.25
+      },
+      "salary": 3700
+    },
+    "137550-248936": {
+      "drafted": 2.16,
+      "fpts": 11.3,
+      "slots": {
+        "C": 2.16
+      },
+      "salary": 3800
+    },
+    "137550-228120": {
+      "drafted": 2.11,
+      "fpts": 1.5,
+      "slots": {
+        "PG": 2.11
+      },
+      "salary": 3700
+    },
+    "137550-203771": {
+      "drafted": 2.0,
+      "fpts": 11.4,
+      "slots": {
+        "C": 2.0
+      },
+      "salary": 4700
+    },
+    "137550-157819": {
+      "drafted": 1.89,
+      "fpts": 18.7,
+      "slots": {
+        "SF": 1.89
+      },
+      "salary": 3800
+    },
+    "137550-41083": {
+      "drafted": 1.29,
+      "fpts": 6.4,
+      "slots": {
+        "C": 1.29
+      },
+      "salary": 4000
+    },
+    "137550-157844": {
+      "drafted": 1.13,
+      "fpts": 22.7,
+      "slots": {
+        "PF": 1.13
+      },
+      "salary": 3800
+    },
+    "137550-15946": {
+      "drafted": 0.41,
+      "fpts": 0.0,
+      "slots": {
+        "SF": 0.41
+      },
+      "salary": 3500
+    },
+    "137550-158137": {
+      "drafted": 0.35,
+      "fpts": 2.0,
+      "slots": {
+        "C": 0.35
+      },
+      "salary": 3700
+    },
+    "137550-203772": {
+      "drafted": 0.3,
+      "fpts": 0.0,
+      "slots": {
+        "SF": 0.3
+      },
+      "salary": 3500
+    },
+    "137550-85597": {
+      "drafted": 0.15,
+      "fpts": 0.0,
+      "slots": {
+        "PG": 0.15
+      },
+      "salary": 3600
+    },
+    "137550-112710": {
+      "drafted": 0.1,
+      "fpts": 0.0,
+      "slots": {
+        "C": 0.1
+      },
+      "salary": 3500
+    },
+    "137550-248944": {
+      "drafted": 0.09,
+      "fpts": 0.0,
+      "slots": {
+        "PG": 0.09
+      },
+      "salary": 3600
+    },
+    "137550-188442": {
+      "drafted": 0.06,
+      "fpts": 0.0,
+      "slots": {
+        "PF": 0.06
+      },
+      "salary": 3500
+    },
+    "137550-213226": {
+      "drafted": 0.03,
+      "fpts": 0.0,
+      "slots": {
+        "PG": 0.03
+      },
+      "salary": 3600
+    },
+    "137550-16376": {
+      "drafted": 0.02,
+      "fpts": 0.0,
+      "slots": {
+        "SF": 0.02
+      },
+      "salary": 3500
+    },
+    "137550-113267": {
+      "drafted": 0.02,
+      "fpts": 0.0,
+      "slots": {
+        "SG": 0.02
+      },
+      "salary": 3900
+    },
+    "137550-14518": {
+      "drafted": 0.02,
+      "fpts": 0.0,
+      "slots": {
+        "PF": 0.02
+      },
+      "salary": 4600
+    },
+    "137550-248989": {
+      "drafted": 0.02,
+      "fpts": 0.0,
+      "slots": {
+        "PG": 0.02
+      },
+      "salary": 3500
+    },
+    "137550-188456": {
+      "drafted": 0.02,
+      "fpts": 0.0,
+      "slots": {
+        "SG": 0.02
+      },
+      "salary": 3600
+    },
+    "137550-233063": {
+      "drafted": 0.02,
+      "fpts": 0.0,
+      "slots": {
+        "C": 0.02
+      },
+      "salary": 3500
+    },
+    "137550-67026": {
+      "drafted": 0.02,
+      "fpts": 0.0,
+      "slots": {
+        "SF": 0.02
+      },
+      "salary": 7300
+    },
+    "137550-19067": {
+      "drafted": 0.02,
+      "fpts": 0.0,
+      "slots": {
+        "SG": 0.02
+      },
+      "salary": 3500
+    },
+    "137550-228180": {
+      "drafted": 0.01,
+      "fpts": 0.0,
+      "slots": {
+        "SG": 0.01
+      },
+      "salary": 3500
+    },
+    "137550-248988": {
+      "drafted": 0.01,
+      "fpts": 0.0,
+      "slots": {
+        "PF": 0.01
+      },
+      "salary": 3500
+    },
+    "137550-188443": {
+      "drafted": 0.01,
+      "fpts": 0.0,
+      "slots": {
+        "SF": 0.01
+      },
+      "salary": 3500
+    },
+    "137550-248996": {
+      "drafted": 0.01,
+      "fpts": 0.0,
+      "slots": {
+        "PF": 0.01
+      },
+      "salary": 3500
+    },
+    "137550-248952": {
+      "drafted": 0.01,
+      "fpts": 0.0,
+      "slots": {
+        "C": 0.01
+      },
+      "salary": 3500
+    },
+    "137550-203787": {
+      "drafted": 0.0,
+      "fpts": 0.0,
+      "slots": {
+        "C": 0.0
+      },
+      "salary": 3500
+    },
+    "137550-249034": {
+      "drafted": 0.0,
+      "fpts": 0.0,
+      "slots": {
+        "C": 0.0
+      },
+      "salary": 3500
+    },
+    "137550-188407": {
+      "drafted": 0.0,
+      "fpts": 0.0,
+      "slots": {
+        "SF": 0.0
+      },
+      "salary": 3500
+    },
+    "137550-204374": {
+      "drafted": 0.0,
+      "fpts": 0.0,
+      "slots": {
+        "SF": 0.0
+      },
+      "salary": 3500
+    },
+    "137550-110883": {
+      "drafted": 0.0,
+      "fpts": 0.0,
+      "slots": {
+        "PF": 0.0
+      },
+      "salary": 4000
+    },
+    "137550-188425": {
+      "drafted": 0.0,
+      "fpts": 0.0,
+      "slots": {
+        "C": 0.0
+      },
+      "salary": 3800
+    },
+    "137550-248941": {
+      "drafted": 0.0,
+      "fpts": null,
+      "slots": {},
+      "salary": 3700
+    },
+    "137550-188427": {
+      "drafted": 0.0,
+      "fpts": null,
+      "slots": {},
+      "salary": 3500
+    },
+    "137550-228116": {
+      "drafted": 0.0,
+      "fpts": null,
+      "slots": {},
+      "salary": 3500
+    },
+    "137550-188454": {
+      "drafted": 0.0,
+      "fpts": null,
+      "slots": {},
+      "salary": 3500
+    },
+    "137550-249014": {
+      "drafted": 0.0,
+      "fpts": null,
+      "slots": {},
+      "salary": 3500
+    },
+    "137550-248951": {
+      "drafted": 0.0,
+      "fpts": null,
+      "slots": {},
+      "salary": 3500
+    }
+  },
+  "unmatched": [],
+  "ambiguous": [],
+  "top": [
+    {
+      "rank": 1,
+      "entrant": "420a85bdf4c6e2dc",
+      "points": 402.4
+    },
+    {
+      "rank": 2,
+      "entrant": "4806875517c3c2f8",
+      "points": 398.9
+    },
+    {
+      "rank": 3,
+      "entrant": "00bd9fc621a88355",
+      "points": 395.5
+    }
+  ],
+  "pointsQuantiles": {
+    "p50": 296.8,
+    "p90": 338.4,
+    "p99": 366.9,
+    "max": 402.4,
+    "min": 0.0
+  },
+  "winners": [
+    {
+      "rank": 1,
+      "entrant": "420a85bdf4c6e2dc",
+      "points": 402.4,
+      "players": [
+        {
+          "slot": "PG",
+          "name": "Stephon Castle",
+          "id": "137550-203723",
+          "fpts": 37.8
+        },
+        {
+          "slot": "SG",
+          "name": "Dylan Harper",
+          "id": "137550-228126",
+          "fpts": 38.6
+        },
+        {
+          "slot": "SF",
+          "name": "Cooper Flagg",
+          "id": "137550-228113",
+          "fpts": 57.4
+        },
+        {
+          "slot": "PF",
+          "name": "Julian Champagnie",
+          "id": "137550-172098",
+          "fpts": 28.4
+        },
+        {
+          "slot": "C",
+          "name": "Joel Embiid",
+          "id": "137550-49111",
+          "fpts": 56.9
+        },
+        {
+          "slot": "G/F",
+          "name": "De'Aaron Fox",
+          "id": "137550-80810",
+          "fpts": 50.5
+        },
+        {
+          "slot": "F/C",
+          "name": "Daniel Gafford",
+          "id": "137550-110325",
+          "fpts": 63.7
+        },
+        {
+          "slot": "UTIL",
+          "name": "Aaron Wiggins",
+          "id": "137550-157829",
+          "fpts": 34.9
+        },
+        {
+          "slot": "UTIL",
+          "name": "VJ Edgecombe",
+          "id": "137550-228133",
+          "fpts": 34.2
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "entrant": "4806875517c3c2f8",
+      "points": 398.9,
+      "players": [
+        {
+          "slot": "PG",
+          "name": "Kingston Flemings",
+          "id": "137550-248937",
+          "fpts": 28.7
+        },
+        {
+          "slot": "SG",
+          "name": "Dylan Harper",
+          "id": "137550-228126",
+          "fpts": 38.6
+        },
+        {
+          "slot": "SF",
+          "name": "Cooper Flagg",
+          "id": "137550-228113",
+          "fpts": 57.4
+        },
+        {
+          "slot": "PF",
+          "name": "Jalen Johnson",
+          "id": "137550-157833",
+          "fpts": 39.8
+        },
+        {
+          "slot": "C",
+          "name": "Joel Embiid",
+          "id": "137550-49111",
+          "fpts": 56.9
+        },
+        {
+          "slot": "G/F",
+          "name": "De'Aaron Fox",
+          "id": "137550-80810",
+          "fpts": 50.5
+        },
+        {
+          "slot": "F/C",
+          "name": "Aaron Wiggins",
+          "id": "137550-157829",
+          "fpts": 34.9
+        },
+        {
+          "slot": "UTIL",
+          "name": "Daniel Gafford",
+          "id": "137550-110325",
+          "fpts": 63.7
+        },
+        {
+          "slot": "UTIL",
+          "name": "Julian Champagnie",
+          "id": "137550-172098",
+          "fpts": 28.4
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "entrant": "00bd9fc621a88355",
+      "points": 395.5,
+      "players": [
+        {
+          "slot": "PG",
+          "name": "De'Aaron Fox",
+          "id": "137550-80810",
+          "fpts": 50.5
+        },
+        {
+          "slot": "SG",
+          "name": "Dylan Harper",
+          "id": "137550-228126",
+          "fpts": 38.6
+        },
+        {
+          "slot": "SF",
+          "name": "Aaron Wiggins",
+          "id": "137550-157829",
+          "fpts": 34.9
+        },
+        {
+          "slot": "PF",
+          "name": "Cooper Flagg",
+          "id": "137550-228113",
+          "fpts": 57.4
+        },
+        {
+          "slot": "C",
+          "name": "Joel Embiid",
+          "id": "137550-49111",
+          "fpts": 56.9
+        },
+        {
+          "slot": "G/F",
+          "name": "VJ Edgecombe",
+          "id": "137550-228133",
+          "fpts": 34.2
+        },
+        {
+          "slot": "F/C",
+          "name": "LeBron James",
+          "id": "137550-9488",
+          "fpts": 40.8
+        },
+        {
+          "slot": "UTIL",
+          "name": "Keldon Johnson",
+          "id": "137550-110347",
+          "fpts": 18.5
+        },
+        {
+          "slot": "UTIL",
+          "name": "Daniel Gafford",
+          "id": "137550-110325",
+          "fpts": 63.7
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "entrant": "62a4305c20ae8e0a",
+      "points": 393.6,
+      "players": [
+        {
+          "slot": "PG",
+          "name": "Nickeil Alexander-Walker",
+          "id": "137550-110356",
+          "fpts": 28.6
+        },
+        {
+          "slot": "SG",
+          "name": "Dylan Harper",
+          "id": "137550-228126",
+          "fpts": 38.6
+        },
+        {
+          "slot": "SF",
+          "name": "Cooper Flagg",
+          "id": "137550-228113",
+          "fpts": 57.4
+        },
+        {
+          "slot": "PF",
+          "name": "LeBron James",
+          "id": "137550-9488",
+          "fpts": 40.8
+        },
+        {
+          "slot": "C",
+          "name": "Joel Embiid",
+          "id": "137550-49111",
+          "fpts": 56.9
+        },
+        {
+          "slot": "G/F",
+          "name": "De'Aaron Fox",
+          "id": "137550-80810",
+          "fpts": 50.5
+        },
+        {
+          "slot": "F/C",
+          "name": "Daniel Gafford",
+          "id": "137550-110325",
+          "fpts": 63.7
+        },
+        {
+          "slot": "UTIL",
+          "name": "Kingston Flemings",
+          "id": "137550-248937",
+          "fpts": 28.7
+        },
+        {
+          "slot": "UTIL",
+          "name": "Julian Champagnie",
+          "id": "137550-172098",
+          "fpts": 28.4
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "entrant": "c15c6d4e9065144b",
+      "points": 391.7,
+      "players": [
+        {
+          "slot": "PG",
+          "name": "De'Aaron Fox",
+          "id": "137550-80810",
+          "fpts": 50.5
+        },
+        {
+          "slot": "SG",
+          "name": "Stephon Castle",
+          "id": "137550-203723",
+          "fpts": 37.8
+        },
+        {
+          "slot": "SF",
+          "name": "Dylan Harper",
+          "id": "137550-228126",
+          "fpts": 38.6
+        },
+        {
+          "slot": "PF",
+          "name": "Jalen Johnson",
+          "id": "137550-157833",
+          "fpts": 39.8
+        },
+        {
+          "slot": "C",
+          "name": "Daniel Gafford",
+          "id": "137550-110325",
+          "fpts": 63.7
+        },
+        {
+          "slot": "G/F",
+          "name": "LeBron James",
+          "id": "137550-9488",
+          "fpts": 40.8
+        },
+        {
+          "slot": "F/C",
+          "name": "Joel Embiid",
+          "id": "137550-49111",
+          "fpts": 56.9
+        },
+        {
+          "slot": "UTIL",
+          "name": "Kingston Flemings",
+          "id": "137550-248937",
+          "fpts": 28.7
+        },
+        {
+          "slot": "UTIL",
+          "name": "Aaron Wiggins",
+          "id": "137550-157829",
+          "fpts": 34.9
+        }
+      ]
+    }
+  ],
+  "winnersUnmatched": []
+}

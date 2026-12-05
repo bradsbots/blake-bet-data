@@ -1,0 +1,378 @@
+{
+  "sport": "nba",
+  "site": "fd",
+  "slate": "137550",
+  "date": "2026-12-04",
+  "contest": {
+    "id": 281880115,
+    "label": "$175K Fri NBA Shot ($50K to 1st)",
+    "entries": 32077
+  },
+  "generatedAt": "2026-12-05T15:29:21.449Z",
+  "winner": {
+    "rank": 1,
+    "entrant": "420a85bdf4c6e2dc",
+    "points": 402.4,
+    "salary": 60000,
+    "players": [
+      {
+        "slot": "PG",
+        "id": 203723,
+        "name": "Stephon Castle",
+        "team": "SAS",
+        "pos": "SG/PG",
+        "salary": 7500,
+        "fpts": 37.8,
+        "own": 33.64
+      },
+      {
+        "slot": "SG",
+        "id": 228126,
+        "name": "Dylan Harper",
+        "team": "SAS",
+        "pos": "SG/SF",
+        "salary": 6600,
+        "fpts": 38.6,
+        "own": 40.22
+      },
+      {
+        "slot": "SF",
+        "id": 228113,
+        "name": "Cooper Flagg",
+        "team": "DAL",
+        "pos": "SF/PF",
+        "salary": 10200,
+        "fpts": 57.4,
+        "own": 26.53
+      },
+      {
+        "slot": "PF",
+        "id": 172098,
+        "name": "Julian Champagnie",
+        "team": "SAS",
+        "pos": "SF/PF",
+        "salary": 4800,
+        "fpts": 28.4,
+        "own": 21.95
+      },
+      {
+        "slot": "C",
+        "id": 49111,
+        "name": "Joel Embiid",
+        "team": "PHI",
+        "pos": "C",
+        "salary": 8900,
+        "fpts": 56.9,
+        "own": 49.93
+      },
+      {
+        "slot": "G/F",
+        "id": 80810,
+        "name": "De'Aaron Fox",
+        "team": "SAS",
+        "pos": "PG",
+        "salary": 5900,
+        "fpts": 50.5,
+        "own": 29.3
+      },
+      {
+        "slot": "F/C",
+        "id": 110325,
+        "name": "Daniel Gafford",
+        "team": "DAL",
+        "pos": "C",
+        "salary": 4800,
+        "fpts": 63.7,
+        "own": 40.45
+      },
+      {
+        "slot": "UTIL",
+        "id": 157829,
+        "name": "Aaron Wiggins",
+        "team": "ATL",
+        "pos": "SF/SG",
+        "salary": 4400,
+        "fpts": 34.9,
+        "own": 24.51
+      },
+      {
+        "slot": "UTIL",
+        "id": 228133,
+        "name": "VJ Edgecombe",
+        "team": "PHI",
+        "pos": "SG",
+        "salary": 6900,
+        "fpts": 34.2,
+        "own": 28.67
+      }
+    ]
+  },
+  "optimal": {
+    "points": 402.7,
+    "salary": 59400,
+    "players": [
+      {
+        "slot": "PG",
+        "id": 248937,
+        "name": "Kingston Flemings",
+        "team": "ATL",
+        "pos": "PG",
+        "salary": 4200,
+        "fpts": 28.7,
+        "own": 24.61
+      },
+      {
+        "slot": "SG",
+        "id": 228133,
+        "name": "VJ Edgecombe",
+        "team": "PHI",
+        "pos": "SG",
+        "salary": 6900,
+        "fpts": 34.2,
+        "own": 28.67
+      },
+      {
+        "slot": "SF",
+        "id": 228126,
+        "name": "Dylan Harper",
+        "team": "SAS",
+        "pos": "SG/SF",
+        "salary": 6600,
+        "fpts": 38.6,
+        "own": 40.22
+      },
+      {
+        "slot": "PF",
+        "id": 228113,
+        "name": "Cooper Flagg",
+        "team": "DAL",
+        "pos": "SF/PF",
+        "salary": 10200,
+        "fpts": 57.4,
+        "own": 26.53
+      },
+      {
+        "slot": "C",
+        "id": 110325,
+        "name": "Daniel Gafford",
+        "team": "DAL",
+        "pos": "C",
+        "salary": 4800,
+        "fpts": 63.7,
+        "own": 40.45
+      },
+      {
+        "slot": "G/F",
+        "id": 203723,
+        "name": "Stephon Castle",
+        "team": "SAS",
+        "pos": "SG/PG",
+        "salary": 7500,
+        "fpts": 37.8,
+        "own": 33.64
+      },
+      {
+        "slot": "F/C",
+        "id": 157829,
+        "name": "Aaron Wiggins",
+        "team": "ATL",
+        "pos": "SF/SG",
+        "salary": 4400,
+        "fpts": 34.9,
+        "own": 24.51
+      },
+      {
+        "slot": "UTIL",
+        "id": 49111,
+        "name": "Joel Embiid",
+        "team": "PHI",
+        "pos": "C",
+        "salary": 8900,
+        "fpts": 56.9,
+        "own": 49.93
+      },
+      {
+        "slot": "UTIL",
+        "id": 80810,
+        "name": "De'Aaron Fox",
+        "team": "SAS",
+        "pos": "PG",
+        "salary": 5900,
+        "fpts": 50.5,
+        "own": 29.3
+      }
+    ],
+    "assumedZero": 6
+  },
+  "paper": {
+    "variant": "defaults",
+    "lineup": 1,
+    "finish": 27995,
+    "pctile": 12.68,
+    "points": 259.4,
+    "salary": 60000,
+    "players": [
+      {
+        "slot": "PG",
+        "id": 14498,
+        "name": "Kyrie Irving",
+        "team": "DAL",
+        "pos": "PG",
+        "salary": 7400,
+        "fpts": 32.8,
+        "own": 38.38
+      },
+      {
+        "slot": "SG",
+        "id": 228133,
+        "name": "VJ Edgecombe",
+        "team": "PHI",
+        "pos": "SG",
+        "salary": 6900,
+        "fpts": 34.2,
+        "own": 28.67
+      },
+      {
+        "slot": "SF",
+        "id": 171784,
+        "name": "Dyson Daniels",
+        "team": "ATL",
+        "pos": "SF/SG",
+        "salary": 7600,
+        "fpts": 30.5,
+        "own": 43.69
+      },
+      {
+        "slot": "PF",
+        "id": 171925,
+        "name": "Dominick Barlow",
+        "team": "PHI",
+        "pos": "PF",
+        "salary": 4300,
+        "fpts": 20,
+        "own": 53.9
+      },
+      {
+        "slot": "C",
+        "id": 49111,
+        "name": "Joel Embiid",
+        "team": "PHI",
+        "pos": "C",
+        "salary": 8900,
+        "fpts": 56.9,
+        "own": 49.93
+      },
+      {
+        "slot": "G/F",
+        "id": 145819,
+        "name": "Naji Marshall",
+        "team": "DAL",
+        "pos": "SF",
+        "salary": 4500,
+        "fpts": 1.2,
+        "own": 19.48
+      },
+      {
+        "slot": "F/C",
+        "id": 157833,
+        "name": "Jalen Johnson",
+        "team": "ATL",
+        "pos": "PF",
+        "salary": 9500,
+        "fpts": 39.8,
+        "own": 38.57
+      },
+      {
+        "slot": "UTIL",
+        "id": 110352,
+        "name": "P.J. Washington",
+        "team": "DAL",
+        "pos": "PF",
+        "salary": 5400,
+        "fpts": 28.6,
+        "own": 47.08
+      },
+      {
+        "slot": "UTIL",
+        "id": 145324,
+        "name": "Devin Vassell",
+        "team": "SAS",
+        "pos": "SF",
+        "salary": 5500,
+        "fpts": 15.4,
+        "own": 32.04
+      }
+    ],
+    "money": {
+      "fee": 6,
+      "one": {
+        "won": 0,
+        "net": -6
+      },
+      "oneDefaults": {
+        "won": 0,
+        "net": -6
+      },
+      "portfolio": {
+        "n": 3,
+        "won": 0,
+        "net": -18,
+        "cashed": 0
+      }
+    }
+  },
+  "observationOnly": true,
+  "stacks": {
+    "winner": {
+      "teams": {
+        "SAS": 4,
+        "DAL": 2,
+        "PHI": 2,
+        "ATL": 1
+      },
+      "games": {
+        "SAS@DAL": 6,
+        "PHI@ATL": 3
+      },
+      "nGames": 2,
+      "summary": [
+        "SAS 4 · DAL 2 · PHI 2",
+        "2 games"
+      ]
+    },
+    "optimal": {
+      "teams": {
+        "SAS": 3,
+        "ATL": 2,
+        "DAL": 2,
+        "PHI": 2
+      },
+      "games": {
+        "SAS@DAL": 5,
+        "PHI@ATL": 4
+      },
+      "nGames": 2,
+      "summary": [
+        "SAS 3 · ATL 2 · DAL 2 · PHI 2",
+        "2 games"
+      ]
+    },
+    "paper": {
+      "teams": {
+        "DAL": 3,
+        "PHI": 3,
+        "ATL": 2,
+        "SAS": 1
+      },
+      "games": {
+        "PHI@ATL": 5,
+        "SAS@DAL": 4
+      },
+      "nGames": 2,
+      "summary": [
+        "DAL 3 · PHI 3 · ATL 2",
+        "2 games"
+      ]
+    }
+  }
+}
