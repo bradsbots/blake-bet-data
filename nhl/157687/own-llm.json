@@ -4,30 +4,30 @@
  "llm": "gpt-oss:20b",
  "promptVersion": 4,
  "mode": "search",
- "calledAt": "2026-12-05T14:00:02+00:00",
- "finishedAt": "2026-12-05T14:00:38+00:00",
+ "calledAt": "2026-12-05T20:15:02+00:00",
+ "finishedAt": "2026-12-05T20:15:42+00:00",
  "lockAt": "2026-12-06T00:00:00+00:00",
- "minutesBeforeLock": 599,
- "slateExportedAt": "2026-12-05T04:00:33.809873+00:00",
+ "minutesBeforeLock": 224,
+ "slateExportedAt": "2026-12-05T20:00:34.341753+00:00",
  "modelCall": {
   "model": "v4",
-  "predictedAt": "2026-12-05T04:00:34+00:00"
+  "predictedAt": "2026-12-05T20:00:35+00:00"
  },
  "cap": 100.0,
  "complete": true,
- "seconds": 36.3,
+ "seconds": 40.1,
  "asked": 30,
- "kept": 10,
- "echo": 10,
+ "kept": 30,
+ "echo": 25,
  "searches": [
   "DraftKings NHL DFS picks top plays December 5, 2026",
-  "NHL DFS best stacks Stars Hurricanes Wild DraftKings 12/5/2026",
-  "DraftKings NHL DFS picks Saturday December 5 2026",
-  "DraftKings NHL DFS picks Saturday December 5 2026 \"December 5\""
+  "NHL DFS best stacks Hurricanes Stars Wild DraftKings 12/5/2026",
+  "Saturday December 5 2026 DraftKings NHL DFS picks top plays",
+  "Saturday December 5 2026 DraftKings NHL stacks"
  ],
  "seededSearches": 2,
  "searchBackends": [
-  "tavily",
+  "cache:tavily",
   "tavily",
   "tavily",
   "tavily"
@@ -35,98 +35,37 @@
  "keyedSearch": true,
  "refusedSearches": [],
  "availabilityCut": 0.05,
- "dropped": [
-  {
-   "id": "45226342",
-   "why": "missing"
-  },
-  {
-   "id": "45226668",
-   "why": "missing"
-  },
-  {
-   "id": "45226174",
-   "why": "missing"
-  },
-  {
-   "id": "45226438",
-   "why": "missing"
-  },
-  {
-   "id": "45226376",
-   "why": "missing"
-  },
-  {
-   "id": "45226190",
-   "why": "missing"
-  },
-  {
-   "id": "45226170",
-   "why": "missing"
-  },
-  {
-   "id": "45226196",
-   "why": "missing"
-  },
-  {
-   "id": "45226746",
-   "why": "missing"
-  },
-  {
-   "id": "45226652",
-   "why": "missing"
-  },
-  {
-   "id": "45226336",
-   "why": "missing"
-  },
-  {
-   "id": "45226350",
-   "why": "missing"
-  },
-  {
-   "id": "45226334",
-   "why": "missing"
-  },
-  {
-   "id": "45226912",
-   "why": "missing"
-  },
-  {
-   "id": "45226166",
-   "why": "missing"
-  },
-  {
-   "id": "45226164",
-   "why": "missing"
-  },
-  {
-   "id": "45226338",
-   "why": "missing"
-  },
-  {
-   "id": "45226348",
-   "why": "missing"
-  },
-  {
-   "id": "45226378",
-   "why": "missing"
-  },
-  {
-   "id": "45226676",
-   "why": "missing"
-  }
- ],
+ "dropped": [],
  "players": {
-  "45226650": {"name": "Cale Makar", "pos": "D", "team": "COL", "model": 11.13, "llm": 11.13, "reason": "Model value"},
-  "45226920": {"name": "Linus Ullmark", "pos": "G", "team": "OTT", "model": 10.61, "llm": 10.61, "reason": "Model value"},
-  "45226194": {"name": "Vincent Trocheck", "pos": "C", "team": "UTA", "model": 10.49, "llm": 10.49, "reason": "Model value"},
-  "45226188": {"name": "J.T. Miller", "pos": "C", "team": "NYR", "model": 10.38, "llm": 10.38, "reason": "Model value"},
-  "45226168": {"name": "Mark Scheifele", "pos": "C", "team": "WPG", "model": 9.47, "llm": 9.47, "reason": "Model value"},
-  "45226180": {"name": "Brock Nelson", "pos": "C", "team": "COL", "model": 9.28, "llm": 9.28, "reason": "Model value"},
-  "45226382": {"name": "Gabriel Vilardi", "pos": "W", "team": "WPG", "model": 9.13, "llm": 9.13, "reason": "Model value"},
-  "45226918": {"name": "Scott Wedgewood", "pos": "G", "team": "COL", "model": 8.99, "llm": 8.99, "reason": "Model value"},
-  "45226680": {"name": "Shayne Gostisbehere", "pos": "D", "team": "CAR", "model": 8.59, "llm": 8.59, "reason": "Model value"},
-  "45226672": {"name": "Brandt Clarke", "pos": "D", "team": "LAK", "model": 8.51, "llm": 8.51, "reason": "Model value"}
+  "45226342": {"name": "Jason Robertson", "pos": "W", "team": "DAL", "model": 27.58, "llm": 38.0, "reason": "Public core play push"},
+  "45226376": {"name": "Seth Jarvis", "pos": "W", "team": "CAR", "model": 24.7, "llm": 24.7, "reason": "No public change"},
+  "45226668": {"name": "Miro Heiskanen", "pos": "D", "team": "DAL", "model": 20.27, "llm": 26.0, "reason": "Top defender push"},
+  "45226196": {"name": "Roope Hintz", "pos": "C", "team": "DAL", "model": 19.2, "llm": 28.0, "reason": "Core center push"},
+  "45226174": {"name": "Wyatt Johnston", "pos": "C", "team": "DAL", "model": 17.25, "llm": 24.0, "reason": "Stack inclusion + value play"},
+  "45226920": {"name": "Linus Ullmark", "pos": "G", "team": "OTT", "model": 16.65, "llm": 16.65, "reason": "No public change"},
+  "45226190": {"name": "Alex Laferriere", "pos": "C", "team": "LAK", "model": 16.45, "llm": 16.45, "reason": "No public change"},
+  "45226438": {"name": "Taylor Hall", "pos": "W", "team": "CAR", "model": 16.43, "llm": 16.43, "reason": "No public change"},
+  "45226170": {"name": "Joel Eriksson Ek", "pos": "C", "team": "MIN", "model": 16.15, "llm": 16.15, "reason": "No public change"},
+  "45226676": {"name": "Shea Theodore", "pos": "D", "team": "VGK", "model": 16.14, "llm": 16.14, "reason": "No public change"},
+  "45226746": {"name": "Dmitri Simashev", "pos": "D", "team": "UTA", "model": 15.78, "llm": 15.78, "reason": "Model aligns with public data"},
+  "45226336": {"name": "Matt Boldy", "pos": "W", "team": "MIN", "model": 15.71, "llm": 15.71, "reason": "Model aligns with public data"},
+  "45226652": {"name": "Quinn Hughes", "pos": "D", "team": "MIN", "model": 14.95, "llm": 14.95, "reason": "Model aligns with public data"},
+  "45226334": {"name": "Kirill Kaprizov", "pos": "W", "team": "MIN", "model": 14.86, "llm": 14.86, "reason": "Model aligns with public data"},
+  "45226166": {"name": "Sebastian Aho", "pos": "C", "team": "CAR", "model": 13.55, "llm": 13.55, "reason": "Model aligns with public data"},
+  "45226350": {"name": "Mikko Rantanen", "pos": "W", "team": "DAL", "model": 13.29, "llm": 15.0, "reason": "Stack push (Rantanen) \u2013 bump from 13.29% to ~15%"},
+  "45226164": {"name": "Jack Eichel", "pos": "C", "team": "VGK", "model": 13.07, "llm": 13.07, "reason": "Model aligns with public data"},
+  "45226378": {"name": "Jackson Blake", "pos": "W", "team": "CAR", "model": 12.93, "llm": 12.93, "reason": "Model aligns with public data"},
+  "45226380": {"name": "Adrian Kempe", "pos": "W", "team": "LAK", "model": 11.75, "llm": 11.75, "reason": "Model aligns with public data"},
+  "45226338": {"name": "Kyle Connor", "pos": "W", "team": "WPG", "model": 11.72, "llm": 11.72, "reason": "Model aligns with public data"},
+  "45226650": {"name": "Cale Makar", "pos": "D", "team": "COL", "model": 11.67, "llm": 11.67, "reason": "Model matches public field"},
+  "45226348": {"name": "Artemi Panarin", "pos": "W", "team": "LAK", "model": 11.36, "llm": 11.36, "reason": "Model matches public field"},
+  "45226908": {"name": "Jake Oettinger", "pos": "G", "team": "DAL", "model": 10.79, "llm": 10.79, "reason": "Model matches public field"},
+  "45226672": {"name": "Brandt Clarke", "pos": "D", "team": "LAK", "model": 10.39, "llm": 10.39, "reason": "Model matches public field"},
+  "45226168": {"name": "Mark Scheifele", "pos": "C", "team": "WPG", "model": 9.93, "llm": 9.93, "reason": "Model matches public field"},
+  "45226194": {"name": "Vincent Trocheck", "pos": "C", "team": "UTA", "model": 9.55, "llm": 9.55, "reason": "Model matches public field"},
+  "45226680": {"name": "Shayne Gostisbehere", "pos": "D", "team": "CAR", "model": 9.53, "llm": 9.53, "reason": "Model matches public field"},
+  "45226188": {"name": "J.T. Miller", "pos": "C", "team": "NYR", "model": 9.47, "llm": 9.47, "reason": "Model matches public field"},
+  "45226937": {"name": "Anthony Stolarz", "pos": "G", "team": "TOR", "model": 8.91, "llm": 8.91, "reason": "Model matches public field"},
+  "45226382": {"name": "Gabriel Vilardi", "pos": "W", "team": "WPG", "model": 8.45, "llm": 8.45, "reason": "Model matches public field"}
  }
 }
