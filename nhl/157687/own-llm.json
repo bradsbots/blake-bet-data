@@ -1,0 +1,132 @@
+{
+ "sport": "nhl",
+ "slate": "157687",
+ "llm": "gpt-oss:20b",
+ "promptVersion": 4,
+ "mode": "search",
+ "calledAt": "2026-12-05T14:00:02+00:00",
+ "finishedAt": "2026-12-05T14:00:38+00:00",
+ "lockAt": "2026-12-06T00:00:00+00:00",
+ "minutesBeforeLock": 599,
+ "slateExportedAt": "2026-12-05T04:00:33.809873+00:00",
+ "modelCall": {
+  "model": "v4",
+  "predictedAt": "2026-12-05T04:00:34+00:00"
+ },
+ "cap": 100.0,
+ "complete": true,
+ "seconds": 36.3,
+ "asked": 30,
+ "kept": 10,
+ "echo": 10,
+ "searches": [
+  "DraftKings NHL DFS picks top plays December 5, 2026",
+  "NHL DFS best stacks Stars Hurricanes Wild DraftKings 12/5/2026",
+  "DraftKings NHL DFS picks Saturday December 5 2026",
+  "DraftKings NHL DFS picks Saturday December 5 2026 \"December 5\""
+ ],
+ "seededSearches": 2,
+ "searchBackends": [
+  "tavily",
+  "tavily",
+  "tavily",
+  "tavily"
+ ],
+ "keyedSearch": true,
+ "refusedSearches": [],
+ "availabilityCut": 0.05,
+ "dropped": [
+  {
+   "id": "45226342",
+   "why": "missing"
+  },
+  {
+   "id": "45226668",
+   "why": "missing"
+  },
+  {
+   "id": "45226174",
+   "why": "missing"
+  },
+  {
+   "id": "45226438",
+   "why": "missing"
+  },
+  {
+   "id": "45226376",
+   "why": "missing"
+  },
+  {
+   "id": "45226190",
+   "why": "missing"
+  },
+  {
+   "id": "45226170",
+   "why": "missing"
+  },
+  {
+   "id": "45226196",
+   "why": "missing"
+  },
+  {
+   "id": "45226746",
+   "why": "missing"
+  },
+  {
+   "id": "45226652",
+   "why": "missing"
+  },
+  {
+   "id": "45226336",
+   "why": "missing"
+  },
+  {
+   "id": "45226350",
+   "why": "missing"
+  },
+  {
+   "id": "45226334",
+   "why": "missing"
+  },
+  {
+   "id": "45226912",
+   "why": "missing"
+  },
+  {
+   "id": "45226166",
+   "why": "missing"
+  },
+  {
+   "id": "45226164",
+   "why": "missing"
+  },
+  {
+   "id": "45226338",
+   "why": "missing"
+  },
+  {
+   "id": "45226348",
+   "why": "missing"
+  },
+  {
+   "id": "45226378",
+   "why": "missing"
+  },
+  {
+   "id": "45226676",
+   "why": "missing"
+  }
+ ],
+ "players": {
+  "45226650": {"name": "Cale Makar", "pos": "D", "team": "COL", "model": 11.13, "llm": 11.13, "reason": "Model value"},
+  "45226920": {"name": "Linus Ullmark", "pos": "G", "team": "OTT", "model": 10.61, "llm": 10.61, "reason": "Model value"},
+  "45226194": {"name": "Vincent Trocheck", "pos": "C", "team": "UTA", "model": 10.49, "llm": 10.49, "reason": "Model value"},
+  "45226188": {"name": "J.T. Miller", "pos": "C", "team": "NYR", "model": 10.38, "llm": 10.38, "reason": "Model value"},
+  "45226168": {"name": "Mark Scheifele", "pos": "C", "team": "WPG", "model": 9.47, "llm": 9.47, "reason": "Model value"},
+  "45226180": {"name": "Brock Nelson", "pos": "C", "team": "COL", "model": 9.28, "llm": 9.28, "reason": "Model value"},
+  "45226382": {"name": "Gabriel Vilardi", "pos": "W", "team": "WPG", "model": 9.13, "llm": 9.13, "reason": "Model value"},
+  "45226918": {"name": "Scott Wedgewood", "pos": "G", "team": "COL", "model": 8.99, "llm": 8.99, "reason": "Model value"},
+  "45226680": {"name": "Shayne Gostisbehere", "pos": "D", "team": "CAR", "model": 8.59, "llm": 8.59, "reason": "Model value"},
+  "45226672": {"name": "Brandt Clarke", "pos": "D", "team": "LAK", "model": 8.51, "llm": 8.51, "reason": "Model value"}
+ }
+}
