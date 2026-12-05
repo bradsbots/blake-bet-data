@@ -1,0 +1,127 @@
+{
+ "archivedAt": "2026-12-05T00:00:10+00:00",
+ "days": 3,
+ "bytes": 1178821,
+ "removed": [
+  {
+   "path": "snapshots/20261201T150112Z.json",
+   "bytes": 19484
+  },
+  {
+   "path": "snapshots/20261201T170055Z.json",
+   "bytes": 19483
+  },
+  {
+   "path": "snapshots/20261201T180007Z.json",
+   "bytes": 19483
+  },
+  {
+   "path": "snapshots/20261201T190005Z.json",
+   "bytes": 19482
+  },
+  {
+   "path": "snapshots/20261201T200007Z.json",
+   "bytes": 19256
+  },
+  {
+   "path": "snapshots/20261201T210006Z.json",
+   "bytes": 19288
+  },
+  {
+   "path": "snapshots/20261201T220007Z.json",
+   "bytes": 19288
+  },
+  {
+   "path": "snapshots/20261201T221505Z.json",
+   "bytes": 20657
+  },
+  {
+   "path": "snapshots/20261201T223356Z.json",
+   "bytes": 20664
+  },
+  {
+   "path": "snapshots/20261201T224551Z.json",
+   "bytes": 20663
+  },
+  {
+   "path": "snapshots/20261201T230005Z.json",
+   "bytes": 20662
+  },
+  {
+   "path": "snapshots/20261201T231505Z.json",
+   "bytes": 17044
+  },
+  {
+   "path": "snapshots/20261201T233005Z.json",
+   "bytes": 17264
+  },
+  {
+   "path": "snapshots/20261201T234505Z.json",
+   "bytes": 20632
+  },
+  {
+   "path": "sportsline/20261201T150114Z.json",
+   "bytes": 61477
+  },
+  {
+   "path": "sportsline/20261201T160109Z.json",
+   "bytes": 61471
+  },
+  {
+   "path": "sportsline/20261201T170057Z.json",
+   "bytes": 61471
+  },
+  {
+   "path": "sportsline/20261201T180009Z.json",
+   "bytes": 61466
+  },
+  {
+   "path": "sportsline/20261201T190007Z.json",
+   "bytes": 61466
+  },
+  {
+   "path": "sportsline/20261201T200009Z.json",
+   "bytes": 61466
+  },
+  {
+   "path": "sportsline/20261201T210008Z.json",
+   "bytes": 59506
+  },
+  {
+   "path": "sportsline/20261201T220009Z.json",
+   "bytes": 59506
+  },
+  {
+   "path": "sportsline/20261201T221507Z.json",
+   "bytes": 59506
+  },
+  {
+   "path": "sportsline/20261201T223358Z.json",
+   "bytes": 59506
+  },
+  {
+   "path": "sportsline/20261201T224553Z.json",
+   "bytes": 59506
+  },
+  {
+   "path": "sportsline/20261201T230007Z.json",
+   "bytes": 59506
+  },
+  {
+   "path": "sportsline/20261201T231507Z.json",
+   "bytes": 59513
+  },
+  {
+   "path": "sportsline/20261201T233007Z.json",
+   "bytes": 59513
+  },
+  {
+   "path": "sportsline/20261201T234507Z.json",
+   "bytes": 59513
+  },
+  {
+   "path": "timeline.json",
+   "bytes": 1079
+  }
+ ]
+}
