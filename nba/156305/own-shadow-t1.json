@@ -11,10 +11,10 @@
   "live": {
     "model": "v5",
     "modelFile": "/blake-bet/pipeline/models/ownership_nba_v5.json",
-    "predictedAt": "2026-12-05T15:00:53+00:00"
+    "predictedAt": "2026-12-05T16:00:07+00:00"
   },
-  "predictedAt": "2026-12-05T15:00:53+00:00",
-  "slateExportedAt": "2026-12-05T15:00:52.311309+00:00",
+  "predictedAt": "2026-12-05T16:00:07+00:00",
+  "slateExportedAt": "2026-12-05T16:00:07.108544+00:00",
   "lockAt": "2026-12-06T00:30:00+00:00",
   "budgets": {
     "ALL": 800.0
