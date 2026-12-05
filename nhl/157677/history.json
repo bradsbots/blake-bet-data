@@ -1,0 +1,418 @@
+{
+  "sport": "nhl",
+  "slate": "157677",
+  "date": "2026-12-04",
+  "contest": {
+    "id": 198482759,
+    "label": "NHL $35K Overload [$10K to 1st]",
+    "entries": 2058
+  },
+  "generatedAt": "2026-12-05T09:40:29.823Z",
+  "winner": {
+    "rank": 1,
+    "entrant": "cd29b808ef7b58bc",
+    "points": 190.6,
+    "salary": 50000,
+    "players": [
+      {
+        "slot": "C",
+        "id": 45207212,
+        "name": "Mikael Granlund",
+        "team": "ANA",
+        "pos": "C",
+        "salary": 5600,
+        "fpts": 23.2,
+        "own": 16.67
+      },
+      {
+        "slot": "C",
+        "id": 45207214,
+        "name": "Robert Thomas",
+        "team": "STL",
+        "pos": "C",
+        "salary": 5500,
+        "fpts": 17.1,
+        "own": 29.1
+      },
+      {
+        "slot": "W",
+        "id": 45207302,
+        "name": "Jack Quinn",
+        "team": "BUF",
+        "pos": "W",
+        "salary": 6000,
+        "fpts": 10,
+        "own": 14.09
+      },
+      {
+        "slot": "W",
+        "id": 45207310,
+        "name": "Jimmy Snuggerud",
+        "team": "STL",
+        "pos": "W",
+        "salary": 5500,
+        "fpts": 36.8,
+        "own": 34.89
+      },
+      {
+        "slot": "W",
+        "id": 45207312,
+        "name": "Zach Benson",
+        "team": "BUF",
+        "pos": "W",
+        "salary": 5300,
+        "fpts": 34.5,
+        "own": 24.49
+      },
+      {
+        "slot": "D",
+        "id": 45207478,
+        "name": "Brandon Montour",
+        "team": "SEA",
+        "pos": "D",
+        "salary": 5400,
+        "fpts": 23.4,
+        "own": 6.27
+      },
+      {
+        "slot": "D",
+        "id": 45207496,
+        "name": "Stian Solberg",
+        "team": "ANA",
+        "pos": "D",
+        "salary": 3900,
+        "fpts": 15,
+        "own": 12
+      },
+      {
+        "slot": "G",
+        "id": 45207618,
+        "name": "Joel Hofer",
+        "team": "STL",
+        "pos": "G",
+        "salary": 8400,
+        "fpts": 24.8,
+        "own": 20.75
+      },
+      {
+        "slot": "UTIL",
+        "id": 45207220,
+        "name": "Matty Beniers",
+        "team": "SEA",
+        "pos": "C",
+        "salary": 4400,
+        "fpts": 5.8,
+        "own": 16.48
+      }
+    ]
+  },
+  "optimal": {
+    "points": 240.7,
+    "salary": 49600,
+    "players": [
+      {
+        "slot": "C",
+        "id": 45207200,
+        "name": "Macklin Celebrini",
+        "team": "SJS",
+        "pos": "C",
+        "salary": 8800,
+        "fpts": 19.9,
+        "own": 19.48
+      },
+      {
+        "slot": "C",
+        "id": 45207212,
+        "name": "Mikael Granlund",
+        "team": "ANA",
+        "pos": "C",
+        "salary": 5600,
+        "fpts": 23.2,
+        "own": 16.67
+      },
+      {
+        "slot": "W",
+        "id": 45207382,
+        "name": "Mason Marchment",
+        "team": "SJS",
+        "pos": "W",
+        "salary": 3000,
+        "fpts": 25.6,
+        "own": 1.8
+      },
+      {
+        "slot": "W",
+        "id": 45207310,
+        "name": "Jimmy Snuggerud",
+        "team": "STL",
+        "pos": "W",
+        "salary": 5500,
+        "fpts": 36.8,
+        "own": 34.89
+      },
+      {
+        "slot": "W",
+        "id": 45207312,
+        "name": "Zach Benson",
+        "team": "BUF",
+        "pos": "W",
+        "salary": 5300,
+        "fpts": 34.5,
+        "own": 24.49
+      },
+      {
+        "slot": "D",
+        "id": 45207498,
+        "name": "Owen Power",
+        "team": "BUF",
+        "pos": "D",
+        "salary": 3800,
+        "fpts": 24.5,
+        "own": 4.04
+      },
+      {
+        "slot": "D",
+        "id": 45207478,
+        "name": "Brandon Montour",
+        "team": "SEA",
+        "pos": "D",
+        "salary": 5400,
+        "fpts": 23.4,
+        "own": 6.27
+      },
+      {
+        "slot": "G",
+        "id": 45207618,
+        "name": "Joel Hofer",
+        "team": "STL",
+        "pos": "G",
+        "salary": 8400,
+        "fpts": 24.8,
+        "own": 20.75
+      },
+      {
+        "slot": "UTIL",
+        "id": 45207346,
+        "name": "Jonathan Lekkerimaki",
+        "team": "VAN",
+        "pos": "W",
+        "salary": 3800,
+        "fpts": 28,
+        "own": 5.49
+      }
+    ],
+    "assumedZero": 80
+  },
+  "paper": {
+    "variant": "stack",
+    "lineup": 4,
+    "finish": 350,
+    "pctile": 82.9,
+    "points": 128.5,
+    "salary": 49800,
+    "players": [
+      {
+        "slot": "C",
+        "id": 45207224,
+        "name": "Mason McTavish",
+        "team": "STL",
+        "pos": "C",
+        "salary": 4200,
+        "fpts": 3,
+        "own": 18.12
+      },
+      {
+        "slot": "C",
+        "id": 45207276,
+        "name": "Otto Stenberg",
+        "team": "STL",
+        "pos": "C",
+        "salary": 2500,
+        "fpts": 2.8,
+        "own": 2.09
+      },
+      {
+        "slot": "W",
+        "id": 45207302,
+        "name": "Jack Quinn",
+        "team": "BUF",
+        "pos": "W",
+        "salary": 6000,
+        "fpts": 10,
+        "own": 14.09
+      },
+      {
+        "slot": "W",
+        "id": 45207312,
+        "name": "Zach Benson",
+        "team": "BUF",
+        "pos": "W",
+        "salary": 5300,
+        "fpts": 34.5,
+        "own": 24.49
+      },
+      {
+        "slot": "W",
+        "id": 45207296,
+        "name": "Cutter Gauthier",
+        "team": "ANA",
+        "pos": "W",
+        "salary": 9000,
+        "fpts": 27,
+        "own": 31.05
+      },
+      {
+        "slot": "D",
+        "id": 45207502,
+        "name": "Logan Mailloux",
+        "team": "STL",
+        "pos": "D",
+        "salary": 3600,
+        "fpts": 9.3,
+        "own": 5.01
+      },
+      {
+        "slot": "D",
+        "id": 45207476,
+        "name": "Rasmus Dahlin",
+        "team": "BUF",
+        "pos": "D",
+        "salary": 6400,
+        "fpts": 11.3,
+        "own": 27.3
+      },
+      {
+        "slot": "G",
+        "id": 45207618,
+        "name": "Joel Hofer",
+        "team": "STL",
+        "pos": "G",
+        "salary": 8400,
+        "fpts": 24.8,
+        "own": 20.75
+      },
+      {
+        "slot": "UTIL",
+        "id": 45207220,
+        "name": "Matty Beniers",
+        "team": "SEA",
+        "pos": "C",
+        "salary": 4400,
+        "fpts": 5.8,
+        "own": 16.48
+      }
+    ],
+    "money": {
+      "fee": 20,
+      "one": {
+        "won": 30,
+        "net": 10
+      },
+      "oneDefaults": {
+        "won": 30,
+        "net": 10
+      },
+      "portfolio": {
+        "n": 20,
+        "won": 0,
+        "net": -400,
+        "cashed": 0
+      }
+    }
+  },
+  "observationOnly": false,
+  "stacks": {
+    "winner": {
+      "teams": {
+        "STL": 3,
+        "ANA": 2,
+        "BUF": 2,
+        "SEA": 2
+      },
+      "games": {
+        "SEA@ANA": 4,
+        "CHI@STL": 3,
+        "BUF@VAN": 2
+      },
+      "nGames": 3,
+      "lines": {
+        "STL f1": 2
+      },
+      "pp": {
+        "BUF pp1": 2,
+        "STL pp1": 2
+      },
+      "goalie": {
+        "team": "STL",
+        "opposing": 0
+      },
+      "summary": [
+        "STL 3 · ANA 2 · BUF 2 · SEA 2",
+        "STL f1 ×2",
+        "BUF pp1 ×2",
+        "STL pp1 ×2",
+        "G STL",
+        "3 games"
+      ]
+    },
+    "optimal": {
+      "teams": {
+        "BUF": 2,
+        "SJS": 2,
+        "STL": 2,
+        "ANA": 1,
+        "SEA": 1,
+        "VAN": 1
+      },
+      "games": {
+        "BUF@VAN": 3,
+        "CHI@STL": 2,
+        "SEA@ANA": 2,
+        "SJS@NYI": 2
+      },
+      "nGames": 4,
+      "lines": {},
+      "pp": {},
+      "goalie": {
+        "team": "STL",
+        "opposing": 0
+      },
+      "summary": [
+        "BUF 2 · SJS 2 · STL 2",
+        "G STL",
+        "4 games"
+      ]
+    },
+    "paper": {
+      "teams": {
+        "STL": 4,
+        "BUF": 3,
+        "ANA": 1,
+        "SEA": 1
+      },
+      "games": {
+        "CHI@STL": 4,
+        "BUF@VAN": 3,
+        "SEA@ANA": 2
+      },
+      "nGames": 3,
+      "lines": {
+        "STL f2": 2
+      },
+      "pp": {
+        "BUF pp1": 3
+      },
+      "goalie": {
+        "team": "STL",
+        "opposing": 0
+      },
+      "summary": [
+        "STL 4 · BUF 3",
+        "STL f2 ×2",
+        "BUF pp1 ×3",
+        "G STL",
+        "3 games"
+      ]
+    }
+  }
+}
