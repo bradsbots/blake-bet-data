@@ -2,6 +2,55 @@
  "sport": "nhl",
  "slates": [
   {
+   "slate": "157677",
+   "date": "2026-12-04",
+   "label": "NHL $35K Overload [$10K to 1st]",
+   "entries": 2058,
+   "source": "live",
+   "model": "v4",
+   "predictedAt": "2026-12-04T23:55:33+00:00",
+   "lockAt": "2026-12-05T00:00:00+00:00",
+   "minutesBeforeLock": 4,
+   "n": 204,
+   "mae": 1.239,
+   "mae5": 2.927,
+   "chalkMae": 4.13,
+   "spearman": 0.9278,
+   "top10": 0.8,
+   "chalk": {
+    "n": 12,
+    "caught": 12
+   },
+   "falseChalk": 0,
+   "misses": [
+    {
+     "name": "Mattias Samuelsson",
+     "pos": "D",
+     "team": "BUF",
+     "pred": 11.43,
+     "actual": 0.92
+    },
+    {
+     "name": "Jimmy Snuggerud",
+     "pos": "W",
+     "team": "STL",
+     "pred": 24.98,
+     "actual": 34.89
+    },
+    {
+     "name": "Luca Cagnoni",
+     "pos": "D",
+     "team": "SJS",
+     "pred": 3.43,
+     "actual": 12.93
+    }
+   ],
+   "evenSplit": {
+    "mae": 5.321,
+    "chalkMae": 22.146
+   }
+  },
+  {
    "slate": "157668",
    "date": "2026-12-03",
    "label": "NHL $30K Overload [$10K to 1st]",
@@ -2258,18 +2307,18 @@
  ],
  "recent": {
   "slates": 10,
-  "n": 3644,
-  "mae": 0.919,
-  "mae5": 3.443,
-  "chalkMae": 7.49,
+  "n": 3652,
+  "mae": 0.9,
+  "mae5": 3.328,
+  "chalkMae": 7.01,
   "chalk": {
-   "n": 71,
-   "caught": 62
+   "n": 69,
+   "caught": 61
   },
   "falseChalk": 0,
   "evenSplit": {
-   "mae": 2.985,
-   "chalkMae": 23.814
+   "mae": 2.969,
+   "chalkMae": 23.355
   }
  }
 }
