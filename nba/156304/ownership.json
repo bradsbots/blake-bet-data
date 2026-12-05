@@ -1,0 +1,887 @@
+{
+  "sport": "nba",
+  "slate": "156304",
+  "contestId": 198500882,
+  "label": "NBA $300K Quarter-Final Special [$100K to 1st]",
+  "importedAt": "2026-12-05T09:40:14+00:00",
+  "entries": 17647,
+  "source": "dk_standings_csv",
+  "final": true,
+  "absentAsZero": true,
+  "players": {
+    "45207863": {
+      "drafted": 47.72,
+      "fpts": 55.25,
+      "slots": {
+        "C": 38.11,
+        "UTIL": 9.61
+      }
+    },
+    "45208027": {
+      "drafted": 69.2,
+      "fpts": 18.25,
+      "slots": {
+        "PF": 33.07,
+        "F": 18.51,
+        "C": 13.74,
+        "UTIL": 3.88
+      }
+    },
+    "45207889": {
+      "drafted": 52.66,
+      "fpts": 34.5,
+      "slots": {
+        "SG": 32.16,
+        "SF": 14.1,
+        "G": 4.94,
+        "F": 1.14,
+        "UTIL": 0.32
+      }
+    },
+    "45207860": {
+      "drafted": 46.55,
+      "fpts": 41.75,
+      "slots": {
+        "PF": 28.16,
+        "F": 15.42,
+        "UTIL": 2.97
+      }
+    },
+    "45207959": {
+      "drafted": 27.63,
+      "fpts": 3.5,
+      "slots": {
+        "SF": 23.66,
+        "PF": 2.0,
+        "F": 1.35,
+        "UTIL": 0.62
+      }
+    },
+    "45207850": {
+      "drafted": 41.95,
+      "fpts": 57.0,
+      "slots": {
+        "UTIL": 23.5,
+        "C": 18.45
+      }
+    },
+    "45207868": {
+      "drafted": 36.74,
+      "fpts": 43.0,
+      "slots": {
+        "PF": 21.1,
+        "F": 13.2,
+        "UTIL": 2.44
+      }
+    },
+    "45207910": {
+      "drafted": 41.5,
+      "fpts": 32.0,
+      "slots": {
+        "F": 20.09,
+        "UTIL": 12.05,
+        "PF": 5.09,
+        "C": 4.27
+      }
+    },
+    "45207951": {
+      "drafted": 26.27,
+      "fpts": 28.0,
+      "slots": {
+        "PG": 18.9,
+        "G": 6.83,
+        "UTIL": 0.54
+      }
+    },
+    "45207898": {
+      "drafted": 21.98,
+      "fpts": 21.0,
+      "slots": {
+        "C": 17.09,
+        "UTIL": 4.89
+      }
+    },
+    "45207876": {
+      "drafted": 41.77,
+      "fpts": 34.0,
+      "slots": {
+        "G": 16.16,
+        "SG": 13.79,
+        "PG": 10.18,
+        "UTIL": 1.64
+      }
+    },
+    "45207900": {
+      "drafted": 27.71,
+      "fpts": 56.0,
+      "slots": {
+        "G": 15.96,
+        "PG": 9.93,
+        "UTIL": 1.82
+      }
+    },
+    "45207894": {
+      "drafted": 31.28,
+      "fpts": 30.25,
+      "slots": {
+        "SG": 15.62,
+        "PG": 12.16,
+        "G": 3.09,
+        "UTIL": 0.41
+      }
+    },
+    "45207948": {
+      "drafted": 19.84,
+      "fpts": 15.0,
+      "slots": {
+        "SF": 15.59,
+        "F": 2.9,
+        "UTIL": 1.35
+      }
+    },
+    "45207932": {
+      "drafted": 19.82,
+      "fpts": 1.25,
+      "slots": {
+        "SF": 14.82,
+        "F": 2.73,
+        "UTIL": 1.39,
+        "PF": 0.88
+      }
+    },
+    "45207927": {
+      "drafted": 31.05,
+      "fpts": 35.25,
+      "slots": {
+        "PG": 13.29,
+        "SF": 9.67,
+        "G": 6.32,
+        "F": 1.16,
+        "UTIL": 0.61
+      }
+    },
+    "45207857": {
+      "drafted": 16.05,
+      "fpts": 32.0,
+      "slots": {
+        "PG": 12.17,
+        "G": 3.34,
+        "UTIL": 0.54
+      }
+    },
+    "45207921": {
+      "drafted": 17.21,
+      "fpts": 63.75,
+      "slots": {
+        "UTIL": 11.85,
+        "C": 5.36
+      }
+    },
+    "45207852": {
+      "drafted": 28.66,
+      "fpts": 59.75,
+      "slots": {
+        "G": 10.25,
+        "PG": 8.17,
+        "SF": 6.85,
+        "F": 1.88,
+        "UTIL": 1.51
+      }
+    },
+    "45207865": {
+      "drafted": 18.68,
+      "fpts": 37.75,
+      "slots": {
+        "SG": 9.71,
+        "G": 8.02,
+        "UTIL": 0.95
+      }
+    },
+    "45207884": {
+      "drafted": 25.95,
+      "fpts": 40.75,
+      "slots": {
+        "G": 9.04,
+        "SF": 7.61,
+        "PG": 6.68,
+        "F": 1.65,
+        "UTIL": 0.97
+      }
+    },
+    "45207880": {
+      "drafted": 17.43,
+      "fpts": 34.5,
+      "slots": {
+        "SG": 8.57,
+        "PG": 6.1,
+        "G": 2.26,
+        "UTIL": 0.5
+      }
+    },
+    "45208013": {
+      "drafted": 16.14,
+      "fpts": 18.5,
+      "slots": {
+        "SG": 8.38,
+        "SF": 4.02,
+        "G": 2.97,
+        "F": 0.41,
+        "UTIL": 0.36
+      }
+    },
+    "45207903": {
+      "drafted": 13.21,
+      "fpts": 15.0,
+      "slots": {
+        "F": 6.09,
+        "UTIL": 4.14,
+        "PF": 2.98
+      }
+    },
+    "45207914": {
+      "drafted": 11.38,
+      "fpts": 24.0,
+      "slots": {
+        "F": 4.86,
+        "UTIL": 3.5,
+        "PF": 3.02
+      }
+    },
+    "45207992": {
+      "drafted": 8.8,
+      "fpts": 8.0,
+      "slots": {
+        "F": 4.05,
+        "UTIL": 2.51,
+        "C": 1.17,
+        "PF": 1.07
+      }
+    },
+    "45207939": {
+      "drafted": 9.26,
+      "fpts": 17.75,
+      "slots": {
+        "G": 3.9,
+        "SG": 2.79,
+        "SF": 1.8,
+        "F": 0.45,
+        "UTIL": 0.32
+      }
+    },
+    "45208002": {
+      "drafted": 7.89,
+      "fpts": 6.0,
+      "slots": {
+        "G": 3.85,
+        "SG": 3.6,
+        "UTIL": 0.44
+      }
+    },
+    "45207944": {
+      "drafted": 4.85,
+      "fpts": 5.0,
+      "slots": {
+        "SG": 2.39,
+        "PG": 1.35,
+        "G": 0.89,
+        "UTIL": 0.22
+      }
+    },
+    "45207954": {
+      "drafted": 3.31,
+      "fpts": 5.0,
+      "slots": {
+        "SG": 1.73,
+        "G": 0.71,
+        "SF": 0.6,
+        "F": 0.18,
+        "UTIL": 0.09
+      }
+    },
+    "45207989": {
+      "drafted": 3.88,
+      "fpts": 2.0,
+      "slots": {
+        "F": 1.73,
+        "UTIL": 1.14,
+        "PF": 1.01
+      }
+    },
+    "45207972": {
+      "drafted": 2.83,
+      "fpts": 1.5,
+      "slots": {
+        "G": 1.07,
+        "SG": 0.88,
+        "PG": 0.69,
+        "UTIL": 0.19
+      }
+    },
+    "45208005": {
+      "drafted": 2.86,
+      "fpts": 11.5,
+      "slots": {
+        "F": 0.87,
+        "PF": 0.82,
+        "C": 0.63,
+        "UTIL": 0.54
+      }
+    },
+    "45207987": {
+      "drafted": 0.83,
+      "fpts": 6.5,
+      "slots": {
+        "UTIL": 0.67,
+        "C": 0.16
+      }
+    },
+    "45207917": {
+      "drafted": 1.1,
+      "fpts": 9.0,
+      "slots": {
+        "SF": 0.66,
+        "UTIL": 0.16,
+        "F": 0.15,
+        "PF": 0.13
+      }
+    },
+    "45208023": {
+      "drafted": 1.1,
+      "fpts": 23.75,
+      "slots": {
+        "F": 0.53,
+        "UTIL": 0.36,
+        "C": 0.11,
+        "PF": 0.1
+      }
+    },
+    "45207996": {
+      "drafted": 0.76,
+      "fpts": 2.0,
+      "slots": {
+        "UTIL": 0.39,
+        "C": 0.37
+      }
+    },
+    "45207923": {
+      "drafted": 0.92,
+      "fpts": 8.5,
+      "slots": {
+        "PF": 0.3,
+        "F": 0.27,
+        "C": 0.25,
+        "UTIL": 0.1
+      }
+    },
+    "45207976": {
+      "drafted": 0.28,
+      "fpts": 0.0,
+      "slots": {
+        "SF": 0.19,
+        "F": 0.06,
+        "UTIL": 0.03
+      }
+    },
+    "45208009": {
+      "drafted": 0.22,
+      "fpts": 0.0,
+      "slots": {
+        "SF": 0.13,
+        "UTIL": 0.05,
+        "F": 0.04
+      }
+    },
+    "45208018": {
+      "drafted": 0.09,
+      "fpts": 0.0,
+      "slots": {
+        "UTIL": 0.07,
+        "C": 0.02
+      }
+    },
+    "45208020": {
+      "drafted": 0.14,
+      "fpts": 0.0,
+      "slots": {
+        "G": 0.06,
+        "PG": 0.05,
+        "UTIL": 0.03
+      }
+    },
+    "45207979": {
+      "drafted": 0.09,
+      "fpts": 0.0,
+      "slots": {
+        "SG": 0.05,
+        "SF": 0.02,
+        "UTIL": 0.01,
+        "G": 0.01
+      }
+    },
+    "45207998": {
+      "drafted": 0.08,
+      "fpts": 0.0,
+      "slots": {
+        "G": 0.04,
+        "PG": 0.03,
+        "UTIL": 0.01
+      }
+    },
+    "45208034": {
+      "drafted": 0.04,
+      "fpts": 0.0,
+      "slots": {
+        "UTIL": 0.03,
+        "C": 0.01
+      }
+    },
+    "45208054": {
+      "drafted": 0.03,
+      "fpts": 0.0,
+      "slots": {
+        "PG": 0.02,
+        "UTIL": 0.01
+      }
+    },
+    "45208059": {
+      "drafted": 0.01,
+      "fpts": 0.0,
+      "slots": {
+        "G": 0.01
+      }
+    },
+    "45207963": {
+      "drafted": 0.01,
+      "fpts": 0.0,
+      "slots": {
+        "G": 0.01
+      }
+    },
+    "45208044": {
+      "drafted": 0.01,
+      "fpts": 0.0,
+      "slots": {
+        "G": 0.01
+      }
+    },
+    "45208031": {
+      "drafted": 0.01,
+      "fpts": 0.0,
+      "slots": {
+        "UTIL": 0.01
+      }
+    },
+    "45208041": {
+      "drafted": 0.01,
+      "fpts": 0.0,
+      "slots": {
+        "F": 0.01
+      }
+    },
+    "45207906": {
+      "drafted": 0.01,
+      "fpts": 0.0,
+      "slots": {
+        "SG": 0.01
+      }
+    },
+    "45208065": {
+      "drafted": 0.01,
+      "fpts": 0.0,
+      "slots": {
+        "F": 0.01
+      }
+    },
+    "45208062": {
+      "drafted": 0.01,
+      "fpts": 0.0,
+      "slots": {
+        "F": 0.01
+      }
+    },
+    "45207871": {
+      "drafted": 0.0,
+      "fpts": null,
+      "slots": {}
+    },
+    "45207936": {
+      "drafted": 0.0,
+      "fpts": null,
+      "slots": {}
+    },
+    "45207968": {
+      "drafted": 0.0,
+      "fpts": null,
+      "slots": {}
+    },
+    "45207984": {
+      "drafted": 0.0,
+      "fpts": null,
+      "slots": {}
+    },
+    "45208036": {
+      "drafted": 0.0,
+      "fpts": null,
+      "slots": {}
+    },
+    "45208038": {
+      "drafted": 0.0,
+      "fpts": null,
+      "slots": {}
+    },
+    "45208048": {
+      "drafted": 0.0,
+      "fpts": null,
+      "slots": {}
+    },
+    "45208050": {
+      "drafted": 0.0,
+      "fpts": null,
+      "slots": {}
+    },
+    "45208057": {
+      "drafted": 0.0,
+      "fpts": null,
+      "slots": {}
+    },
+    "45208070": {
+      "drafted": 0.0,
+      "fpts": null,
+      "slots": {}
+    },
+    "45208072": {
+      "drafted": 0.0,
+      "fpts": null,
+      "slots": {}
+    },
+    "45208076": {
+      "drafted": 0.0,
+      "fpts": null,
+      "slots": {}
+    },
+    "45208078": {
+      "drafted": 0.0,
+      "fpts": null,
+      "slots": {}
+    },
+    "45208081": {
+      "drafted": 0.0,
+      "fpts": null,
+      "slots": {}
+    },
+    "45208083": {
+      "drafted": 0.0,
+      "fpts": null,
+      "slots": {}
+    },
+    "45208085": {
+      "drafted": 0.0,
+      "fpts": null,
+      "slots": {}
+    }
+  },
+  "unmatched": [],
+  "ambiguous": [],
+  "top": [
+    {
+      "rank": 1,
+      "entrant": "b71b6bcca3d0497b",
+      "points": 365.75
+    },
+    {
+      "rank": 1,
+      "entrant": "677ee148088dde4e",
+      "points": 365.75
+    },
+    {
+      "rank": 1,
+      "entrant": "f178db2c24428da0",
+      "points": 365.75
+    }
+  ],
+  "pointsQuantiles": {
+    "p50": 263.75,
+    "p90": 302.75,
+    "p99": 337.25,
+    "max": 365.75,
+    "min": 0.0
+  },
+  "winners": [
+    {
+      "rank": 1,
+      "entrant": "b71b6bcca3d0497b",
+      "points": 365.75,
+      "players": [
+        {
+          "slot": "C",
+          "name": "Joel Embiid",
+          "id": "45207863",
+          "fpts": 55.25
+        },
+        {
+          "slot": "F",
+          "name": "LeBron James",
+          "id": "45207868",
+          "fpts": 43.0
+        },
+        {
+          "slot": "G",
+          "name": "De'Aaron Fox",
+          "id": "45207900",
+          "fpts": 56.0
+        },
+        {
+          "slot": "PF",
+          "name": "Dominick Barlow",
+          "id": "45208027",
+          "fpts": 18.25
+        },
+        {
+          "slot": "PG",
+          "name": "Cooper Flagg",
+          "id": "45207852",
+          "fpts": 59.75
+        },
+        {
+          "slot": "SF",
+          "name": "Aaron Wiggins",
+          "id": "45207927",
+          "fpts": 35.25
+        },
+        {
+          "slot": "SG",
+          "name": "Dyson Daniels",
+          "id": "45207889",
+          "fpts": 34.5
+        },
+        {
+          "slot": "UTIL",
+          "name": "Daniel Gafford",
+          "id": "45207921",
+          "fpts": 63.75
+        }
+      ]
+    },
+    {
+      "rank": 1,
+      "entrant": "677ee148088dde4e",
+      "points": 365.75,
+      "players": [
+        {
+          "slot": "C",
+          "name": "Joel Embiid",
+          "id": "45207863",
+          "fpts": 55.25
+        },
+        {
+          "slot": "F",
+          "name": "LeBron James",
+          "id": "45207868",
+          "fpts": 43.0
+        },
+        {
+          "slot": "G",
+          "name": "De'Aaron Fox",
+          "id": "45207900",
+          "fpts": 56.0
+        },
+        {
+          "slot": "PF",
+          "name": "Dominick Barlow",
+          "id": "45208027",
+          "fpts": 18.25
+        },
+        {
+          "slot": "PG",
+          "name": "Aaron Wiggins",
+          "id": "45207927",
+          "fpts": 35.25
+        },
+        {
+          "slot": "SF",
+          "name": "Cooper Flagg",
+          "id": "45207852",
+          "fpts": 59.75
+        },
+        {
+          "slot": "SG",
+          "name": "Dyson Daniels",
+          "id": "45207889",
+          "fpts": 34.5
+        },
+        {
+          "slot": "UTIL",
+          "name": "Daniel Gafford",
+          "id": "45207921",
+          "fpts": 63.75
+        }
+      ]
+    },
+    {
+      "rank": 1,
+      "entrant": "f178db2c24428da0",
+      "points": 365.75,
+      "players": [
+        {
+          "slot": "C",
+          "name": "Joel Embiid",
+          "id": "45207863",
+          "fpts": 55.25
+        },
+        {
+          "slot": "F",
+          "name": "LeBron James",
+          "id": "45207868",
+          "fpts": 43.0
+        },
+        {
+          "slot": "G",
+          "name": "De'Aaron Fox",
+          "id": "45207900",
+          "fpts": 56.0
+        },
+        {
+          "slot": "PF",
+          "name": "Dominick Barlow",
+          "id": "45208027",
+          "fpts": 18.25
+        },
+        {
+          "slot": "PG",
+          "name": "Cooper Flagg",
+          "id": "45207852",
+          "fpts": 59.75
+        },
+        {
+          "slot": "SF",
+          "name": "Aaron Wiggins",
+          "id": "45207927",
+          "fpts": 35.25
+        },
+        {
+          "slot": "SG",
+          "name": "Dyson Daniels",
+          "id": "45207889",
+          "fpts": 34.5
+        },
+        {
+          "slot": "UTIL",
+          "name": "Daniel Gafford",
+          "id": "45207921",
+          "fpts": 63.75
+        }
+      ]
+    },
+    {
+      "rank": 1,
+      "entrant": "100981df0f611c52",
+      "points": 365.75,
+      "players": [
+        {
+          "slot": "C",
+          "name": "Joel Embiid",
+          "id": "45207863",
+          "fpts": 55.25
+        },
+        {
+          "slot": "F",
+          "name": "LeBron James",
+          "id": "45207868",
+          "fpts": 43.0
+        },
+        {
+          "slot": "G",
+          "name": "De'Aaron Fox",
+          "id": "45207900",
+          "fpts": 56.0
+        },
+        {
+          "slot": "PF",
+          "name": "Dominick Barlow",
+          "id": "45208027",
+          "fpts": 18.25
+        },
+        {
+          "slot": "PG",
+          "name": "Aaron Wiggins",
+          "id": "45207927",
+          "fpts": 35.25
+        },
+        {
+          "slot": "SF",
+          "name": "Cooper Flagg",
+          "id": "45207852",
+          "fpts": 59.75
+        },
+        {
+          "slot": "SG",
+          "name": "Dyson Daniels",
+          "id": "45207889",
+          "fpts": 34.5
+        },
+        {
+          "slot": "UTIL",
+          "name": "Daniel Gafford",
+          "id": "45207921",
+          "fpts": 63.75
+        }
+      ]
+    },
+    {
+      "rank": 1,
+      "entrant": "1e480e87511283b8",
+      "points": 365.75,
+      "players": [
+        {
+          "slot": "C",
+          "name": "Joel Embiid",
+          "id": "45207863",
+          "fpts": 55.25
+        },
+        {
+          "slot": "F",
+          "name": "Dominick Barlow",
+          "id": "45208027",
+          "fpts": 18.25
+        },
+        {
+          "slot": "G",
+          "name": "Aaron Wiggins",
+          "id": "45207927",
+          "fpts": 35.25
+        },
+        {
+          "slot": "PF",
+          "name": "LeBron James",
+          "id": "45207868",
+          "fpts": 43.0
+        },
+        {
+          "slot": "PG",
+          "name": "De'Aaron Fox",
+          "id": "45207900",
+          "fpts": 56.0
+        },
+        {
+          "slot": "SF",
+          "name": "Cooper Flagg",
+          "id": "45207852",
+          "fpts": 59.75
+        },
+        {
+          "slot": "SG",
+          "name": "Dyson Daniels",
+          "id": "45207889",
+          "fpts": 34.5
+        },
+        {
+          "slot": "UTIL",
+          "name": "Daniel Gafford",
+          "id": "45207921",
+          "fpts": 63.75
+        }
+      ]
+    }
+  ],
+  "winnersUnmatched": []
+}

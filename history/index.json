@@ -1,6 +1,24 @@
 [
   {
     "sport": "nba",
+    "slate": "156304",
+    "date": "2026-12-04",
+    "label": "NBA $300K Quarter-Final Special [$100K to 1st]",
+    "contestId": 198500882,
+    "entries": 17647,
+    "winnerPoints": 365.75,
+    "optimalPoints": 371.25,
+    "paperPoints": 247.25,
+    "paperPctile": 26.42,
+    "paperNet1": -20,
+    "paperNet1Defaults": -20,
+    "portfolioNet": -355,
+    "portfolioCashed": 1,
+    "portfolioN": 20,
+    "observationOnly": true
+  },
+  {
+    "sport": "nba",
     "site": "fd",
     "slate": "137533",
     "date": "2026-12-03",
