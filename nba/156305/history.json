@@ -1,0 +1,347 @@
+{
+  "sport": "nba",
+  "slate": "156305",
+  "date": "2026-12-05",
+  "contest": {
+    "id": 198526809,
+    "label": "NBA $200K Quarter-Final Special [$50K to 1st]",
+    "entries": 11764
+  },
+  "generatedAt": "2026-12-06T09:40:17.687Z",
+  "winner": {
+    "rank": 1,
+    "entrant": "a0913dc28f2d3924",
+    "points": 310.5,
+    "salary": 49800,
+    "players": [
+      {
+        "slot": "PG",
+        "id": 45214715,
+        "name": "Ja Morant",
+        "team": "POR",
+        "pos": "PG",
+        "salary": 6000,
+        "fpts": 35.25,
+        "own": 65.32
+      },
+      {
+        "slot": "SG",
+        "id": 45214719,
+        "name": "Derrick White",
+        "team": "BOS",
+        "pos": "PG",
+        "salary": 5800,
+        "fpts": 38.5,
+        "own": 20.24
+      },
+      {
+        "slot": "SF",
+        "id": 45214672,
+        "name": "Jayson Tatum",
+        "team": "BOS",
+        "pos": "SF",
+        "salary": 9900,
+        "fpts": 50,
+        "own": 52.51
+      },
+      {
+        "slot": "PF",
+        "id": 45214695,
+        "name": "Ausar Thompson",
+        "team": "DET",
+        "pos": "PF",
+        "salary": 7200,
+        "fpts": 58.75,
+        "own": 22.85
+      },
+      {
+        "slot": "C",
+        "id": 45214741,
+        "name": "Neemias Queta",
+        "team": "BOS",
+        "pos": "C",
+        "salary": 5100,
+        "fpts": 21.5,
+        "own": 18.99
+      },
+      {
+        "slot": "G",
+        "id": 45214733,
+        "name": "Cam Spencer",
+        "team": "MEM",
+        "pos": "PG",
+        "salary": 5300,
+        "fpts": 42.25,
+        "own": 33.47
+      },
+      {
+        "slot": "F",
+        "id": 45214770,
+        "name": "Kris Murray",
+        "team": "MEM",
+        "pos": "PF",
+        "salary": 4200,
+        "fpts": 27.75,
+        "own": 15.89
+      },
+      {
+        "slot": "UTIL",
+        "id": 45214709,
+        "name": "Daniss Jenkins",
+        "team": "DET",
+        "pos": "PG",
+        "salary": 6300,
+        "fpts": 36.5,
+        "own": 24.08
+      }
+    ]
+  },
+  "optimal": {
+    "points": 329,
+    "salary": 49800,
+    "players": [
+      {
+        "slot": "PG",
+        "id": 45214719,
+        "name": "Derrick White",
+        "team": "BOS",
+        "pos": "PG",
+        "salary": 5800,
+        "fpts": 38.5,
+        "own": 20.24
+      },
+      {
+        "slot": "SG",
+        "id": 45214748,
+        "name": "Payton Pritchard",
+        "team": "BOS",
+        "pos": "PG",
+        "salary": 4900,
+        "fpts": 33.25,
+        "own": 26.86
+      },
+      {
+        "slot": "SF",
+        "id": 45214806,
+        "name": "Jordan Walsh",
+        "team": "BOS",
+        "pos": "SG",
+        "salary": 3600,
+        "fpts": 30.75,
+        "own": 1.17
+      },
+      {
+        "slot": "PF",
+        "id": 45214695,
+        "name": "Ausar Thompson",
+        "team": "DET",
+        "pos": "PF",
+        "salary": 7200,
+        "fpts": 58.75,
+        "own": 22.85
+      },
+      {
+        "slot": "C",
+        "id": 45214794,
+        "name": "Isaiah Stewart",
+        "team": "MEM",
+        "pos": "PF",
+        "salary": 3900,
+        "fpts": 30.75,
+        "own": 13.5
+      },
+      {
+        "slot": "G",
+        "id": 45214733,
+        "name": "Cam Spencer",
+        "team": "MEM",
+        "pos": "PG",
+        "salary": 5300,
+        "fpts": 42.25,
+        "own": 33.47
+      },
+      {
+        "slot": "F",
+        "id": 45214672,
+        "name": "Jayson Tatum",
+        "team": "BOS",
+        "pos": "SF",
+        "salary": 9900,
+        "fpts": 50,
+        "own": 52.51
+      },
+      {
+        "slot": "UTIL",
+        "id": 45214679,
+        "name": "Deni Avdija",
+        "team": "POR",
+        "pos": "PF",
+        "salary": 9200,
+        "fpts": 44.75,
+        "own": 69.71
+      }
+    ],
+    "assumedZero": 15
+  },
+  "paper": {
+    "variant": "defaults",
+    "lineup": 1,
+    "finish": 6990,
+    "pctile": 40.07,
+    "points": 236.5,
+    "salary": 50000,
+    "players": [
+      {
+        "slot": "PG",
+        "id": 45214737,
+        "name": "Scoot Henderson",
+        "team": "POR",
+        "pos": "PG",
+        "salary": 5200,
+        "fpts": 23.25,
+        "own": 44.41
+      },
+      {
+        "slot": "SG",
+        "id": 45214748,
+        "name": "Payton Pritchard",
+        "team": "BOS",
+        "pos": "PG",
+        "salary": 4900,
+        "fpts": 33.25,
+        "own": 26.86
+      },
+      {
+        "slot": "SF",
+        "id": 45214759,
+        "name": "Duncan Robinson",
+        "team": "DET",
+        "pos": "SG",
+        "salary": 4500,
+        "fpts": 19.75,
+        "own": 21.87
+      },
+      {
+        "slot": "PF",
+        "id": 45214679,
+        "name": "Deni Avdija",
+        "team": "POR",
+        "pos": "PF",
+        "salary": 9200,
+        "fpts": 44.75,
+        "own": 69.71
+      },
+      {
+        "slot": "C",
+        "id": 45214689,
+        "name": "Donovan Clingan",
+        "team": "POR",
+        "pos": "C",
+        "salary": 7600,
+        "fpts": 27.5,
+        "own": 43.02
+      },
+      {
+        "slot": "G",
+        "id": 45214715,
+        "name": "Ja Morant",
+        "team": "POR",
+        "pos": "PG",
+        "salary": 6000,
+        "fpts": 35.25,
+        "own": 65.32
+      },
+      {
+        "slot": "F",
+        "id": 45214723,
+        "name": "Isaiah Joe",
+        "team": "DET",
+        "pos": "SG",
+        "salary": 5600,
+        "fpts": 30.25,
+        "own": 49.11
+      },
+      {
+        "slot": "UTIL",
+        "id": 45214698,
+        "name": "Cedric Coward",
+        "team": "MEM",
+        "pos": "SG",
+        "salary": 7000,
+        "fpts": 22.5,
+        "own": 45.48
+      }
+    ],
+    "money": {
+      "fee": 20,
+      "one": {
+        "won": 0,
+        "net": -20
+      },
+      "oneDefaults": {
+        "won": 0,
+        "net": -20
+      },
+      "portfolio": {
+        "n": 20,
+        "won": 95,
+        "net": -305,
+        "cashed": 3
+      }
+    }
+  },
+  "observationOnly": true,
+  "stacks": {
+    "winner": {
+      "teams": {
+        "BOS": 3,
+        "DET": 2,
+        "MEM": 2,
+        "POR": 1
+      },
+      "games": {
+        "BOS@DET": 5,
+        "MEM@POR": 3
+      },
+      "nGames": 2,
+      "summary": [
+        "BOS 3 · DET 2 · MEM 2",
+        "2 games"
+      ]
+    },
+    "optimal": {
+      "teams": {
+        "BOS": 4,
+        "MEM": 2,
+        "DET": 1,
+        "POR": 1
+      },
+      "games": {
+        "BOS@DET": 5,
+        "MEM@POR": 3
+      },
+      "nGames": 2,
+      "summary": [
+        "BOS 4 · MEM 2",
+        "2 games"
+      ]
+    },
+    "paper": {
+      "teams": {
+        "POR": 4,
+        "DET": 2,
+        "BOS": 1,
+        "MEM": 1
+      },
+      "games": {
+        "MEM@POR": 5,
+        "BOS@DET": 3
+      },
+      "nGames": 2,
+      "summary": [
+        "POR 4 · DET 2",
+        "2 games"
+      ]
+    }
+  }
+}
