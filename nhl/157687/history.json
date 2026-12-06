@@ -1,0 +1,431 @@
+{
+  "sport": "nhl",
+  "slate": "157687",
+  "date": "2026-12-05",
+  "contest": {
+    "id": 198520236,
+    "label": "NHL $30K Overload [$10K to 1st]",
+    "entries": 1764
+  },
+  "generatedAt": "2026-12-06T09:40:30.558Z",
+  "winner": {
+    "rank": 1,
+    "entrant": "103eb1783623bc8e",
+    "points": 195.7,
+    "salary": 49800,
+    "players": [
+      {
+        "slot": "C",
+        "id": 45226174,
+        "name": "Wyatt Johnston",
+        "team": "DAL",
+        "pos": "C",
+        "salary": 6500,
+        "fpts": 29.8,
+        "own": 32.08
+      },
+      {
+        "slot": "C",
+        "id": 45226186,
+        "name": "Logan Stankoven",
+        "team": "CAR",
+        "pos": "C",
+        "salary": 5500,
+        "fpts": 11.8,
+        "own": 12.35
+      },
+      {
+        "slot": "W",
+        "id": 45226350,
+        "name": "Mikko Rantanen",
+        "team": "DAL",
+        "pos": "W",
+        "salary": 6900,
+        "fpts": 37,
+        "own": 23.35
+      },
+      {
+        "slot": "W",
+        "id": 45226378,
+        "name": "Jackson Blake",
+        "team": "CAR",
+        "pos": "W",
+        "salary": 5500,
+        "fpts": 24,
+        "own": 19.5
+      },
+      {
+        "slot": "W",
+        "id": 45226438,
+        "name": "Taylor Hall",
+        "team": "CAR",
+        "pos": "W",
+        "salary": 3700,
+        "fpts": 14.5,
+        "own": 25
+      },
+      {
+        "slot": "D",
+        "id": 45226668,
+        "name": "Miro Heiskanen",
+        "team": "DAL",
+        "pos": "D",
+        "salary": 5300,
+        "fpts": 14.1,
+        "own": 20.98
+      },
+      {
+        "slot": "D",
+        "id": 45226680,
+        "name": "Shayne Gostisbehere",
+        "team": "CAR",
+        "pos": "D",
+        "salary": 4400,
+        "fpts": 17.8,
+        "own": 12.98
+      },
+      {
+        "slot": "G",
+        "id": 45226920,
+        "name": "Linus Ullmark",
+        "team": "OTT",
+        "pos": "G",
+        "salary": 7900,
+        "fpts": 28.9,
+        "own": 20.12
+      },
+      {
+        "slot": "UTIL",
+        "id": 45226414,
+        "name": "Dylan Cozens",
+        "team": "OTT",
+        "pos": "W",
+        "salary": 4100,
+        "fpts": 17.8,
+        "own": 6.18
+      }
+    ]
+  },
+  "optimal": {
+    "points": 214.2,
+    "salary": 49900,
+    "players": [
+      {
+        "slot": "C",
+        "id": 45226200,
+        "name": "Nazem Kadri",
+        "team": "COL",
+        "pos": "C",
+        "salary": 4700,
+        "fpts": 15.8,
+        "own": 8.33
+      },
+      {
+        "slot": "C",
+        "id": 45226174,
+        "name": "Wyatt Johnston",
+        "team": "DAL",
+        "pos": "C",
+        "salary": 6500,
+        "fpts": 29.8,
+        "own": 32.08
+      },
+      {
+        "slot": "W",
+        "id": 45226358,
+        "name": "Mitch Marner",
+        "team": "VGK",
+        "pos": "W",
+        "salary": 6500,
+        "fpts": 19.5,
+        "own": 6.01
+      },
+      {
+        "slot": "W",
+        "id": 45226378,
+        "name": "Jackson Blake",
+        "team": "CAR",
+        "pos": "W",
+        "salary": 5500,
+        "fpts": 24,
+        "own": 19.5
+      },
+      {
+        "slot": "W",
+        "id": 45226424,
+        "name": "Will Cuylle",
+        "team": "NYR",
+        "pos": "W",
+        "salary": 3900,
+        "fpts": 23,
+        "own": 2.6
+      },
+      {
+        "slot": "D",
+        "id": 45226748,
+        "name": "Brent Burns",
+        "team": "COL",
+        "pos": "D",
+        "salary": 2900,
+        "fpts": 17.8,
+        "own": 0.68
+      },
+      {
+        "slot": "D",
+        "id": 45226670,
+        "name": "Filip Hronek",
+        "team": "VAN",
+        "pos": "D",
+        "salary": 5100,
+        "fpts": 18.4,
+        "own": 1.64
+      },
+      {
+        "slot": "G",
+        "id": 45226920,
+        "name": "Linus Ullmark",
+        "team": "OTT",
+        "pos": "G",
+        "salary": 7900,
+        "fpts": 28.9,
+        "own": 20.12
+      },
+      {
+        "slot": "UTIL",
+        "id": 45226350,
+        "name": "Mikko Rantanen",
+        "team": "DAL",
+        "pos": "W",
+        "salary": 6900,
+        "fpts": 37,
+        "own": 23.35
+      }
+    ],
+    "assumedZero": 169
+  },
+  "paper": {
+    "variant": "stack",
+    "lineup": 4,
+    "finish": 948,
+    "pctile": 46.09,
+    "points": 90.9,
+    "salary": 49700,
+    "players": [
+      {
+        "slot": "C",
+        "id": 45226164,
+        "name": "Jack Eichel",
+        "team": "VGK",
+        "pos": "C",
+        "salary": 7600,
+        "fpts": 9.1,
+        "own": 10.37
+      },
+      {
+        "slot": "C",
+        "id": 45226190,
+        "name": "Alex Laferriere",
+        "team": "LAK",
+        "pos": "C",
+        "salary": 5300,
+        "fpts": 5.8,
+        "own": 17.46
+      },
+      {
+        "slot": "W",
+        "id": 45226358,
+        "name": "Mitch Marner",
+        "team": "VGK",
+        "pos": "W",
+        "salary": 6500,
+        "fpts": 19.5,
+        "own": 6.01
+      },
+      {
+        "slot": "W",
+        "id": 45226376,
+        "name": "Seth Jarvis",
+        "team": "CAR",
+        "pos": "W",
+        "salary": 5600,
+        "fpts": 4.5,
+        "own": 22.85
+      },
+      {
+        "slot": "W",
+        "id": 45226378,
+        "name": "Jackson Blake",
+        "team": "CAR",
+        "pos": "W",
+        "salary": 5500,
+        "fpts": 24,
+        "own": 19.5
+      },
+      {
+        "slot": "D",
+        "id": 45226676,
+        "name": "Shea Theodore",
+        "team": "VGK",
+        "pos": "D",
+        "salary": 4600,
+        "fpts": 4.5,
+        "own": 6.69
+      },
+      {
+        "slot": "D",
+        "id": 45226746,
+        "name": "Dmitri Simashev",
+        "team": "UTA",
+        "pos": "D",
+        "salary": 2900,
+        "fpts": 3,
+        "own": 26.19
+      },
+      {
+        "slot": "G",
+        "id": 45226918,
+        "name": "Scott Wedgewood",
+        "team": "COL",
+        "pos": "G",
+        "salary": 8000,
+        "fpts": 6,
+        "own": 8.62
+      },
+      {
+        "slot": "UTIL",
+        "id": 45226438,
+        "name": "Taylor Hall",
+        "team": "CAR",
+        "pos": "W",
+        "salary": 3700,
+        "fpts": 14.5,
+        "own": 25
+      }
+    ],
+    "money": {
+      "fee": 20,
+      "one": {
+        "won": 0,
+        "net": -20
+      },
+      "oneDefaults": {
+        "won": 0,
+        "net": -20
+      },
+      "portfolio": {
+        "n": 20,
+        "won": 0,
+        "net": -400,
+        "cashed": 0
+      }
+    }
+  },
+  "observationOnly": false,
+  "stacks": {
+    "winner": {
+      "teams": {
+        "CAR": 4,
+        "DAL": 3,
+        "OTT": 2
+      },
+      "games": {
+        "TOR@CAR": 4,
+        "DAL@VAN": 3,
+        "TBL@OTT": 2
+      },
+      "nGames": 3,
+      "lines": {
+        "CAR f2": 3,
+        "DAL f2": 2
+      },
+      "pp": {
+        "CAR pp1": 3,
+        "DAL pp1": 3
+      },
+      "goalie": {
+        "team": "OTT",
+        "opposing": 0
+      },
+      "summary": [
+        "CAR 4 · DAL 3 · OTT 2",
+        "CAR f2 ×3",
+        "DAL f2 ×2",
+        "CAR pp1 ×3",
+        "DAL pp1 ×3",
+        "G OTT",
+        "3 games"
+      ]
+    },
+    "optimal": {
+      "teams": {
+        "COL": 2,
+        "DAL": 2,
+        "CAR": 1,
+        "NYR": 1,
+        "OTT": 1,
+        "VAN": 1,
+        "VGK": 1
+      },
+      "games": {
+        "COL@NYR": 3,
+        "DAL@VAN": 3,
+        "TBL@OTT": 1,
+        "TOR@CAR": 1,
+        "WPG@VGK": 1
+      },
+      "nGames": 5,
+      "lines": {
+        "DAL f2": 2
+      },
+      "pp": {
+        "DAL pp1": 2
+      },
+      "goalie": {
+        "team": "OTT",
+        "opposing": 0
+      },
+      "summary": [
+        "COL 2 · DAL 2",
+        "DAL f2 ×2",
+        "DAL pp1 ×2",
+        "G OTT",
+        "5 games"
+      ]
+    },
+    "paper": {
+      "teams": {
+        "CAR": 3,
+        "VGK": 3,
+        "COL": 1,
+        "LAK": 1,
+        "UTA": 1
+      },
+      "games": {
+        "TOR@CAR": 3,
+        "WPG@VGK": 3,
+        "UTA@LAK": 2,
+        "COL@NYR": 1
+      },
+      "nGames": 4,
+      "lines": {
+        "CAR f2": 2
+      },
+      "pp": {
+        "CAR pp1": 3,
+        "VGK pp1": 3
+      },
+      "goalie": {
+        "team": "COL",
+        "opposing": 0
+      },
+      "summary": [
+        "CAR 3 · VGK 3",
+        "CAR f2 ×2",
+        "CAR pp1 ×3",
+        "VGK pp1 ×3",
+        "G COL",
+        "4 games"
+      ]
+    }
+  }
+}

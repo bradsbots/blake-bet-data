@@ -18,6 +18,24 @@
     "observationOnly": true
   },
   {
+    "sport": "nhl",
+    "slate": "157687",
+    "date": "2026-12-05",
+    "label": "NHL $30K Overload [$10K to 1st]",
+    "contestId": 198520236,
+    "entries": 1764,
+    "winnerPoints": 195.7,
+    "optimalPoints": 214.2,
+    "paperPoints": 90.9,
+    "paperPctile": 46.09,
+    "paperNet1": -20,
+    "paperNet1Defaults": -20,
+    "portfolioNet": -400,
+    "portfolioCashed": 0,
+    "portfolioN": 20,
+    "observationOnly": false
+  },
+  {
     "sport": "nba",
     "site": "fd",
     "slate": "137550",
