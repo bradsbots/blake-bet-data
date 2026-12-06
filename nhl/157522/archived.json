@@ -1,0 +1,111 @@
+{
+ "archivedAt": "2026-12-06T01:00:36+00:00",
+ "days": 3,
+ "bytes": 400919,
+ "removed": [
+  {
+   "path": "snapshots/20261201T150014Z.json",
+   "bytes": 59
+  },
+  {
+   "path": "snapshots/20261201T160015Z.json",
+   "bytes": 59
+  },
+  {
+   "path": "snapshots/20261201T170013Z.json",
+   "bytes": 59
+  },
+  {
+   "path": "snapshots/20261201T180025Z.json",
+   "bytes": 59
+  },
+  {
+   "path": "snapshots/20261201T190031Z.json",
+   "bytes": 59
+  },
+  {
+   "path": "snapshots/20261201T200030Z.json",
+   "bytes": 59
+  },
+  {
+   "path": "snapshots/20261201T210031Z.json",
+   "bytes": 59
+  },
+  {
+   "path": "snapshots/20261201T220025Z.json",
+   "bytes": 59
+  },
+  {
+   "path": "snapshots/20261201T230051Z.json",
+   "bytes": 59
+  },
+  {
+   "path": "snapshots/20261202T000014Z.json",
+   "bytes": 59
+  },
+  {
+   "path": "snapshots/20261202T010006Z.json",
+   "bytes": 22389
+  },
+  {
+   "path": "snapshots/20261202T020006Z.json",
+   "bytes": 22389
+  },
+  {
+   "path": "snapshots/20261202T030005Z.json",
+   "bytes": 22398
+  },
+  {
+   "path": "snapshots/20261202T040006Z.json",
+   "bytes": 22398
+  },
+  {
+   "path": "snapshots/20261202T140007Z.json",
+   "bytes": 27128
+  },
+  {
+   "path": "snapshots/20261202T150029Z.json",
+   "bytes": 27128
+  },
+  {
+   "path": "snapshots/20261202T160020Z.json",
+   "bytes": 27127
+  },
+  {
+   "path": "snapshots/20261202T170006Z.json",
+   "bytes": 27257
+  },
+  {
+   "path": "snapshots/20261202T180020Z.json",
+   "bytes": 27280
+  },
+  {
+   "path": "snapshots/20261202T190023Z.json",
+   "bytes": 28388
+  },
+  {
+   "path": "snapshots/20261202T200006Z.json",
+   "bytes": 28477
+  },
+  {
+   "path": "snapshots/20261202T210011Z.json",
+   "bytes": 29037
+  },
+  {
+   "path": "snapshots/20261202T220009Z.json",
+   "bytes": 29045
+  },
+  {
+   "path": "snapshots/20261202T230039Z.json",
+   "bytes": 28985
+  },
+  {
+   "path": "snapshots/20261203T000023Z.json",
+   "bytes": 28972
+  },
+  {
+   "path": "timeline.json",
+   "bytes": 1931
+  }
+ ]
+}
