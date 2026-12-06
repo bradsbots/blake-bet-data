@@ -2,6 +2,55 @@
  "sport": "nhl",
  "slates": [
   {
+   "slate": "157687",
+   "date": "2026-12-05",
+   "label": "NHL $30K Overload [$10K to 1st]",
+   "entries": 1764,
+   "source": "live",
+   "model": "v4",
+   "predictedAt": "2026-12-05T23:55:27+00:00",
+   "lockAt": "2026-12-06T00:00:00+00:00",
+   "minutesBeforeLock": 5,
+   "n": 351,
+   "mae": 0.886,
+   "mae5": 2.944,
+   "chalkMae": 5.578,
+   "spearman": 0.9279,
+   "top10": 0.8,
+   "chalk": {
+    "n": 9,
+    "caught": 8
+   },
+   "falseChalk": 0,
+   "misses": [
+    {
+     "name": "Wyatt Johnston",
+     "pos": "C",
+     "team": "DAL",
+     "pred": 21.08,
+     "actual": 32.08
+    },
+    {
+     "name": "Dmitri Simashev",
+     "pos": "D",
+     "team": "UTA",
+     "pred": 16.28,
+     "actual": 26.19
+    },
+    {
+     "name": "Shea Theodore",
+     "pos": "D",
+     "team": "VGK",
+     "pred": 16.24,
+     "actual": 6.69
+    }
+   ],
+   "evenSplit": {
+    "mae": 3.061,
+    "chalkMae": 22.072
+   }
+  },
+  {
    "slate": "157677",
    "date": "2026-12-04",
    "label": "NHL $35K Overload [$10K to 1st]",
@@ -2307,18 +2356,18 @@
  ],
  "recent": {
   "slates": 10,
-  "n": 3652,
-  "mae": 0.9,
-  "mae5": 3.328,
-  "chalkMae": 7.01,
+  "n": 3704,
+  "mae": 0.885,
+  "mae5": 3.308,
+  "chalkMae": 7.021,
   "chalk": {
-   "n": 69,
-   "caught": 61
+   "n": 74,
+   "caught": 65
   },
   "falseChalk": 0,
   "evenSplit": {
-   "mae": 2.969,
-   "chalkMae": 23.355
+   "mae": 2.935,
+   "chalkMae": 23.406
   }
  }
 }
