@@ -1,0 +1,3600 @@
+{
+  "slate": "157298",
+  "sport": "nfl",
+  "swappedAt": "2026-12-06T20:30:07.831Z",
+  "source": "2026-12-06T20:30:04+00:00",
+  "base": "2026-12-06.json",
+  "slateSize": {
+    "nGames": 11,
+    "minGames": 0,
+    "observationOnly": false
+  },
+  "lockedGames": [
+    "CIN@CLE",
+    "DET@ATL",
+    "GB@NO",
+    "JAX@CHI",
+    "LAC@TB",
+    "SF@NYG",
+    "WAS@TEN"
+  ],
+  "openGames": [
+    "MIA@DEN",
+    "PHI@ARI",
+    "BUF@NE",
+    "CAR@MIN"
+  ],
+  "note": "Paper only, never entered. Late swap of the pre-lock record: in each lineup a player whose game had not kicked off and whose DK status turned OUT/IR after lock is replaced; every other player keeps his slot; the vacated slots are re-solved with the frozen pre-lock projections under the variant's settings (DK rules only when those are infeasible: `relaxed`). Grade with pipeline/ownership.py --paper.",
+  "lineups": [
+    {
+      "variant": "defaults",
+      "index": 1,
+      "swapped": false,
+      "out": [],
+      "in": [],
+      "salary": 50000,
+      "proj": 136.18,
+      "sumOwnPred": 155.22,
+      "players": [
+        {
+          "slot": "QB",
+          "id": 45153848,
+          "name": "Jared Goff",
+          "team": "DET",
+          "pos": "QB",
+          "salary": 6100,
+          "proj": 20.64,
+          "own": 11.017
+        },
+        {
+          "slot": "RB",
+          "id": 45153915,
+          "name": "Jahmyr Gibbs",
+          "team": "DET",
+          "pos": "RB",
+          "salary": 10000,
+          "proj": 28.67,
+          "own": 25.672
+        },
+        {
+          "slot": "RB",
+          "id": 45153919,
+          "name": "Bijan Robinson",
+          "team": "ATL",
+          "pos": "RB",
+          "salary": 8000,
+          "proj": 23.41,
+          "own": 36.287
+        },
+        {
+          "slot": "WR",
+          "id": 45154187,
+          "name": "Drake London",
+          "team": "ATL",
+          "pos": "WR",
+          "salary": 6500,
+          "proj": 17.55,
+          "own": 41.964
+        },
+        {
+          "slot": "WR",
+          "id": 45154481,
+          "name": "Darnell Mooney",
+          "team": "NYG",
+          "pos": "WR",
+          "salary": 3000,
+          "proj": 6.1,
+          "own": 1.197
+        },
+        {
+          "slot": "WR",
+          "id": 45154451,
+          "name": "Tai Felton",
+          "team": "MIN",
+          "pos": "WR",
+          "salary": 3000,
+          "proj": 6.1,
+          "own": 1.105
+        },
+        {
+          "slot": "TE",
+          "id": 45154605,
+          "name": "Sam LaPorta",
+          "team": "DET",
+          "pos": "TE",
+          "salary": 4500,
+          "proj": 10.4,
+          "own": 14.844
+        },
+        {
+          "slot": "FLEX",
+          "id": 45153933,
+          "name": "Tony Pollard",
+          "team": "TEN",
+          "pos": "RB",
+          "salary": 6500,
+          "proj": 17.11,
+          "own": 18.378
+        },
+        {
+          "slot": "DST",
+          "id": 45154873,
+          "name": "Chargers",
+          "team": "LAC",
+          "pos": "DST",
+          "salary": 2400,
+          "proj": 6.2,
+          "own": 4.751
+        }
+      ]
+    },
+    {
+      "variant": "defaults",
+      "index": 2,
+      "swapped": false,
+      "out": [],
+      "in": [],
+      "salary": 50000,
+      "proj": 130.7,
+      "sumOwnPred": 119.69,
+      "players": [
+        {
+          "slot": "QB",
+          "id": 45153860,
+          "name": "Joe Milton III",
+          "team": "PHI",
+          "pos": "QB",
+          "salary": 5100,
+          "proj": 17.35,
+          "own": 7.558
+        },
+        {
+          "slot": "RB",
+          "id": 45153923,
+          "name": "Bucky Irving",
+          "team": "TB",
+          "pos": "RB",
+          "salary": 7600,
+          "proj": 21.21,
+          "own": 17.692
+        },
+        {
+          "slot": "RB",
+          "id": 45153925,
+          "name": "Jonah Coleman",
+          "team": "DEN",
+          "pos": "RB",
+          "salary": 7500,
+          "proj": 19,
+          "own": 11.944
+        },
+        {
+          "slot": "WR",
+          "id": 45154171,
+          "name": "Amon-Ra St. Brown",
+          "team": "DET",
+          "pos": "WR",
+          "salary": 7900,
+          "proj": 19.71,
+          "own": 23.601
+        },
+        {
+          "slot": "WR",
+          "id": 45154247,
+          "name": "Malachi Fields",
+          "team": "NYG",
+          "pos": "WR",
+          "salary": 4100,
+          "proj": 9.15,
+          "own": 15.788
+        },
+        {
+          "slot": "WR",
+          "id": 45154185,
+          "name": "DeVonta Smith",
+          "team": "PHI",
+          "pos": "WR",
+          "salary": 6600,
+          "proj": 16.19,
+          "own": 11.157
+        },
+        {
+          "slot": "TE",
+          "id": 45154637,
+          "name": "Cade Otton",
+          "team": "TB",
+          "pos": "TE",
+          "salary": 3000,
+          "proj": 6.55,
+          "own": 8.171
+        },
+        {
+          "slot": "FLEX",
+          "id": 45153969,
+          "name": "Tyler Allgeier",
+          "team": "ARI",
+          "pos": "RB",
+          "salary": 5200,
+          "proj": 13.14,
+          "own": 8.41
+        },
+        {
+          "slot": "DST",
+          "id": 45154865,
+          "name": "Packers",
+          "team": "GB",
+          "pos": "DST",
+          "salary": 3000,
+          "proj": 8.4,
+          "own": 15.364
+        }
+      ]
+    },
+    {
+      "variant": "defaults",
+      "index": 3,
+      "swapped": false,
+      "out": [],
+      "in": [],
+      "salary": 49800,
+      "proj": 125.35,
+      "sumOwnPred": 111.61,
+      "players": [
+        {
+          "slot": "QB",
+          "id": 45153849,
+          "name": "Jordan Love",
+          "team": "GB",
+          "pos": "QB",
+          "salary": 6000,
+          "proj": 19.87,
+          "own": 8.442
+        },
+        {
+          "slot": "RB",
+          "id": 45154001,
+          "name": "Devin Singletary",
+          "team": "NYG",
+          "pos": "RB",
+          "salary": 4600,
+          "proj": 11.17,
+          "own": 9.135
+        },
+        {
+          "slot": "RB",
+          "id": 45153939,
+          "name": "Rhamondre Stevenson",
+          "team": "NE",
+          "pos": "RB",
+          "salary": 6200,
+          "proj": 15.01,
+          "own": 10.858
+        },
+        {
+          "slot": "WR",
+          "id": 45154181,
+          "name": "Matthew Golden",
+          "team": "GB",
+          "pos": "WR",
+          "salary": 7000,
+          "proj": 15.84,
+          "own": 10.985
+        },
+        {
+          "slot": "WR",
+          "id": 45154199,
+          "name": "Mike Evans",
+          "team": "SF",
+          "pos": "WR",
+          "salary": 5800,
+          "proj": 13.65,
+          "own": 16
+        },
+        {
+          "slot": "WR",
+          "id": 45154169,
+          "name": "Justin Jefferson",
+          "team": "MIN",
+          "pos": "WR",
+          "salary": 8100,
+          "proj": 19.89,
+          "own": 11.26
+        },
+        {
+          "slot": "TE",
+          "id": 45154615,
+          "name": "Kyle Pitts Sr.",
+          "team": "ATL",
+          "pos": "TE",
+          "salary": 4000,
+          "proj": 9.44,
+          "own": 15.633
+        },
+        {
+          "slot": "FLEX",
+          "id": 45154601,
+          "name": "T.J. Hockenson",
+          "team": "MIN",
+          "pos": "TE",
+          "salary": 4800,
+          "proj": 11.38,
+          "own": 12.562
+        },
+        {
+          "slot": "DST",
+          "id": 45154862,
+          "name": "Vikings",
+          "team": "MIN",
+          "pos": "DST",
+          "salary": 3300,
+          "proj": 9.1,
+          "own": 16.736
+        }
+      ]
+    },
+    {
+      "variant": "stack",
+      "index": 1,
+      "swapped": false,
+      "out": [],
+      "in": [],
+      "salary": 50000,
+      "proj": 136.18,
+      "sumOwnPred": 155.22,
+      "players": [
+        {
+          "slot": "QB",
+          "id": 45153848,
+          "name": "Jared Goff",
+          "team": "DET",
+          "pos": "QB",
+          "salary": 6100,
+          "proj": 20.64,
+          "own": 11.017
+        },
+        {
+          "slot": "RB",
+          "id": 45153915,
+          "name": "Jahmyr Gibbs",
+          "team": "DET",
+          "pos": "RB",
+          "salary": 10000,
+          "proj": 28.67,
+          "own": 25.672
+        },
+        {
+          "slot": "RB",
+          "id": 45153919,
+          "name": "Bijan Robinson",
+          "team": "ATL",
+          "pos": "RB",
+          "salary": 8000,
+          "proj": 23.41,
+          "own": 36.287
+        },
+        {
+          "slot": "WR",
+          "id": 45154187,
+          "name": "Drake London",
+          "team": "ATL",
+          "pos": "WR",
+          "salary": 6500,
+          "proj": 17.55,
+          "own": 41.964
+        },
+        {
+          "slot": "WR",
+          "id": 45154481,
+          "name": "Darnell Mooney",
+          "team": "NYG",
+          "pos": "WR",
+          "salary": 3000,
+          "proj": 6.1,
+          "own": 1.197
+        },
+        {
+          "slot": "WR",
+          "id": 45154451,
+          "name": "Tai Felton",
+          "team": "MIN",
+          "pos": "WR",
+          "salary": 3000,
+          "proj": 6.1,
+          "own": 1.105
+        },
+        {
+          "slot": "TE",
+          "id": 45154605,
+          "name": "Sam LaPorta",
+          "team": "DET",
+          "pos": "TE",
+          "salary": 4500,
+          "proj": 10.4,
+          "own": 14.844
+        },
+        {
+          "slot": "FLEX",
+          "id": 45153933,
+          "name": "Tony Pollard",
+          "team": "TEN",
+          "pos": "RB",
+          "salary": 6500,
+          "proj": 17.11,
+          "own": 18.378
+        },
+        {
+          "slot": "DST",
+          "id": 45154873,
+          "name": "Chargers",
+          "team": "LAC",
+          "pos": "DST",
+          "salary": 2400,
+          "proj": 6.2,
+          "own": 4.751
+        }
+      ]
+    },
+    {
+      "variant": "stack",
+      "index": 2,
+      "swapped": false,
+      "out": [],
+      "in": [],
+      "salary": 50000,
+      "proj": 130.7,
+      "sumOwnPred": 119.69,
+      "players": [
+        {
+          "slot": "QB",
+          "id": 45153860,
+          "name": "Joe Milton III",
+          "team": "PHI",
+          "pos": "QB",
+          "salary": 5100,
+          "proj": 17.35,
+          "own": 7.558
+        },
+        {
+          "slot": "RB",
+          "id": 45153923,
+          "name": "Bucky Irving",
+          "team": "TB",
+          "pos": "RB",
+          "salary": 7600,
+          "proj": 21.21,
+          "own": 17.692
+        },
+        {
+          "slot": "RB",
+          "id": 45153925,
+          "name": "Jonah Coleman",
+          "team": "DEN",
+          "pos": "RB",
+          "salary": 7500,
+          "proj": 19,
+          "own": 11.944
+        },
+        {
+          "slot": "WR",
+          "id": 45154171,
+          "name": "Amon-Ra St. Brown",
+          "team": "DET",
+          "pos": "WR",
+          "salary": 7900,
+          "proj": 19.71,
+          "own": 23.601
+        },
+        {
+          "slot": "WR",
+          "id": 45154247,
+          "name": "Malachi Fields",
+          "team": "NYG",
+          "pos": "WR",
+          "salary": 4100,
+          "proj": 9.15,
+          "own": 15.788
+        },
+        {
+          "slot": "WR",
+          "id": 45154185,
+          "name": "DeVonta Smith",
+          "team": "PHI",
+          "pos": "WR",
+          "salary": 6600,
+          "proj": 16.19,
+          "own": 11.157
+        },
+        {
+          "slot": "TE",
+          "id": 45154637,
+          "name": "Cade Otton",
+          "team": "TB",
+          "pos": "TE",
+          "salary": 3000,
+          "proj": 6.55,
+          "own": 8.171
+        },
+        {
+          "slot": "FLEX",
+          "id": 45153969,
+          "name": "Tyler Allgeier",
+          "team": "ARI",
+          "pos": "RB",
+          "salary": 5200,
+          "proj": 13.14,
+          "own": 8.41
+        },
+        {
+          "slot": "DST",
+          "id": 45154865,
+          "name": "Packers",
+          "team": "GB",
+          "pos": "DST",
+          "salary": 3000,
+          "proj": 8.4,
+          "own": 15.364
+        }
+      ]
+    },
+    {
+      "variant": "stack",
+      "index": 3,
+      "swapped": false,
+      "out": [],
+      "in": [],
+      "salary": 50000,
+      "proj": 124.68,
+      "sumOwnPred": 108.56,
+      "players": [
+        {
+          "slot": "QB",
+          "id": 45153843,
+          "name": "Josh Allen",
+          "team": "BUF",
+          "pos": "QB",
+          "salary": 7200,
+          "proj": 22.15,
+          "own": 7.626
+        },
+        {
+          "slot": "RB",
+          "id": 45153943,
+          "name": "Josh Jacobs",
+          "team": "GB",
+          "pos": "RB",
+          "salary": 6000,
+          "proj": 14.49,
+          "own": 10.269
+        },
+        {
+          "slot": "RB",
+          "id": 45153939,
+          "name": "Rhamondre Stevenson",
+          "team": "NE",
+          "pos": "RB",
+          "salary": 6200,
+          "proj": 15.01,
+          "own": 10.858
+        },
+        {
+          "slot": "WR",
+          "id": 45154199,
+          "name": "Mike Evans",
+          "team": "SF",
+          "pos": "WR",
+          "salary": 5800,
+          "proj": 13.65,
+          "own": 16
+        },
+        {
+          "slot": "WR",
+          "id": 45154169,
+          "name": "Justin Jefferson",
+          "team": "MIN",
+          "pos": "WR",
+          "salary": 8100,
+          "proj": 19.89,
+          "own": 11.26
+        },
+        {
+          "slot": "WR",
+          "id": 45154231,
+          "name": "Khalil Shakir",
+          "team": "BUF",
+          "pos": "WR",
+          "salary": 4600,
+          "proj": 9.57,
+          "own": 7.62
+        },
+        {
+          "slot": "TE",
+          "id": 45154615,
+          "name": "Kyle Pitts Sr.",
+          "team": "ATL",
+          "pos": "TE",
+          "salary": 4000,
+          "proj": 9.44,
+          "own": 15.633
+        },
+        {
+          "slot": "FLEX",
+          "id": 45154601,
+          "name": "T.J. Hockenson",
+          "team": "MIN",
+          "pos": "TE",
+          "salary": 4800,
+          "proj": 11.38,
+          "own": 12.562
+        },
+        {
+          "slot": "DST",
+          "id": 45154862,
+          "name": "Vikings",
+          "team": "MIN",
+          "pos": "DST",
+          "salary": 3300,
+          "proj": 9.1,
+          "own": 16.736
+        }
+      ]
+    },
+    {
+      "variant": "leverage",
+      "index": 1,
+      "swapped": false,
+      "out": [],
+      "in": [],
+      "salary": 50000,
+      "proj": 132.63,
+      "sumOwnPred": 110.12,
+      "players": [
+        {
+          "slot": "QB",
+          "id": 45153860,
+          "name": "Joe Milton III",
+          "team": "PHI",
+          "pos": "QB",
+          "salary": 5100,
+          "proj": 17.35,
+          "own": 7.558
+        },
+        {
+          "slot": "RB",
+          "id": 45153915,
+          "name": "Jahmyr Gibbs",
+          "team": "DET",
+          "pos": "RB",
+          "salary": 10000,
+          "proj": 28.67,
+          "own": 25.672
+        },
+        {
+          "slot": "RB",
+          "id": 45153923,
+          "name": "Bucky Irving",
+          "team": "TB",
+          "pos": "RB",
+          "salary": 7600,
+          "proj": 21.21,
+          "own": 17.692
+        },
+        {
+          "slot": "WR",
+          "id": 45154243,
+          "name": "Josh Cameron",
+          "team": "JAX",
+          "pos": "WR",
+          "salary": 4400,
+          "proj": 9.49,
+          "own": 9.14
+        },
+        {
+          "slot": "WR",
+          "id": 45154481,
+          "name": "Darnell Mooney",
+          "team": "NYG",
+          "pos": "WR",
+          "salary": 3000,
+          "proj": 6.1,
+          "own": 1.197
+        },
+        {
+          "slot": "WR",
+          "id": 45154185,
+          "name": "DeVonta Smith",
+          "team": "PHI",
+          "pos": "WR",
+          "salary": 6600,
+          "proj": 16.19,
+          "own": 11.157
+        },
+        {
+          "slot": "TE",
+          "id": 45154601,
+          "name": "T.J. Hockenson",
+          "team": "MIN",
+          "pos": "TE",
+          "salary": 4800,
+          "proj": 11.38,
+          "own": 12.562
+        },
+        {
+          "slot": "FLEX",
+          "id": 45153969,
+          "name": "Tyler Allgeier",
+          "team": "ARI",
+          "pos": "RB",
+          "salary": 5200,
+          "proj": 13.14,
+          "own": 8.41
+        },
+        {
+          "slot": "DST",
+          "id": 45154862,
+          "name": "Vikings",
+          "team": "MIN",
+          "pos": "DST",
+          "salary": 3300,
+          "proj": 9.1,
+          "own": 16.736
+        }
+      ]
+    },
+    {
+      "variant": "leverage",
+      "index": 2,
+      "swapped": false,
+      "out": [],
+      "in": [],
+      "salary": 50000,
+      "proj": 130.78,
+      "sumOwnPred": 118.51,
+      "players": [
+        {
+          "slot": "QB",
+          "id": 45153848,
+          "name": "Jared Goff",
+          "team": "DET",
+          "pos": "QB",
+          "salary": 6100,
+          "proj": 20.64,
+          "own": 11.017
+        },
+        {
+          "slot": "RB",
+          "id": 45153919,
+          "name": "Bijan Robinson",
+          "team": "ATL",
+          "pos": "RB",
+          "salary": 8000,
+          "proj": 23.41,
+          "own": 36.287
+        },
+        {
+          "slot": "RB",
+          "id": 45154001,
+          "name": "Devin Singletary",
+          "team": "NYG",
+          "pos": "RB",
+          "salary": 4600,
+          "proj": 11.17,
+          "own": 9.135
+        },
+        {
+          "slot": "WR",
+          "id": 45154171,
+          "name": "Amon-Ra St. Brown",
+          "team": "DET",
+          "pos": "WR",
+          "salary": 7900,
+          "proj": 19.71,
+          "own": 23.601
+        },
+        {
+          "slot": "WR",
+          "id": 45154169,
+          "name": "Justin Jefferson",
+          "team": "MIN",
+          "pos": "WR",
+          "salary": 8100,
+          "proj": 19.89,
+          "own": 11.26
+        },
+        {
+          "slot": "WR",
+          "id": 45154451,
+          "name": "Tai Felton",
+          "team": "MIN",
+          "pos": "WR",
+          "salary": 3000,
+          "proj": 6.1,
+          "own": 1.105
+        },
+        {
+          "slot": "TE",
+          "id": 45154637,
+          "name": "Cade Otton",
+          "team": "TB",
+          "pos": "TE",
+          "salary": 3000,
+          "proj": 6.55,
+          "own": 8.171
+        },
+        {
+          "slot": "FLEX",
+          "id": 45153939,
+          "name": "Rhamondre Stevenson",
+          "team": "NE",
+          "pos": "RB",
+          "salary": 6200,
+          "proj": 15.01,
+          "own": 10.858
+        },
+        {
+          "slot": "DST",
+          "id": 45154864,
+          "name": "Eagles",
+          "team": "PHI",
+          "pos": "DST",
+          "salary": 3100,
+          "proj": 8.3,
+          "own": 7.074
+        }
+      ]
+    },
+    {
+      "variant": "leverage",
+      "index": 3,
+      "swapped": false,
+      "out": [],
+      "in": [],
+      "salary": 50000,
+      "proj": 122.75,
+      "sumOwnPred": 83.5,
+      "players": [
+        {
+          "slot": "QB",
+          "id": 45153849,
+          "name": "Jordan Love",
+          "team": "GB",
+          "pos": "QB",
+          "salary": 6000,
+          "proj": 19.87,
+          "own": 8.442
+        },
+        {
+          "slot": "RB",
+          "id": 45153933,
+          "name": "Tony Pollard",
+          "team": "TEN",
+          "pos": "RB",
+          "salary": 6500,
+          "proj": 17.11,
+          "own": 18.378
+        },
+        {
+          "slot": "RB",
+          "id": 45153943,
+          "name": "Josh Jacobs",
+          "team": "GB",
+          "pos": "RB",
+          "salary": 6000,
+          "proj": 14.49,
+          "own": 10.269
+        },
+        {
+          "slot": "WR",
+          "id": 45154181,
+          "name": "Matthew Golden",
+          "team": "GB",
+          "pos": "WR",
+          "salary": 7000,
+          "proj": 15.84,
+          "own": 10.985
+        },
+        {
+          "slot": "WR",
+          "id": 45154221,
+          "name": "Jordyn Tyson",
+          "team": "NO",
+          "pos": "WR",
+          "salary": 4900,
+          "proj": 9.25,
+          "own": 4.446
+        },
+        {
+          "slot": "WR",
+          "id": 45154233,
+          "name": "Jordan Addison",
+          "team": "MIN",
+          "pos": "WR",
+          "salary": 4600,
+          "proj": 9.71,
+          "own": 6.021
+        },
+        {
+          "slot": "TE",
+          "id": 45154609,
+          "name": "Chig Okonkwo",
+          "team": "WAS",
+          "pos": "TE",
+          "salary": 4300,
+          "proj": 9.58,
+          "own": 7.994
+        },
+        {
+          "slot": "FLEX",
+          "id": 45153925,
+          "name": "Jonah Coleman",
+          "team": "DEN",
+          "pos": "RB",
+          "salary": 7500,
+          "proj": 19,
+          "own": 11.944
+        },
+        {
+          "slot": "DST",
+          "id": 45154863,
+          "name": "49ers",
+          "team": "SF",
+          "pos": "DST",
+          "salary": 3200,
+          "proj": 7.9,
+          "own": 5.02
+        }
+      ]
+    },
+    {
+      "variant": "portfolio",
+      "index": 1,
+      "swapped": false,
+      "out": [],
+      "in": [],
+      "salary": 50000,
+      "proj": 132.63,
+      "sumOwnPred": 110.12,
+      "players": [
+        {
+          "slot": "QB",
+          "id": 45153860,
+          "name": "Joe Milton III",
+          "team": "PHI",
+          "pos": "QB",
+          "salary": 5100,
+          "proj": 17.35,
+          "own": 7.558
+        },
+        {
+          "slot": "RB",
+          "id": 45153915,
+          "name": "Jahmyr Gibbs",
+          "team": "DET",
+          "pos": "RB",
+          "salary": 10000,
+          "proj": 28.67,
+          "own": 25.672
+        },
+        {
+          "slot": "RB",
+          "id": 45153923,
+          "name": "Bucky Irving",
+          "team": "TB",
+          "pos": "RB",
+          "salary": 7600,
+          "proj": 21.21,
+          "own": 17.692
+        },
+        {
+          "slot": "WR",
+          "id": 45154243,
+          "name": "Josh Cameron",
+          "team": "JAX",
+          "pos": "WR",
+          "salary": 4400,
+          "proj": 9.49,
+          "own": 9.14
+        },
+        {
+          "slot": "WR",
+          "id": 45154481,
+          "name": "Darnell Mooney",
+          "team": "NYG",
+          "pos": "WR",
+          "salary": 3000,
+          "proj": 6.1,
+          "own": 1.197
+        },
+        {
+          "slot": "WR",
+          "id": 45154185,
+          "name": "DeVonta Smith",
+          "team": "PHI",
+          "pos": "WR",
+          "salary": 6600,
+          "proj": 16.19,
+          "own": 11.157
+        },
+        {
+          "slot": "TE",
+          "id": 45154601,
+          "name": "T.J. Hockenson",
+          "team": "MIN",
+          "pos": "TE",
+          "salary": 4800,
+          "proj": 11.38,
+          "own": 12.562
+        },
+        {
+          "slot": "FLEX",
+          "id": 45153969,
+          "name": "Tyler Allgeier",
+          "team": "ARI",
+          "pos": "RB",
+          "salary": 5200,
+          "proj": 13.14,
+          "own": 8.41
+        },
+        {
+          "slot": "DST",
+          "id": 45154862,
+          "name": "Vikings",
+          "team": "MIN",
+          "pos": "DST",
+          "salary": 3300,
+          "proj": 9.1,
+          "own": 16.736
+        }
+      ]
+    },
+    {
+      "variant": "portfolio",
+      "index": 2,
+      "swapped": false,
+      "out": [],
+      "in": [],
+      "salary": 50000,
+      "proj": 131.58,
+      "sumOwnPred": 103.85,
+      "players": [
+        {
+          "slot": "QB",
+          "id": 45153860,
+          "name": "Joe Milton III",
+          "team": "PHI",
+          "pos": "QB",
+          "salary": 5100,
+          "proj": 17.35,
+          "own": 7.558
+        },
+        {
+          "slot": "RB",
+          "id": 45153915,
+          "name": "Jahmyr Gibbs",
+          "team": "DET",
+          "pos": "RB",
+          "salary": 10000,
+          "proj": 28.67,
+          "own": 25.672
+        },
+        {
+          "slot": "RB",
+          "id": 45153923,
+          "name": "Bucky Irving",
+          "team": "TB",
+          "pos": "RB",
+          "salary": 7600,
+          "proj": 21.21,
+          "own": 17.692
+        },
+        {
+          "slot": "WR",
+          "id": 45154243,
+          "name": "Josh Cameron",
+          "team": "JAX",
+          "pos": "WR",
+          "salary": 4400,
+          "proj": 9.49,
+          "own": 9.14
+        },
+        {
+          "slot": "WR",
+          "id": 45154185,
+          "name": "DeVonta Smith",
+          "team": "PHI",
+          "pos": "WR",
+          "salary": 6600,
+          "proj": 16.19,
+          "own": 11.157
+        },
+        {
+          "slot": "WR",
+          "id": 45154239,
+          "name": "Makai Lemon",
+          "team": "PHI",
+          "pos": "WR",
+          "salary": 4300,
+          "proj": 8.85,
+          "own": 5.551
+        },
+        {
+          "slot": "TE",
+          "id": 45154601,
+          "name": "T.J. Hockenson",
+          "team": "MIN",
+          "pos": "TE",
+          "salary": 4800,
+          "proj": 11.38,
+          "own": 12.562
+        },
+        {
+          "slot": "FLEX",
+          "id": 45153969,
+          "name": "Tyler Allgeier",
+          "team": "ARI",
+          "pos": "RB",
+          "salary": 5200,
+          "proj": 13.14,
+          "own": 8.41
+        },
+        {
+          "slot": "DST",
+          "id": 45154878,
+          "name": "Dolphins",
+          "team": "MIA",
+          "pos": "DST",
+          "salary": 2000,
+          "proj": 5.3,
+          "own": 6.107
+        }
+      ]
+    },
+    {
+      "variant": "portfolio",
+      "index": 3,
+      "swapped": false,
+      "out": [],
+      "in": [],
+      "salary": 50000,
+      "proj": 129.66,
+      "sumOwnPred": 87.48,
+      "players": [
+        {
+          "slot": "QB",
+          "id": 45153860,
+          "name": "Joe Milton III",
+          "team": "PHI",
+          "pos": "QB",
+          "salary": 5100,
+          "proj": 17.35,
+          "own": 7.558
+        },
+        {
+          "slot": "RB",
+          "id": 45153923,
+          "name": "Bucky Irving",
+          "team": "TB",
+          "pos": "RB",
+          "salary": 7600,
+          "proj": 21.21,
+          "own": 17.692
+        },
+        {
+          "slot": "RB",
+          "id": 45153925,
+          "name": "Jonah Coleman",
+          "team": "DEN",
+          "pos": "RB",
+          "salary": 7500,
+          "proj": 19,
+          "own": 11.944
+        },
+        {
+          "slot": "WR",
+          "id": 45154481,
+          "name": "Darnell Mooney",
+          "team": "NYG",
+          "pos": "WR",
+          "salary": 3000,
+          "proj": 6.1,
+          "own": 1.197
+        },
+        {
+          "slot": "WR",
+          "id": 45154185,
+          "name": "DeVonta Smith",
+          "team": "PHI",
+          "pos": "WR",
+          "salary": 6600,
+          "proj": 16.19,
+          "own": 11.157
+        },
+        {
+          "slot": "WR",
+          "id": 45154169,
+          "name": "Justin Jefferson",
+          "team": "MIN",
+          "pos": "WR",
+          "salary": 8100,
+          "proj": 19.89,
+          "own": 11.26
+        },
+        {
+          "slot": "TE",
+          "id": 45154601,
+          "name": "T.J. Hockenson",
+          "team": "MIN",
+          "pos": "TE",
+          "salary": 4800,
+          "proj": 11.38,
+          "own": 12.562
+        },
+        {
+          "slot": "FLEX",
+          "id": 45153969,
+          "name": "Tyler Allgeier",
+          "team": "ARI",
+          "pos": "RB",
+          "salary": 5200,
+          "proj": 13.14,
+          "own": 8.41
+        },
+        {
+          "slot": "DST",
+          "id": 45154877,
+          "name": "Patriots",
+          "team": "NE",
+          "pos": "DST",
+          "salary": 2100,
+          "proj": 5.4,
+          "own": 5.7
+        }
+      ]
+    },
+    {
+      "variant": "portfolio",
+      "index": 4,
+      "swapped": false,
+      "out": [],
+      "in": [],
+      "salary": 50000,
+      "proj": 131.25,
+      "sumOwnPred": 96.04,
+      "players": [
+        {
+          "slot": "QB",
+          "id": 45153860,
+          "name": "Joe Milton III",
+          "team": "PHI",
+          "pos": "QB",
+          "salary": 5100,
+          "proj": 17.35,
+          "own": 7.558
+        },
+        {
+          "slot": "RB",
+          "id": 45153915,
+          "name": "Jahmyr Gibbs",
+          "team": "DET",
+          "pos": "RB",
+          "salary": 10000,
+          "proj": 28.67,
+          "own": 25.672
+        },
+        {
+          "slot": "RB",
+          "id": 45153923,
+          "name": "Bucky Irving",
+          "team": "TB",
+          "pos": "RB",
+          "salary": 7600,
+          "proj": 21.21,
+          "own": 17.692
+        },
+        {
+          "slot": "WR",
+          "id": 45154181,
+          "name": "Matthew Golden",
+          "team": "GB",
+          "pos": "WR",
+          "salary": 7000,
+          "proj": 15.84,
+          "own": 10.985
+        },
+        {
+          "slot": "WR",
+          "id": 45154481,
+          "name": "Darnell Mooney",
+          "team": "NYG",
+          "pos": "WR",
+          "salary": 3000,
+          "proj": 6.1,
+          "own": 1.197
+        },
+        {
+          "slot": "WR",
+          "id": 45154185,
+          "name": "DeVonta Smith",
+          "team": "PHI",
+          "pos": "WR",
+          "salary": 6600,
+          "proj": 16.19,
+          "own": 11.157
+        },
+        {
+          "slot": "TE",
+          "id": 45154637,
+          "name": "Cade Otton",
+          "team": "TB",
+          "pos": "TE",
+          "salary": 3000,
+          "proj": 6.55,
+          "own": 8.171
+        },
+        {
+          "slot": "FLEX",
+          "id": 45153969,
+          "name": "Tyler Allgeier",
+          "team": "ARI",
+          "pos": "RB",
+          "salary": 5200,
+          "proj": 13.14,
+          "own": 8.41
+        },
+        {
+          "slot": "DST",
+          "id": 45154871,
+          "name": "Jaguars",
+          "team": "JAX",
+          "pos": "DST",
+          "salary": 2500,
+          "proj": 6.2,
+          "own": 5.193
+        }
+      ]
+    },
+    {
+      "variant": "portfolio",
+      "index": 5,
+      "swapped": false,
+      "out": [],
+      "in": [],
+      "salary": 50000,
+      "proj": 131.47,
+      "sumOwnPred": 99.57,
+      "players": [
+        {
+          "slot": "QB",
+          "id": 45153860,
+          "name": "Joe Milton III",
+          "team": "PHI",
+          "pos": "QB",
+          "salary": 5100,
+          "proj": 17.35,
+          "own": 7.558
+        },
+        {
+          "slot": "RB",
+          "id": 45153915,
+          "name": "Jahmyr Gibbs",
+          "team": "DET",
+          "pos": "RB",
+          "salary": 10000,
+          "proj": 28.67,
+          "own": 25.672
+        },
+        {
+          "slot": "RB",
+          "id": 45153923,
+          "name": "Bucky Irving",
+          "team": "TB",
+          "pos": "RB",
+          "salary": 7600,
+          "proj": 21.21,
+          "own": 17.692
+        },
+        {
+          "slot": "WR",
+          "id": 45154201,
+          "name": "Jakobi Meyers",
+          "team": "JAX",
+          "pos": "WR",
+          "salary": 5700,
+          "proj": 12.13,
+          "own": 9.302
+        },
+        {
+          "slot": "WR",
+          "id": 45154185,
+          "name": "DeVonta Smith",
+          "team": "PHI",
+          "pos": "WR",
+          "salary": 6600,
+          "proj": 16.19,
+          "own": 11.157
+        },
+        {
+          "slot": "WR",
+          "id": 45154451,
+          "name": "Tai Felton",
+          "team": "MIN",
+          "pos": "WR",
+          "salary": 3000,
+          "proj": 6.1,
+          "own": 1.105
+        },
+        {
+          "slot": "TE",
+          "id": 45154601,
+          "name": "T.J. Hockenson",
+          "team": "MIN",
+          "pos": "TE",
+          "salary": 4800,
+          "proj": 11.38,
+          "own": 12.562
+        },
+        {
+          "slot": "FLEX",
+          "id": 45153969,
+          "name": "Tyler Allgeier",
+          "team": "ARI",
+          "pos": "RB",
+          "salary": 5200,
+          "proj": 13.14,
+          "own": 8.41
+        },
+        {
+          "slot": "DST",
+          "id": 45154878,
+          "name": "Dolphins",
+          "team": "MIA",
+          "pos": "DST",
+          "salary": 2000,
+          "proj": 5.3,
+          "own": 6.107
+        }
+      ]
+    },
+    {
+      "variant": "portfolio",
+      "index": 6,
+      "swapped": false,
+      "out": [],
+      "in": [],
+      "salary": 49900,
+      "proj": 131.43,
+      "sumOwnPred": 98.32,
+      "players": [
+        {
+          "slot": "QB",
+          "id": 45153860,
+          "name": "Joe Milton III",
+          "team": "PHI",
+          "pos": "QB",
+          "salary": 5100,
+          "proj": 17.35,
+          "own": 7.558
+        },
+        {
+          "slot": "RB",
+          "id": 45153915,
+          "name": "Jahmyr Gibbs",
+          "team": "DET",
+          "pos": "RB",
+          "salary": 10000,
+          "proj": 28.67,
+          "own": 25.672
+        },
+        {
+          "slot": "RB",
+          "id": 45153923,
+          "name": "Bucky Irving",
+          "team": "TB",
+          "pos": "RB",
+          "salary": 7600,
+          "proj": 21.21,
+          "own": 17.692
+        },
+        {
+          "slot": "WR",
+          "id": 45154243,
+          "name": "Josh Cameron",
+          "team": "JAX",
+          "pos": "WR",
+          "salary": 4400,
+          "proj": 9.49,
+          "own": 9.14
+        },
+        {
+          "slot": "WR",
+          "id": 45154185,
+          "name": "DeVonta Smith",
+          "team": "PHI",
+          "pos": "WR",
+          "salary": 6600,
+          "proj": 16.19,
+          "own": 11.157
+        },
+        {
+          "slot": "WR",
+          "id": 45154451,
+          "name": "Tai Felton",
+          "team": "MIN",
+          "pos": "WR",
+          "salary": 3000,
+          "proj": 6.1,
+          "own": 1.105
+        },
+        {
+          "slot": "TE",
+          "id": 45154601,
+          "name": "T.J. Hockenson",
+          "team": "MIN",
+          "pos": "TE",
+          "salary": 4800,
+          "proj": 11.38,
+          "own": 12.562
+        },
+        {
+          "slot": "FLEX",
+          "id": 45153969,
+          "name": "Tyler Allgeier",
+          "team": "ARI",
+          "pos": "RB",
+          "salary": 5200,
+          "proj": 13.14,
+          "own": 8.41
+        },
+        {
+          "slot": "DST",
+          "id": 45154863,
+          "name": "49ers",
+          "team": "SF",
+          "pos": "DST",
+          "salary": 3200,
+          "proj": 7.9,
+          "own": 5.02
+        }
+      ]
+    },
+    {
+      "variant": "portfolio",
+      "index": 7,
+      "swapped": false,
+      "out": [],
+      "in": [],
+      "salary": 50000,
+      "proj": 130.85,
+      "sumOwnPred": 105.87,
+      "players": [
+        {
+          "slot": "QB",
+          "id": 45153860,
+          "name": "Joe Milton III",
+          "team": "PHI",
+          "pos": "QB",
+          "salary": 5100,
+          "proj": 17.35,
+          "own": 7.558
+        },
+        {
+          "slot": "RB",
+          "id": 45153915,
+          "name": "Jahmyr Gibbs",
+          "team": "DET",
+          "pos": "RB",
+          "salary": 10000,
+          "proj": 28.67,
+          "own": 25.672
+        },
+        {
+          "slot": "RB",
+          "id": 45154001,
+          "name": "Devin Singletary",
+          "team": "NYG",
+          "pos": "RB",
+          "salary": 4600,
+          "proj": 11.17,
+          "own": 9.135
+        },
+        {
+          "slot": "WR",
+          "id": 45154243,
+          "name": "Josh Cameron",
+          "team": "JAX",
+          "pos": "WR",
+          "salary": 4400,
+          "proj": 9.49,
+          "own": 9.14
+        },
+        {
+          "slot": "WR",
+          "id": 45154185,
+          "name": "DeVonta Smith",
+          "team": "PHI",
+          "pos": "WR",
+          "salary": 6600,
+          "proj": 16.19,
+          "own": 11.157
+        },
+        {
+          "slot": "WR",
+          "id": 45154169,
+          "name": "Justin Jefferson",
+          "team": "MIN",
+          "pos": "WR",
+          "salary": 8100,
+          "proj": 19.89,
+          "own": 11.26
+        },
+        {
+          "slot": "TE",
+          "id": 45154637,
+          "name": "Cade Otton",
+          "team": "TB",
+          "pos": "TE",
+          "salary": 3000,
+          "proj": 6.55,
+          "own": 8.171
+        },
+        {
+          "slot": "FLEX",
+          "id": 45153969,
+          "name": "Tyler Allgeier",
+          "team": "ARI",
+          "pos": "RB",
+          "salary": 5200,
+          "proj": 13.14,
+          "own": 8.41
+        },
+        {
+          "slot": "DST",
+          "id": 45154865,
+          "name": "Packers",
+          "team": "GB",
+          "pos": "DST",
+          "salary": 3000,
+          "proj": 8.4,
+          "own": 15.364
+        }
+      ]
+    },
+    {
+      "variant": "portfolio",
+      "index": 8,
+      "swapped": false,
+      "out": [],
+      "in": [],
+      "salary": 49900,
+      "proj": 131.15,
+      "sumOwnPred": 95.73,
+      "players": [
+        {
+          "slot": "QB",
+          "id": 45153860,
+          "name": "Joe Milton III",
+          "team": "PHI",
+          "pos": "QB",
+          "salary": 5100,
+          "proj": 17.35,
+          "own": 7.558
+        },
+        {
+          "slot": "RB",
+          "id": 45153915,
+          "name": "Jahmyr Gibbs",
+          "team": "DET",
+          "pos": "RB",
+          "salary": 10000,
+          "proj": 28.67,
+          "own": 25.672
+        },
+        {
+          "slot": "RB",
+          "id": 45153923,
+          "name": "Bucky Irving",
+          "team": "TB",
+          "pos": "RB",
+          "salary": 7600,
+          "proj": 21.21,
+          "own": 17.692
+        },
+        {
+          "slot": "WR",
+          "id": 45154181,
+          "name": "Matthew Golden",
+          "team": "GB",
+          "pos": "WR",
+          "salary": 7000,
+          "proj": 15.84,
+          "own": 10.985
+        },
+        {
+          "slot": "WR",
+          "id": 45154185,
+          "name": "DeVonta Smith",
+          "team": "PHI",
+          "pos": "WR",
+          "salary": 6600,
+          "proj": 16.19,
+          "own": 11.157
+        },
+        {
+          "slot": "WR",
+          "id": 45154451,
+          "name": "Tai Felton",
+          "team": "MIN",
+          "pos": "WR",
+          "salary": 3000,
+          "proj": 6.1,
+          "own": 1.105
+        },
+        {
+          "slot": "TE",
+          "id": 45154637,
+          "name": "Cade Otton",
+          "team": "TB",
+          "pos": "TE",
+          "salary": 3000,
+          "proj": 6.55,
+          "own": 8.171
+        },
+        {
+          "slot": "FLEX",
+          "id": 45153969,
+          "name": "Tyler Allgeier",
+          "team": "ARI",
+          "pos": "RB",
+          "salary": 5200,
+          "proj": 13.14,
+          "own": 8.41
+        },
+        {
+          "slot": "DST",
+          "id": 45154872,
+          "name": "Giants",
+          "team": "NYG",
+          "pos": "DST",
+          "salary": 2400,
+          "proj": 6.1,
+          "own": 4.981
+        }
+      ]
+    },
+    {
+      "variant": "portfolio",
+      "index": 9,
+      "swapped": false,
+      "out": [],
+      "in": [],
+      "salary": 50000,
+      "proj": 131.87,
+      "sumOwnPred": 106.38,
+      "players": [
+        {
+          "slot": "QB",
+          "id": 45153860,
+          "name": "Joe Milton III",
+          "team": "PHI",
+          "pos": "QB",
+          "salary": 5100,
+          "proj": 17.35,
+          "own": 7.558
+        },
+        {
+          "slot": "RB",
+          "id": 45153915,
+          "name": "Jahmyr Gibbs",
+          "team": "DET",
+          "pos": "RB",
+          "salary": 10000,
+          "proj": 28.67,
+          "own": 25.672
+        },
+        {
+          "slot": "RB",
+          "id": 45153923,
+          "name": "Bucky Irving",
+          "team": "TB",
+          "pos": "RB",
+          "salary": 7600,
+          "proj": 21.21,
+          "own": 17.692
+        },
+        {
+          "slot": "WR",
+          "id": 45154199,
+          "name": "Mike Evans",
+          "team": "SF",
+          "pos": "WR",
+          "salary": 5800,
+          "proj": 13.65,
+          "own": 16
+        },
+        {
+          "slot": "WR",
+          "id": 45154185,
+          "name": "DeVonta Smith",
+          "team": "PHI",
+          "pos": "WR",
+          "salary": 6600,
+          "proj": 16.19,
+          "own": 11.157
+        },
+        {
+          "slot": "WR",
+          "id": 45154233,
+          "name": "Jordan Addison",
+          "team": "MIN",
+          "pos": "WR",
+          "salary": 4600,
+          "proj": 9.71,
+          "own": 6.021
+        },
+        {
+          "slot": "TE",
+          "id": 45154637,
+          "name": "Cade Otton",
+          "team": "TB",
+          "pos": "TE",
+          "salary": 3000,
+          "proj": 6.55,
+          "own": 8.171
+        },
+        {
+          "slot": "FLEX",
+          "id": 45153969,
+          "name": "Tyler Allgeier",
+          "team": "ARI",
+          "pos": "RB",
+          "salary": 5200,
+          "proj": 13.14,
+          "own": 8.41
+        },
+        {
+          "slot": "DST",
+          "id": 45154877,
+          "name": "Patriots",
+          "team": "NE",
+          "pos": "DST",
+          "salary": 2100,
+          "proj": 5.4,
+          "own": 5.7
+        }
+      ]
+    },
+    {
+      "variant": "portfolio",
+      "index": 10,
+      "swapped": false,
+      "out": [],
+      "in": [],
+      "salary": 49900,
+      "proj": 132.15,
+      "sumOwnPred": 105.63,
+      "players": [
+        {
+          "slot": "QB",
+          "id": 45153860,
+          "name": "Joe Milton III",
+          "team": "PHI",
+          "pos": "QB",
+          "salary": 5100,
+          "proj": 17.35,
+          "own": 7.558
+        },
+        {
+          "slot": "RB",
+          "id": 45153915,
+          "name": "Jahmyr Gibbs",
+          "team": "DET",
+          "pos": "RB",
+          "salary": 10000,
+          "proj": 28.67,
+          "own": 25.672
+        },
+        {
+          "slot": "RB",
+          "id": 45153923,
+          "name": "Bucky Irving",
+          "team": "TB",
+          "pos": "RB",
+          "salary": 7600,
+          "proj": 21.21,
+          "own": 17.692
+        },
+        {
+          "slot": "WR",
+          "id": 45154481,
+          "name": "Darnell Mooney",
+          "team": "NYG",
+          "pos": "WR",
+          "salary": 3000,
+          "proj": 6.1,
+          "own": 1.197
+        },
+        {
+          "slot": "WR",
+          "id": 45154185,
+          "name": "DeVonta Smith",
+          "team": "PHI",
+          "pos": "WR",
+          "salary": 6600,
+          "proj": 16.19,
+          "own": 11.157
+        },
+        {
+          "slot": "WR",
+          "id": 45154233,
+          "name": "Jordan Addison",
+          "team": "MIN",
+          "pos": "WR",
+          "salary": 4600,
+          "proj": 9.71,
+          "own": 6.021
+        },
+        {
+          "slot": "TE",
+          "id": 45154601,
+          "name": "T.J. Hockenson",
+          "team": "MIN",
+          "pos": "TE",
+          "salary": 4800,
+          "proj": 11.38,
+          "own": 12.562
+        },
+        {
+          "slot": "FLEX",
+          "id": 45153969,
+          "name": "Tyler Allgeier",
+          "team": "ARI",
+          "pos": "RB",
+          "salary": 5200,
+          "proj": 13.14,
+          "own": 8.41
+        },
+        {
+          "slot": "DST",
+          "id": 45154865,
+          "name": "Packers",
+          "team": "GB",
+          "pos": "DST",
+          "salary": 3000,
+          "proj": 8.4,
+          "own": 15.364
+        }
+      ]
+    },
+    {
+      "variant": "portfolio",
+      "index": 11,
+      "swapped": false,
+      "out": [],
+      "in": [],
+      "salary": 50000,
+      "proj": 135.48,
+      "sumOwnPred": 129.92,
+      "players": [
+        {
+          "slot": "QB",
+          "id": 45153848,
+          "name": "Jared Goff",
+          "team": "DET",
+          "pos": "QB",
+          "salary": 6100,
+          "proj": 20.64,
+          "own": 11.017
+        },
+        {
+          "slot": "RB",
+          "id": 45153915,
+          "name": "Jahmyr Gibbs",
+          "team": "DET",
+          "pos": "RB",
+          "salary": 10000,
+          "proj": 28.67,
+          "own": 25.672
+        },
+        {
+          "slot": "RB",
+          "id": 45153919,
+          "name": "Bijan Robinson",
+          "team": "ATL",
+          "pos": "RB",
+          "salary": 8000,
+          "proj": 23.41,
+          "own": 36.287
+        },
+        {
+          "slot": "WR",
+          "id": 45154199,
+          "name": "Mike Evans",
+          "team": "SF",
+          "pos": "WR",
+          "salary": 5800,
+          "proj": 13.65,
+          "own": 16
+        },
+        {
+          "slot": "WR",
+          "id": 45154481,
+          "name": "Darnell Mooney",
+          "team": "NYG",
+          "pos": "WR",
+          "salary": 3000,
+          "proj": 6.1,
+          "own": 1.197
+        },
+        {
+          "slot": "WR",
+          "id": 45154451,
+          "name": "Tai Felton",
+          "team": "MIN",
+          "pos": "WR",
+          "salary": 3000,
+          "proj": 6.1,
+          "own": 1.105
+        },
+        {
+          "slot": "TE",
+          "id": 45154605,
+          "name": "Sam LaPorta",
+          "team": "DET",
+          "pos": "TE",
+          "salary": 4500,
+          "proj": 10.4,
+          "own": 14.844
+        },
+        {
+          "slot": "FLEX",
+          "id": 45153923,
+          "name": "Bucky Irving",
+          "team": "TB",
+          "pos": "RB",
+          "salary": 7600,
+          "proj": 21.21,
+          "own": 17.692
+        },
+        {
+          "slot": "DST",
+          "id": 45154878,
+          "name": "Dolphins",
+          "team": "MIA",
+          "pos": "DST",
+          "salary": 2000,
+          "proj": 5.3,
+          "own": 6.107
+        }
+      ]
+    },
+    {
+      "variant": "portfolio",
+      "index": 12,
+      "swapped": false,
+      "out": [],
+      "in": [],
+      "salary": 49800,
+      "proj": 130.95,
+      "sumOwnPred": 113.11,
+      "players": [
+        {
+          "slot": "QB",
+          "id": 45153848,
+          "name": "Jared Goff",
+          "team": "DET",
+          "pos": "QB",
+          "salary": 6100,
+          "proj": 20.64,
+          "own": 11.017
+        },
+        {
+          "slot": "RB",
+          "id": 45153919,
+          "name": "Bijan Robinson",
+          "team": "ATL",
+          "pos": "RB",
+          "salary": 8000,
+          "proj": 23.41,
+          "own": 36.287
+        },
+        {
+          "slot": "RB",
+          "id": 45153933,
+          "name": "Tony Pollard",
+          "team": "TEN",
+          "pos": "RB",
+          "salary": 6500,
+          "proj": 17.11,
+          "own": 18.378
+        },
+        {
+          "slot": "WR",
+          "id": 45154481,
+          "name": "Darnell Mooney",
+          "team": "NYG",
+          "pos": "WR",
+          "salary": 3000,
+          "proj": 6.1,
+          "own": 1.197
+        },
+        {
+          "slot": "WR",
+          "id": 45154169,
+          "name": "Justin Jefferson",
+          "team": "MIN",
+          "pos": "WR",
+          "salary": 8100,
+          "proj": 19.89,
+          "own": 11.26
+        },
+        {
+          "slot": "WR",
+          "id": 45154451,
+          "name": "Tai Felton",
+          "team": "MIN",
+          "pos": "WR",
+          "salary": 3000,
+          "proj": 6.1,
+          "own": 1.105
+        },
+        {
+          "slot": "TE",
+          "id": 45154605,
+          "name": "Sam LaPorta",
+          "team": "DET",
+          "pos": "TE",
+          "salary": 4500,
+          "proj": 10.4,
+          "own": 14.844
+        },
+        {
+          "slot": "FLEX",
+          "id": 45153925,
+          "name": "Jonah Coleman",
+          "team": "DEN",
+          "pos": "RB",
+          "salary": 7500,
+          "proj": 19,
+          "own": 11.944
+        },
+        {
+          "slot": "DST",
+          "id": 45154864,
+          "name": "Eagles",
+          "team": "PHI",
+          "pos": "DST",
+          "salary": 3100,
+          "proj": 8.3,
+          "own": 7.074
+        }
+      ]
+    },
+    {
+      "variant": "portfolio",
+      "index": 13,
+      "swapped": false,
+      "out": [],
+      "in": [],
+      "salary": 50000,
+      "proj": 130.78,
+      "sumOwnPred": 118.6,
+      "players": [
+        {
+          "slot": "QB",
+          "id": 45153848,
+          "name": "Jared Goff",
+          "team": "DET",
+          "pos": "QB",
+          "salary": 6100,
+          "proj": 20.64,
+          "own": 11.017
+        },
+        {
+          "slot": "RB",
+          "id": 45153919,
+          "name": "Bijan Robinson",
+          "team": "ATL",
+          "pos": "RB",
+          "salary": 8000,
+          "proj": 23.41,
+          "own": 36.287
+        },
+        {
+          "slot": "RB",
+          "id": 45154001,
+          "name": "Devin Singletary",
+          "team": "NYG",
+          "pos": "RB",
+          "salary": 4600,
+          "proj": 11.17,
+          "own": 9.135
+        },
+        {
+          "slot": "WR",
+          "id": 45154171,
+          "name": "Amon-Ra St. Brown",
+          "team": "DET",
+          "pos": "WR",
+          "salary": 7900,
+          "proj": 19.71,
+          "own": 23.601
+        },
+        {
+          "slot": "WR",
+          "id": 45154481,
+          "name": "Darnell Mooney",
+          "team": "NYG",
+          "pos": "WR",
+          "salary": 3000,
+          "proj": 6.1,
+          "own": 1.197
+        },
+        {
+          "slot": "WR",
+          "id": 45154169,
+          "name": "Justin Jefferson",
+          "team": "MIN",
+          "pos": "WR",
+          "salary": 8100,
+          "proj": 19.89,
+          "own": 11.26
+        },
+        {
+          "slot": "TE",
+          "id": 45154637,
+          "name": "Cade Otton",
+          "team": "TB",
+          "pos": "TE",
+          "salary": 3000,
+          "proj": 6.55,
+          "own": 8.171
+        },
+        {
+          "slot": "FLEX",
+          "id": 45153939,
+          "name": "Rhamondre Stevenson",
+          "team": "NE",
+          "pos": "RB",
+          "salary": 6200,
+          "proj": 15.01,
+          "own": 10.858
+        },
+        {
+          "slot": "DST",
+          "id": 45154864,
+          "name": "Eagles",
+          "team": "PHI",
+          "pos": "DST",
+          "salary": 3100,
+          "proj": 8.3,
+          "own": 7.074
+        }
+      ]
+    },
+    {
+      "variant": "portfolio",
+      "index": 14,
+      "swapped": false,
+      "out": [],
+      "in": [],
+      "salary": 50000,
+      "proj": 129.62,
+      "sumOwnPred": 110.62,
+      "players": [
+        {
+          "slot": "QB",
+          "id": 45153848,
+          "name": "Jared Goff",
+          "team": "DET",
+          "pos": "QB",
+          "salary": 6100,
+          "proj": 20.64,
+          "own": 11.017
+        },
+        {
+          "slot": "RB",
+          "id": 45153919,
+          "name": "Bijan Robinson",
+          "team": "ATL",
+          "pos": "RB",
+          "salary": 8000,
+          "proj": 23.41,
+          "own": 36.287
+        },
+        {
+          "slot": "RB",
+          "id": 45153943,
+          "name": "Josh Jacobs",
+          "team": "GB",
+          "pos": "RB",
+          "salary": 6000,
+          "proj": 14.49,
+          "own": 10.269
+        },
+        {
+          "slot": "WR",
+          "id": 45154243,
+          "name": "Josh Cameron",
+          "team": "JAX",
+          "pos": "WR",
+          "salary": 4400,
+          "proj": 9.49,
+          "own": 9.14
+        },
+        {
+          "slot": "WR",
+          "id": 45154169,
+          "name": "Justin Jefferson",
+          "team": "MIN",
+          "pos": "WR",
+          "salary": 8100,
+          "proj": 19.89,
+          "own": 11.26
+        },
+        {
+          "slot": "WR",
+          "id": 45154451,
+          "name": "Tai Felton",
+          "team": "MIN",
+          "pos": "WR",
+          "salary": 3000,
+          "proj": 6.1,
+          "own": 1.105
+        },
+        {
+          "slot": "TE",
+          "id": 45154605,
+          "name": "Sam LaPorta",
+          "team": "DET",
+          "pos": "TE",
+          "salary": 4500,
+          "proj": 10.4,
+          "own": 14.844
+        },
+        {
+          "slot": "FLEX",
+          "id": 45153925,
+          "name": "Jonah Coleman",
+          "team": "DEN",
+          "pos": "RB",
+          "salary": 7500,
+          "proj": 19,
+          "own": 11.944
+        },
+        {
+          "slot": "DST",
+          "id": 45154873,
+          "name": "Chargers",
+          "team": "LAC",
+          "pos": "DST",
+          "salary": 2400,
+          "proj": 6.2,
+          "own": 4.751
+        }
+      ]
+    },
+    {
+      "variant": "portfolio",
+      "index": 15,
+      "swapped": false,
+      "out": [],
+      "in": [],
+      "salary": 50000,
+      "proj": 130.46,
+      "sumOwnPred": 116.34,
+      "players": [
+        {
+          "slot": "QB",
+          "id": 45153848,
+          "name": "Jared Goff",
+          "team": "DET",
+          "pos": "QB",
+          "salary": 6100,
+          "proj": 20.64,
+          "own": 11.017
+        },
+        {
+          "slot": "RB",
+          "id": 45153919,
+          "name": "Bijan Robinson",
+          "team": "ATL",
+          "pos": "RB",
+          "salary": 8000,
+          "proj": 23.41,
+          "own": 36.287
+        },
+        {
+          "slot": "RB",
+          "id": 45154001,
+          "name": "Devin Singletary",
+          "team": "NYG",
+          "pos": "RB",
+          "salary": 4600,
+          "proj": 11.17,
+          "own": 9.135
+        },
+        {
+          "slot": "WR",
+          "id": 45154199,
+          "name": "Mike Evans",
+          "team": "SF",
+          "pos": "WR",
+          "salary": 5800,
+          "proj": 13.65,
+          "own": 16
+        },
+        {
+          "slot": "WR",
+          "id": 45154169,
+          "name": "Justin Jefferson",
+          "team": "MIN",
+          "pos": "WR",
+          "salary": 8100,
+          "proj": 19.89,
+          "own": 11.26
+        },
+        {
+          "slot": "WR",
+          "id": 45154451,
+          "name": "Tai Felton",
+          "team": "MIN",
+          "pos": "WR",
+          "salary": 3000,
+          "proj": 6.1,
+          "own": 1.105
+        },
+        {
+          "slot": "TE",
+          "id": 45154605,
+          "name": "Sam LaPorta",
+          "team": "DET",
+          "pos": "TE",
+          "salary": 4500,
+          "proj": 10.4,
+          "own": 14.844
+        },
+        {
+          "slot": "FLEX",
+          "id": 45153925,
+          "name": "Jonah Coleman",
+          "team": "DEN",
+          "pos": "RB",
+          "salary": 7500,
+          "proj": 19,
+          "own": 11.944
+        },
+        {
+          "slot": "DST",
+          "id": 45154873,
+          "name": "Chargers",
+          "team": "LAC",
+          "pos": "DST",
+          "salary": 2400,
+          "proj": 6.2,
+          "own": 4.751
+        }
+      ]
+    },
+    {
+      "variant": "portfolio",
+      "index": 16,
+      "swapped": false,
+      "out": [],
+      "in": [],
+      "salary": 50000,
+      "proj": 129.52,
+      "sumOwnPred": 110.94,
+      "players": [
+        {
+          "slot": "QB",
+          "id": 45153848,
+          "name": "Jared Goff",
+          "team": "DET",
+          "pos": "QB",
+          "salary": 6100,
+          "proj": 20.64,
+          "own": 11.017
+        },
+        {
+          "slot": "RB",
+          "id": 45153919,
+          "name": "Bijan Robinson",
+          "team": "ATL",
+          "pos": "RB",
+          "salary": 8000,
+          "proj": 23.41,
+          "own": 36.287
+        },
+        {
+          "slot": "RB",
+          "id": 45153943,
+          "name": "Josh Jacobs",
+          "team": "GB",
+          "pos": "RB",
+          "salary": 6000,
+          "proj": 14.49,
+          "own": 10.269
+        },
+        {
+          "slot": "WR",
+          "id": 45154243,
+          "name": "Josh Cameron",
+          "team": "JAX",
+          "pos": "WR",
+          "salary": 4400,
+          "proj": 9.49,
+          "own": 9.14
+        },
+        {
+          "slot": "WR",
+          "id": 45154481,
+          "name": "Darnell Mooney",
+          "team": "NYG",
+          "pos": "WR",
+          "salary": 3000,
+          "proj": 6.1,
+          "own": 1.197
+        },
+        {
+          "slot": "WR",
+          "id": 45154169,
+          "name": "Justin Jefferson",
+          "team": "MIN",
+          "pos": "WR",
+          "salary": 8100,
+          "proj": 19.89,
+          "own": 11.26
+        },
+        {
+          "slot": "TE",
+          "id": 45154605,
+          "name": "Sam LaPorta",
+          "team": "DET",
+          "pos": "TE",
+          "salary": 4500,
+          "proj": 10.4,
+          "own": 14.844
+        },
+        {
+          "slot": "FLEX",
+          "id": 45153925,
+          "name": "Jonah Coleman",
+          "team": "DEN",
+          "pos": "RB",
+          "salary": 7500,
+          "proj": 19,
+          "own": 11.944
+        },
+        {
+          "slot": "DST",
+          "id": 45154872,
+          "name": "Giants",
+          "team": "NYG",
+          "pos": "DST",
+          "salary": 2400,
+          "proj": 6.1,
+          "own": 4.981
+        }
+      ]
+    },
+    {
+      "variant": "portfolio",
+      "index": 17,
+      "swapped": false,
+      "out": [],
+      "in": [],
+      "salary": 49900,
+      "proj": 130.35,
+      "sumOwnPred": 119.96,
+      "players": [
+        {
+          "slot": "QB",
+          "id": 45153848,
+          "name": "Jared Goff",
+          "team": "DET",
+          "pos": "QB",
+          "salary": 6100,
+          "proj": 20.64,
+          "own": 11.017
+        },
+        {
+          "slot": "RB",
+          "id": 45153919,
+          "name": "Bijan Robinson",
+          "team": "ATL",
+          "pos": "RB",
+          "salary": 8000,
+          "proj": 23.41,
+          "own": 36.287
+        },
+        {
+          "slot": "RB",
+          "id": 45153933,
+          "name": "Tony Pollard",
+          "team": "TEN",
+          "pos": "RB",
+          "salary": 6500,
+          "proj": 17.11,
+          "own": 18.378
+        },
+        {
+          "slot": "WR",
+          "id": 45154243,
+          "name": "Josh Cameron",
+          "team": "JAX",
+          "pos": "WR",
+          "salary": 4400,
+          "proj": 9.49,
+          "own": 9.14
+        },
+        {
+          "slot": "WR",
+          "id": 45154169,
+          "name": "Justin Jefferson",
+          "team": "MIN",
+          "pos": "WR",
+          "salary": 8100,
+          "proj": 19.89,
+          "own": 11.26
+        },
+        {
+          "slot": "WR",
+          "id": 45154451,
+          "name": "Tai Felton",
+          "team": "MIN",
+          "pos": "WR",
+          "salary": 3000,
+          "proj": 6.1,
+          "own": 1.105
+        },
+        {
+          "slot": "TE",
+          "id": 45154605,
+          "name": "Sam LaPorta",
+          "team": "DET",
+          "pos": "TE",
+          "salary": 4500,
+          "proj": 10.4,
+          "own": 14.844
+        },
+        {
+          "slot": "FLEX",
+          "id": 45153939,
+          "name": "Rhamondre Stevenson",
+          "team": "NE",
+          "pos": "RB",
+          "salary": 6200,
+          "proj": 15.01,
+          "own": 10.858
+        },
+        {
+          "slot": "DST",
+          "id": 45154864,
+          "name": "Eagles",
+          "team": "PHI",
+          "pos": "DST",
+          "salary": 3100,
+          "proj": 8.3,
+          "own": 7.074
+        }
+      ]
+    },
+    {
+      "variant": "portfolio",
+      "index": 18,
+      "swapped": false,
+      "out": [],
+      "in": [],
+      "salary": 50000,
+      "proj": 130.29,
+      "sumOwnPred": 116.78,
+      "players": [
+        {
+          "slot": "QB",
+          "id": 45153848,
+          "name": "Jared Goff",
+          "team": "DET",
+          "pos": "QB",
+          "salary": 6100,
+          "proj": 20.64,
+          "own": 11.017
+        },
+        {
+          "slot": "RB",
+          "id": 45153919,
+          "name": "Bijan Robinson",
+          "team": "ATL",
+          "pos": "RB",
+          "salary": 8000,
+          "proj": 23.41,
+          "own": 36.287
+        },
+        {
+          "slot": "RB",
+          "id": 45153943,
+          "name": "Josh Jacobs",
+          "team": "GB",
+          "pos": "RB",
+          "salary": 6000,
+          "proj": 14.49,
+          "own": 10.269
+        },
+        {
+          "slot": "WR",
+          "id": 45154171,
+          "name": "Amon-Ra St. Brown",
+          "team": "DET",
+          "pos": "WR",
+          "salary": 7900,
+          "proj": 19.71,
+          "own": 23.601
+        },
+        {
+          "slot": "WR",
+          "id": 45154169,
+          "name": "Justin Jefferson",
+          "team": "MIN",
+          "pos": "WR",
+          "salary": 8100,
+          "proj": 19.89,
+          "own": 11.26
+        },
+        {
+          "slot": "WR",
+          "id": 45154451,
+          "name": "Tai Felton",
+          "team": "MIN",
+          "pos": "WR",
+          "salary": 3000,
+          "proj": 6.1,
+          "own": 1.105
+        },
+        {
+          "slot": "TE",
+          "id": 45154609,
+          "name": "Chig Okonkwo",
+          "team": "WAS",
+          "pos": "TE",
+          "salary": 4300,
+          "proj": 9.58,
+          "own": 7.994
+        },
+        {
+          "slot": "FLEX",
+          "id": 45154001,
+          "name": "Devin Singletary",
+          "team": "NYG",
+          "pos": "RB",
+          "salary": 4600,
+          "proj": 11.17,
+          "own": 9.135
+        },
+        {
+          "slot": "DST",
+          "id": 45154878,
+          "name": "Dolphins",
+          "team": "MIA",
+          "pos": "DST",
+          "salary": 2000,
+          "proj": 5.3,
+          "own": 6.107
+        }
+      ]
+    },
+    {
+      "variant": "portfolio",
+      "index": 19,
+      "swapped": false,
+      "out": [],
+      "in": [],
+      "salary": 50000,
+      "proj": 131.49,
+      "sumOwnPred": 122.69,
+      "players": [
+        {
+          "slot": "QB",
+          "id": 45153848,
+          "name": "Jared Goff",
+          "team": "DET",
+          "pos": "QB",
+          "salary": 6100,
+          "proj": 20.64,
+          "own": 11.017
+        },
+        {
+          "slot": "RB",
+          "id": 45153919,
+          "name": "Bijan Robinson",
+          "team": "ATL",
+          "pos": "RB",
+          "salary": 8000,
+          "proj": 23.41,
+          "own": 36.287
+        },
+        {
+          "slot": "RB",
+          "id": 45153933,
+          "name": "Tony Pollard",
+          "team": "TEN",
+          "pos": "RB",
+          "salary": 6500,
+          "proj": 17.11,
+          "own": 18.378
+        },
+        {
+          "slot": "WR",
+          "id": 45154171,
+          "name": "Amon-Ra St. Brown",
+          "team": "DET",
+          "pos": "WR",
+          "salary": 7900,
+          "proj": 19.71,
+          "own": 23.601
+        },
+        {
+          "slot": "WR",
+          "id": 45154169,
+          "name": "Justin Jefferson",
+          "team": "MIN",
+          "pos": "WR",
+          "salary": 8100,
+          "proj": 19.89,
+          "own": 11.26
+        },
+        {
+          "slot": "WR",
+          "id": 45154451,
+          "name": "Tai Felton",
+          "team": "MIN",
+          "pos": "WR",
+          "salary": 3000,
+          "proj": 6.1,
+          "own": 1.105
+        },
+        {
+          "slot": "TE",
+          "id": 45154651,
+          "name": "Tommy Tremble",
+          "team": "CAR",
+          "pos": "TE",
+          "salary": 2700,
+          "proj": 5.16,
+          "own": 4.837
+        },
+        {
+          "slot": "FLEX",
+          "id": 45154001,
+          "name": "Devin Singletary",
+          "team": "NYG",
+          "pos": "RB",
+          "salary": 4600,
+          "proj": 11.17,
+          "own": 9.135
+        },
+        {
+          "slot": "DST",
+          "id": 45154864,
+          "name": "Eagles",
+          "team": "PHI",
+          "pos": "DST",
+          "salary": 3100,
+          "proj": 8.3,
+          "own": 7.074
+        }
+      ]
+    },
+    {
+      "variant": "portfolio",
+      "index": 20,
+      "swapped": false,
+      "out": [],
+      "in": [],
+      "salary": 50000,
+      "proj": 131.12,
+      "sumOwnPred": 124.88,
+      "players": [
+        {
+          "slot": "QB",
+          "id": 45153848,
+          "name": "Jared Goff",
+          "team": "DET",
+          "pos": "QB",
+          "salary": 6100,
+          "proj": 20.64,
+          "own": 11.017
+        },
+        {
+          "slot": "RB",
+          "id": 45153919,
+          "name": "Bijan Robinson",
+          "team": "ATL",
+          "pos": "RB",
+          "salary": 8000,
+          "proj": 23.41,
+          "own": 36.287
+        },
+        {
+          "slot": "RB",
+          "id": 45153933,
+          "name": "Tony Pollard",
+          "team": "TEN",
+          "pos": "RB",
+          "salary": 6500,
+          "proj": 17.11,
+          "own": 18.378
+        },
+        {
+          "slot": "WR",
+          "id": 45154171,
+          "name": "Amon-Ra St. Brown",
+          "team": "DET",
+          "pos": "WR",
+          "salary": 7900,
+          "proj": 19.71,
+          "own": 23.601
+        },
+        {
+          "slot": "WR",
+          "id": 45154219,
+          "name": "Emeka Egbuka",
+          "team": "TB",
+          "pos": "WR",
+          "salary": 4900,
+          "proj": 10.3,
+          "own": 7.215
+        },
+        {
+          "slot": "WR",
+          "id": 45154481,
+          "name": "Darnell Mooney",
+          "team": "NYG",
+          "pos": "WR",
+          "salary": 3000,
+          "proj": 6.1,
+          "own": 1.197
+        },
+        {
+          "slot": "TE",
+          "id": 45154637,
+          "name": "Cade Otton",
+          "team": "TB",
+          "pos": "TE",
+          "salary": 3000,
+          "proj": 6.55,
+          "own": 8.171
+        },
+        {
+          "slot": "FLEX",
+          "id": 45153925,
+          "name": "Jonah Coleman",
+          "team": "DEN",
+          "pos": "RB",
+          "salary": 7500,
+          "proj": 19,
+          "own": 11.944
+        },
+        {
+          "slot": "DST",
+          "id": 45154864,
+          "name": "Eagles",
+          "team": "PHI",
+          "pos": "DST",
+          "salary": 3100,
+          "proj": 8.3,
+          "own": 7.074
+        }
+      ]
+    },
+    {
+      "variant": "nocap",
+      "index": 1,
+      "swapped": false,
+      "out": [],
+      "in": [],
+      "salary": 50000,
+      "proj": 136.18,
+      "sumOwnPred": 155.22,
+      "players": [
+        {
+          "slot": "QB",
+          "id": 45153848,
+          "name": "Jared Goff",
+          "team": "DET",
+          "pos": "QB",
+          "salary": 6100,
+          "proj": 20.64,
+          "own": 11.017
+        },
+        {
+          "slot": "RB",
+          "id": 45153915,
+          "name": "Jahmyr Gibbs",
+          "team": "DET",
+          "pos": "RB",
+          "salary": 10000,
+          "proj": 28.67,
+          "own": 25.672
+        },
+        {
+          "slot": "RB",
+          "id": 45153919,
+          "name": "Bijan Robinson",
+          "team": "ATL",
+          "pos": "RB",
+          "salary": 8000,
+          "proj": 23.41,
+          "own": 36.287
+        },
+        {
+          "slot": "WR",
+          "id": 45154187,
+          "name": "Drake London",
+          "team": "ATL",
+          "pos": "WR",
+          "salary": 6500,
+          "proj": 17.55,
+          "own": 41.964
+        },
+        {
+          "slot": "WR",
+          "id": 45154481,
+          "name": "Darnell Mooney",
+          "team": "NYG",
+          "pos": "WR",
+          "salary": 3000,
+          "proj": 6.1,
+          "own": 1.197
+        },
+        {
+          "slot": "WR",
+          "id": 45154451,
+          "name": "Tai Felton",
+          "team": "MIN",
+          "pos": "WR",
+          "salary": 3000,
+          "proj": 6.1,
+          "own": 1.105
+        },
+        {
+          "slot": "TE",
+          "id": 45154605,
+          "name": "Sam LaPorta",
+          "team": "DET",
+          "pos": "TE",
+          "salary": 4500,
+          "proj": 10.4,
+          "own": 14.844
+        },
+        {
+          "slot": "FLEX",
+          "id": 45153933,
+          "name": "Tony Pollard",
+          "team": "TEN",
+          "pos": "RB",
+          "salary": 6500,
+          "proj": 17.11,
+          "own": 18.378
+        },
+        {
+          "slot": "DST",
+          "id": 45154873,
+          "name": "Chargers",
+          "team": "LAC",
+          "pos": "DST",
+          "salary": 2400,
+          "proj": 6.2,
+          "own": 4.751
+        }
+      ]
+    },
+    {
+      "variant": "nocap",
+      "index": 2,
+      "swapped": false,
+      "out": [],
+      "in": [],
+      "salary": 50000,
+      "proj": 135.91,
+      "sumOwnPred": 154.92,
+      "players": [
+        {
+          "slot": "QB",
+          "id": 45153848,
+          "name": "Jared Goff",
+          "team": "DET",
+          "pos": "QB",
+          "salary": 6100,
+          "proj": 20.64,
+          "own": 11.017
+        },
+        {
+          "slot": "RB",
+          "id": 45153915,
+          "name": "Jahmyr Gibbs",
+          "team": "DET",
+          "pos": "RB",
+          "salary": 10000,
+          "proj": 28.67,
+          "own": 25.672
+        },
+        {
+          "slot": "RB",
+          "id": 45153919,
+          "name": "Bijan Robinson",
+          "team": "ATL",
+          "pos": "RB",
+          "salary": 8000,
+          "proj": 23.41,
+          "own": 36.287
+        },
+        {
+          "slot": "WR",
+          "id": 45154187,
+          "name": "Drake London",
+          "team": "ATL",
+          "pos": "WR",
+          "salary": 6500,
+          "proj": 17.55,
+          "own": 41.964
+        },
+        {
+          "slot": "WR",
+          "id": 45154401,
+          "name": "Isaac TeSlaa",
+          "team": "DET",
+          "pos": "WR",
+          "salary": 3000,
+          "proj": 4.61,
+          "own": 1.321
+        },
+        {
+          "slot": "WR",
+          "id": 45154481,
+          "name": "Darnell Mooney",
+          "team": "NYG",
+          "pos": "WR",
+          "salary": 3000,
+          "proj": 6.1,
+          "own": 1.197
+        },
+        {
+          "slot": "TE",
+          "id": 45154649,
+          "name": "Eli Raridon",
+          "team": "NE",
+          "pos": "TE",
+          "salary": 2800,
+          "proj": 5.32,
+          "own": 4.41
+        },
+        {
+          "slot": "FLEX",
+          "id": 45153923,
+          "name": "Bucky Irving",
+          "team": "TB",
+          "pos": "RB",
+          "salary": 7600,
+          "proj": 21.21,
+          "own": 17.692
+        },
+        {
+          "slot": "DST",
+          "id": 45154865,
+          "name": "Packers",
+          "team": "GB",
+          "pos": "DST",
+          "salary": 3000,
+          "proj": 8.4,
+          "own": 15.364
+        }
+      ]
+    },
+    {
+      "variant": "nocap",
+      "index": 3,
+      "swapped": false,
+      "out": [],
+      "in": [],
+      "salary": 50000,
+      "proj": 135.89,
+      "sumOwnPred": 149.19,
+      "players": [
+        {
+          "slot": "QB",
+          "id": 45153860,
+          "name": "Joe Milton III",
+          "team": "PHI",
+          "pos": "QB",
+          "salary": 5100,
+          "proj": 17.35,
+          "own": 7.558
+        },
+        {
+          "slot": "RB",
+          "id": 45153915,
+          "name": "Jahmyr Gibbs",
+          "team": "DET",
+          "pos": "RB",
+          "salary": 10000,
+          "proj": 28.67,
+          "own": 25.672
+        },
+        {
+          "slot": "RB",
+          "id": 45153919,
+          "name": "Bijan Robinson",
+          "team": "ATL",
+          "pos": "RB",
+          "salary": 8000,
+          "proj": 23.41,
+          "own": 36.287
+        },
+        {
+          "slot": "WR",
+          "id": 45154187,
+          "name": "Drake London",
+          "team": "ATL",
+          "pos": "WR",
+          "salary": 6500,
+          "proj": 17.55,
+          "own": 41.964
+        },
+        {
+          "slot": "WR",
+          "id": 45154239,
+          "name": "Makai Lemon",
+          "team": "PHI",
+          "pos": "WR",
+          "salary": 4300,
+          "proj": 8.85,
+          "own": 5.551
+        },
+        {
+          "slot": "WR",
+          "id": 45154451,
+          "name": "Tai Felton",
+          "team": "MIN",
+          "pos": "WR",
+          "salary": 3000,
+          "proj": 6.1,
+          "own": 1.105
+        },
+        {
+          "slot": "TE",
+          "id": 45154637,
+          "name": "Cade Otton",
+          "team": "TB",
+          "pos": "TE",
+          "salary": 3000,
+          "proj": 6.55,
+          "own": 8.171
+        },
+        {
+          "slot": "FLEX",
+          "id": 45153923,
+          "name": "Bucky Irving",
+          "team": "TB",
+          "pos": "RB",
+          "salary": 7600,
+          "proj": 21.21,
+          "own": 17.692
+        },
+        {
+          "slot": "DST",
+          "id": 45154871,
+          "name": "Jaguars",
+          "team": "JAX",
+          "pos": "DST",
+          "salary": 2500,
+          "proj": 6.2,
+          "own": 5.193
+        }
+      ]
+    },
+    {
+      "variant": "levtie",
+      "index": 1,
+      "swapped": false,
+      "out": [],
+      "in": [],
+      "salary": 50000,
+      "proj": 135.13,
+      "sumOwnPred": 126.68,
+      "players": [
+        {
+          "slot": "QB",
+          "id": 45153860,
+          "name": "Joe Milton III",
+          "team": "PHI",
+          "pos": "QB",
+          "salary": 5100,
+          "proj": 17.35,
+          "own": 7.558
+        },
+        {
+          "slot": "RB",
+          "id": 45153915,
+          "name": "Jahmyr Gibbs",
+          "team": "DET",
+          "pos": "RB",
+          "salary": 10000,
+          "proj": 28.67,
+          "own": 25.672
+        },
+        {
+          "slot": "RB",
+          "id": 45153919,
+          "name": "Bijan Robinson",
+          "team": "ATL",
+          "pos": "RB",
+          "salary": 8000,
+          "proj": 23.41,
+          "own": 36.287
+        },
+        {
+          "slot": "WR",
+          "id": 45154185,
+          "name": "DeVonta Smith",
+          "team": "PHI",
+          "pos": "WR",
+          "salary": 6600,
+          "proj": 16.19,
+          "own": 11.157
+        },
+        {
+          "slot": "WR",
+          "id": 45154303,
+          "name": "Simi Fehoko",
+          "team": "ARI",
+          "pos": "WR",
+          "salary": 3400,
+          "proj": 6.55,
+          "own": 2.305
+        },
+        {
+          "slot": "WR",
+          "id": 45154451,
+          "name": "Tai Felton",
+          "team": "MIN",
+          "pos": "WR",
+          "salary": 3000,
+          "proj": 6.1,
+          "own": 1.105
+        },
+        {
+          "slot": "TE",
+          "id": 45154637,
+          "name": "Cade Otton",
+          "team": "TB",
+          "pos": "TE",
+          "salary": 3000,
+          "proj": 6.55,
+          "own": 8.171
+        },
+        {
+          "slot": "FLEX",
+          "id": 45153923,
+          "name": "Bucky Irving",
+          "team": "TB",
+          "pos": "RB",
+          "salary": 7600,
+          "proj": 21.21,
+          "own": 17.692
+        },
+        {
+          "slot": "DST",
+          "id": 45154862,
+          "name": "Vikings",
+          "team": "MIN",
+          "pos": "DST",
+          "salary": 3300,
+          "proj": 9.1,
+          "own": 16.736
+        }
+      ]
+    },
+    {
+      "variant": "levtie",
+      "index": 2,
+      "swapped": false,
+      "out": [],
+      "in": [],
+      "salary": 50000,
+      "proj": 130.48,
+      "sumOwnPred": 151.34,
+      "players": [
+        {
+          "slot": "QB",
+          "id": 45153848,
+          "name": "Jared Goff",
+          "team": "DET",
+          "pos": "QB",
+          "salary": 6100,
+          "proj": 20.64,
+          "own": 11.017
+        },
+        {
+          "slot": "RB",
+          "id": 45153933,
+          "name": "Tony Pollard",
+          "team": "TEN",
+          "pos": "RB",
+          "salary": 6500,
+          "proj": 17.11,
+          "own": 18.378
+        },
+        {
+          "slot": "RB",
+          "id": 45154001,
+          "name": "Devin Singletary",
+          "team": "NYG",
+          "pos": "RB",
+          "salary": 4600,
+          "proj": 11.17,
+          "own": 9.135
+        },
+        {
+          "slot": "WR",
+          "id": 45154171,
+          "name": "Amon-Ra St. Brown",
+          "team": "DET",
+          "pos": "WR",
+          "salary": 7900,
+          "proj": 19.71,
+          "own": 23.601
+        },
+        {
+          "slot": "WR",
+          "id": 45154187,
+          "name": "Drake London",
+          "team": "ATL",
+          "pos": "WR",
+          "salary": 6500,
+          "proj": 17.55,
+          "own": 41.964
+        },
+        {
+          "slot": "WR",
+          "id": 45154199,
+          "name": "Mike Evans",
+          "team": "SF",
+          "pos": "WR",
+          "salary": 5800,
+          "proj": 13.65,
+          "own": 16
+        },
+        {
+          "slot": "TE",
+          "id": 45154615,
+          "name": "Kyle Pitts Sr.",
+          "team": "ATL",
+          "pos": "TE",
+          "salary": 4000,
+          "proj": 9.44,
+          "own": 15.633
+        },
+        {
+          "slot": "FLEX",
+          "id": 45153939,
+          "name": "Rhamondre Stevenson",
+          "team": "NE",
+          "pos": "RB",
+          "salary": 6200,
+          "proj": 15.01,
+          "own": 10.858
+        },
+        {
+          "slot": "DST",
+          "id": 45154873,
+          "name": "Chargers",
+          "team": "LAC",
+          "pos": "DST",
+          "salary": 2400,
+          "proj": 6.2,
+          "own": 4.751
+        }
+      ]
+    },
+    {
+      "variant": "levtie",
+      "index": 3,
+      "swapped": false,
+      "out": [],
+      "in": [],
+      "salary": 50000,
+      "proj": 122.29,
+      "sumOwnPred": 75.3,
+      "players": [
+        {
+          "slot": "QB",
+          "id": 45153856,
+          "name": "J.J. McCarthy",
+          "team": "NYG",
+          "pos": "QB",
+          "salary": 5300,
+          "proj": 15.37,
+          "own": 3.756
+        },
+        {
+          "slot": "RB",
+          "id": 45153917,
+          "name": "Christian McCaffrey",
+          "team": "SF",
+          "pos": "RB",
+          "salary": 8800,
+          "proj": 21.06,
+          "own": 11.051
+        },
+        {
+          "slot": "RB",
+          "id": 45153925,
+          "name": "Jonah Coleman",
+          "team": "DEN",
+          "pos": "RB",
+          "salary": 7500,
+          "proj": 19,
+          "own": 11.944
+        },
+        {
+          "slot": "WR",
+          "id": 45154247,
+          "name": "Malachi Fields",
+          "team": "NYG",
+          "pos": "WR",
+          "salary": 4100,
+          "proj": 9.15,
+          "own": 15.788
+        },
+        {
+          "slot": "WR",
+          "id": 45154481,
+          "name": "Darnell Mooney",
+          "team": "NYG",
+          "pos": "WR",
+          "salary": 3000,
+          "proj": 6.1,
+          "own": 1.197
+        },
+        {
+          "slot": "WR",
+          "id": 45154169,
+          "name": "Justin Jefferson",
+          "team": "MIN",
+          "pos": "WR",
+          "salary": 8100,
+          "proj": 19.89,
+          "own": 11.26
+        },
+        {
+          "slot": "TE",
+          "id": 45154609,
+          "name": "Chig Okonkwo",
+          "team": "WAS",
+          "pos": "TE",
+          "salary": 4300,
+          "proj": 9.58,
+          "own": 7.994
+        },
+        {
+          "slot": "FLEX",
+          "id": 45153969,
+          "name": "Tyler Allgeier",
+          "team": "ARI",
+          "pos": "RB",
+          "salary": 5200,
+          "proj": 13.14,
+          "own": 8.41
+        },
+        {
+          "slot": "DST",
+          "id": 45154858,
+          "name": "Buccaneers",
+          "team": "TB",
+          "pos": "DST",
+          "salary": 3700,
+          "proj": 9,
+          "own": 3.902
+        }
+      ]
+    }
+  ]
+}
