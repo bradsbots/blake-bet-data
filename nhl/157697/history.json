@@ -1,0 +1,426 @@
+{
+  "sport": "nhl",
+  "slate": "157697",
+  "date": "2026-12-06",
+  "contest": {
+    "id": 198521187,
+    "label": "NHL $15K Overload  [$5K to 1st]",
+    "entries": 882
+  },
+  "generatedAt": "2026-12-07T09:40:49.266Z",
+  "winner": {
+    "rank": 1,
+    "entrant": "ac7ec784a832620e",
+    "points": 157.2,
+    "salary": 49700,
+    "players": [
+      {
+        "slot": "C",
+        "id": 45229459,
+        "name": "Connor McDavid",
+        "team": "EDM",
+        "pos": "C",
+        "salary": 9300,
+        "fpts": 18.6,
+        "own": 36.74
+      },
+      {
+        "slot": "C",
+        "id": 45229505,
+        "name": "Matthew Wood",
+        "team": "SEA",
+        "pos": "C",
+        "salary": 3100,
+        "fpts": 12.8,
+        "own": 6.46
+      },
+      {
+        "slot": "W",
+        "id": 45229551,
+        "name": "Leon Draisaitl",
+        "team": "EDM",
+        "pos": "W",
+        "salary": 9400,
+        "fpts": 26,
+        "own": 27.67
+      },
+      {
+        "slot": "W",
+        "id": 45229573,
+        "name": "Vasily Podkolzin",
+        "team": "EDM",
+        "pos": "W",
+        "salary": 5100,
+        "fpts": 11.5,
+        "own": 12.35
+      },
+      {
+        "slot": "W",
+        "id": 45229645,
+        "name": "Ryan Winterton",
+        "team": "SEA",
+        "pos": "W",
+        "salary": 2600,
+        "fpts": 22.8,
+        "own": 3.18
+      },
+      {
+        "slot": "D",
+        "id": 45229737,
+        "name": "Brandon Montour",
+        "team": "SEA",
+        "pos": "D",
+        "salary": 5500,
+        "fpts": 32.1,
+        "own": 4.87
+      },
+      {
+        "slot": "D",
+        "id": 45229759,
+        "name": "Neal Pionk",
+        "team": "WPG",
+        "pos": "D",
+        "salary": 3900,
+        "fpts": 14.7,
+        "own": 3.17
+      },
+      {
+        "slot": "G",
+        "id": 45229869,
+        "name": "Devon Levi",
+        "team": "EDM",
+        "pos": "G",
+        "salary": 8300,
+        "fpts": 17.2,
+        "own": 17.8
+      },
+      {
+        "slot": "UTIL",
+        "id": 45229697,
+        "name": "Jagger Firkus",
+        "team": "SEA",
+        "pos": "W",
+        "salary": 2500,
+        "fpts": 1.5,
+        "own": 4.42
+      }
+    ]
+  },
+  "optimal": {
+    "points": 213.1,
+    "salary": 49600,
+    "players": [
+      {
+        "slot": "C",
+        "id": 45229465,
+        "name": "Nick Suzuki",
+        "team": "MTL",
+        "pos": "C",
+        "salary": 6700,
+        "fpts": 20.5,
+        "own": 11.56
+      },
+      {
+        "slot": "C",
+        "id": 45229493,
+        "name": "Morgan Barron",
+        "team": "WPG",
+        "pos": "C",
+        "salary": 3700,
+        "fpts": 16.3,
+        "own": 5.11
+      },
+      {
+        "slot": "W",
+        "id": 45229551,
+        "name": "Leon Draisaitl",
+        "team": "EDM",
+        "pos": "W",
+        "salary": 9400,
+        "fpts": 26,
+        "own": 27.67
+      },
+      {
+        "slot": "W",
+        "id": 45229563,
+        "name": "Jack Quinn",
+        "team": "BUF",
+        "pos": "W",
+        "salary": 6100,
+        "fpts": 27.5,
+        "own": 9.3
+      },
+      {
+        "slot": "W",
+        "id": 45229579,
+        "name": "Cole Perfetti",
+        "team": "WPG",
+        "pos": "W",
+        "salary": 4800,
+        "fpts": 23.4,
+        "own": 8.28
+      },
+      {
+        "slot": "D",
+        "id": 45229767,
+        "name": "Mattias Ekholm",
+        "team": "EDM",
+        "pos": "D",
+        "salary": 3500,
+        "fpts": 16.5,
+        "own": 10.66
+      },
+      {
+        "slot": "D",
+        "id": 45229737,
+        "name": "Brandon Montour",
+        "team": "SEA",
+        "pos": "D",
+        "salary": 5500,
+        "fpts": 32.1,
+        "own": 4.87
+      },
+      {
+        "slot": "G",
+        "id": 45229888,
+        "name": "Nikke Kokko",
+        "team": "SEA",
+        "pos": "G",
+        "salary": 7300,
+        "fpts": 28,
+        "own": 9.98
+      },
+      {
+        "slot": "UTIL",
+        "id": 45229645,
+        "name": "Ryan Winterton",
+        "team": "SEA",
+        "pos": "W",
+        "salary": 2600,
+        "fpts": 22.8,
+        "own": 3.18
+      }
+    ],
+    "assumedZero": 91
+  },
+  "paper": {
+    "variant": "stack",
+    "lineup": 4,
+    "finish": 203,
+    "pctile": 77.1,
+    "points": 99.2,
+    "salary": 49900,
+    "players": [
+      {
+        "slot": "C",
+        "id": 45229459,
+        "name": "Connor McDavid",
+        "team": "EDM",
+        "pos": "C",
+        "salary": 9300,
+        "fpts": 18.6,
+        "own": 36.74
+      },
+      {
+        "slot": "C",
+        "id": 45229485,
+        "name": "Matty Beniers",
+        "team": "SEA",
+        "pos": "C",
+        "salary": 4500,
+        "fpts": 12.8,
+        "own": 22.56
+      },
+      {
+        "slot": "W",
+        "id": 45229551,
+        "name": "Leon Draisaitl",
+        "team": "EDM",
+        "pos": "W",
+        "salary": 9400,
+        "fpts": 26,
+        "own": 27.67
+      },
+      {
+        "slot": "W",
+        "id": 45229617,
+        "name": "Fabian Zetterlund",
+        "team": "OTT",
+        "pos": "W",
+        "salary": 3300,
+        "fpts": 1.3,
+        "own": 6.69
+      },
+      {
+        "slot": "W",
+        "id": 45229599,
+        "name": "Kaapo Kakko",
+        "team": "SEA",
+        "pos": "W",
+        "salary": 3900,
+        "fpts": 3,
+        "own": 12.7
+      },
+      {
+        "slot": "D",
+        "id": 45229767,
+        "name": "Mattias Ekholm",
+        "team": "EDM",
+        "pos": "D",
+        "salary": 3500,
+        "fpts": 16.5,
+        "own": 10.66
+      },
+      {
+        "slot": "D",
+        "id": 45229743,
+        "name": "Vince Dunn",
+        "team": "SEA",
+        "pos": "D",
+        "salary": 4900,
+        "fpts": 2.6,
+        "own": 9.52
+      },
+      {
+        "slot": "G",
+        "id": 45229885,
+        "name": "Stuart Skinner",
+        "team": "WPG",
+        "pos": "G",
+        "salary": 7400,
+        "fpts": 2.1,
+        "own": 17.46
+      },
+      {
+        "slot": "UTIL",
+        "id": 45229493,
+        "name": "Morgan Barron",
+        "team": "WPG",
+        "pos": "C",
+        "salary": 3700,
+        "fpts": 16.3,
+        "own": 5.11
+      }
+    ],
+    "money": {
+      "fee": 20,
+      "one": {
+        "won": 0,
+        "net": -20
+      },
+      "oneDefaults": {
+        "won": 40,
+        "net": 20
+      },
+      "portfolio": {
+        "n": 20,
+        "won": 60,
+        "net": -340,
+        "cashed": 2
+      }
+    }
+  },
+  "observationOnly": false,
+  "stacks": {
+    "winner": {
+      "teams": {
+        "EDM": 4,
+        "SEA": 4,
+        "WPG": 1
+      },
+      "games": {
+        "BUF@SEA": 4,
+        "EDM@CHI": 4,
+        "WPG@ANA": 1
+      },
+      "nGames": 3,
+      "lines": {
+        "EDM f1": 3,
+        "SEA f3": 3
+      },
+      "pp": {
+        "SEA pp2": 3,
+        "EDM pp1": 2
+      },
+      "goalie": {
+        "team": "EDM",
+        "opposing": 0
+      },
+      "summary": [
+        "EDM 4 · SEA 4",
+        "EDM f1 ×3",
+        "SEA f3 ×3",
+        "SEA pp2 ×3",
+        "EDM pp1 ×2",
+        "G EDM",
+        "3 games"
+      ]
+    },
+    "optimal": {
+      "teams": {
+        "SEA": 3,
+        "EDM": 2,
+        "WPG": 2,
+        "BUF": 1,
+        "MTL": 1
+      },
+      "games": {
+        "BUF@SEA": 4,
+        "EDM@CHI": 2,
+        "WPG@ANA": 2,
+        "OTT@MTL": 1
+      },
+      "nGames": 4,
+      "lines": {
+        "WPG f2": 2
+      },
+      "pp": {},
+      "goalie": {
+        "team": "SEA",
+        "opposing": 1
+      },
+      "summary": [
+        "SEA 3 · EDM 2 · WPG 2",
+        "WPG f2 ×2",
+        "G SEA · 1 skater vs G",
+        "4 games"
+      ]
+    },
+    "paper": {
+      "teams": {
+        "EDM": 3,
+        "SEA": 3,
+        "WPG": 2,
+        "OTT": 1
+      },
+      "games": {
+        "BUF@SEA": 3,
+        "EDM@CHI": 3,
+        "WPG@ANA": 2,
+        "OTT@MTL": 1
+      },
+      "nGames": 4,
+      "lines": {
+        "EDM f1": 2,
+        "SEA f1": 2
+      },
+      "pp": {
+        "SEA pp1": 3,
+        "EDM pp1": 2
+      },
+      "goalie": {
+        "team": "WPG",
+        "opposing": 0
+      },
+      "summary": [
+        "EDM 3 · SEA 3 · WPG 2",
+        "EDM f1 ×2",
+        "SEA f1 ×2",
+        "SEA pp1 ×3",
+        "EDM pp1 ×2",
+        "G WPG",
+        "4 games"
+      ]
+    }
+  }
+}
