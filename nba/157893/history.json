@@ -1,0 +1,359 @@
+{
+  "sport": "nba",
+  "slate": "157893",
+  "date": "2026-12-06",
+  "contest": {
+    "id": 198556733,
+    "label": "NBA $60K Fadeaway [$20K to 1st]",
+    "entries": 4705
+  },
+  "generatedAt": "2026-12-07T09:40:16.766Z",
+  "winner": {
+    "rank": 1,
+    "entrant": "205863c700b146ef",
+    "points": 334.5,
+    "salary": 50000,
+    "players": [
+      {
+        "slot": "PG",
+        "id": 45232476,
+        "name": "Jalen Brunson",
+        "team": "NYK",
+        "pos": "PG",
+        "salary": 8800,
+        "fpts": 53.25,
+        "own": 15.16
+      },
+      {
+        "slot": "SG",
+        "id": 45232545,
+        "name": "Brandon Ingram",
+        "team": "LAC",
+        "pos": "SG",
+        "salary": 6300,
+        "fpts": 49,
+        "own": 49.14
+      },
+      {
+        "slot": "SF",
+        "id": 45232540,
+        "name": "Josh Hart",
+        "team": "NYK",
+        "pos": "SG",
+        "salary": 6300,
+        "fpts": 32.5,
+        "own": 24.5
+      },
+      {
+        "slot": "PF",
+        "id": 45232479,
+        "name": "Anthony Davis",
+        "team": "WAS",
+        "pos": "PF",
+        "salary": 8700,
+        "fpts": 68.5,
+        "own": 30.99
+      },
+      {
+        "slot": "C",
+        "id": 45232528,
+        "name": "Jarrett Allen",
+        "team": "CLE",
+        "pos": "C",
+        "salary": 6500,
+        "fpts": 38.25,
+        "own": 15.05
+      },
+      {
+        "slot": "G",
+        "id": 45232593,
+        "name": "Bones Hyland",
+        "team": "MIN",
+        "pos": "PG",
+        "salary": 5300,
+        "fpts": 34.75,
+        "own": 57.9
+      },
+      {
+        "slot": "F",
+        "id": 45232657,
+        "name": "Trey Lyles",
+        "team": "MIN",
+        "pos": "PF",
+        "salary": 4000,
+        "fpts": 32,
+        "own": 30.59
+      },
+      {
+        "slot": "UTIL",
+        "id": 45232652,
+        "name": "Goga Bitadze",
+        "team": "ORL",
+        "pos": "C",
+        "salary": 4100,
+        "fpts": 26.25,
+        "own": 11.71
+      }
+    ]
+  },
+  "optimal": {
+    "points": 348,
+    "salary": 49700,
+    "players": [
+      {
+        "slot": "PG",
+        "id": 45232476,
+        "name": "Jalen Brunson",
+        "team": "NYK",
+        "pos": "PG",
+        "salary": 8800,
+        "fpts": 53.25,
+        "own": 15.16
+      },
+      {
+        "slot": "SG",
+        "id": 45232582,
+        "name": "Jared McCain",
+        "team": "OKC",
+        "pos": "PG",
+        "salary": 5500,
+        "fpts": 35.25,
+        "own": 1.94
+      },
+      {
+        "slot": "SF",
+        "id": 45232466,
+        "name": "Franz Wagner",
+        "team": "ORL",
+        "pos": "SF",
+        "salary": 9300,
+        "fpts": 59.25,
+        "own": 15.37
+      },
+      {
+        "slot": "PF",
+        "id": 45232479,
+        "name": "Anthony Davis",
+        "team": "WAS",
+        "pos": "PF",
+        "salary": 8700,
+        "fpts": 68.5,
+        "own": 30.99
+      },
+      {
+        "slot": "C",
+        "id": 45232714,
+        "name": "Isaiah Jackson",
+        "team": "LAC",
+        "pos": "C",
+        "salary": 3400,
+        "fpts": 22.5,
+        "own": 11.71
+      },
+      {
+        "slot": "G",
+        "id": 45232545,
+        "name": "Brandon Ingram",
+        "team": "LAC",
+        "pos": "SG",
+        "salary": 6300,
+        "fpts": 49,
+        "own": 49.14
+      },
+      {
+        "slot": "F",
+        "id": 45232693,
+        "name": "Ziaire Williams",
+        "team": "LAL",
+        "pos": "SF",
+        "salary": 3700,
+        "fpts": 28.25,
+        "own": 1.72
+      },
+      {
+        "slot": "UTIL",
+        "id": 45232657,
+        "name": "Trey Lyles",
+        "team": "MIN",
+        "pos": "PF",
+        "salary": 4000,
+        "fpts": 32,
+        "own": 30.59
+      }
+    ],
+    "assumedZero": 55
+  },
+  "paper": {
+    "variant": "defaults",
+    "lineup": 1,
+    "finish": 829,
+    "pctile": 82.1,
+    "points": 290.5,
+    "salary": 50000,
+    "players": [
+      {
+        "slot": "PG",
+        "id": 45232476,
+        "name": "Jalen Brunson",
+        "team": "NYK",
+        "pos": "PG",
+        "salary": 8800,
+        "fpts": 53.25,
+        "own": 15.16
+      },
+      {
+        "slot": "SG",
+        "id": 45232532,
+        "name": "Desmond Bane",
+        "team": "ORL",
+        "pos": "SG",
+        "salary": 6400,
+        "fpts": 33.25,
+        "own": 25.2
+      },
+      {
+        "slot": "SF",
+        "id": 45232540,
+        "name": "Josh Hart",
+        "team": "NYK",
+        "pos": "SG",
+        "salary": 6300,
+        "fpts": 32.5,
+        "own": 24.5
+      },
+      {
+        "slot": "PF",
+        "id": 45232513,
+        "name": "AJ Dybantsa",
+        "team": "WAS",
+        "pos": "SF",
+        "salary": 7000,
+        "fpts": 40,
+        "own": 23.36
+      },
+      {
+        "slot": "C",
+        "id": 45232576,
+        "name": "Wendell Carter Jr.",
+        "team": "ORL",
+        "pos": "C",
+        "salary": 5600,
+        "fpts": 27.25,
+        "own": 23.4
+      },
+      {
+        "slot": "G",
+        "id": 45232593,
+        "name": "Bones Hyland",
+        "team": "MIN",
+        "pos": "PG",
+        "salary": 5300,
+        "fpts": 34.75,
+        "own": 57.9
+      },
+      {
+        "slot": "F",
+        "id": 45232640,
+        "name": "Kenrich Williams",
+        "team": "OKC",
+        "pos": "SF",
+        "salary": 4300,
+        "fpts": 20.5,
+        "own": 2.97
+      },
+      {
+        "slot": "UTIL",
+        "id": 45232545,
+        "name": "Brandon Ingram",
+        "team": "LAC",
+        "pos": "SG",
+        "salary": 6300,
+        "fpts": 49,
+        "own": 49.14
+      }
+    ],
+    "money": {
+      "fee": 15,
+      "one": {
+        "won": 25,
+        "net": 10
+      },
+      "oneDefaults": {
+        "won": 25,
+        "net": 10
+      },
+      "portfolio": {
+        "n": 20,
+        "won": 0,
+        "net": -300,
+        "cashed": 0
+      }
+    }
+  },
+  "observationOnly": false,
+  "stacks": {
+    "winner": {
+      "teams": {
+        "MIN": 2,
+        "NYK": 2,
+        "CLE": 1,
+        "LAC": 1,
+        "ORL": 1,
+        "WAS": 1
+      },
+      "games": {
+        "LAC@MIN": 3,
+        "WAS@NYK": 3,
+        "ORL@CLE": 2
+      },
+      "nGames": 3,
+      "summary": [
+        "MIN 2 · NYK 2",
+        "3 games"
+      ]
+    },
+    "optimal": {
+      "teams": {
+        "LAC": 2,
+        "LAL": 1,
+        "MIN": 1,
+        "NYK": 1,
+        "OKC": 1,
+        "ORL": 1,
+        "WAS": 1
+      },
+      "games": {
+        "LAC@MIN": 3,
+        "LAL@OKC": 2,
+        "WAS@NYK": 2,
+        "ORL@CLE": 1
+      },
+      "nGames": 4,
+      "summary": [
+        "LAC 2",
+        "4 games"
+      ]
+    },
+    "paper": {
+      "teams": {
+        "NYK": 2,
+        "ORL": 2,
+        "LAC": 1,
+        "MIN": 1,
+        "OKC": 1,
+        "WAS": 1
+      },
+      "games": {
+        "WAS@NYK": 3,
+        "LAC@MIN": 2,
+        "ORL@CLE": 2,
+        "LAL@OKC": 1
+      },
+      "nGames": 4,
+      "summary": [
+        "NYK 2 · ORL 2",
+        "4 games"
+      ]
+    }
+  }
+}
