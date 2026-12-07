@@ -2,6 +2,55 @@
  "sport": "nba",
  "slates": [
   {
+   "slate": "157893",
+   "date": "2026-12-06",
+   "label": "NBA $60K Fadeaway [$20K to 1st]",
+   "entries": 4705,
+   "source": "live",
+   "model": "v5",
+   "predictedAt": "2026-12-06T22:45:08+00:00",
+   "lockAt": "2026-12-06T23:00:00+00:00",
+   "minutesBeforeLock": 15,
+   "n": 114,
+   "mae": 3.387,
+   "mae5": 6.557,
+   "chalkMae": 10.328,
+   "spearman": 0.9036,
+   "top10": 0.7,
+   "chalk": {
+    "n": 14,
+    "caught": 12
+   },
+   "falseChalk": 0,
+   "misses": [
+    {
+     "name": "Trey Lyles",
+     "pos": "ALL",
+     "team": "MIN",
+     "pred": 2.45,
+     "actual": 30.59
+    },
+    {
+     "name": "Bones Hyland",
+     "pos": "ALL",
+     "team": "MIN",
+     "pred": 33.08,
+     "actual": 57.9
+    },
+    {
+     "name": "Mohamed Diawara",
+     "pos": "ALL",
+     "team": "NYK",
+     "pred": 6.74,
+     "actual": 22.63
+    }
+   ],
+   "evenSplit": {
+    "mae": 8.166,
+    "chalkMae": 23.169
+   }
+  },
+  {
    "slate": "156305",
    "date": "2026-12-05",
    "label": "NBA $200K Quarter-Final Special [$50K to 1st]",
@@ -1719,18 +1768,18 @@
  ],
  "recent": {
   "slates": 10,
-  "n": 1449,
-  "mae": 2.676,
-  "mae5": 6.421,
-  "chalkMae": 10.833,
+  "n": 1382,
+  "mae": 2.792,
+  "mae5": 6.594,
+  "chalkMae": 10.9,
   "chalk": {
-   "n": 138,
+   "n": 137,
    "caught": 111
   },
   "falseChalk": 2,
   "evenSplit": {
-   "mae": 6.69,
-   "chalkMae": 25.924
+   "mae": 6.932,
+   "chalkMae": 25.732
   }
  }
 }
