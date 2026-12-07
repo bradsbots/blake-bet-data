@@ -1,0 +1,416 @@
+{
+  "sport": "nfl",
+  "slate": "157298",
+  "date": "2026-12-06",
+  "contest": {
+    "id": 198386145,
+    "label": "NFL $500K Play-Action [20 Entry Max]",
+    "entries": 196671
+  },
+  "generatedAt": "2026-12-07T09:40:37.625Z",
+  "winner": {
+    "rank": 1,
+    "entrant": "0fa06beea78522a1",
+    "points": 214.12,
+    "salary": 49700,
+    "players": [
+      {
+        "slot": "QB",
+        "id": 45153844,
+        "name": "Brock Purdy",
+        "team": "SF",
+        "pos": "QB",
+        "salary": 6900,
+        "fpts": 32.32,
+        "own": 7.48
+      },
+      {
+        "slot": "RB",
+        "id": 45153951,
+        "name": "Saquon Barkley",
+        "team": "PHI",
+        "pos": "RB",
+        "salary": 5600,
+        "fpts": 26.8,
+        "own": 4.51
+      },
+      {
+        "slot": "RB",
+        "id": 45153969,
+        "name": "Tyler Allgeier",
+        "team": "ARI",
+        "pos": "RB",
+        "salary": 5200,
+        "fpts": 24.8,
+        "own": 13.59
+      },
+      {
+        "slot": "WR",
+        "id": 45154211,
+        "name": "Rome Odunze",
+        "team": "CHI",
+        "pos": "WR",
+        "salary": 5200,
+        "fpts": 32.9,
+        "own": 8.72
+      },
+      {
+        "slot": "WR",
+        "id": 45154219,
+        "name": "Emeka Egbuka",
+        "team": "TB",
+        "pos": "WR",
+        "salary": 4900,
+        "fpts": 10.7,
+        "own": 15.26
+      },
+      {
+        "slot": "WR",
+        "id": 45154249,
+        "name": "Keenan Allen",
+        "team": "SF",
+        "pos": "WR",
+        "salary": 4300,
+        "fpts": 22.9,
+        "own": 5.3
+      },
+      {
+        "slot": "TE",
+        "id": 45154593,
+        "name": "George Kittle",
+        "team": "SF",
+        "pos": "TE",
+        "salary": 6300,
+        "fpts": 14.8,
+        "own": 5.61
+      },
+      {
+        "slot": "FLEX",
+        "id": 45154169,
+        "name": "Justin Jefferson",
+        "team": "MIN",
+        "pos": "WR",
+        "salary": 8100,
+        "fpts": 43.9,
+        "own": 9.75
+      },
+      {
+        "slot": "DST",
+        "id": 45154863,
+        "name": "49ers",
+        "team": "SF",
+        "pos": "DST",
+        "salary": 3200,
+        "fpts": 5,
+        "own": 4.91
+      }
+    ]
+  },
+  "optimal": {
+    "points": 261.62,
+    "salary": 49300,
+    "players": [
+      {
+        "slot": "QB",
+        "id": 45153844,
+        "name": "Brock Purdy",
+        "team": "SF",
+        "pos": "QB",
+        "salary": 6900,
+        "fpts": 32.32,
+        "own": 7.48
+      },
+      {
+        "slot": "RB",
+        "id": 45153951,
+        "name": "Saquon Barkley",
+        "team": "PHI",
+        "pos": "RB",
+        "salary": 5600,
+        "fpts": 26.8,
+        "own": 4.51
+      },
+      {
+        "slot": "RB",
+        "id": 45153969,
+        "name": "Tyler Allgeier",
+        "team": "ARI",
+        "pos": "RB",
+        "salary": 5200,
+        "fpts": 24.8,
+        "own": 13.59
+      },
+      {
+        "slot": "WR",
+        "id": 45154195,
+        "name": "Carnell Tate",
+        "team": "TEN",
+        "pos": "WR",
+        "salary": 6000,
+        "fpts": 33.7,
+        "own": 4.81
+      },
+      {
+        "slot": "WR",
+        "id": 45154211,
+        "name": "Rome Odunze",
+        "team": "CHI",
+        "pos": "WR",
+        "salary": 5200,
+        "fpts": 32.9,
+        "own": 8.72
+      },
+      {
+        "slot": "WR",
+        "id": 45154267,
+        "name": "Pat Bryant",
+        "team": "DEN",
+        "pos": "WR",
+        "salary": 3900,
+        "fpts": 34.5,
+        "own": 2.07
+      },
+      {
+        "slot": "TE",
+        "id": 45154595,
+        "name": "Isaiah Likely",
+        "team": "NYG",
+        "pos": "TE",
+        "salary": 5600,
+        "fpts": 18.7,
+        "own": 4.47
+      },
+      {
+        "slot": "FLEX",
+        "id": 45154169,
+        "name": "Justin Jefferson",
+        "team": "MIN",
+        "pos": "WR",
+        "salary": 8100,
+        "fpts": 43.9,
+        "own": 9.75
+      },
+      {
+        "slot": "DST",
+        "id": 45154867,
+        "name": "Bears",
+        "team": "CHI",
+        "pos": "DST",
+        "salary": 2800,
+        "fpts": 14,
+        "own": 5.62
+      }
+    ],
+    "assumedZero": 144
+  },
+  "paper": {
+    "variant": "stack",
+    "lineup": 4,
+    "finish": 68692,
+    "pctile": 65.05,
+    "points": 126.92,
+    "salary": 50000,
+    "players": [
+      {
+        "slot": "QB",
+        "id": 45153848,
+        "name": "Jared Goff",
+        "team": "DET",
+        "pos": "QB",
+        "salary": 6100,
+        "fpts": 15.32,
+        "own": 16.63
+      },
+      {
+        "slot": "RB",
+        "id": 45153915,
+        "name": "Jahmyr Gibbs",
+        "team": "DET",
+        "pos": "RB",
+        "salary": 10000,
+        "fpts": 23.5,
+        "own": 37.08
+      },
+      {
+        "slot": "RB",
+        "id": 45153919,
+        "name": "Bijan Robinson",
+        "team": "ATL",
+        "pos": "RB",
+        "salary": 8000,
+        "fpts": 15.2,
+        "own": 26.54
+      },
+      {
+        "slot": "WR",
+        "id": 45154187,
+        "name": "Drake London",
+        "team": "ATL",
+        "pos": "WR",
+        "salary": 6500,
+        "fpts": 22.8,
+        "own": 25.08
+      },
+      {
+        "slot": "WR",
+        "id": 45154481,
+        "name": "Darnell Mooney",
+        "team": "NYG",
+        "pos": "WR",
+        "salary": 3000,
+        "fpts": 16.6,
+        "own": 0.63
+      },
+      {
+        "slot": "WR",
+        "id": 45154451,
+        "name": "Tai Felton",
+        "team": "MIN",
+        "pos": "WR",
+        "salary": 3000,
+        "fpts": 8.5,
+        "own": 0.36
+      },
+      {
+        "slot": "TE",
+        "id": 45154605,
+        "name": "Sam LaPorta",
+        "team": "DET",
+        "pos": "TE",
+        "salary": 4500,
+        "fpts": 5.3,
+        "own": 13.85
+      },
+      {
+        "slot": "FLEX",
+        "id": 45153933,
+        "name": "Tony Pollard",
+        "team": "TEN",
+        "pos": "RB",
+        "salary": 6500,
+        "fpts": 14.7,
+        "own": 16.1
+      },
+      {
+        "slot": "DST",
+        "id": 45154873,
+        "name": "Chargers",
+        "team": "LAC",
+        "pos": "DST",
+        "salary": 2400,
+        "fpts": 5,
+        "own": 1.73
+      }
+    ],
+    "money": {
+      "fee": 3,
+      "one": {
+        "won": 0,
+        "net": -3
+      },
+      "oneDefaults": {
+        "won": 0,
+        "net": -3
+      },
+      "portfolio": {
+        "n": 20,
+        "won": 51,
+        "net": -9,
+        "cashed": 9
+      }
+    }
+  },
+  "observationOnly": false,
+  "stacks": {
+    "winner": {
+      "teams": {
+        "SF": 4,
+        "ARI": 1,
+        "CHI": 1,
+        "MIN": 1,
+        "PHI": 1,
+        "TB": 1
+      },
+      "games": {
+        "SF@NYG": 4,
+        "PHI@ARI": 2,
+        "CAR@MIN": 1,
+        "JAX@CHI": 1,
+        "LAC@TB": 1
+      },
+      "nGames": 5,
+      "qb": {
+        "team": "SF",
+        "catchers": 2,
+        "bringBack": 0
+      },
+      "rbDst": [],
+      "summary": [
+        "QB SF + 2",
+        "SF 4",
+        "5 games"
+      ]
+    },
+    "optimal": {
+      "teams": {
+        "CHI": 2,
+        "ARI": 1,
+        "DEN": 1,
+        "MIN": 1,
+        "NYG": 1,
+        "PHI": 1,
+        "SF": 1,
+        "TEN": 1
+      },
+      "games": {
+        "JAX@CHI": 2,
+        "PHI@ARI": 2,
+        "SF@NYG": 2,
+        "CAR@MIN": 1,
+        "MIA@DEN": 1,
+        "WAS@TEN": 1
+      },
+      "nGames": 6,
+      "qb": {
+        "team": "SF",
+        "catchers": 0,
+        "bringBack": 1
+      },
+      "rbDst": [],
+      "summary": [
+        "QB SF · bring-back 1",
+        "CHI 2",
+        "6 games"
+      ]
+    },
+    "paper": {
+      "teams": {
+        "DET": 3,
+        "ATL": 2,
+        "LAC": 1,
+        "MIN": 1,
+        "NYG": 1,
+        "TEN": 1
+      },
+      "games": {
+        "DET@ATL": 5,
+        "CAR@MIN": 1,
+        "LAC@TB": 1,
+        "SF@NYG": 1,
+        "WAS@TEN": 1
+      },
+      "nGames": 5,
+      "qb": {
+        "team": "DET",
+        "catchers": 1,
+        "bringBack": 2
+      },
+      "rbDst": [],
+      "summary": [
+        "QB DET + 1 · bring-back 2",
+        "DET 3 · ATL 2",
+        "5 games"
+      ]
+    }
+  }
+}

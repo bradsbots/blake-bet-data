@@ -18,6 +18,24 @@
     "observationOnly": false
   },
   {
+    "sport": "nfl",
+    "slate": "157298",
+    "date": "2026-12-06",
+    "label": "NFL $500K Play-Action [20 Entry Max]",
+    "contestId": 198386145,
+    "entries": 196671,
+    "winnerPoints": 214.12,
+    "optimalPoints": 261.62,
+    "paperPoints": 126.92,
+    "paperPctile": 65.05,
+    "paperNet1": -3,
+    "paperNet1Defaults": -3,
+    "portfolioNet": -9,
+    "portfolioCashed": 9,
+    "portfolioN": 20,
+    "observationOnly": false
+  },
+  {
     "sport": "nba",
     "site": "fd",
     "slate": "137618",
