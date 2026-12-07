@@ -2,6 +2,55 @@
  "sport": "nfl",
  "slates": [
   {
+   "slate": "157298",
+   "date": "2026-12-06",
+   "label": "NFL $500K Play-Action [20 Entry Max]",
+   "entries": 196671,
+   "source": "live",
+   "model": "v3",
+   "predictedAt": "2026-12-06T17:31:08+00:00",
+   "lockAt": "2026-12-06T18:00:00+00:00",
+   "minutesBeforeLock": 29,
+   "n": 477,
+   "mae": 0.766,
+   "mae5": 3.659,
+   "chalkMae": 13.54,
+   "spearman": 0.8792,
+   "top10": 0.7,
+   "chalk": {
+    "n": 6,
+    "caught": 5
+   },
+   "falseChalk": 0,
+   "misses": [
+    {
+     "name": "Drake London",
+     "pos": "WR",
+     "team": "ATL",
+     "pred": 51.53,
+     "actual": 25.08
+    },
+    {
+     "name": "Bucky Irving",
+     "pos": "RB",
+     "team": "TB",
+     "pred": 19.0,
+     "actual": 37.21
+    },
+    {
+     "name": "Bijan Robinson",
+     "pos": "RB",
+     "team": "ATL",
+     "pred": 40.71,
+     "actual": 26.54
+    }
+   ],
+   "evenSplit": {
+    "mae": 2.566,
+    "chalkMae": 25.94
+   }
+  },
+  {
    "slate": "157066",
    "date": "2026-11-29",
    "label": "NFL $2.5M Fantasy Football Millionaire [$1M to 1st]",
@@ -346,19 +395,19 @@
   }
  ],
  "recent": {
-  "slates": 7,
-  "n": 2996,
-  "mae": 1.055,
-  "mae5": 4.643,
-  "chalkMae": 11.715,
+  "slates": 8,
+  "n": 3473,
+  "mae": 1.016,
+  "mae5": 4.517,
+  "chalkMae": 11.867,
   "chalk": {
-   "n": 66,
-   "caught": 36
+   "n": 72,
+   "caught": 41
   },
   "falseChalk": 1,
   "evenSplit": {
-   "mae": 2.958,
-   "chalkMae": 26.713
+   "mae": 2.905,
+   "chalkMae": 26.649
   }
  }
 }
