@@ -1,0 +1,111 @@
+{
+ "archivedAt": "2026-12-07T00:00:41+00:00",
+ "days": 3,
+ "bytes": 1509357,
+ "removed": [
+  {
+   "path": "snapshots/20261202T140007Z.json",
+   "bytes": 4242
+  },
+  {
+   "path": "snapshots/20261202T150029Z.json",
+   "bytes": 4242
+  },
+  {
+   "path": "snapshots/20261202T160020Z.json",
+   "bytes": 4242
+  },
+  {
+   "path": "snapshots/20261202T170006Z.json",
+   "bytes": 4242
+  },
+  {
+   "path": "snapshots/20261202T180020Z.json",
+   "bytes": 4242
+  },
+  {
+   "path": "snapshots/20261202T190023Z.json",
+   "bytes": 4644
+  },
+  {
+   "path": "snapshots/20261202T200006Z.json",
+   "bytes": 4490
+  },
+  {
+   "path": "snapshots/20261202T210011Z.json",
+   "bytes": 4491
+  },
+  {
+   "path": "snapshots/20261202T220009Z.json",
+   "bytes": 4491
+  },
+  {
+   "path": "snapshots/20261202T230039Z.json",
+   "bytes": 4430
+  },
+  {
+   "path": "snapshots/20261203T000023Z.json",
+   "bytes": 4430
+  },
+  {
+   "path": "snapshots/20261203T010016Z.json",
+   "bytes": 92235
+  },
+  {
+   "path": "snapshots/20261203T020012Z.json",
+   "bytes": 92238
+  },
+  {
+   "path": "snapshots/20261203T030013Z.json",
+   "bytes": 92238
+  },
+  {
+   "path": "snapshots/20261203T040012Z.json",
+   "bytes": 92253
+  },
+  {
+   "path": "snapshots/20261203T140018Z.json",
+   "bytes": 105300
+  },
+  {
+   "path": "snapshots/20261203T150033Z.json",
+   "bytes": 105300
+  },
+  {
+   "path": "snapshots/20261203T160013Z.json",
+   "bytes": 107368
+  },
+  {
+   "path": "snapshots/20261203T170027Z.json",
+   "bytes": 107612
+  },
+  {
+   "path": "snapshots/20261203T180024Z.json",
+   "bytes": 107625
+  },
+  {
+   "path": "snapshots/20261203T190012Z.json",
+   "bytes": 108023
+  },
+  {
+   "path": "snapshots/20261203T200014Z.json",
+   "bytes": 109509
+  },
+  {
+   "path": "snapshots/20261203T210024Z.json",
+   "bytes": 109675
+  },
+  {
+   "path": "snapshots/20261203T220025Z.json",
+   "bytes": 114850
+  },
+  {
+   "path": "snapshots/20261203T230045Z.json",
+   "bytes": 115005
+  },
+  {
+   "path": "timeline.json",
+   "bytes": 1940
+  }
+ ]
+}
