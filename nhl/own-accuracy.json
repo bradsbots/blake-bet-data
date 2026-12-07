@@ -2,6 +2,55 @@
  "sport": "nhl",
  "slates": [
   {
+   "slate": "157697",
+   "date": "2026-12-06",
+   "label": "NHL $15K Overload  [$5K to 1st]",
+   "entries": 882,
+   "source": "live",
+   "model": "v4",
+   "predictedAt": "2026-12-06T23:45:36+00:00",
+   "lockAt": "2026-12-07T00:00:00+00:00",
+   "minutesBeforeLock": 14,
+   "n": 203,
+   "mae": 1.832,
+   "mae5": 4.302,
+   "chalkMae": 4.947,
+   "spearman": 0.9052,
+   "top10": 0.6,
+   "chalk": {
+    "n": 4,
+    "caught": 3
+   },
+   "falseChalk": 0,
+   "misses": [
+    {
+     "name": "Rasmus Dahlin",
+     "pos": "D",
+     "team": "BUF",
+     "pred": 33.13,
+     "actual": 14.85
+    },
+    {
+     "name": "Cutter Gauthier",
+     "pos": "W",
+     "team": "ANA",
+     "pred": 31.39,
+     "actual": 17.69
+    },
+    {
+     "name": "Nikke Kokko",
+     "pos": "G",
+     "team": "SEA",
+     "pred": 0.13,
+     "actual": 9.98
+    }
+   ],
+   "evenSplit": {
+    "mae": 4.603,
+    "chalkMae": 22.159
+   }
+  },
+  {
    "slate": "157687",
    "date": "2026-12-05",
    "label": "NHL $30K Overload [$10K to 1st]",
@@ -2356,18 +2405,18 @@
  ],
  "recent": {
   "slates": 10,
-  "n": 3704,
-  "mae": 0.885,
-  "mae5": 3.308,
-  "chalkMae": 7.021,
+  "n": 3214,
+  "mae": 1.009,
+  "mae5": 3.468,
+  "chalkMae": 6.915,
   "chalk": {
-   "n": 74,
-   "caught": 65
+   "n": 78,
+   "caught": 68
   },
   "falseChalk": 0,
   "evenSplit": {
-   "mae": 2.935,
-   "chalkMae": 23.406
+   "mae": 3.315,
+   "chalkMae": 23.342
   }
  }
 }
