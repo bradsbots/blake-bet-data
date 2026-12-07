@@ -3,8 +3,8 @@
   "slate": "157704",
   "model": "v4",
   "modelFile": "/blake-bet/pipeline/models/ownership_nhl_v4.json",
-  "predictedAt": "2026-12-07T14:01:24+00:00",
-  "slateExportedAt": "2026-12-07T14:01:23.549545+00:00",
+  "predictedAt": "2026-12-07T15:01:03+00:00",
+  "slateExportedAt": "2026-12-07T15:01:02.745094+00:00",
   "lockAt": "2026-12-08T00:00:00+00:00",
   "budgets": {
     "C": 233.3333,
@@ -16,8 +16,8 @@
   "tempRef": 40,
   "memory": {
     "baseSha": "cc2c6e9640365c40",
-    "asof": "2026-12-07T14:01:24.972729+00:00",
-    "priorSlates": 52,
+    "asof": "2026-12-07T15:01:03.725736+00:00",
+    "priorSlates": 53,
     "applied": true
   },
   "players": {
