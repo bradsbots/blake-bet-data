@@ -2,6 +2,55 @@
  "sport": "nhl",
  "slates": [
   {
+   "slate": "157704",
+   "date": "2026-12-07",
+   "label": "NHL $30K Overload [$10K to 1st]",
+   "entries": 1764,
+   "source": "live",
+   "model": "v4",
+   "predictedAt": "2026-12-07T23:35:24+00:00",
+   "lockAt": "2026-12-08T00:00:00+00:00",
+   "minutesBeforeLock": 25,
+   "n": 146,
+   "mae": 2.052,
+   "mae5": 4.512,
+   "chalkMae": 6.038,
+   "spearman": 0.9447,
+   "top10": 0.7,
+   "chalk": {
+    "n": 15,
+    "caught": 14
+   },
+   "falseChalk": 0,
+   "misses": [
+    {
+     "name": "Jack Hughes",
+     "pos": "C",
+     "team": "NJD",
+     "pred": 28.8,
+     "actual": 40.07
+    },
+    {
+     "name": "Luca Del Bel Belluz",
+     "pos": "C",
+     "team": "CBJ",
+     "pred": 17.63,
+     "actual": 7.82
+    },
+    {
+     "name": "Jake Guentzel",
+     "pos": "W",
+     "team": "TBL",
+     "pred": 18.77,
+     "actual": 27.77
+    }
+   ],
+   "evenSplit": {
+    "mae": 7.032,
+    "chalkMae": 19.564
+   }
+  },
+  {
    "slate": "157697",
    "date": "2026-12-06",
    "label": "NHL $15K Overload  [$5K to 1st]",
@@ -2405,18 +2454,18 @@
  ],
  "recent": {
   "slates": 10,
-  "n": 3214,
-  "mae": 1.009,
-  "mae5": 3.468,
-  "chalkMae": 6.915,
+  "n": 3015,
+  "mae": 1.052,
+  "mae5": 3.56,
+  "chalkMae": 6.483,
   "chalk": {
-   "n": 78,
-   "caught": 68
+   "n": 87,
+   "caught": 79
   },
   "falseChalk": 0,
   "evenSplit": {
-   "mae": 3.315,
-   "chalkMae": 23.342
+   "mae": 3.519,
+   "chalkMae": 22.574
   }
  }
 }
