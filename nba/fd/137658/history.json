@@ -1,0 +1,390 @@
+{
+  "sport": "nba",
+  "site": "fd",
+  "slate": "137658",
+  "date": "2026-12-06",
+  "contest": {
+    "id": 281908009,
+    "label": "$40K Sun NBA Shot ($10K to 1st)",
+    "entries": 5291
+  },
+  "generatedAt": "2026-12-08T00:09:43.264Z",
+  "winner": {
+    "rank": 1,
+    "entrant": "09f3f3960a111ab5",
+    "points": 390.6,
+    "salary": 60000,
+    "players": [
+      {
+        "slot": "PG",
+        "id": 84690,
+        "name": "Jalen Brunson",
+        "team": "NYK",
+        "pos": "PG",
+        "salary": 8700,
+        "fpts": 51.1,
+        "own": 17.24
+      },
+      {
+        "slot": "SG",
+        "id": 203808,
+        "name": "Ajay Mitchell",
+        "team": "OKC",
+        "pos": "SG/PG",
+        "salary": 6300,
+        "fpts": 37.4,
+        "own": 19.79
+      },
+      {
+        "slot": "SF",
+        "id": 248945,
+        "name": "AJ Dybantsa",
+        "team": "WAS",
+        "pos": "SF/PF",
+        "salary": 7400,
+        "fpts": 39.6,
+        "own": 11.28
+      },
+      {
+        "slot": "PF",
+        "id": 40562,
+        "name": "Josh Hart",
+        "team": "NYK",
+        "pos": "SF/PF",
+        "salary": 5800,
+        "fpts": 30.6,
+        "own": 40.84
+      },
+      {
+        "slot": "C",
+        "id": 15755,
+        "name": "Anthony Davis",
+        "team": "WAS",
+        "pos": "PF/C",
+        "salary": 10000,
+        "fpts": 68.2,
+        "own": 9.41
+      },
+      {
+        "slot": "G/F",
+        "id": 66048,
+        "name": "Brandon Ingram",
+        "team": "LAC",
+        "pos": "SF",
+        "salary": 6900,
+        "fpts": 47.8,
+        "own": 18.73
+      },
+      {
+        "slot": "F/C",
+        "id": 203719,
+        "name": "Terrence Shannon",
+        "team": "MIN",
+        "pos": "SF",
+        "salary": 4800,
+        "fpts": 33.9,
+        "own": 55.04
+      },
+      {
+        "slot": "UTIL",
+        "id": 157834,
+        "name": "Bones Hyland",
+        "team": "MIN",
+        "pos": "PG",
+        "salary": 5200,
+        "fpts": 34,
+        "own": 42.88
+      },
+      {
+        "slot": "UTIL",
+        "id": 110338,
+        "name": "De'Andre Hunter",
+        "team": "SAC",
+        "pos": "SF",
+        "salary": 4900,
+        "fpts": 48,
+        "own": 7.94
+      }
+    ]
+  },
+  "optimal": {
+    "points": 419.5,
+    "salary": 59900,
+    "players": [
+      {
+        "slot": "PG",
+        "id": 84690,
+        "name": "Jalen Brunson",
+        "team": "NYK",
+        "pos": "PG",
+        "salary": 8700,
+        "fpts": 51.1,
+        "own": 17.24
+      },
+      {
+        "slot": "SG",
+        "id": 158136,
+        "name": "Austin Reaves",
+        "team": "LAL",
+        "pos": "SG",
+        "salary": 7200,
+        "fpts": 46,
+        "own": 11.68
+      },
+      {
+        "slot": "SF",
+        "id": 203731,
+        "name": "Jared McCain",
+        "team": "OKC",
+        "pos": "SG/SF",
+        "salary": 4400,
+        "fpts": 35.1,
+        "own": 7.58
+      },
+      {
+        "slot": "PF",
+        "id": 157851,
+        "name": "Franz Wagner",
+        "team": "ORL",
+        "pos": "SF/PF",
+        "salary": 9500,
+        "fpts": 57.9,
+        "own": 16.14
+      },
+      {
+        "slot": "C",
+        "id": 15755,
+        "name": "Anthony Davis",
+        "team": "WAS",
+        "pos": "PF/C",
+        "salary": 10000,
+        "fpts": 68.2,
+        "own": 9.41
+      },
+      {
+        "slot": "G/F",
+        "id": 66048,
+        "name": "Brandon Ingram",
+        "team": "LAC",
+        "pos": "SF",
+        "salary": 6900,
+        "fpts": 47.8,
+        "own": 18.73
+      },
+      {
+        "slot": "F/C",
+        "id": 110338,
+        "name": "De'Andre Hunter",
+        "team": "SAC",
+        "pos": "SF",
+        "salary": 4900,
+        "fpts": 48,
+        "own": 7.94
+      },
+      {
+        "slot": "UTIL",
+        "id": 9714,
+        "name": "DeMar DeRozan",
+        "team": "DEN",
+        "pos": "SF",
+        "salary": 3800,
+        "fpts": 34,
+        "own": 0.55
+      },
+      {
+        "slot": "UTIL",
+        "id": 41594,
+        "name": "Aaron Gordon",
+        "team": "DEN",
+        "pos": "PF",
+        "salary": 4500,
+        "fpts": 31.4,
+        "own": 7.81
+      }
+    ],
+    "assumedZero": 73
+  },
+  "paper": {
+    "variant": "defaults",
+    "lineup": 1,
+    "finish": 2266,
+    "pctile": 57,
+    "points": 308.8,
+    "salary": 60000,
+    "players": [
+      {
+        "slot": "PG",
+        "id": 84690,
+        "name": "Jalen Brunson",
+        "team": "NYK",
+        "pos": "PG",
+        "salary": 8700,
+        "fpts": 51.1,
+        "own": 17.24
+      },
+      {
+        "slot": "SG",
+        "id": 157849,
+        "name": "Ayo Dosunmu",
+        "team": "MIN",
+        "pos": "SG/PG",
+        "salary": 7400,
+        "fpts": 12.9,
+        "own": 20.43
+      },
+      {
+        "slot": "SF",
+        "id": 203719,
+        "name": "Terrence Shannon",
+        "team": "MIN",
+        "pos": "SF",
+        "salary": 4800,
+        "fpts": 33.9,
+        "own": 55.04
+      },
+      {
+        "slot": "PF",
+        "id": 40562,
+        "name": "Josh Hart",
+        "team": "NYK",
+        "pos": "SF/PF",
+        "salary": 5800,
+        "fpts": 30.6,
+        "own": 40.84
+      },
+      {
+        "slot": "C",
+        "id": 84676,
+        "name": "Wendell Carter",
+        "team": "ORL",
+        "pos": "C",
+        "salary": 5500,
+        "fpts": 27.4,
+        "own": 20.51
+      },
+      {
+        "slot": "G/F",
+        "id": 157904,
+        "name": "Jonathan Kuminga",
+        "team": "MIN",
+        "pos": "PF/SF",
+        "salary": 6000,
+        "fpts": 36.5,
+        "own": 46.48
+      },
+      {
+        "slot": "F/C",
+        "id": 58462,
+        "name": "Karl-Anthony Towns",
+        "team": "NYK",
+        "pos": "C",
+        "salary": 9700,
+        "fpts": 34.6,
+        "own": 25.53
+      },
+      {
+        "slot": "UTIL",
+        "id": 66048,
+        "name": "Brandon Ingram",
+        "team": "LAC",
+        "pos": "SF",
+        "salary": 6900,
+        "fpts": 47.8,
+        "own": 18.73
+      },
+      {
+        "slot": "UTIL",
+        "id": 157834,
+        "name": "Bones Hyland",
+        "team": "MIN",
+        "pos": "PG",
+        "salary": 5200,
+        "fpts": 34,
+        "own": 42.88
+      }
+    ],
+    "money": {
+      "fee": 9,
+      "one": {
+        "won": 0,
+        "net": -9
+      },
+      "oneDefaults": {
+        "won": 0,
+        "net": -9
+      },
+      "portfolio": {
+        "n": 3,
+        "won": 0,
+        "net": -27,
+        "cashed": 0
+      }
+    }
+  },
+  "observationOnly": false,
+  "stacks": {
+    "winner": {
+      "teams": {
+        "MIN": 2,
+        "NYK": 2,
+        "WAS": 2,
+        "LAC": 1,
+        "OKC": 1,
+        "SAC": 1
+      },
+      "games": {
+        "WAS@NYK": 4,
+        "LAC@MIN": 3,
+        "LAL@OKC": 1,
+        "SAC@DEN": 1
+      },
+      "nGames": 4,
+      "summary": [
+        "MIN 2 · NYK 2 · WAS 2",
+        "4 games"
+      ]
+    },
+    "optimal": {
+      "teams": {
+        "DEN": 2,
+        "LAC": 1,
+        "LAL": 1,
+        "NYK": 1,
+        "OKC": 1,
+        "ORL": 1,
+        "SAC": 1,
+        "WAS": 1
+      },
+      "games": {
+        "SAC@DEN": 3,
+        "LAL@OKC": 2,
+        "WAS@NYK": 2,
+        "LAC@MIN": 1,
+        "ORL@CLE": 1
+      },
+      "nGames": 5,
+      "summary": [
+        "DEN 2",
+        "5 games"
+      ]
+    },
+    "paper": {
+      "teams": {
+        "MIN": 4,
+        "NYK": 3,
+        "LAC": 1,
+        "ORL": 1
+      },
+      "games": {
+        "LAC@MIN": 5,
+        "WAS@NYK": 3,
+        "ORL@CLE": 1
+      },
+      "nGames": 3,
+      "summary": [
+        "MIN 4 · NYK 3",
+        "3 games"
+      ]
+    }
+  }
+}
