@@ -1,0 +1,354 @@
+{
+  "sport": "nba",
+  "slate": "157907",
+  "date": "2026-12-07",
+  "contest": {
+    "id": 198600527,
+    "label": "NBA $200K Fadeaway [$50K to 1st]",
+    "entries": 13071
+  },
+  "generatedAt": "2026-12-08T09:40:17.481Z",
+  "winner": {
+    "rank": 1,
+    "entrant": "0babe44d41c4656e",
+    "points": 339,
+    "salary": 50000,
+    "players": [
+      {
+        "slot": "PG",
+        "id": 45237822,
+        "name": "Stephen Curry",
+        "team": "GSW",
+        "pos": "PG",
+        "salary": 8200,
+        "fpts": 57.5,
+        "own": 10.35
+      },
+      {
+        "slot": "SG",
+        "id": 45237920,
+        "name": "Buddy Hield",
+        "team": "CHI",
+        "pos": "SG",
+        "salary": 5700,
+        "fpts": 15.25,
+        "own": 24.11
+      },
+      {
+        "slot": "SF",
+        "id": 45237811,
+        "name": "Scottie Barnes",
+        "team": "TOR",
+        "pos": "PG",
+        "salary": 9700,
+        "fpts": 74.25,
+        "own": 34.35
+      },
+      {
+        "slot": "PF",
+        "id": 45238132,
+        "name": "Nikola Jovic",
+        "team": "MIA",
+        "pos": "PF",
+        "salary": 3200,
+        "fpts": 32.75,
+        "own": 2.94
+      },
+      {
+        "slot": "C",
+        "id": 45237913,
+        "name": "Ivica Zubac",
+        "team": "IND",
+        "pos": "C",
+        "salary": 5900,
+        "fpts": 39.5,
+        "own": 16.7
+      },
+      {
+        "slot": "G",
+        "id": 45237933,
+        "name": "Tre Jones",
+        "team": "CHI",
+        "pos": "PG",
+        "salary": 5400,
+        "fpts": 30.75,
+        "own": 76.36
+      },
+      {
+        "slot": "F",
+        "id": 45237850,
+        "name": "Julius Randle",
+        "team": "BKN",
+        "pos": "PF",
+        "salary": 7400,
+        "fpts": 45,
+        "own": 29.29
+      },
+      {
+        "slot": "UTIL",
+        "id": 45238002,
+        "name": "Danny Wolf",
+        "team": "BKN",
+        "pos": "SF",
+        "salary": 4500,
+        "fpts": 44,
+        "own": 9.08
+      }
+    ]
+  },
+  "optimal": {
+    "points": 369.25,
+    "salary": 49600,
+    "players": [
+      {
+        "slot": "PG",
+        "id": 45237811,
+        "name": "Scottie Barnes",
+        "team": "TOR",
+        "pos": "PG",
+        "salary": 9700,
+        "fpts": 74.25,
+        "own": 34.35
+      },
+      {
+        "slot": "SG",
+        "id": 45237994,
+        "name": "Pelle Larsson",
+        "team": "MIA",
+        "pos": "SG",
+        "salary": 4500,
+        "fpts": 28,
+        "own": 22.39
+      },
+      {
+        "slot": "SF",
+        "id": 45238002,
+        "name": "Danny Wolf",
+        "team": "BKN",
+        "pos": "SF",
+        "salary": 4500,
+        "fpts": 44,
+        "own": 9.08
+      },
+      {
+        "slot": "PF",
+        "id": 45238132,
+        "name": "Nikola Jovic",
+        "team": "MIA",
+        "pos": "PF",
+        "salary": 3200,
+        "fpts": 32.75,
+        "own": 2.94
+      },
+      {
+        "slot": "C",
+        "id": 45237915,
+        "name": "Moussa Diabate",
+        "team": "CHA",
+        "pos": "C",
+        "salary": 5800,
+        "fpts": 42.25,
+        "own": 7
+      },
+      {
+        "slot": "G",
+        "id": 45237822,
+        "name": "Stephen Curry",
+        "team": "GSW",
+        "pos": "PG",
+        "salary": 8200,
+        "fpts": 57.5,
+        "own": 10.35
+      },
+      {
+        "slot": "F",
+        "id": 45237843,
+        "name": "Naz Reid",
+        "team": "CHA",
+        "pos": "PF",
+        "salary": 7500,
+        "fpts": 49.5,
+        "own": 1.71
+      },
+      {
+        "slot": "UTIL",
+        "id": 45237899,
+        "name": "Jakob Poeltl",
+        "team": "TOR",
+        "pos": "C",
+        "salary": 6200,
+        "fpts": 41,
+        "own": 1.42
+      }
+    ],
+    "assumedZero": 42
+  },
+  "paper": {
+    "variant": "defaults",
+    "lineup": 1,
+    "finish": 12291,
+    "pctile": 5.83,
+    "points": 190.25,
+    "salary": 50000,
+    "players": [
+      {
+        "slot": "PG",
+        "id": 45237875,
+        "name": "Davion Mitchell",
+        "team": "MIA",
+        "pos": "PG",
+        "salary": 6900,
+        "fpts": 24,
+        "own": 37.5
+      },
+      {
+        "slot": "SG",
+        "id": 45237970,
+        "name": "Mikel Brown Jr.",
+        "team": "BKN",
+        "pos": "PG",
+        "salary": 5000,
+        "fpts": 23.25,
+        "own": 37.5
+      },
+      {
+        "slot": "SF",
+        "id": 45237987,
+        "name": "Aaron Nesmith",
+        "team": "IND",
+        "pos": "SF",
+        "salary": 4700,
+        "fpts": 26,
+        "own": 16.03
+      },
+      {
+        "slot": "PF",
+        "id": 45237901,
+        "name": "Jalen Smith",
+        "team": "CHI",
+        "pos": "PF",
+        "salary": 6100,
+        "fpts": 10.25,
+        "own": 38.39
+      },
+      {
+        "slot": "C",
+        "id": 45237820,
+        "name": "Bam Adebayo",
+        "team": "MIA",
+        "pos": "C",
+        "salary": 8400,
+        "fpts": 28.25,
+        "own": 66.46
+      },
+      {
+        "slot": "G",
+        "id": 45237856,
+        "name": "Michael Porter Jr.",
+        "team": "BKN",
+        "pos": "SG",
+        "salary": 7300,
+        "fpts": 36.5,
+        "own": 40.96
+      },
+      {
+        "slot": "F",
+        "id": 45237949,
+        "name": "Klay Thompson",
+        "team": "MIA",
+        "pos": "SG",
+        "salary": 5200,
+        "fpts": 14.75,
+        "own": 18.79
+      },
+      {
+        "slot": "UTIL",
+        "id": 45237892,
+        "name": "Day'Ron Sharpe",
+        "team": "BKN",
+        "pos": "C",
+        "salary": 6400,
+        "fpts": 27.25,
+        "own": 22.42
+      }
+    ],
+    "money": {
+      "fee": 18,
+      "one": {
+        "won": 0,
+        "net": -18
+      },
+      "oneDefaults": {
+        "won": 0,
+        "net": -18
+      },
+      "portfolio": {
+        "n": 20,
+        "won": 245.38,
+        "net": -114.62,
+        "cashed": 5
+      }
+    }
+  },
+  "observationOnly": false,
+  "stacks": {
+    "winner": {
+      "teams": {
+        "BKN": 2,
+        "CHI": 2,
+        "GSW": 1,
+        "IND": 1,
+        "MIA": 1,
+        "TOR": 1
+      },
+      "games": {
+        "BKN@CHI": 4,
+        "MIA@IND": 2,
+        "CHA@TOR": 1,
+        "GSW@NOP": 1
+      },
+      "nGames": 4,
+      "summary": [
+        "BKN 2 · CHI 2",
+        "4 games"
+      ]
+    },
+    "optimal": {
+      "teams": {
+        "CHA": 2,
+        "MIA": 2,
+        "TOR": 2,
+        "BKN": 1,
+        "GSW": 1
+      },
+      "games": {
+        "CHA@TOR": 4,
+        "MIA@IND": 2,
+        "BKN@CHI": 1,
+        "GSW@NOP": 1
+      },
+      "nGames": 4,
+      "summary": [
+        "CHA 2 · MIA 2 · TOR 2",
+        "4 games"
+      ]
+    },
+    "paper": {
+      "teams": {
+        "BKN": 3,
+        "MIA": 3,
+        "CHI": 1,
+        "IND": 1
+      },
+      "games": {
+        "BKN@CHI": 4,
+        "MIA@IND": 4
+      },
+      "nGames": 2,
+      "summary": [
+        "BKN 3 · MIA 3",
+        "2 games"
+      ]
+    }
+  }
+}
