@@ -1,0 +1,99 @@
+{
+ "archivedAt": "2026-12-09T23:01:13+00:00",
+ "days": 3,
+ "bytes": 1116082,
+ "removed": [
+  {
+   "path": "snapshots/20261130T140016Z.json",
+   "bytes": 2547
+  },
+  {
+   "path": "snapshots/20261201T110014Z.json",
+   "bytes": 17229
+  },
+  {
+   "path": "snapshots/20261201T230031Z.json",
+   "bytes": 20386
+  },
+  {
+   "path": "snapshots/20261202T110013Z.json",
+   "bytes": 20386
+  },
+  {
+   "path": "snapshots/20261202T230017Z.json",
+   "bytes": 37565
+  },
+  {
+   "path": "snapshots/20261203T110016Z.json",
+   "bytes": 47042
+  },
+  {
+   "path": "snapshots/20261203T230016Z.json",
+   "bytes": 49751
+  },
+  {
+   "path": "snapshots/20261204T110019Z.json",
+   "bytes": 56735
+  },
+  {
+   "path": "snapshots/20261204T230027Z.json",
+   "bytes": 57714
+  },
+  {
+   "path": "snapshots/20261205T110016Z.json",
+   "bytes": 57714
+  },
+  {
+   "path": "snapshots/20261205T230024Z.json",
+   "bytes": 60525
+  },
+  {
+   "path": "snapshots/20261206T120025Z.json",
+   "bytes": 62235
+  },
+  {
+   "path": "snapshots/20261206T130017Z.json",
+   "bytes": 62235
+  },
+  {
+   "path": "snapshots/20261206T133016Z.json",
+   "bytes": 62372
+  },
+  {
+   "path": "snapshots/20261206T140017Z.json",
+   "bytes": 62366
+  },
+  {
+   "path": "snapshots/20261206T143014Z.json",
+   "bytes": 62344
+  },
+  {
+   "path": "snapshots/20261206T150108Z.json",
+   "bytes": 62541
+  },
+  {
+   "path": "snapshots/20261206T153050Z.json",
+   "bytes": 62443
+  },
+  {
+   "path": "snapshots/20261206T160101Z.json",
+   "bytes": 62567
+  },
+  {
+   "path": "snapshots/20261206T163015Z.json",
+   "bytes": 62578
+  },
+  {
+   "path": "snapshots/20261206T170029Z.json",
+   "bytes": 62609
+  },
+  {
+   "path": "snapshots/20261206T173055Z.json",
+   "bytes": 62220
+  },
+  {
+   "path": "timeline.json",
+   "bytes": 1978
+  }
+ ]
+}
