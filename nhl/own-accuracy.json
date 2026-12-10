@@ -2,6 +2,104 @@
  "sport": "nhl",
  "slates": [
   {
+   "slate": "157718",
+   "date": "2026-12-09",
+   "label": "NHL $100K Overload [$20K to 1st]",
+   "entries": 5882,
+   "source": "live",
+   "model": "v4",
+   "predictedAt": "2026-12-09T23:35:25+00:00",
+   "lockAt": "2026-12-10T00:00:00+00:00",
+   "minutesBeforeLock": 25,
+   "n": 154,
+   "mae": 1.728,
+   "mae5": 3.975,
+   "chalkMae": 6.663,
+   "spearman": 0.9464,
+   "top10": 0.5,
+   "chalk": {
+    "n": 13,
+    "caught": 11
+   },
+   "falseChalk": 0,
+   "misses": [
+    {
+     "name": "Arseny Gritsyuk",
+     "pos": "W",
+     "team": "NJD",
+     "pred": 9.85,
+     "actual": 22.55
+    },
+    {
+     "name": "Jason Robertson",
+     "pos": "W",
+     "team": "DAL",
+     "pred": 33.49,
+     "actual": 20.84
+    },
+    {
+     "name": "Luke Evangelista",
+     "pos": "W",
+     "team": "NJD",
+     "pred": 6.43,
+     "actual": 17.87
+    }
+   ],
+   "evenSplit": {
+    "mae": 6.44,
+    "chalkMae": 20.949
+   }
+  },
+  {
+   "slate": "157710",
+   "date": "2026-12-08",
+   "label": "NHL $60K Overload [$20K to 1st]",
+   "entries": 3529,
+   "source": "live",
+   "model": "v4",
+   "predictedAt": "2026-12-08T23:45:40+00:00",
+   "lockAt": "2026-12-09T00:00:00+00:00",
+   "minutesBeforeLock": 14,
+   "n": 524,
+   "mae": 0.749,
+   "mae5": 2.912,
+   "chalkMae": 8.195,
+   "spearman": 0.9165,
+   "top10": 0.5,
+   "chalk": {
+    "n": 1,
+    "caught": 1
+   },
+   "falseChalk": 0,
+   "misses": [
+    {
+     "name": "Juuse Saros",
+     "pos": "G",
+     "team": "NSH",
+     "pred": 7.53,
+     "actual": 18.5
+    },
+    {
+     "name": "Luca Cagnoni",
+     "pos": "D",
+     "team": "SJS",
+     "pred": 6.11,
+     "actual": 15.82
+    },
+    {
+     "name": "Macklin Celebrini",
+     "pos": "C",
+     "team": "SJS",
+     "pred": 16.57,
+     "actual": 24.76
+    }
+   ],
+   "evenSplit": {
+    "mae": 2.093,
+    "chalkMae": 22.658
+   }
+  },
+  {
    "slate": "157704",
    "date": "2026-12-07",
    "label": "NHL $30K Overload [$10K to 1st]",
@@ -2454,18 +2552,18 @@
  ],
  "recent": {
   "slates": 10,
-  "n": 3015,
-  "mae": 1.052,
-  "mae5": 3.56,
-  "chalkMae": 6.483,
+  "n": 3033,
+  "mae": 1.04,
+  "mae5": 3.429,
+  "chalkMae": 5.957,
   "chalk": {
-   "n": 87,
-   "caught": 79
+   "n": 81,
+   "caught": 73
   },
   "falseChalk": 0,
   "evenSplit": {
-   "mae": 3.519,
-   "chalkMae": 22.574
+   "mae": 3.48,
+   "chalkMae": 22.033
   }
  }
 }
