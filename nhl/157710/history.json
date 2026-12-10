@@ -1,0 +1,434 @@
+{
+  "sport": "nhl",
+  "slate": "157710",
+  "date": "2026-12-08",
+  "contest": {
+    "id": 198612321,
+    "label": "NHL $60K Overload [$20K to 1st]",
+    "entries": 3529
+  },
+  "generatedAt": "2026-12-10T09:40:31.001Z",
+  "winner": {
+    "rank": 1,
+    "entrant": "bfc7b200189ebbdc",
+    "points": 206.2,
+    "salary": 49900,
+    "players": [
+      {
+        "slot": "C",
+        "id": 45250767,
+        "name": "Macklin Celebrini",
+        "team": "SJS",
+        "pos": "C",
+        "salary": 8700,
+        "fpts": 28.5,
+        "own": 24.76
+      },
+      {
+        "slot": "C",
+        "id": 45250851,
+        "name": "Alexander Wennberg",
+        "team": "SJS",
+        "pos": "C",
+        "salary": 3500,
+        "fpts": 17.8,
+        "own": 10.31
+      },
+      {
+        "slot": "W",
+        "id": 45251017,
+        "name": "Brady Tkachuk",
+        "team": "FLA",
+        "pos": "W",
+        "salary": 7000,
+        "fpts": 38.8,
+        "own": 7.29
+      },
+      {
+        "slot": "W",
+        "id": 45251035,
+        "name": "Sam Reinhart",
+        "team": "FLA",
+        "pos": "W",
+        "salary": 6200,
+        "fpts": 28.5,
+        "own": 7.99
+      },
+      {
+        "slot": "W",
+        "id": 45251043,
+        "name": "Matthew Tkachuk",
+        "team": "FLA",
+        "pos": "W",
+        "salary": 6000,
+        "fpts": 26,
+        "own": 4.71
+      },
+      {
+        "slot": "D",
+        "id": 45251497,
+        "name": "Sean Walker",
+        "team": "CAR",
+        "pos": "D",
+        "salary": 4300,
+        "fpts": 8,
+        "own": 3.37
+      },
+      {
+        "slot": "D",
+        "id": 45251567,
+        "name": "Luca Cagnoni",
+        "team": "SJS",
+        "pos": "D",
+        "salary": 3200,
+        "fpts": 6.5,
+        "own": 15.82
+      },
+      {
+        "slot": "G",
+        "id": 45251822,
+        "name": "Joel Hofer",
+        "team": "STL",
+        "pos": "G",
+        "salary": 7600,
+        "fpts": 32.1,
+        "own": 14.99
+      },
+      {
+        "slot": "UTIL",
+        "id": 45251169,
+        "name": "Tyler Toffoli",
+        "team": "SJS",
+        "pos": "W",
+        "salary": 3400,
+        "fpts": 20,
+        "own": 12.72
+      }
+    ]
+  },
+  "optimal": {
+    "points": 261.4,
+    "salary": 47400,
+    "players": [
+      {
+        "slot": "C",
+        "id": 45250837,
+        "name": "Mikael Backlund",
+        "team": "CGY",
+        "pos": "C",
+        "salary": 4100,
+        "fpts": 27.3,
+        "own": 0.86
+      },
+      {
+        "slot": "C",
+        "id": 45250767,
+        "name": "Macklin Celebrini",
+        "team": "SJS",
+        "pos": "C",
+        "salary": 8700,
+        "fpts": 28.5,
+        "own": 24.76
+      },
+      {
+        "slot": "W",
+        "id": 45251017,
+        "name": "Brady Tkachuk",
+        "team": "FLA",
+        "pos": "W",
+        "salary": 7000,
+        "fpts": 38.8,
+        "own": 7.29
+      },
+      {
+        "slot": "W",
+        "id": 45251035,
+        "name": "Sam Reinhart",
+        "team": "FLA",
+        "pos": "W",
+        "salary": 6200,
+        "fpts": 28.5,
+        "own": 7.99
+      },
+      {
+        "slot": "W",
+        "id": 45251231,
+        "name": "Michael Bunting",
+        "team": "PHI",
+        "pos": "W",
+        "salary": 2800,
+        "fpts": 33.3,
+        "own": 0.03
+      },
+      {
+        "slot": "D",
+        "id": 45251529,
+        "name": "Colton Parayko",
+        "team": "STL",
+        "pos": "D",
+        "salary": 3500,
+        "fpts": 21.4,
+        "own": 3.52
+      },
+      {
+        "slot": "D",
+        "id": 45251481,
+        "name": "Vince Dunn",
+        "team": "SEA",
+        "pos": "D",
+        "salary": 4800,
+        "fpts": 21.4,
+        "own": 1.98
+      },
+      {
+        "slot": "G",
+        "id": 45251822,
+        "name": "Joel Hofer",
+        "team": "STL",
+        "pos": "G",
+        "salary": 7600,
+        "fpts": 32.1,
+        "own": 14.99
+      },
+      {
+        "slot": "UTIL",
+        "id": 45251245,
+        "name": "Eetu Luostarinen",
+        "team": "FLA",
+        "pos": "W",
+        "salary": 2700,
+        "fpts": 30.1,
+        "own": 0.51
+      }
+    ],
+    "assumedZero": 230
+  },
+  "paper": {
+    "variant": "stack",
+    "lineup": 4,
+    "finish": 792,
+    "pctile": 77.53,
+    "points": 127.5,
+    "salary": 49900,
+    "players": [
+      {
+        "slot": "C",
+        "id": 45250827,
+        "name": "Ben Kindel",
+        "team": "PIT",
+        "pos": "C",
+        "salary": 4600,
+        "fpts": 4.1,
+        "own": 8.41
+      },
+      {
+        "slot": "C",
+        "id": 45250767,
+        "name": "Macklin Celebrini",
+        "team": "SJS",
+        "pos": "C",
+        "salary": 8700,
+        "fpts": 28.5,
+        "own": 24.76
+      },
+      {
+        "slot": "W",
+        "id": 45251031,
+        "name": "Evgeni Malkin",
+        "team": "PIT",
+        "pos": "W",
+        "salary": 6300,
+        "fpts": 13,
+        "own": 9.72
+      },
+      {
+        "slot": "W",
+        "id": 45251119,
+        "name": "Tyler Bertuzzi",
+        "team": "CHI",
+        "pos": "W",
+        "salary": 4100,
+        "fpts": 19,
+        "own": 5.19
+      },
+      {
+        "slot": "W",
+        "id": 45251169,
+        "name": "Tyler Toffoli",
+        "team": "SJS",
+        "pos": "W",
+        "salary": 3400,
+        "fpts": 20,
+        "own": 12.72
+      },
+      {
+        "slot": "D",
+        "id": 45251509,
+        "name": "Kris Letang",
+        "team": "PIT",
+        "pos": "D",
+        "salary": 4000,
+        "fpts": 9.3,
+        "own": 1.25
+      },
+      {
+        "slot": "D",
+        "id": 45251455,
+        "name": "Cale Makar",
+        "team": "COL",
+        "pos": "D",
+        "salary": 7300,
+        "fpts": 17.9,
+        "own": 9.89
+      },
+      {
+        "slot": "G",
+        "id": 45251810,
+        "name": "Juuse Saros",
+        "team": "NSH",
+        "pos": "G",
+        "salary": 8000,
+        "fpts": -2.1,
+        "own": 18.5
+      },
+      {
+        "slot": "UTIL",
+        "id": 45250851,
+        "name": "Alexander Wennberg",
+        "team": "SJS",
+        "pos": "C",
+        "salary": 3500,
+        "fpts": 17.8,
+        "own": 10.31
+      }
+    ],
+    "money": {
+      "fee": 20,
+      "one": {
+        "won": 0,
+        "net": -20
+      },
+      "oneDefaults": {
+        "won": 0,
+        "net": -20
+      },
+      "portfolio": {
+        "n": 20,
+        "won": 190,
+        "net": -210,
+        "cashed": 6
+      }
+    }
+  },
+  "observationOnly": false,
+  "stacks": {
+    "winner": {
+      "teams": {
+        "SJS": 4,
+        "FLA": 3,
+        "CAR": 1,
+        "STL": 1
+      },
+      "games": {
+        "SEA@SJS": 4,
+        "BOS@FLA": 3,
+        "COL@STL": 1,
+        "NYR@CAR": 1
+      },
+      "nGames": 4,
+      "lines": {
+        "FLA f1": 2,
+        "SJS f2": 2
+      },
+      "pp": {
+        "SJS pp1": 4,
+        "FLA pp1": 3
+      },
+      "goalie": {
+        "team": "STL",
+        "opposing": 0
+      },
+      "summary": [
+        "SJS 4 · FLA 3",
+        "FLA f1 ×2",
+        "SJS f2 ×2",
+        "SJS pp1 ×4",
+        "FLA pp1 ×3",
+        "G STL",
+        "4 games"
+      ]
+    },
+    "optimal": {
+      "teams": {
+        "FLA": 3,
+        "STL": 2,
+        "CGY": 1,
+        "PHI": 1,
+        "SEA": 1,
+        "SJS": 1
+      },
+      "games": {
+        "BOS@FLA": 3,
+        "COL@STL": 2,
+        "SEA@SJS": 2,
+        "NSH@CGY": 1,
+        "PHI@WPG": 1
+      },
+      "nGames": 5,
+      "lines": {
+        "FLA f1": 2
+      },
+      "pp": {
+        "FLA pp1": 2
+      },
+      "goalie": {
+        "team": "STL",
+        "opposing": 0
+      },
+      "summary": [
+        "FLA 3 · STL 2",
+        "FLA f1 ×2",
+        "FLA pp1 ×2",
+        "G STL",
+        "5 games"
+      ]
+    },
+    "paper": {
+      "teams": {
+        "PIT": 3,
+        "SJS": 3,
+        "CHI": 1,
+        "COL": 1,
+        "NSH": 1
+      },
+      "games": {
+        "CHI@PIT": 4,
+        "SEA@SJS": 3,
+        "COL@STL": 1,
+        "NSH@CGY": 1
+      },
+      "nGames": 4,
+      "lines": {
+        "PIT f2": 2,
+        "SJS f2": 2
+      },
+      "pp": {
+        "SJS pp1": 3,
+        "PIT pp2": 2
+      },
+      "goalie": {
+        "team": "NSH",
+        "opposing": 0
+      },
+      "summary": [
+        "PIT 3 · SJS 3",
+        "PIT f2 ×2",
+        "SJS f2 ×2",
+        "SJS pp1 ×3",
+        "PIT pp2 ×2",
+        "G NSH",
+        "4 games"
+      ]
+    }
+  }
+}
