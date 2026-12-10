@@ -1,0 +1,884 @@
+{
+  "sport": "nba",
+  "slate": "157921",
+  "contestId": 198626396,
+  "label": "NBA $200K Semi-Final Special [$50K to 1st]",
+  "importedAt": "2026-12-10T09:40:14+00:00",
+  "entries": 11764,
+  "source": "dk_standings_csv",
+  "final": true,
+  "absentAsZero": true,
+  "players": {
+    "45250185": {
+      "drafted": 49.16,
+      "fpts": 26.75,
+      "slots": {
+        "PF": 42.48,
+        "F": 5.86,
+        "UTIL": 0.82
+      }
+    },
+    "45250243": {
+      "drafted": 37.87,
+      "fpts": 21.5,
+      "slots": {
+        "C": 33.87,
+        "UTIL": 4.0
+      }
+    },
+    "45250251": {
+      "drafted": 61.94,
+      "fpts": 23.0,
+      "slots": {
+        "SF": 33.68,
+        "PG": 13.51,
+        "F": 9.57,
+        "G": 4.7,
+        "UTIL": 0.48
+      }
+    },
+    "45250179": {
+      "drafted": 61.22,
+      "fpts": 61.5,
+      "slots": {
+        "UTIL": 31.6,
+        "C": 29.62
+      }
+    },
+    "45250231": {
+      "drafted": 73.24,
+      "fpts": 35.5,
+      "slots": {
+        "G": 28.88,
+        "SG": 21.27,
+        "UTIL": 11.55,
+        "PG": 11.54
+      }
+    },
+    "45250239": {
+      "drafted": 45.91,
+      "fpts": 32.0,
+      "slots": {
+        "SG": 23.37,
+        "PG": 16.66,
+        "G": 4.52,
+        "UTIL": 1.36
+      }
+    },
+    "45250181": {
+      "drafted": 39.37,
+      "fpts": 57.0,
+      "slots": {
+        "SF": 19.39,
+        "PF": 15.61,
+        "F": 3.72,
+        "UTIL": 0.65
+      }
+    },
+    "45250272": {
+      "drafted": 23.6,
+      "fpts": 11.0,
+      "slots": {
+        "PG": 17.28,
+        "G": 5.17,
+        "UTIL": 1.15
+      }
+    },
+    "45250224": {
+      "drafted": 34.91,
+      "fpts": 29.75,
+      "slots": {
+        "SG": 15.56,
+        "PG": 14.8,
+        "G": 3.4,
+        "UTIL": 1.15
+      }
+    },
+    "45250221": {
+      "drafted": 28.11,
+      "fpts": 28.5,
+      "slots": {
+        "G": 14.03,
+        "PG": 9.16,
+        "UTIL": 4.92
+      }
+    },
+    "45250210": {
+      "drafted": 32.32,
+      "fpts": 8.25,
+      "slots": {
+        "F": 13.86,
+        "SF": 7.23,
+        "G": 4.96,
+        "PG": 3.8,
+        "UTIL": 2.47
+      }
+    },
+    "45250283": {
+      "drafted": 26.61,
+      "fpts": 21.25,
+      "slots": {
+        "F": 13.56,
+        "PF": 5.88,
+        "SF": 4.29,
+        "UTIL": 2.88
+      }
+    },
+    "45250202": {
+      "drafted": 25.86,
+      "fpts": 37.0,
+      "slots": {
+        "G": 12.38,
+        "SG": 8.26,
+        "UTIL": 5.22
+      }
+    },
+    "45250198": {
+      "drafted": 25.57,
+      "fpts": 25.25,
+      "slots": {
+        "SF": 11.39,
+        "PF": 11.34,
+        "F": 2.41,
+        "UTIL": 0.43
+      }
+    },
+    "45250256": {
+      "drafted": 20.91,
+      "fpts": 21.25,
+      "slots": {
+        "C": 11.3,
+        "UTIL": 9.61
+      }
+    },
+    "45250205": {
+      "drafted": 24.43,
+      "fpts": 33.0,
+      "slots": {
+        "SF": 10.36,
+        "SG": 7.9,
+        "F": 3.81,
+        "G": 1.88,
+        "UTIL": 0.48
+      }
+    },
+    "45250279": {
+      "drafted": 22.35,
+      "fpts": 18.5,
+      "slots": {
+        "F": 9.71,
+        "PF": 6.16,
+        "C": 4.1,
+        "UTIL": 2.38
+      }
+    },
+    "45250290": {
+      "drafted": 10.57,
+      "fpts": 29.25,
+      "slots": {
+        "C": 9.46,
+        "UTIL": 1.11
+      }
+    },
+    "45250215": {
+      "drafted": 20.93,
+      "fpts": 35.0,
+      "slots": {
+        "SG": 9.04,
+        "PG": 8.9,
+        "G": 2.31,
+        "UTIL": 0.68
+      }
+    },
+    "45250219": {
+      "drafted": 11.1,
+      "fpts": 50.5,
+      "slots": {
+        "C": 8.89,
+        "UTIL": 2.21
+      }
+    },
+    "45250264": {
+      "drafted": 14.58,
+      "fpts": 13.0,
+      "slots": {
+        "F": 8.44,
+        "SF": 4.69,
+        "UTIL": 1.45
+      }
+    },
+    "45250228": {
+      "drafted": 12.9,
+      "fpts": 39.25,
+      "slots": {
+        "F": 6.97,
+        "PF": 4.37,
+        "UTIL": 1.56
+      }
+    },
+    "45250261": {
+      "drafted": 13.45,
+      "fpts": 7.75,
+      "slots": {
+        "F": 6.42,
+        "PF": 5.31,
+        "UTIL": 1.72
+      }
+    },
+    "45250191": {
+      "drafted": 13.37,
+      "fpts": 36.0,
+      "slots": {
+        "SG": 5.72,
+        "G": 4.9,
+        "UTIL": 2.75
+      }
+    },
+    "45250292": {
+      "drafted": 10.56,
+      "fpts": 13.25,
+      "slots": {
+        "G": 5.65,
+        "PG": 3.16,
+        "UTIL": 1.75
+      }
+    },
+    "45250245": {
+      "drafted": 9.87,
+      "fpts": 18.75,
+      "slots": {
+        "F": 5.41,
+        "PF": 2.82,
+        "UTIL": 1.64
+      }
+    },
+    "45250308": {
+      "drafted": 15.21,
+      "fpts": 21.5,
+      "slots": {
+        "SF": 5.24,
+        "SG": 4.77,
+        "F": 3.22,
+        "G": 1.56,
+        "UTIL": 0.42
+      }
+    },
+    "45250319": {
+      "drafted": 8.35,
+      "fpts": 2.25,
+      "slots": {
+        "PF": 4.51,
+        "C": 1.84,
+        "F": 1.69,
+        "UTIL": 0.31
+      }
+    },
+    "45250248": {
+      "drafted": 3.49,
+      "fpts": 14.25,
+      "slots": {
+        "G": 2.25,
+        "PG": 0.82,
+        "UTIL": 0.42
+      }
+    },
+    "45250303": {
+      "drafted": 6.1,
+      "fpts": 4.0,
+      "slots": {
+        "SG": 2.05,
+        "SF": 1.36,
+        "F": 1.22,
+        "G": 0.98,
+        "UTIL": 0.49
+      }
+    },
+    "45250267": {
+      "drafted": 5.08,
+      "fpts": 12.0,
+      "slots": {
+        "G": 1.62,
+        "F": 1.4,
+        "SG": 0.9,
+        "SF": 0.73,
+        "UTIL": 0.43
+      }
+    },
+    "45250328": {
+      "drafted": 2.28,
+      "fpts": 6.0,
+      "slots": {
+        "F": 1.35,
+        "PF": 0.54,
+        "UTIL": 0.39
+      }
+    },
+    "45250295": {
+      "drafted": 1.93,
+      "fpts": 11.5,
+      "slots": {
+        "SF": 0.78,
+        "PF": 0.58,
+        "F": 0.43,
+        "UTIL": 0.14
+      }
+    },
+    "45250350": {
+      "drafted": 1.31,
+      "fpts": 6.5,
+      "slots": {
+        "UTIL": 0.66,
+        "C": 0.65
+      }
+    },
+    "45250323": {
+      "drafted": 1.74,
+      "fpts": 9.0,
+      "slots": {
+        "SF": 0.6,
+        "SG": 0.54,
+        "F": 0.27,
+        "G": 0.24,
+        "UTIL": 0.09
+      }
+    },
+    "45250299": {
+      "drafted": 0.77,
+      "fpts": 5.5,
+      "slots": {
+        "SG": 0.37,
+        "G": 0.25,
+        "UTIL": 0.15
+      }
+    },
+    "45250287": {
+      "drafted": 0.53,
+      "fpts": 0.0,
+      "slots": {
+        "F": 0.31,
+        "PF": 0.17,
+        "UTIL": 0.05
+      }
+    },
+    "45250338": {
+      "drafted": 0.24,
+      "fpts": 7.0,
+      "slots": {
+        "F": 0.11,
+        "UTIL": 0.09,
+        "SF": 0.04
+      }
+    },
+    "45250315": {
+      "drafted": 0.19,
+      "fpts": 9.75,
+      "slots": {
+        "F": 0.1,
+        "SF": 0.05,
+        "PF": 0.04
+      }
+    },
+    "45250333": {
+      "drafted": 0.2,
+      "fpts": 15.25,
+      "slots": {
+        "SG": 0.1,
+        "G": 0.06,
+        "UTIL": 0.04
+      }
+    },
+    "45250342": {
+      "drafted": 0.15,
+      "fpts": 12.25,
+      "slots": {
+        "G": 0.08,
+        "PG": 0.05,
+        "UTIL": 0.02
+      }
+    },
+    "45250336": {
+      "drafted": 0.1,
+      "fpts": 0.0,
+      "slots": {
+        "UTIL": 0.06,
+        "C": 0.04
+      }
+    },
+    "45250331": {
+      "drafted": 0.08,
+      "fpts": 0.0,
+      "slots": {
+        "C": 0.05,
+        "UTIL": 0.03
+      }
+    },
+    "45250357": {
+      "drafted": 0.07,
+      "fpts": 0.0,
+      "slots": {
+        "G": 0.05,
+        "UTIL": 0.02
+      }
+    },
+    "45250345": {
+      "drafted": 0.05,
+      "fpts": 1.25,
+      "slots": {
+        "C": 0.03,
+        "UTIL": 0.02
+      }
+    },
+    "45250380": {
+      "drafted": 0.01,
+      "fpts": 0.0,
+      "slots": {
+        "PG": 0.01
+      }
+    },
+    "45250372": {
+      "drafted": 0.01,
+      "fpts": 0.0,
+      "slots": {
+        "PG": 0.01
+      }
+    },
+    "45250362": {
+      "drafted": 0.01,
+      "fpts": 0.0,
+      "slots": {
+        "UTIL": 0.01
+      }
+    },
+    "45250194": {
+      "drafted": 0.01,
+      "fpts": 0.0,
+      "slots": {
+        "PG": 0.01
+      }
+    },
+    "45250347": {
+      "drafted": 0.01,
+      "fpts": 0.0,
+      "slots": {
+        "G": 0.01
+      }
+    },
+    "45250389": {
+      "drafted": 0.01,
+      "fpts": 0.0,
+      "slots": {
+        "SF": 0.01
+      }
+    },
+    "45250313": {
+      "drafted": 0.01,
+      "fpts": 0.0,
+      "slots": {
+        "C": 0.01
+      }
+    },
+    "45250366": {
+      "drafted": 0.01,
+      "fpts": 0.0,
+      "slots": {
+        "UTIL": 0.01
+      }
+    },
+    "45250368": {
+      "drafted": 0.01,
+      "fpts": 2.0,
+      "slots": {
+        "SG": 0.01
+      }
+    },
+    "45250188": {
+      "drafted": 0.0,
+      "fpts": null,
+      "slots": {}
+    },
+    "45250235": {
+      "drafted": 0.0,
+      "fpts": null,
+      "slots": {}
+    },
+    "45250258": {
+      "drafted": 0.0,
+      "fpts": null,
+      "slots": {}
+    },
+    "45250275": {
+      "drafted": 0.0,
+      "fpts": null,
+      "slots": {}
+    },
+    "45250352": {
+      "drafted": 0.0,
+      "fpts": null,
+      "slots": {}
+    },
+    "45250355": {
+      "drafted": 0.0,
+      "fpts": null,
+      "slots": {}
+    },
+    "45250360": {
+      "drafted": 0.0,
+      "fpts": null,
+      "slots": {}
+    },
+    "45250375": {
+      "drafted": 0.0,
+      "fpts": null,
+      "slots": {}
+    },
+    "45250377": {
+      "drafted": 0.0,
+      "fpts": null,
+      "slots": {}
+    },
+    "45250383": {
+      "drafted": 0.0,
+      "fpts": null,
+      "slots": {}
+    },
+    "45250386": {
+      "drafted": 0.0,
+      "fpts": null,
+      "slots": {}
+    },
+    "45250394": {
+      "drafted": 0.0,
+      "fpts": null,
+      "slots": {}
+    },
+    "45250396": {
+      "drafted": 0.0,
+      "fpts": null,
+      "slots": {}
+    },
+    "45250400": {
+      "drafted": 0.0,
+      "fpts": null,
+      "slots": {}
+    },
+    "45250402": {
+      "drafted": 0.0,
+      "fpts": null,
+      "slots": {}
+    },
+    "45250405": {
+      "drafted": 0.0,
+      "fpts": null,
+      "slots": {}
+    },
+    "45250407": {
+      "drafted": 0.0,
+      "fpts": null,
+      "slots": {}
+    }
+  },
+  "unmatched": [],
+  "ambiguous": [],
+  "top": [
+    {
+      "rank": 1,
+      "entrant": "a14cda6012725318",
+      "points": 301.0
+    },
+    {
+      "rank": 2,
+      "entrant": "e4e396c28549baee",
+      "points": 300.0
+    },
+    {
+      "rank": 3,
+      "entrant": "40be6e3717362810",
+      "points": 299.0
+    }
+  ],
+  "pointsQuantiles": {
+    "p50": 237.75,
+    "p90": 262.75,
+    "p99": 284.5,
+    "max": 301.0,
+    "min": 0.0
+  },
+  "winners": [
+    {
+      "rank": 1,
+      "entrant": "a14cda6012725318",
+      "points": 301.0,
+      "players": [
+        {
+          "slot": "C",
+          "name": "Mitchell Robinson",
+          "id": "45250290",
+          "fpts": 29.25
+        },
+        {
+          "slot": "F",
+          "name": "Isaiah Stewart",
+          "id": "45250279",
+          "fpts": 18.5
+        },
+        {
+          "slot": "G",
+          "name": "Nickeil Alexander-Walker",
+          "id": "45250215",
+          "fpts": 35.0
+        },
+        {
+          "slot": "PF",
+          "name": "Devin Vassell",
+          "id": "45250228",
+          "fpts": 39.25
+        },
+        {
+          "slot": "PG",
+          "name": "Cam Spencer",
+          "id": "45250231",
+          "fpts": 35.5
+        },
+        {
+          "slot": "SF",
+          "name": "Jayson Tatum",
+          "id": "45250181",
+          "fpts": 57.0
+        },
+        {
+          "slot": "SG",
+          "name": "Stephon Castle",
+          "id": "45250191",
+          "fpts": 36.0
+        },
+        {
+          "slot": "UTIL",
+          "name": "Onyeka Okongwu",
+          "id": "45250219",
+          "fpts": 50.5
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "entrant": "e4e396c28549baee",
+      "points": 300.0,
+      "players": [
+        {
+          "slot": "C",
+          "name": "Onyeka Okongwu",
+          "id": "45250219",
+          "fpts": 50.5
+        },
+        {
+          "slot": "F",
+          "name": "Dyson Daniels",
+          "id": "45250205",
+          "fpts": 33.0
+        },
+        {
+          "slot": "G",
+          "name": "Derrick White",
+          "id": "45250224",
+          "fpts": 29.75
+        },
+        {
+          "slot": "PF",
+          "name": "Jayson Tatum",
+          "id": "45250181",
+          "fpts": 57.0
+        },
+        {
+          "slot": "PG",
+          "name": "Payton Pritchard",
+          "id": "45250239",
+          "fpts": 32.0
+        },
+        {
+          "slot": "SF",
+          "name": "Aaron Wiggins",
+          "id": "45250251",
+          "fpts": 23.0
+        },
+        {
+          "slot": "SG",
+          "name": "Cam Spencer",
+          "id": "45250231",
+          "fpts": 35.5
+        },
+        {
+          "slot": "UTIL",
+          "name": "Devin Vassell",
+          "id": "45250228",
+          "fpts": 39.25
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "entrant": "40be6e3717362810",
+      "points": 299.0,
+      "players": [
+        {
+          "slot": "C",
+          "name": "Mitchell Robinson",
+          "id": "45250290",
+          "fpts": 29.25
+        },
+        {
+          "slot": "F",
+          "name": "Devin Vassell",
+          "id": "45250228",
+          "fpts": 39.25
+        },
+        {
+          "slot": "G",
+          "name": "Cam Spencer",
+          "id": "45250231",
+          "fpts": 35.5
+        },
+        {
+          "slot": "PF",
+          "name": "Jayson Tatum",
+          "id": "45250181",
+          "fpts": 57.0
+        },
+        {
+          "slot": "PG",
+          "name": "Payton Pritchard",
+          "id": "45250239",
+          "fpts": 32.0
+        },
+        {
+          "slot": "SF",
+          "name": "Aaron Wiggins",
+          "id": "45250251",
+          "fpts": 23.0
+        },
+        {
+          "slot": "SG",
+          "name": "Corey Kispert",
+          "id": "45250308",
+          "fpts": 21.5
+        },
+        {
+          "slot": "UTIL",
+          "name": "Victor Wembanyama",
+          "id": "45250179",
+          "fpts": 61.5
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "entrant": "c15c35c6431c9643",
+      "points": 299.0,
+      "players": [
+        {
+          "slot": "C",
+          "name": "Mitchell Robinson",
+          "id": "45250290",
+          "fpts": 29.25
+        },
+        {
+          "slot": "F",
+          "name": "Devin Vassell",
+          "id": "45250228",
+          "fpts": 39.25
+        },
+        {
+          "slot": "G",
+          "name": "Cam Spencer",
+          "id": "45250231",
+          "fpts": 35.5
+        },
+        {
+          "slot": "PF",
+          "name": "Jayson Tatum",
+          "id": "45250181",
+          "fpts": 57.0
+        },
+        {
+          "slot": "PG",
+          "name": "Aaron Wiggins",
+          "id": "45250251",
+          "fpts": 23.0
+        },
+        {
+          "slot": "SF",
+          "name": "Corey Kispert",
+          "id": "45250308",
+          "fpts": 21.5
+        },
+        {
+          "slot": "SG",
+          "name": "Payton Pritchard",
+          "id": "45250239",
+          "fpts": 32.0
+        },
+        {
+          "slot": "UTIL",
+          "name": "Victor Wembanyama",
+          "id": "45250179",
+          "fpts": 61.5
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "entrant": "595b0d187b5a78f5",
+      "points": 299.0,
+      "players": [
+        {
+          "slot": "C",
+          "name": "Mitchell Robinson",
+          "id": "45250290",
+          "fpts": 29.25
+        },
+        {
+          "slot": "F",
+          "name": "Devin Vassell",
+          "id": "45250228",
+          "fpts": 39.25
+        },
+        {
+          "slot": "G",
+          "name": "Cam Spencer",
+          "id": "45250231",
+          "fpts": 35.5
+        },
+        {
+          "slot": "PF",
+          "name": "Jayson Tatum",
+          "id": "45250181",
+          "fpts": 57.0
+        },
+        {
+          "slot": "PG",
+          "name": "Aaron Wiggins",
+          "id": "45250251",
+          "fpts": 23.0
+        },
+        {
+          "slot": "SF",
+          "name": "Corey Kispert",
+          "id": "45250308",
+          "fpts": 21.5
+        },
+        {
+          "slot": "SG",
+          "name": "Payton Pritchard",
+          "id": "45250239",
+          "fpts": 32.0
+        },
+        {
+          "slot": "UTIL",
+          "name": "Victor Wembanyama",
+          "id": "45250179",
+          "fpts": 61.5
+        }
+      ]
+    }
+  ],
+  "winnersUnmatched": []
+}

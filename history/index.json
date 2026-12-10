@@ -1,6 +1,24 @@
 [
   {
     "sport": "nba",
+    "slate": "157921",
+    "date": "2026-12-08",
+    "label": "NBA $200K Semi-Final Special [$50K to 1st]",
+    "contestId": 198626396,
+    "entries": 11764,
+    "winnerPoints": 301,
+    "optimalPoints": 311.5,
+    "paperPoints": 242.75,
+    "paperPctile": 59.08,
+    "paperNet1": -20,
+    "paperNet1Defaults": -20,
+    "portfolioNet": -245,
+    "portfolioCashed": 5,
+    "portfolioN": 20,
+    "observationOnly": true
+  },
+  {
+    "sport": "nba",
     "slate": "157907",
     "date": "2026-12-07",
     "label": "NBA $200K Fadeaway [$50K to 1st]",

@@ -1,0 +1,347 @@
+{
+  "sport": "nba",
+  "slate": "157921",
+  "date": "2026-12-08",
+  "contest": {
+    "id": 198626396,
+    "label": "NBA $200K Semi-Final Special [$50K to 1st]",
+    "entries": 11764
+  },
+  "generatedAt": "2026-12-10T09:40:17.968Z",
+  "winner": {
+    "rank": 1,
+    "entrant": "a14cda6012725318",
+    "points": 301,
+    "salary": 49900,
+    "players": [
+      {
+        "slot": "PG",
+        "id": 45250231,
+        "name": "Cam Spencer",
+        "team": "MEM",
+        "pos": "PG",
+        "salary": 5600,
+        "fpts": 35.5,
+        "own": 73.24
+      },
+      {
+        "slot": "SG",
+        "id": 45250191,
+        "name": "Stephon Castle",
+        "team": "SAS",
+        "pos": "SG",
+        "salary": 8000,
+        "fpts": 36,
+        "own": 13.37
+      },
+      {
+        "slot": "SF",
+        "id": 45250181,
+        "name": "Jayson Tatum",
+        "team": "BOS",
+        "pos": "SF",
+        "salary": 10000,
+        "fpts": 57,
+        "own": 39.37
+      },
+      {
+        "slot": "PF",
+        "id": 45250228,
+        "name": "Devin Vassell",
+        "team": "SAS",
+        "pos": "PF",
+        "salary": 5500,
+        "fpts": 39.25,
+        "own": 12.9
+      },
+      {
+        "slot": "C",
+        "id": 45250290,
+        "name": "Mitchell Robinson",
+        "team": "BOS",
+        "pos": "C",
+        "salary": 3800,
+        "fpts": 29.25,
+        "own": 10.57
+      },
+      {
+        "slot": "G",
+        "id": 45250215,
+        "name": "Nickeil Alexander-Walker",
+        "team": "ATL",
+        "pos": "PG",
+        "salary": 6600,
+        "fpts": 35,
+        "own": 20.93
+      },
+      {
+        "slot": "F",
+        "id": 45250279,
+        "name": "Isaiah Stewart",
+        "team": "MEM",
+        "pos": "PF",
+        "salary": 4100,
+        "fpts": 18.5,
+        "own": 22.35
+      },
+      {
+        "slot": "UTIL",
+        "id": 45250219,
+        "name": "Onyeka Okongwu",
+        "team": "ATL",
+        "pos": "C",
+        "salary": 6300,
+        "fpts": 50.5,
+        "own": 11.1
+      }
+    ]
+  },
+  "optimal": {
+    "points": 311.5,
+    "salary": 49900,
+    "players": [
+      {
+        "slot": "PG",
+        "id": 45250215,
+        "name": "Nickeil Alexander-Walker",
+        "team": "ATL",
+        "pos": "PG",
+        "salary": 6600,
+        "fpts": 35,
+        "own": 20.93
+      },
+      {
+        "slot": "SG",
+        "id": 45250239,
+        "name": "Payton Pritchard",
+        "team": "BOS",
+        "pos": "PG",
+        "salary": 5000,
+        "fpts": 32,
+        "own": 45.91
+      },
+      {
+        "slot": "SF",
+        "id": 45250205,
+        "name": "Dyson Daniels",
+        "team": "ATL",
+        "pos": "SG",
+        "salary": 7100,
+        "fpts": 33,
+        "own": 24.43
+      },
+      {
+        "slot": "PF",
+        "id": 45250181,
+        "name": "Jayson Tatum",
+        "team": "BOS",
+        "pos": "SF",
+        "salary": 10000,
+        "fpts": 57,
+        "own": 39.37
+      },
+      {
+        "slot": "C",
+        "id": 45250290,
+        "name": "Mitchell Robinson",
+        "team": "BOS",
+        "pos": "C",
+        "salary": 3800,
+        "fpts": 29.25,
+        "own": 10.57
+      },
+      {
+        "slot": "G",
+        "id": 45250231,
+        "name": "Cam Spencer",
+        "team": "MEM",
+        "pos": "PG",
+        "salary": 5600,
+        "fpts": 35.5,
+        "own": 73.24
+      },
+      {
+        "slot": "F",
+        "id": 45250228,
+        "name": "Devin Vassell",
+        "team": "SAS",
+        "pos": "PF",
+        "salary": 5500,
+        "fpts": 39.25,
+        "own": 12.9
+      },
+      {
+        "slot": "UTIL",
+        "id": 45250219,
+        "name": "Onyeka Okongwu",
+        "team": "ATL",
+        "pos": "C",
+        "salary": 6300,
+        "fpts": 50.5,
+        "own": 11.1
+      }
+    ],
+    "assumedZero": 17
+  },
+  "paper": {
+    "variant": "defaults",
+    "lineup": 1,
+    "finish": 4732,
+    "pctile": 59.08,
+    "points": 242.75,
+    "salary": 50000,
+    "players": [
+      {
+        "slot": "PG",
+        "id": 45250224,
+        "name": "Derrick White",
+        "team": "BOS",
+        "pos": "PG",
+        "salary": 5700,
+        "fpts": 29.75,
+        "own": 34.91
+      },
+      {
+        "slot": "SG",
+        "id": 45250239,
+        "name": "Payton Pritchard",
+        "team": "BOS",
+        "pos": "PG",
+        "salary": 5000,
+        "fpts": 32,
+        "own": 45.91
+      },
+      {
+        "slot": "SF",
+        "id": 45250251,
+        "name": "Aaron Wiggins",
+        "team": "ATL",
+        "pos": "PG",
+        "salary": 4500,
+        "fpts": 23,
+        "own": 61.94
+      },
+      {
+        "slot": "PF",
+        "id": 45250185,
+        "name": "Jalen Johnson",
+        "team": "ATL",
+        "pos": "PF",
+        "salary": 8700,
+        "fpts": 26.75,
+        "own": 49.16
+      },
+      {
+        "slot": "C",
+        "id": 45250256,
+        "name": "Zach Edey",
+        "team": "MEM",
+        "pos": "C",
+        "salary": 4600,
+        "fpts": 21.25,
+        "own": 20.91
+      },
+      {
+        "slot": "G",
+        "id": 45250231,
+        "name": "Cam Spencer",
+        "team": "MEM",
+        "pos": "PG",
+        "salary": 5600,
+        "fpts": 35.5,
+        "own": 73.24
+      },
+      {
+        "slot": "F",
+        "id": 45250264,
+        "name": "Jaylen Wells",
+        "team": "MEM",
+        "pos": "SF",
+        "salary": 4100,
+        "fpts": 13,
+        "own": 14.58
+      },
+      {
+        "slot": "UTIL",
+        "id": 45250179,
+        "name": "Victor Wembanyama",
+        "team": "SAS",
+        "pos": "C",
+        "salary": 11800,
+        "fpts": 61.5,
+        "own": 61.22
+      }
+    ],
+    "money": {
+      "fee": 20,
+      "one": {
+        "won": 0,
+        "net": -20
+      },
+      "oneDefaults": {
+        "won": 0,
+        "net": -20
+      },
+      "portfolio": {
+        "n": 20,
+        "won": 155,
+        "net": -245,
+        "cashed": 5
+      }
+    }
+  },
+  "observationOnly": true,
+  "stacks": {
+    "winner": {
+      "teams": {
+        "ATL": 2,
+        "BOS": 2,
+        "MEM": 2,
+        "SAS": 2
+      },
+      "games": {
+        "BOS@ATL": 4,
+        "SAS@MEM": 4
+      },
+      "nGames": 2,
+      "summary": [
+        "ATL 2 · BOS 2 · MEM 2 · SAS 2",
+        "2 games"
+      ]
+    },
+    "optimal": {
+      "teams": {
+        "ATL": 3,
+        "BOS": 3,
+        "MEM": 1,
+        "SAS": 1
+      },
+      "games": {
+        "BOS@ATL": 6,
+        "SAS@MEM": 2
+      },
+      "nGames": 2,
+      "summary": [
+        "ATL 3 · BOS 3",
+        "2 games"
+      ]
+    },
+    "paper": {
+      "teams": {
+        "MEM": 3,
+        "ATL": 2,
+        "BOS": 2,
+        "SAS": 1
+      },
+      "games": {
+        "BOS@ATL": 4,
+        "SAS@MEM": 4
+      },
+      "nGames": 2,
+      "summary": [
+        "MEM 3 · ATL 2 · BOS 2",
+        "2 games"
+      ]
+    }
+  }
+}
