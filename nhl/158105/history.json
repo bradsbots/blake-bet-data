@@ -1,0 +1,424 @@
+{
+  "sport": "nhl",
+  "slate": "158105",
+  "date": "2026-12-10",
+  "contest": {
+    "id": 198660878,
+    "label": "NHL $30K Overload [$10K to 1st]",
+    "entries": 1764
+  },
+  "generatedAt": "2026-12-11T09:40:31.167Z",
+  "winner": {
+    "rank": 1,
+    "entrant": "5b22f1e8637f28e1",
+    "points": 184.5,
+    "salary": 49100,
+    "players": [
+      {
+        "slot": "C",
+        "id": 45282598,
+        "name": "Ryan O'Reilly",
+        "team": "NSH",
+        "pos": "C",
+        "salary": 6400,
+        "fpts": 29.5,
+        "own": 12.13
+      },
+      {
+        "slot": "C",
+        "id": 45282690,
+        "name": "Freddy Gaudreau",
+        "team": "SEA",
+        "pos": "C",
+        "salary": 3300,
+        "fpts": 8.4,
+        "own": 0.68
+      },
+      {
+        "slot": "W",
+        "id": 45282846,
+        "name": "Kyle Connor",
+        "team": "WPG",
+        "pos": "W",
+        "salary": 8600,
+        "fpts": 37,
+        "own": 19.11
+      },
+      {
+        "slot": "W",
+        "id": 45282874,
+        "name": "Steven Stamkos",
+        "team": "NSH",
+        "pos": "W",
+        "salary": 6500,
+        "fpts": 31.1,
+        "own": 16.5
+      },
+      {
+        "slot": "W",
+        "id": 45283228,
+        "name": "Quinn Finley",
+        "team": "NYI",
+        "pos": "W",
+        "salary": 2500,
+        "fpts": 4.3,
+        "own": 4.76
+      },
+      {
+        "slot": "D",
+        "id": 45283330,
+        "name": "Roman Josi",
+        "team": "NSH",
+        "pos": "D",
+        "salary": 7000,
+        "fpts": 21.5,
+        "own": 20.58
+      },
+      {
+        "slot": "D",
+        "id": 45283538,
+        "name": "Elias Salomonsson",
+        "team": "WPG",
+        "pos": "D",
+        "salary": 2600,
+        "fpts": 16.8,
+        "own": 0.68
+      },
+      {
+        "slot": "G",
+        "id": 45283726,
+        "name": "Juuse Saros",
+        "team": "NSH",
+        "pos": "G",
+        "salary": 8400,
+        "fpts": 21.4,
+        "own": 2.61
+      },
+      {
+        "slot": "UTIL",
+        "id": 45282994,
+        "name": "Jonathan Marchessault",
+        "team": "NSH",
+        "pos": "W",
+        "salary": 3800,
+        "fpts": 14.5,
+        "own": 17.69
+      }
+    ]
+  },
+  "optimal": {
+    "points": 260,
+    "salary": 49500,
+    "players": [
+      {
+        "slot": "C",
+        "id": 45282654,
+        "name": "Charlie Coyle",
+        "team": "CBJ",
+        "pos": "C",
+        "salary": 4400,
+        "fpts": 28,
+        "own": 1.98
+      },
+      {
+        "slot": "C",
+        "id": 45282722,
+        "name": "Michael McCarron",
+        "team": "MIN",
+        "pos": "C",
+        "salary": 2800,
+        "fpts": 27.6,
+        "own": 0.4
+      },
+      {
+        "slot": "W",
+        "id": 45282846,
+        "name": "Kyle Connor",
+        "team": "WPG",
+        "pos": "W",
+        "salary": 8600,
+        "fpts": 37,
+        "own": 19.11
+      },
+      {
+        "slot": "W",
+        "id": 45282876,
+        "name": "Beckett Sennecke",
+        "team": "ANA",
+        "pos": "W",
+        "salary": 6400,
+        "fpts": 32.3,
+        "own": 1.75
+      },
+      {
+        "slot": "W",
+        "id": 45282874,
+        "name": "Steven Stamkos",
+        "team": "NSH",
+        "pos": "W",
+        "salary": 6500,
+        "fpts": 31.1,
+        "own": 16.5
+      },
+      {
+        "slot": "D",
+        "id": 45283366,
+        "name": "Vince Dunn",
+        "team": "SEA",
+        "pos": "D",
+        "salary": 4600,
+        "fpts": 21.2,
+        "own": 1.25
+      },
+      {
+        "slot": "D",
+        "id": 45283380,
+        "name": "Matt Roy",
+        "team": "WSH",
+        "pos": "D",
+        "salary": 4300,
+        "fpts": 19.9,
+        "own": 0.68
+      },
+      {
+        "slot": "G",
+        "id": 45283769,
+        "name": "Dustin Wolf",
+        "team": "CGY",
+        "pos": "G",
+        "salary": 7300,
+        "fpts": 29.3,
+        "own": 5.22
+      },
+      {
+        "slot": "UTIL",
+        "id": 45282648,
+        "name": "Boone Jenner",
+        "team": "WSH",
+        "pos": "C",
+        "salary": 4600,
+        "fpts": 33.6,
+        "own": 1.98
+      }
+    ],
+    "assumedZero": 274
+  },
+  "paper": {
+    "variant": "stack",
+    "lineup": 4,
+    "finish": 1032,
+    "pctile": 41.5,
+    "points": 89.5,
+    "salary": 49800,
+    "players": [
+      {
+        "slot": "C",
+        "id": 45282602,
+        "name": "Nick Suzuki",
+        "team": "MTL",
+        "pos": "C",
+        "salary": 6200,
+        "fpts": 11.5,
+        "own": 24.83
+      },
+      {
+        "slot": "C",
+        "id": 45282616,
+        "name": "Robert Thomas",
+        "team": "STL",
+        "pos": "C",
+        "salary": 5700,
+        "fpts": 0,
+        "own": 6.52
+      },
+      {
+        "slot": "W",
+        "id": 45282906,
+        "name": "Juraj Slafkovsky",
+        "team": "MTL",
+        "pos": "W",
+        "salary": 5400,
+        "fpts": 17.8,
+        "own": 18.93
+      },
+      {
+        "slot": "W",
+        "id": 45283228,
+        "name": "Quinn Finley",
+        "team": "NYI",
+        "pos": "W",
+        "salary": 2500,
+        "fpts": 4.3,
+        "own": 4.76
+      },
+      {
+        "slot": "W",
+        "id": 45282860,
+        "name": "Filip Forsberg",
+        "team": "NSH",
+        "pos": "W",
+        "salary": 7700,
+        "fpts": 3,
+        "own": 13.37
+      },
+      {
+        "slot": "D",
+        "id": 45283416,
+        "name": "Mike Matheson",
+        "team": "MTL",
+        "pos": "D",
+        "salary": 3400,
+        "fpts": 12.7,
+        "own": 4.93
+      },
+      {
+        "slot": "D",
+        "id": 45283330,
+        "name": "Roman Josi",
+        "team": "NSH",
+        "pos": "D",
+        "salary": 7000,
+        "fpts": 21.5,
+        "own": 20.58
+      },
+      {
+        "slot": "G",
+        "id": 45283736,
+        "name": "Ilya Sorokin",
+        "team": "NYI",
+        "pos": "G",
+        "salary": 8100,
+        "fpts": 4.2,
+        "own": 26.76
+      },
+      {
+        "slot": "UTIL",
+        "id": 45282994,
+        "name": "Jonathan Marchessault",
+        "team": "NSH",
+        "pos": "W",
+        "salary": 3800,
+        "fpts": 14.5,
+        "own": 17.69
+      }
+    ],
+    "money": {
+      "fee": 20,
+      "one": {
+        "won": 0,
+        "net": -20
+      },
+      "oneDefaults": {
+        "won": 0,
+        "net": -20
+      },
+      "portfolio": {
+        "n": 20,
+        "won": 100,
+        "net": -300,
+        "cashed": 3
+      }
+    }
+  },
+  "observationOnly": false,
+  "stacks": {
+    "winner": {
+      "teams": {
+        "NSH": 5,
+        "WPG": 2,
+        "NYI": 1,
+        "SEA": 1
+      },
+      "games": {
+        "NSH@VAN": 5,
+        "CHI@WPG": 2,
+        "CGY@NYI": 1,
+        "WSH@SEA": 1
+      },
+      "nGames": 4,
+      "lines": {
+        "NSH f1": 2
+      },
+      "pp": {
+        "NSH pp1": 4
+      },
+      "goalie": {
+        "team": "NSH",
+        "opposing": 0
+      },
+      "summary": [
+        "NSH 5 · WPG 2",
+        "NSH f1 ×2",
+        "NSH pp1 ×4",
+        "G NSH",
+        "4 games"
+      ]
+    },
+    "optimal": {
+      "teams": {
+        "WSH": 2,
+        "ANA": 1,
+        "CBJ": 1,
+        "CGY": 1,
+        "MIN": 1,
+        "NSH": 1,
+        "SEA": 1,
+        "WPG": 1
+      },
+      "games": {
+        "WSH@SEA": 3,
+        "MIN@CBJ": 2,
+        "ANA@MTL": 1,
+        "CGY@NYI": 1,
+        "CHI@WPG": 1,
+        "NSH@VAN": 1
+      },
+      "nGames": 6,
+      "lines": {},
+      "pp": {},
+      "goalie": {
+        "team": "CGY",
+        "opposing": 0
+      },
+      "summary": [
+        "WSH 2",
+        "G CGY",
+        "6 games"
+      ]
+    },
+    "paper": {
+      "teams": {
+        "MTL": 3,
+        "NSH": 3,
+        "NYI": 2,
+        "STL": 1
+      },
+      "games": {
+        "ANA@MTL": 3,
+        "NSH@VAN": 3,
+        "CGY@NYI": 2,
+        "STL@UTA": 1
+      },
+      "nGames": 4,
+      "lines": {
+        "MTL f1": 2
+      },
+      "pp": {
+        "NSH pp1": 3,
+        "MTL pp1": 2
+      },
+      "goalie": {
+        "team": "NYI",
+        "opposing": 0
+      },
+      "summary": [
+        "MTL 3 · NSH 3 · NYI 2",
+        "MTL f1 ×2",
+        "NSH pp1 ×3",
+        "MTL pp1 ×2",
+        "G NYI",
+        "4 games"
+      ]
+    }
+  }
+}
