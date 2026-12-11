@@ -1,0 +1,111 @@
+{
+ "archivedAt": "2026-12-11T00:00:31+00:00",
+ "days": 3,
+ "bytes": 366485,
+ "removed": [
+  {
+   "path": "snapshots/20261206T140046Z.json",
+   "bytes": 59
+  },
+  {
+   "path": "snapshots/20261206T150023Z.json",
+   "bytes": 59
+  },
+  {
+   "path": "snapshots/20261206T160018Z.json",
+   "bytes": 59
+  },
+  {
+   "path": "snapshots/20261206T170054Z.json",
+   "bytes": 59
+  },
+  {
+   "path": "snapshots/20261206T180020Z.json",
+   "bytes": 59
+  },
+  {
+   "path": "snapshots/20261206T190020Z.json",
+   "bytes": 59
+  },
+  {
+   "path": "snapshots/20261206T200021Z.json",
+   "bytes": 59
+  },
+  {
+   "path": "snapshots/20261206T210006Z.json",
+   "bytes": 59
+  },
+  {
+   "path": "snapshots/20261206T220008Z.json",
+   "bytes": 59
+  },
+  {
+   "path": "snapshots/20261206T230018Z.json",
+   "bytes": 59
+  },
+  {
+   "path": "snapshots/20261207T000021Z.json",
+   "bytes": 59
+  },
+  {
+   "path": "snapshots/20261207T010008Z.json",
+   "bytes": 21717
+  },
+  {
+   "path": "snapshots/20261207T020011Z.json",
+   "bytes": 22238
+  },
+  {
+   "path": "snapshots/20261207T030006Z.json",
+   "bytes": 22238
+  },
+  {
+   "path": "snapshots/20261207T040005Z.json",
+   "bytes": 22671
+  },
+  {
+   "path": "snapshots/20261207T140035Z.json",
+   "bytes": 27307
+  },
+  {
+   "path": "snapshots/20261207T150022Z.json",
+   "bytes": 27307
+  },
+  {
+   "path": "snapshots/20261207T160005Z.json",
+   "bytes": 27317
+  },
+  {
+   "path": "snapshots/20261207T170008Z.json",
+   "bytes": 27112
+  },
+  {
+   "path": "snapshots/20261207T180024Z.json",
+   "bytes": 26709
+  },
+  {
+   "path": "snapshots/20261207T190007Z.json",
+   "bytes": 27461
+  },
+  {
+   "path": "snapshots/20261207T200019Z.json",
+   "bytes": 27527
+  },
+  {
+   "path": "snapshots/20261207T210018Z.json",
+   "bytes": 27937
+  },
+  {
+   "path": "snapshots/20261207T220007Z.json",
+   "bytes": 28186
+  },
+  {
+   "path": "snapshots/20261207T230006Z.json",
+   "bytes": 28180
+  },
+  {
+   "path": "timeline.json",
+   "bytes": 1929
+  }
+ ]
+}
