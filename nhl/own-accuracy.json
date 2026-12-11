@@ -2,6 +2,55 @@
  "sport": "nhl",
  "slates": [
   {
+   "slate": "158105",
+   "date": "2026-12-10",
+   "label": "NHL $30K Overload [$10K to 1st]",
+   "entries": 1764,
+   "source": "live",
+   "model": "v4",
+   "predictedAt": "2026-12-10T23:55:33+00:00",
+   "lockAt": "2026-12-11T00:00:00+00:00",
+   "minutesBeforeLock": 4,
+   "n": 560,
+   "mae": 0.813,
+   "mae5": 3.668,
+   "chalkMae": 9.831,
+   "spearman": 0.9118,
+   "top10": 0.7,
+   "chalk": {
+    "n": 3,
+    "caught": 1
+   },
+   "falseChalk": 0,
+   "misses": [
+    {
+     "name": "Ilya Sorokin",
+     "pos": "G",
+     "team": "NYI",
+     "pred": 10.47,
+     "actual": 26.76
+    },
+    {
+     "name": "Nick Suzuki",
+     "pos": "C",
+     "team": "MTL",
+     "pred": 12.59,
+     "actual": 24.83
+    },
+    {
+     "name": "Jonathan Marchessault",
+     "pos": "W",
+     "team": "NSH",
+     "pred": 7.01,
+     "actual": 17.69
+    }
+   ],
+   "evenSplit": {
+    "mae": 2.007,
+    "chalkMae": 22.354
+   }
+  },
+  {
    "slate": "157718",
    "date": "2026-12-09",
    "label": "NHL $100K Overload [$20K to 1st]",
@@ -2552,18 +2601,18 @@
  ],
  "recent": {
   "slates": 10,
-  "n": 3033,
-  "mae": 1.04,
-  "mae5": 3.429,
-  "chalkMae": 5.957,
+  "n": 3345,
+  "mae": 0.997,
+  "mae5": 3.511,
+  "chalkMae": 6.07,
   "chalk": {
-   "n": 81,
-   "caught": 73
+   "n": 78,
+   "caught": 68
   },
   "falseChalk": 0,
   "evenSplit": {
-   "mae": 3.48,
-   "chalkMae": 22.033
+   "mae": 3.173,
+   "chalkMae": 21.548
   }
  }
 }
