@@ -1,0 +1,362 @@
+{
+  "sport": "nba",
+  "slate": "158092",
+  "date": "2026-12-10",
+  "contest": {
+    "id": 198653969,
+    "label": "NBA $200K Fadeaway [$50K to 1st]",
+    "entries": 13071
+  },
+  "generatedAt": "2026-12-11T09:40:18.349Z",
+  "winner": {
+    "rank": 1,
+    "entrant": "f8a9ccf49fb3609e",
+    "points": 363,
+    "salary": 49800,
+    "players": [
+      {
+        "slot": "PG",
+        "id": 45265255,
+        "name": "Scottie Barnes",
+        "team": "TOR",
+        "pos": "PG",
+        "salary": 9900,
+        "fpts": 61.5,
+        "own": 21.56
+      },
+      {
+        "slot": "SG",
+        "id": 45265465,
+        "name": "Isaiah Joe",
+        "team": "DET",
+        "pos": "SG",
+        "salary": 5900,
+        "fpts": 34.75,
+        "own": 14.59
+      },
+      {
+        "slot": "SF",
+        "id": 45265573,
+        "name": "Danny Wolf",
+        "team": "BKN",
+        "pos": "SF",
+        "salary": 4800,
+        "fpts": 51.5,
+        "own": 13.45
+      },
+      {
+        "slot": "PF",
+        "id": 45265735,
+        "name": "Dominick Barlow",
+        "team": "PHI",
+        "pos": "PF",
+        "salary": 3800,
+        "fpts": 24.25,
+        "own": 30.78
+      },
+      {
+        "slot": "C",
+        "id": 45265563,
+        "name": "Daniel Gafford",
+        "team": "DAL",
+        "pos": "C",
+        "salary": 4800,
+        "fpts": 50.75,
+        "own": 22.03
+      },
+      {
+        "slot": "G",
+        "id": 45265537,
+        "name": "Mikel Brown Jr.",
+        "team": "BKN",
+        "pos": "PG",
+        "salary": 5100,
+        "fpts": 38.25,
+        "own": 28.97
+      },
+      {
+        "slot": "F",
+        "id": 45265279,
+        "name": "Anthony Davis",
+        "team": "WAS",
+        "pos": "PF",
+        "salary": 9000,
+        "fpts": 54.5,
+        "own": 31.72
+      },
+      {
+        "slot": "UTIL",
+        "id": 45265397,
+        "name": "Kyshawn George",
+        "team": "WAS",
+        "pos": "SG",
+        "salary": 6500,
+        "fpts": 47.5,
+        "own": 20.07
+      }
+    ]
+  },
+  "optimal": {
+    "points": 409.75,
+    "salary": 49800,
+    "players": [
+      {
+        "slot": "PG",
+        "id": 45265360,
+        "name": "Trae Young",
+        "team": "WAS",
+        "pos": "PG",
+        "salary": 7100,
+        "fpts": 58.25,
+        "own": 8.86
+      },
+      {
+        "slot": "SG",
+        "id": 45265810,
+        "name": "Kevin Porter Jr.",
+        "team": "ORL",
+        "pos": "PG",
+        "salary": 3500,
+        "fpts": 40.25,
+        "own": 1.34
+      },
+      {
+        "slot": "SF",
+        "id": 45265573,
+        "name": "Danny Wolf",
+        "team": "BKN",
+        "pos": "SF",
+        "salary": 4800,
+        "fpts": 51.5,
+        "own": 13.45
+      },
+      {
+        "slot": "PF",
+        "id": 45265326,
+        "name": "Julius Randle",
+        "team": "BKN",
+        "pos": "PF",
+        "salary": 7500,
+        "fpts": 49.5,
+        "own": 25.33
+      },
+      {
+        "slot": "C",
+        "id": 45265271,
+        "name": "Karl-Anthony Towns",
+        "team": "NYK",
+        "pos": "PF",
+        "salary": 9200,
+        "fpts": 66.5,
+        "own": 3.83
+      },
+      {
+        "slot": "G",
+        "id": 45265537,
+        "name": "Mikel Brown Jr.",
+        "team": "BKN",
+        "pos": "PG",
+        "salary": 5100,
+        "fpts": 38.25,
+        "own": 28.97
+      },
+      {
+        "slot": "F",
+        "id": 45265305,
+        "name": "Zion Williamson",
+        "team": "NOP",
+        "pos": "PF",
+        "salary": 7800,
+        "fpts": 54.75,
+        "own": 4.91
+      },
+      {
+        "slot": "UTIL",
+        "id": 45265563,
+        "name": "Daniel Gafford",
+        "team": "DAL",
+        "pos": "C",
+        "salary": 4800,
+        "fpts": 50.75,
+        "own": 22.03
+      }
+    ],
+    "assumedZero": 87
+  },
+  "paper": {
+    "variant": "defaults",
+    "lineup": 1,
+    "finish": 5246,
+    "pctile": 59.43,
+    "points": 265,
+    "salary": 50000,
+    "players": [
+      {
+        "slot": "PG",
+        "id": 45265537,
+        "name": "Mikel Brown Jr.",
+        "team": "BKN",
+        "pos": "PG",
+        "salary": 5100,
+        "fpts": 38.25,
+        "own": 28.97
+      },
+      {
+        "slot": "SG",
+        "id": 45265397,
+        "name": "Kyshawn George",
+        "team": "WAS",
+        "pos": "SG",
+        "salary": 6500,
+        "fpts": 47.5,
+        "own": 20.07
+      },
+      {
+        "slot": "SF",
+        "id": 45265465,
+        "name": "Isaiah Joe",
+        "team": "DET",
+        "pos": "SG",
+        "salary": 5900,
+        "fpts": 34.75,
+        "own": 14.59
+      },
+      {
+        "slot": "PF",
+        "id": 45265326,
+        "name": "Julius Randle",
+        "team": "BKN",
+        "pos": "PF",
+        "salary": 7500,
+        "fpts": 49.5,
+        "own": 25.33
+      },
+      {
+        "slot": "C",
+        "id": 45265679,
+        "name": "Goga Bitadze",
+        "team": "ORL",
+        "pos": "C",
+        "salary": 4000,
+        "fpts": 19.75,
+        "own": 35.36
+      },
+      {
+        "slot": "G",
+        "id": 45265451,
+        "name": "Ja Morant",
+        "team": "POR",
+        "pos": "PG",
+        "salary": 6200,
+        "fpts": 18.25,
+        "own": 44.17
+      },
+      {
+        "slot": "F",
+        "id": 45265424,
+        "name": "Desmond Bane",
+        "team": "ORL",
+        "pos": "SG",
+        "salary": 6400,
+        "fpts": 26.5,
+        "own": 15.75
+      },
+      {
+        "slot": "UTIL",
+        "id": 45265294,
+        "name": "Joel Embiid",
+        "team": "PHI",
+        "pos": "C",
+        "salary": 8400,
+        "fpts": 30.5,
+        "own": 29.2
+      }
+    ],
+    "money": {
+      "fee": 18,
+      "one": {
+        "won": 0,
+        "net": -18
+      },
+      "oneDefaults": {
+        "won": 0,
+        "net": -18
+      },
+      "portfolio": {
+        "n": 20,
+        "won": 365,
+        "net": 5,
+        "cashed": 11
+      }
+    }
+  },
+  "observationOnly": false,
+  "stacks": {
+    "winner": {
+      "teams": {
+        "BKN": 2,
+        "WAS": 2,
+        "DAL": 1,
+        "DET": 1,
+        "PHI": 1,
+        "TOR": 1
+      },
+      "games": {
+        "DET@PHI": 2,
+        "IND@WAS": 2,
+        "NOP@BKN": 2,
+        "POR@DAL": 1,
+        "TOR@MIL": 1
+      },
+      "nGames": 5,
+      "summary": [
+        "BKN 2 · WAS 2",
+        "5 games"
+      ]
+    },
+    "optimal": {
+      "teams": {
+        "BKN": 3,
+        "DAL": 1,
+        "NOP": 1,
+        "NYK": 1,
+        "ORL": 1,
+        "WAS": 1
+      },
+      "games": {
+        "NOP@BKN": 4,
+        "CHI@ORL": 1,
+        "IND@WAS": 1,
+        "NYK@CHA": 1,
+        "POR@DAL": 1
+      },
+      "nGames": 5,
+      "summary": [
+        "BKN 3",
+        "5 games"
+      ]
+    },
+    "paper": {
+      "teams": {
+        "BKN": 2,
+        "ORL": 2,
+        "DET": 1,
+        "PHI": 1,
+        "POR": 1,
+        "WAS": 1
+      },
+      "games": {
+        "CHI@ORL": 2,
+        "DET@PHI": 2,
+        "NOP@BKN": 2,
+        "IND@WAS": 1,
+        "POR@DAL": 1
+      },
+      "nGames": 5,
+      "summary": [
+        "BKN 2 · ORL 2",
+        "5 games"
+      ]
+    }
+  }
+}
