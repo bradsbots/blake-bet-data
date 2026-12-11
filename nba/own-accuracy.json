@@ -2,6 +2,55 @@
  "sport": "nba",
  "slates": [
   {
+   "slate": "158092",
+   "date": "2026-12-10",
+   "label": "NBA $200K Fadeaway [$50K to 1st]",
+   "entries": 13071,
+   "source": "live",
+   "model": "v5",
+   "predictedAt": "2026-12-10T23:45:45+00:00",
+   "lockAt": "2026-12-11T00:00:00+00:00",
+   "minutesBeforeLock": 14,
+   "n": 239,
+   "mae": 1.617,
+   "mae5": 4.934,
+   "chalkMae": 11.389,
+   "spearman": 0.9186,
+   "top10": 0.7,
+   "chalk": {
+    "n": 13,
+    "caught": 8
+   },
+   "falseChalk": 0,
+   "misses": [
+    {
+     "name": "T.J. McConnell",
+     "pos": "ALL",
+     "team": "IND",
+     "pred": 1.84,
+     "actual": 25.25
+    },
+    {
+     "name": "Ja Morant",
+     "pos": "ALL",
+     "team": "POR",
+     "pred": 26.57,
+     "actual": 44.17
+    },
+    {
+     "name": "Mikel Brown Jr.",
+     "pos": "ALL",
+     "team": "BKN",
+     "pred": 11.4,
+     "actual": 28.97
+    }
+   ],
+   "evenSplit": {
+    "mae": 4.405,
+    "chalkMae": 24.419
+   }
+  },
+  {
    "slate": "157921",
    "date": "2026-12-08",
    "label": "NBA $200K Semi-Final Special [$50K to 1st]",
@@ -1866,18 +1915,18 @@
  ],
  "recent": {
   "slates": 10,
-  "n": 1219,
-  "mae": 2.958,
-  "mae5": 6.543,
-  "chalkMae": 9.778,
+  "n": 1346,
+  "mae": 2.628,
+  "mae5": 6.19,
+  "chalkMae": 9.821,
   "chalk": {
-   "n": 144,
-   "caught": 120
+   "n": 143,
+   "caught": 118
   },
-  "falseChalk": 2,
+  "falseChalk": 1,
   "evenSplit": {
-   "mae": 7.675,
-   "chalkMae": 25.143
+   "mae": 7.073,
+   "chalkMae": 25.248
   }
  }
 }
