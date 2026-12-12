@@ -2,6 +2,55 @@
  "sport": "nhl",
  "slates": [
   {
+   "slate": "158113",
+   "date": "2026-12-11",
+   "label": "NHL $40K Overload [$10K to 1st]",
+   "entries": 2352,
+   "source": "live",
+   "model": "v4",
+   "predictedAt": "2026-12-11T23:50:35+00:00",
+   "lockAt": "2026-12-12T00:00:00+00:00",
+   "minutesBeforeLock": 9,
+   "n": 211,
+   "mae": 2.309,
+   "mae5": 5.903,
+   "chalkMae": 10.629,
+   "spearman": 0.9177,
+   "top10": 0.4,
+   "chalk": {
+    "n": 13,
+    "caught": 6
+   },
+   "falseChalk": 0,
+   "misses": [
+    {
+     "name": "Brandon Bussi",
+     "pos": "G",
+     "team": "CAR",
+     "pred": 7.19,
+     "actual": 23.6
+    },
+    {
+     "name": "Sebastian Aho",
+     "pos": "C",
+     "team": "CAR",
+     "pred": 12.3,
+     "actual": 25.64
+    },
+    {
+     "name": "Mathew Barzal",
+     "pos": "C",
+     "team": "NYI",
+     "pred": 16.55,
+     "actual": 3.23
+    }
+   ],
+   "evenSplit": {
+    "mae": 5.145,
+    "chalkMae": 21.739
+   }
+  },
+  {
    "slate": "158105",
    "date": "2026-12-10",
    "label": "NHL $30K Overload [$10K to 1st]",
@@ -2601,18 +2650,18 @@
  ],
  "recent": {
   "slates": 10,
-  "n": 3345,
-  "mae": 0.997,
-  "mae5": 3.511,
-  "chalkMae": 6.07,
+  "n": 3108,
+  "mae": 1.127,
+  "mae5": 3.762,
+  "chalkMae": 6.67,
   "chalk": {
-   "n": 78,
-   "caught": 68
+   "n": 85,
+   "caught": 70
   },
   "falseChalk": 0,
   "evenSplit": {
-   "mae": 3.173,
-   "chalkMae": 21.548
+   "mae": 3.415,
+   "chalkMae": 21.349
   }
  }
 }
