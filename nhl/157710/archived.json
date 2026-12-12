@@ -1,0 +1,111 @@
+{
+ "archivedAt": "2026-12-12T00:00:39+00:00",
+ "days": 3,
+ "bytes": 1232329,
+ "removed": [
+  {
+   "path": "snapshots/20261207T140035Z.json",
+   "bytes": 4468
+  },
+  {
+   "path": "snapshots/20261207T150022Z.json",
+   "bytes": 4468
+  },
+  {
+   "path": "snapshots/20261207T160005Z.json",
+   "bytes": 4468
+  },
+  {
+   "path": "snapshots/20261207T170008Z.json",
+   "bytes": 4265
+  },
+  {
+   "path": "snapshots/20261207T180024Z.json",
+   "bytes": 4267
+  },
+  {
+   "path": "snapshots/20261207T190007Z.json",
+   "bytes": 4516
+  },
+  {
+   "path": "snapshots/20261207T200019Z.json",
+   "bytes": 4516
+  },
+  {
+   "path": "snapshots/20261207T210018Z.json",
+   "bytes": 4634
+  },
+  {
+   "path": "snapshots/20261207T220007Z.json",
+   "bytes": 4634
+  },
+  {
+   "path": "snapshots/20261207T230006Z.json",
+   "bytes": 4634
+  },
+  {
+   "path": "snapshots/20261208T000019Z.json",
+   "bytes": 4634
+  },
+  {
+   "path": "snapshots/20261208T010013Z.json",
+   "bytes": 7913
+  },
+  {
+   "path": "snapshots/20261208T020012Z.json",
+   "bytes": 77477
+  },
+  {
+   "path": "snapshots/20261208T030010Z.json",
+   "bytes": 77477
+  },
+  {
+   "path": "snapshots/20261208T040013Z.json",
+   "bytes": 77681
+  },
+  {
+   "path": "snapshots/20261208T140029Z.json",
+   "bytes": 89910
+  },
+  {
+   "path": "snapshots/20261208T150023Z.json",
+   "bytes": 89910
+  },
+  {
+   "path": "snapshots/20261208T160027Z.json",
+   "bytes": 91537
+  },
+  {
+   "path": "snapshots/20261208T170009Z.json",
+   "bytes": 91746
+  },
+  {
+   "path": "snapshots/20261208T180020Z.json",
+   "bytes": 93593
+  },
+  {
+   "path": "snapshots/20261208T190015Z.json",
+   "bytes": 95235
+  },
+  {
+   "path": "snapshots/20261208T200020Z.json",
+   "bytes": 95441
+  },
+  {
+   "path": "snapshots/20261208T210012Z.json",
+   "bytes": 97911
+  },
+  {
+   "path": "snapshots/20261208T220009Z.json",
+   "bytes": 97624
+  },
+  {
+   "path": "snapshots/20261208T230023Z.json",
+   "bytes": 97431
+  },
+  {
+   "path": "timeline.json",
+   "bytes": 1939
+  }
+ ]
+}
