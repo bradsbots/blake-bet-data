@@ -1,0 +1,151 @@
+{
+ "archivedAt": "2026-12-13T00:00:52+00:00",
+ "days": 3,
+ "bytes": 793803,
+ "removed": [
+  {
+   "path": "snapshots/20261208T140029Z.json",
+   "bytes": 4630
+  },
+  {
+   "path": "snapshots/20261208T150023Z.json",
+   "bytes": 4630
+  },
+  {
+   "path": "snapshots/20261208T160027Z.json",
+   "bytes": 4638
+  },
+  {
+   "path": "snapshots/20261208T170009Z.json",
+   "bytes": 4637
+  },
+  {
+   "path": "snapshots/20261208T180020Z.json",
+   "bytes": 4629
+  },
+  {
+   "path": "snapshots/20261208T190015Z.json",
+   "bytes": 4629
+  },
+  {
+   "path": "snapshots/20261208T200020Z.json",
+   "bytes": 4425
+  },
+  {
+   "path": "snapshots/20261208T210012Z.json",
+   "bytes": 5089
+  },
+  {
+   "path": "snapshots/20261208T220009Z.json",
+   "bytes": 5089
+  },
+  {
+   "path": "snapshots/20261208T230023Z.json",
+   "bytes": 5089
+  },
+  {
+   "path": "snapshots/20261209T000031Z.json",
+   "bytes": 5089
+  },
+  {
+   "path": "snapshots/20261209T010012Z.json",
+   "bytes": 23229
+  },
+  {
+   "path": "snapshots/20261209T020007Z.json",
+   "bytes": 23229
+  },
+  {
+   "path": "snapshots/20261209T030006Z.json",
+   "bytes": 23260
+  },
+  {
+   "path": "snapshots/20261209T040005Z.json",
+   "bytes": 23242
+  },
+  {
+   "path": "snapshots/20261209T140007Z.json",
+   "bytes": 25360
+  },
+  {
+   "path": "snapshots/20261209T150020Z.json",
+   "bytes": 25360
+  },
+  {
+   "path": "snapshots/20261209T160021Z.json",
+   "bytes": 27388
+  },
+  {
+   "path": "snapshots/20261209T170017Z.json",
+   "bytes": 27377
+  },
+  {
+   "path": "snapshots/20261209T180021Z.json",
+   "bytes": 27338
+  },
+  {
+   "path": "snapshots/20261209T190005Z.json",
+   "bytes": 28377
+  },
+  {
+   "path": "snapshots/20261209T200018Z.json",
+   "bytes": 28570
+  },
+  {
+   "path": "snapshots/20261209T210019Z.json",
+   "bytes": 28823
+  },
+  {
+   "path": "snapshots/20261209T220008Z.json",
+   "bytes": 29081
+  },
+  {
+   "path": "snapshots/20261209T230018Z.json",
+   "bytes": 29199
+  },
+  {
+   "path": "sportsline/20261209T140011Z.json",
+   "bytes": 36475
+  },
+  {
+   "path": "sportsline/20261209T150025Z.json",
+   "bytes": 36475
+  },
+  {
+   "path": "sportsline/20261209T160030Z.json",
+   "bytes": 36771
+  },
+  {
+   "path": "sportsline/20261209T170025Z.json",
+   "bytes": 37322
+  },
+  {
+   "path": "sportsline/20261209T180026Z.json",
+   "bytes": 37090
+  },
+  {
+   "path": "sportsline/20261209T190010Z.json",
+   "bytes": 37090
+  },
+  {
+   "path": "sportsline/20261209T200043Z.json",
+   "bytes": 37078
+  },
+  {
+   "path": "sportsline/20261209T210024Z.json",
+   "bytes": 37075
+  },
+  {
+   "path": "sportsline/20261209T220013Z.json",
+   "bytes": 37041
+  },
+  {
+   "path": "sportsline/20261209T230026Z.json",
+   "bytes": 37039
+  },
+  {
+   "path": "timeline.json",
+   "bytes": 1940
+  }
+ ]
+}
