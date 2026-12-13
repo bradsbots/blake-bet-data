@@ -1,0 +1,358 @@
+{
+  "sport": "nba",
+  "slate": "158217",
+  "date": "2026-12-12",
+  "contest": {
+    "id": 198724525,
+    "label": "NBA $200K Fadeaway [$50K to 1st]",
+    "entries": 11154
+  },
+  "generatedAt": "2026-12-13T09:40:17.455Z",
+  "winner": {
+    "rank": 1,
+    "entrant": "5d94158f84f62bf4",
+    "points": 334.5,
+    "salary": 49900,
+    "players": [
+      {
+        "slot": "PG",
+        "id": 45300446,
+        "name": "Coby White",
+        "team": "CHA",
+        "pos": "PG",
+        "salary": 6400,
+        "fpts": 36,
+        "own": 44.54
+      },
+      {
+        "slot": "SG",
+        "id": 45300471,
+        "name": "Bones Hyland",
+        "team": "MIN",
+        "pos": "PG",
+        "salary": 5900,
+        "fpts": 46.75,
+        "own": 47.04
+      },
+      {
+        "slot": "SF",
+        "id": 45300355,
+        "name": "Yaxel Lendeborg",
+        "team": "GSW",
+        "pos": "SF",
+        "salary": 8100,
+        "fpts": 57.25,
+        "own": 4.56
+      },
+      {
+        "slot": "PF",
+        "id": 45300437,
+        "name": "Evan Mobley",
+        "team": "CLE",
+        "pos": "PF",
+        "salary": 6500,
+        "fpts": 48.5,
+        "own": 12.14
+      },
+      {
+        "slot": "C",
+        "id": 45300496,
+        "name": "Moussa Diabate",
+        "team": "CHA",
+        "pos": "C",
+        "salary": 5500,
+        "fpts": 32,
+        "own": 37.91
+      },
+      {
+        "slot": "G",
+        "id": 45300694,
+        "name": "Zyon Pullin",
+        "team": "MIN",
+        "pos": "PG",
+        "salary": 3500,
+        "fpts": 36.75,
+        "own": 1.95
+      },
+      {
+        "slot": "F",
+        "id": 45300486,
+        "name": "Christian Braun",
+        "team": "DEN",
+        "pos": "SG",
+        "salary": 5600,
+        "fpts": 25.5,
+        "own": 5.25
+      },
+      {
+        "slot": "UTIL",
+        "id": 45300343,
+        "name": "Jamal Murray",
+        "team": "DEN",
+        "pos": "PG",
+        "salary": 8400,
+        "fpts": 51.75,
+        "own": 20.7
+      }
+    ]
+  },
+  "optimal": {
+    "points": 375,
+    "salary": 50000,
+    "players": [
+      {
+        "slot": "PG",
+        "id": 45300694,
+        "name": "Zyon Pullin",
+        "team": "MIN",
+        "pos": "PG",
+        "salary": 3500,
+        "fpts": 36.75,
+        "own": 1.95
+      },
+      {
+        "slot": "SG",
+        "id": 45300334,
+        "name": "Donovan Mitchell",
+        "team": "CLE",
+        "pos": "SG",
+        "salary": 8600,
+        "fpts": 52,
+        "own": 7.07
+      },
+      {
+        "slot": "SF",
+        "id": 45300408,
+        "name": "Brandon Miller",
+        "team": "CHA",
+        "pos": "SG",
+        "salary": 6800,
+        "fpts": 45.25,
+        "own": 18.03
+      },
+      {
+        "slot": "PF",
+        "id": 45300355,
+        "name": "Yaxel Lendeborg",
+        "team": "GSW",
+        "pos": "SF",
+        "salary": 8100,
+        "fpts": 57.25,
+        "own": 4.56
+      },
+      {
+        "slot": "C",
+        "id": 45300437,
+        "name": "Evan Mobley",
+        "team": "CLE",
+        "pos": "PF",
+        "salary": 6500,
+        "fpts": 48.5,
+        "own": 12.14
+      },
+      {
+        "slot": "G",
+        "id": 45300471,
+        "name": "Bones Hyland",
+        "team": "MIN",
+        "pos": "PG",
+        "salary": 5900,
+        "fpts": 46.75,
+        "own": 47.04
+      },
+      {
+        "slot": "F",
+        "id": 45300525,
+        "name": "Mikal Bridges",
+        "team": "NYK",
+        "pos": "SF",
+        "salary": 5100,
+        "fpts": 40.25,
+        "own": 8.72
+      },
+      {
+        "slot": "UTIL",
+        "id": 45300491,
+        "name": "Brice Sensabaugh",
+        "team": "UTA",
+        "pos": "SG",
+        "salary": 5500,
+        "fpts": 48.25,
+        "own": 1.49
+      }
+    ],
+    "assumedZero": 66
+  },
+  "paper": {
+    "variant": "defaults",
+    "lineup": 1,
+    "finish": 5978,
+    "pctile": 46.04,
+    "points": 244,
+    "salary": 50000,
+    "players": [
+      {
+        "slot": "PG",
+        "id": 45300446,
+        "name": "Coby White",
+        "team": "CHA",
+        "pos": "PG",
+        "salary": 6400,
+        "fpts": 36,
+        "own": 44.54
+      },
+      {
+        "slot": "SG",
+        "id": 45300544,
+        "name": "Grayson Allen",
+        "team": "CHA",
+        "pos": "SG",
+        "salary": 4900,
+        "fpts": 20.25,
+        "own": 30.28
+      },
+      {
+        "slot": "SF",
+        "id": 45300764,
+        "name": "Myron Gardner",
+        "team": "MIA",
+        "pos": "SG",
+        "salary": 3100,
+        "fpts": 15.25,
+        "own": 14.98
+      },
+      {
+        "slot": "PF",
+        "id": 45300394,
+        "name": "Naz Reid",
+        "team": "CHA",
+        "pos": "PF",
+        "salary": 7000,
+        "fpts": 29.5,
+        "own": 25.73
+      },
+      {
+        "slot": "C",
+        "id": 45300496,
+        "name": "Moussa Diabate",
+        "team": "CHA",
+        "pos": "C",
+        "salary": 5500,
+        "fpts": 32,
+        "own": 37.91
+      },
+      {
+        "slot": "G",
+        "id": 45300343,
+        "name": "Jamal Murray",
+        "team": "DEN",
+        "pos": "PG",
+        "salary": 8400,
+        "fpts": 51.75,
+        "own": 20.7
+      },
+      {
+        "slot": "F",
+        "id": 45300482,
+        "name": "Wendell Carter Jr.",
+        "team": "ORL",
+        "pos": "PF",
+        "salary": 5700,
+        "fpts": 21.5,
+        "own": 8.18
+      },
+      {
+        "slot": "UTIL",
+        "id": 45300330,
+        "name": "Karl-Anthony Towns",
+        "team": "NYK",
+        "pos": "C",
+        "salary": 9000,
+        "fpts": 37.75,
+        "own": 10.42
+      }
+    ],
+    "money": {
+      "fee": 18,
+      "one": {
+        "won": 0,
+        "net": -18
+      },
+      "oneDefaults": {
+        "won": 0,
+        "net": -18
+      },
+      "portfolio": {
+        "n": 20,
+        "won": 250,
+        "net": -110,
+        "cashed": 7
+      }
+    }
+  },
+  "observationOnly": false,
+  "stacks": {
+    "winner": {
+      "teams": {
+        "CHA": 2,
+        "DEN": 2,
+        "MIN": 2,
+        "CLE": 1,
+        "GSW": 1
+      },
+      "games": {
+        "CHA@WAS": 2,
+        "DEN@UTA": 2,
+        "GSW@CLE": 2,
+        "MIN@PHX": 2
+      },
+      "nGames": 4,
+      "summary": [
+        "CHA 2 · DEN 2 · MIN 2",
+        "4 games"
+      ]
+    },
+    "optimal": {
+      "teams": {
+        "CLE": 2,
+        "MIN": 2,
+        "CHA": 1,
+        "GSW": 1,
+        "NYK": 1,
+        "UTA": 1
+      },
+      "games": {
+        "GSW@CLE": 3,
+        "MIN@PHX": 2,
+        "CHA@WAS": 1,
+        "DEN@UTA": 1,
+        "NYK@MIA": 1
+      },
+      "nGames": 5,
+      "summary": [
+        "CLE 2 · MIN 2",
+        "5 games"
+      ]
+    },
+    "paper": {
+      "teams": {
+        "CHA": 4,
+        "DEN": 1,
+        "MIA": 1,
+        "NYK": 1,
+        "ORL": 1
+      },
+      "games": {
+        "CHA@WAS": 4,
+        "NYK@MIA": 2,
+        "DEN@UTA": 1,
+        "ORL@PHI": 1
+      },
+      "nGames": 4,
+      "summary": [
+        "CHA 4",
+        "4 games"
+      ]
+    }
+  }
+}
