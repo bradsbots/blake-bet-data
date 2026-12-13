@@ -1,0 +1,285 @@
+{
+  "sport": "nhl",
+  "slate": "158122",
+  "date": "2026-12-12",
+  "contest": {
+    "id": 198718941,
+    "label": "NHL $35K Overload [$10K to 1st]",
+    "entries": 2058
+  },
+  "generatedAt": "2026-12-13T09:40:32.063Z",
+  "winner": {
+    "rank": 1,
+    "entrant": "6773f4f54fdc32d1",
+    "points": 180.4,
+    "salary": 49800,
+    "players": [
+      {
+        "slot": "C",
+        "id": 45309870,
+        "name": "Wyatt Johnston",
+        "team": "DAL",
+        "pos": "C",
+        "salary": 7300,
+        "fpts": 38.5,
+        "own": 6.08
+      },
+      {
+        "slot": "C",
+        "id": 45309940,
+        "name": "Anton Lundell",
+        "team": "FLA",
+        "pos": "C",
+        "salary": 3700,
+        "fpts": 19.5,
+        "own": 4.52
+      },
+      {
+        "slot": "W",
+        "id": 45310086,
+        "name": "Jason Robertson",
+        "team": "DAL",
+        "pos": "W",
+        "salary": 8700,
+        "fpts": 19.5,
+        "own": 4.76
+      },
+      {
+        "slot": "W",
+        "id": 45310096,
+        "name": "Mikko Rantanen",
+        "team": "DAL",
+        "pos": "W",
+        "salary": 7300,
+        "fpts": 25.8,
+        "own": 4.28
+      },
+      {
+        "slot": "W",
+        "id": 45310192,
+        "name": "Brad Marchand",
+        "team": "FLA",
+        "pos": "W",
+        "salary": 4200,
+        "fpts": 10,
+        "own": 3.4
+      },
+      {
+        "slot": "D",
+        "id": 45310600,
+        "name": "Gustav Forsling",
+        "team": "FLA",
+        "pos": "D",
+        "salary": 3000,
+        "fpts": 24.5,
+        "own": 1.41
+      },
+      {
+        "slot": "D",
+        "id": 45310660,
+        "name": "Artyom Levshunov",
+        "team": "CHI",
+        "pos": "D",
+        "salary": 2500,
+        "fpts": 10.6,
+        "own": 0.19
+      },
+      {
+        "slot": "G",
+        "id": 45310821,
+        "name": "Juuse Saros",
+        "team": "NSH",
+        "pos": "G",
+        "salary": 8100,
+        "fpts": 15.8,
+        "own": 5.05
+      },
+      {
+        "slot": "UTIL",
+        "id": 45310506,
+        "name": "Thomas Harley",
+        "team": "DAL",
+        "pos": "D",
+        "salary": 5000,
+        "fpts": 16.2,
+        "own": 1.36
+      }
+    ]
+  },
+  "optimal": {
+    "points": 249.6,
+    "salary": 48400,
+    "players": [
+      {
+        "slot": "C",
+        "id": 45309918,
+        "name": "John Tavares",
+        "team": "TOR",
+        "pos": "C",
+        "salary": 4600,
+        "fpts": 28.8,
+        "own": 1.56
+      },
+      {
+        "slot": "C",
+        "id": 45309870,
+        "name": "Wyatt Johnston",
+        "team": "DAL",
+        "pos": "C",
+        "salary": 7300,
+        "fpts": 38.5,
+        "own": 6.08
+      },
+      {
+        "slot": "W",
+        "id": 45310102,
+        "name": "Alex DeBrincat",
+        "team": "DET",
+        "pos": "W",
+        "salary": 6800,
+        "fpts": 28.3,
+        "own": 2.53
+      },
+      {
+        "slot": "W",
+        "id": 45310240,
+        "name": "Lawson Crouse",
+        "team": "UTA",
+        "pos": "W",
+        "salary": 3400,
+        "fpts": 27.6,
+        "own": 0.53
+      },
+      {
+        "slot": "W",
+        "id": 45310096,
+        "name": "Mikko Rantanen",
+        "team": "DAL",
+        "pos": "W",
+        "salary": 7300,
+        "fpts": 25.8,
+        "own": 4.28
+      },
+      {
+        "slot": "D",
+        "id": 45310600,
+        "name": "Gustav Forsling",
+        "team": "FLA",
+        "pos": "D",
+        "salary": 3000,
+        "fpts": 24.5,
+        "own": 1.41
+      },
+      {
+        "slot": "D",
+        "id": 45310664,
+        "name": "Cam Fowler",
+        "team": "STL",
+        "pos": "D",
+        "salary": 2500,
+        "fpts": 22.3,
+        "own": 0.24
+      },
+      {
+        "slot": "G",
+        "id": 45310847,
+        "name": "Logan Thompson",
+        "team": "WSH",
+        "pos": "G",
+        "salary": 7400,
+        "fpts": 26.8,
+        "own": 4.47
+      },
+      {
+        "slot": "UTIL",
+        "id": 45309880,
+        "name": "Alex Laferriere",
+        "team": "LAK",
+        "pos": "C",
+        "salary": 6100,
+        "fpts": 27,
+        "own": 31.44
+      }
+    ],
+    "assumedZero": 218
+  },
+  "paper": null,
+  "observationOnly": false,
+  "stacks": {
+    "winner": {
+      "teams": {
+        "DAL": 4,
+        "FLA": 3,
+        "CHI": 1,
+        "NSH": 1
+      },
+      "games": {
+        "STL@DAL": 4,
+        "FLA@DET": 3,
+        "NSH@SEA": 1,
+        "UTA@CHI": 1
+      },
+      "nGames": 4,
+      "lines": {
+        "DAL f2": 2,
+        "FLA f3": 2
+      },
+      "pp": {
+        "DAL pp1": 3,
+        "FLA pp2": 2
+      },
+      "goalie": {
+        "team": "NSH",
+        "opposing": 0
+      },
+      "summary": [
+        "DAL 4 · FLA 3",
+        "DAL f2 ×2",
+        "FLA f3 ×2",
+        "DAL pp1 ×3",
+        "FLA pp2 ×2",
+        "G NSH",
+        "4 games"
+      ]
+    },
+    "optimal": {
+      "teams": {
+        "DAL": 2,
+        "DET": 1,
+        "FLA": 1,
+        "LAK": 1,
+        "STL": 1,
+        "TOR": 1,
+        "UTA": 1,
+        "WSH": 1
+      },
+      "games": {
+        "STL@DAL": 3,
+        "FLA@DET": 2,
+        "UTA@CHI": 1,
+        "VAN@LAK": 1,
+        "VGK@TOR": 1,
+        "WSH@COL": 1
+      },
+      "nGames": 6,
+      "lines": {
+        "DAL f2": 2
+      },
+      "pp": {
+        "DAL pp1": 2
+      },
+      "goalie": {
+        "team": "WSH",
+        "opposing": 0
+      },
+      "summary": [
+        "DAL 2",
+        "DAL f2 ×2",
+        "DAL pp1 ×2",
+        "G WSH",
+        "6 games"
+      ]
+    },
+    "paper": null
+  }
+}
