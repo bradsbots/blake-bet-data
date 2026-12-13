@@ -2,6 +2,55 @@
  "sport": "nhl",
  "slates": [
   {
+   "slate": "158122",
+   "date": "2026-12-12",
+   "label": "NHL $35K Overload [$10K to 1st]",
+   "entries": 2058,
+   "source": "live",
+   "model": "v4",
+   "predictedAt": "2026-12-12T23:51:00+00:00",
+   "lockAt": "2026-12-13T00:00:00+00:00",
+   "minutesBeforeLock": 9,
+   "n": 476,
+   "mae": 1.162,
+   "mae5": 4.15,
+   "chalkMae": 14.77,
+   "spearman": 0.9053,
+   "top10": 0.1,
+   "chalk": {
+    "n": 3,
+    "caught": 1
+   },
+   "falseChalk": 0,
+   "misses": [
+    {
+     "name": "Jacob Markstrom",
+     "pos": "G",
+     "team": "FLA",
+     "pred": 2.81,
+     "actual": 19.87
+    },
+    {
+     "name": "Adrian Kempe",
+     "pos": "W",
+     "team": "LAK",
+     "pred": 7.77,
+     "actual": 23.91
+    },
+    {
+     "name": "Alex Laferriere",
+     "pos": "C",
+     "team": "LAK",
+     "pred": 16.63,
+     "actual": 31.44
+    }
+   ],
+   "evenSplit": {
+    "mae": 2.264,
+    "chalkMae": 23.894
+   }
+  },
+  {
    "slate": "158113",
    "date": "2026-12-11",
    "label": "NHL $40K Overload [$10K to 1st]",
@@ -2650,18 +2699,18 @@
  ],
  "recent": {
   "slates": 10,
-  "n": 3108,
-  "mae": 1.127,
-  "mae5": 3.762,
-  "chalkMae": 6.67,
+  "n": 3439,
+  "mae": 1.104,
+  "mae5": 3.81,
+  "chalkMae": 7.081,
   "chalk": {
-   "n": 85,
-   "caught": 70
+   "n": 73,
+   "caught": 57
   },
   "falseChalk": 0,
   "evenSplit": {
-   "mae": 3.415,
-   "chalkMae": 21.349
+   "mae": 3.091,
+   "chalkMae": 21.409
   }
  }
 }
