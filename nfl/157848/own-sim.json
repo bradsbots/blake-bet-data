@@ -19,10 +19,10 @@
   "numpy": "1.26.4",
   "scipy": "1.16.2"
  },
- "calledAt": "2026-12-13T16:35:01+00:00",
- "finishedAt": "2026-12-13T16:35:11+00:00",
+ "calledAt": "2026-12-13T17:00:01+00:00",
+ "finishedAt": "2026-12-13T17:00:12+00:00",
  "lockAt": "2026-12-13T18:00:00+00:00",
- "minutesBeforeLock": 85,
+ "minutesBeforeLock": 60,
  "slateExportedAt": "2026-12-13T16:30:48.450271+00:00",
  "players": {
   "45241846": {"name": "Chuba Hubbard", "pos": "RB", "team": "CAR", "sim": 37.219, "exposure": 40.95},
