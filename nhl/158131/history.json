@@ -1,0 +1,279 @@
+{
+  "sport": "nhl",
+  "slate": "158131",
+  "date": "2026-12-13",
+  "contest": {
+    "id": 198720140,
+    "label": "NHL $10K Overload [$2K to 1st]",
+    "entries": 588
+  },
+  "generatedAt": "2026-12-14T09:40:46.036Z",
+  "winner": {
+    "rank": 1,
+    "entrant": "d13c8ca7e17f2e40",
+    "points": 181.4,
+    "salary": 49800,
+    "players": [
+      {
+        "slot": "C",
+        "id": 45314787,
+        "name": "Auston Matthews",
+        "team": "TOR",
+        "pos": "C",
+        "salary": 8200,
+        "fpts": 20.3,
+        "own": 41.5
+      },
+      {
+        "slot": "C",
+        "id": 45314791,
+        "name": "Leo Carlsson",
+        "team": "ANA",
+        "pos": "C",
+        "salary": 5900,
+        "fpts": 40,
+        "own": 17.18
+      },
+      {
+        "slot": "W",
+        "id": 45314901,
+        "name": "Jack Roslovic",
+        "team": "TOR",
+        "pos": "W",
+        "salary": 4700,
+        "fpts": 15.8,
+        "own": 10.37
+      },
+      {
+        "slot": "W",
+        "id": 45314915,
+        "name": "Easton Cowan",
+        "team": "TOR",
+        "pos": "W",
+        "salary": 3700,
+        "fpts": 5,
+        "own": 8.84
+      },
+      {
+        "slot": "W",
+        "id": 45314925,
+        "name": "Gage Goncalves",
+        "team": "TBL",
+        "pos": "W",
+        "salary": 3200,
+        "fpts": 24.5,
+        "own": 19.56
+      },
+      {
+        "slot": "D",
+        "id": 45315021,
+        "name": "John Carlson",
+        "team": "TBL",
+        "pos": "D",
+        "salary": 5400,
+        "fpts": 24.5,
+        "own": 23.47
+      },
+      {
+        "slot": "D",
+        "id": 45315023,
+        "name": "Darren Raddysh",
+        "team": "TOR",
+        "pos": "D",
+        "salary": 5200,
+        "fpts": 4.3,
+        "own": 34.69
+      },
+      {
+        "slot": "G",
+        "id": 45315146,
+        "name": "Jet Greaves",
+        "team": "CBJ",
+        "pos": "G",
+        "salary": 7200,
+        "fpts": 14,
+        "own": 27.38
+      },
+      {
+        "slot": "UTIL",
+        "id": 45314883,
+        "name": "Brayden Point",
+        "team": "TBL",
+        "pos": "W",
+        "salary": 6300,
+        "fpts": 33,
+        "own": 19.05
+      }
+    ]
+  },
+  "optimal": {
+    "points": 212.8,
+    "salary": 47100,
+    "players": [
+      {
+        "slot": "C",
+        "id": 45314787,
+        "name": "Auston Matthews",
+        "team": "TOR",
+        "pos": "C",
+        "salary": 8200,
+        "fpts": 20.3,
+        "own": 41.5
+      },
+      {
+        "slot": "C",
+        "id": 45314791,
+        "name": "Leo Carlsson",
+        "team": "ANA",
+        "pos": "C",
+        "salary": 5900,
+        "fpts": 40,
+        "own": 17.18
+      },
+      {
+        "slot": "W",
+        "id": 45314911,
+        "name": "Will Cuylle",
+        "team": "NYR",
+        "pos": "W",
+        "salary": 3900,
+        "fpts": 19,
+        "own": 22.45
+      },
+      {
+        "slot": "W",
+        "id": 45314883,
+        "name": "Brayden Point",
+        "team": "TBL",
+        "pos": "W",
+        "salary": 6300,
+        "fpts": 33,
+        "own": 19.05
+      },
+      {
+        "slot": "W",
+        "id": 45314923,
+        "name": "Ilya Mikheyev",
+        "team": "TBL",
+        "pos": "W",
+        "salary": 3300,
+        "fpts": 16.5,
+        "own": 4.59
+      },
+      {
+        "slot": "D",
+        "id": 45315021,
+        "name": "John Carlson",
+        "team": "TBL",
+        "pos": "D",
+        "salary": 5400,
+        "fpts": 24.5,
+        "own": 23.47
+      },
+      {
+        "slot": "D",
+        "id": 45315065,
+        "name": "Erik Cernak",
+        "team": "TBL",
+        "pos": "D",
+        "salary": 2700,
+        "fpts": 17.8,
+        "own": 2.21
+      },
+      {
+        "slot": "G",
+        "id": 45315132,
+        "name": "Dylan Garand",
+        "team": "NYR",
+        "pos": "G",
+        "salary": 8200,
+        "fpts": 17.2,
+        "own": 27.89
+      },
+      {
+        "slot": "UTIL",
+        "id": 45314925,
+        "name": "Gage Goncalves",
+        "team": "TBL",
+        "pos": "W",
+        "salary": 3200,
+        "fpts": 24.5,
+        "own": 19.56
+      }
+    ],
+    "assumedZero": 78
+  },
+  "paper": null,
+  "observationOnly": false,
+  "stacks": {
+    "winner": {
+      "teams": {
+        "TOR": 4,
+        "TBL": 3,
+        "ANA": 1,
+        "CBJ": 1
+      },
+      "games": {
+        "ANA@TOR": 5,
+        "TBL@STL": 3,
+        "CBJ@NYR": 1
+      },
+      "nGames": 3,
+      "lines": {
+        "TOR f1": 3,
+        "TBL f1": 2
+      },
+      "pp": {
+        "TBL pp1": 3,
+        "TOR pp1": 2,
+        "TOR pp2": 2
+      },
+      "goalie": {
+        "team": "CBJ",
+        "opposing": 0
+      },
+      "summary": [
+        "TOR 4 · TBL 3",
+        "TOR f1 ×3",
+        "TBL f1 ×2",
+        "TBL pp1 ×3",
+        "TOR pp1 ×2",
+        "TOR pp2 ×2",
+        "G CBJ",
+        "3 games"
+      ]
+    },
+    "optimal": {
+      "teams": {
+        "TBL": 5,
+        "NYR": 2,
+        "ANA": 1,
+        "TOR": 1
+      },
+      "games": {
+        "TBL@STL": 5,
+        "ANA@TOR": 2,
+        "CBJ@NYR": 2
+      },
+      "nGames": 3,
+      "lines": {
+        "TBL f1": 2
+      },
+      "pp": {
+        "TBL pp1": 3
+      },
+      "goalie": {
+        "team": "NYR",
+        "opposing": 0
+      },
+      "summary": [
+        "TBL 5 · NYR 2",
+        "TBL f1 ×2",
+        "TBL pp1 ×3",
+        "G NYR",
+        "3 games"
+      ]
+    },
+    "paper": null
+  }
+}

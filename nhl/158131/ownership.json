@@ -1,0 +1,1573 @@
+{
+  "sport": "nhl",
+  "slate": "158131",
+  "contestId": 198720140,
+  "label": "NHL $10K Overload [$2K to 1st]",
+  "importedAt": "2026-12-14T09:40:44+00:00",
+  "entries": 588,
+  "source": "dk_standings_csv",
+  "final": true,
+  "absentAsZero": true,
+  "players": {
+    "45314787": {
+      "drafted": 41.5,
+      "fpts": 20.3,
+      "slots": {
+        "C": 38.78,
+        "UTIL": 2.72
+      }
+    },
+    "45315023": {
+      "drafted": 34.69,
+      "fpts": 4.3,
+      "slots": {
+        "D": 32.82,
+        "UTIL": 1.87
+      }
+    },
+    "45315017": {
+      "drafted": 30.1,
+      "fpts": 6.0,
+      "slots": {
+        "D": 29.42,
+        "UTIL": 0.68
+      }
+    },
+    "45314873": {
+      "drafted": 32.82,
+      "fpts": 19.3,
+      "slots": {
+        "W": 28.4,
+        "UTIL": 4.42
+      }
+    },
+    "45315132": {
+      "drafted": 27.89,
+      "fpts": 17.2,
+      "slots": {
+        "G": 27.89
+      }
+    },
+    "45315146": {
+      "drafted": 27.38,
+      "fpts": 14.0,
+      "slots": {
+        "G": 27.38
+      }
+    },
+    "45314797": {
+      "drafted": 26.7,
+      "fpts": 9.5,
+      "slots": {
+        "C": 25.68,
+        "UTIL": 1.02
+      }
+    },
+    "45314885": {
+      "drafted": 28.91,
+      "fpts": 11.3,
+      "slots": {
+        "W": 23.3,
+        "UTIL": 5.61
+      }
+    },
+    "45314911": {
+      "drafted": 22.45,
+      "fpts": 19.0,
+      "slots": {
+        "W": 20.58,
+        "UTIL": 1.87
+      }
+    },
+    "45315021": {
+      "drafted": 23.47,
+      "fpts": 24.5,
+      "slots": {
+        "D": 19.05,
+        "UTIL": 4.42
+      }
+    },
+    "45314789": {
+      "drafted": 18.71,
+      "fpts": 10.8,
+      "slots": {
+        "C": 17.86,
+        "UTIL": 0.85
+      }
+    },
+    "45314803": {
+      "drafted": 21.26,
+      "fpts": 10.0,
+      "slots": {
+        "C": 17.69,
+        "UTIL": 3.57
+      }
+    },
+    "45314897": {
+      "drafted": 19.39,
+      "fpts": 1.5,
+      "slots": {
+        "W": 17.52,
+        "UTIL": 1.87
+      }
+    },
+    "45315019": {
+      "drafted": 18.03,
+      "fpts": 5.8,
+      "slots": {
+        "D": 17.52,
+        "UTIL": 0.51
+      }
+    },
+    "45314891": {
+      "drafted": 18.03,
+      "fpts": 6.5,
+      "slots": {
+        "W": 17.01,
+        "UTIL": 1.02
+      }
+    },
+    "45314877": {
+      "drafted": 23.47,
+      "fpts": 15.0,
+      "slots": {
+        "W": 16.84,
+        "UTIL": 6.63
+      }
+    },
+    "45314881": {
+      "drafted": 19.9,
+      "fpts": 6.0,
+      "slots": {
+        "W": 16.67,
+        "UTIL": 3.23
+      }
+    },
+    "45315144": {
+      "drafted": 16.67,
+      "fpts": -7.0,
+      "slots": {
+        "G": 16.67
+      }
+    },
+    "45314795": {
+      "drafted": 18.71,
+      "fpts": 1.5,
+      "slots": {
+        "C": 16.5,
+        "UTIL": 2.21
+      }
+    },
+    "45314791": {
+      "drafted": 17.18,
+      "fpts": 40.0,
+      "slots": {
+        "C": 16.16,
+        "UTIL": 1.02
+      }
+    },
+    "45315025": {
+      "drafted": 17.01,
+      "fpts": 14.1,
+      "slots": {
+        "D": 16.16,
+        "UTIL": 0.85
+      }
+    },
+    "45314883": {
+      "drafted": 19.05,
+      "fpts": 33.0,
+      "slots": {
+        "W": 15.82,
+        "UTIL": 3.23
+      }
+    },
+    "45314907": {
+      "drafted": 15.65,
+      "fpts": 15.8,
+      "slots": {
+        "W": 15.31,
+        "UTIL": 0.34
+      }
+    },
+    "45315029": {
+      "drafted": 15.99,
+      "fpts": 4.3,
+      "slots": {
+        "D": 15.14,
+        "UTIL": 0.85
+      }
+    },
+    "45315027": {
+      "drafted": 16.33,
+      "fpts": 9.3,
+      "slots": {
+        "D": 14.97,
+        "UTIL": 1.36
+      }
+    },
+    "45314807": {
+      "drafted": 18.37,
+      "fpts": 1.3,
+      "slots": {
+        "C": 14.46,
+        "UTIL": 3.91
+      }
+    },
+    "45314905": {
+      "drafted": 14.29,
+      "fpts": 5.0,
+      "slots": {
+        "W": 13.44,
+        "UTIL": 0.85
+      }
+    },
+    "45314925": {
+      "drafted": 19.56,
+      "fpts": 24.5,
+      "slots": {
+        "W": 12.59,
+        "UTIL": 6.97
+      }
+    },
+    "45315138": {
+      "drafted": 12.24,
+      "fpts": 7.0,
+      "slots": {
+        "G": 12.24
+      }
+    },
+    "45314889": {
+      "drafted": 13.77,
+      "fpts": 5.8,
+      "slots": {
+        "W": 12.07,
+        "UTIL": 1.7
+      }
+    },
+    "45314895": {
+      "drafted": 12.58,
+      "fpts": 3.0,
+      "slots": {
+        "W": 11.9,
+        "UTIL": 0.68
+      }
+    },
+    "45314801": {
+      "drafted": 12.07,
+      "fpts": 8.0,
+      "slots": {
+        "C": 11.73,
+        "UTIL": 0.34
+      }
+    },
+    "45314917": {
+      "drafted": 14.28,
+      "fpts": 10.0,
+      "slots": {
+        "W": 11.39,
+        "UTIL": 2.89
+      }
+    },
+    "45314899": {
+      "drafted": 15.81,
+      "fpts": 1.5,
+      "slots": {
+        "W": 9.52,
+        "UTIL": 6.29
+      }
+    },
+    "45314901": {
+      "drafted": 10.37,
+      "fpts": 15.8,
+      "slots": {
+        "W": 7.82,
+        "UTIL": 2.55
+      }
+    },
+    "45314915": {
+      "drafted": 8.84,
+      "fpts": 5.0,
+      "slots": {
+        "W": 7.65,
+        "UTIL": 1.19
+      }
+    },
+    "45315035": {
+      "drafted": 7.99,
+      "fpts": 8.4,
+      "slots": {
+        "D": 7.48,
+        "UTIL": 0.51
+      }
+    },
+    "45314799": {
+      "drafted": 7.65,
+      "fpts": 1.5,
+      "slots": {
+        "C": 7.31,
+        "UTIL": 0.34
+      }
+    },
+    "45314793": {
+      "drafted": 8.16,
+      "fpts": 9.1,
+      "slots": {
+        "C": 6.8,
+        "UTIL": 1.36
+      }
+    },
+    "45314919": {
+      "drafted": 8.84,
+      "fpts": 7.3,
+      "slots": {
+        "W": 6.63,
+        "UTIL": 2.21
+      }
+    },
+    "45314893": {
+      "drafted": 7.65,
+      "fpts": 12.6,
+      "slots": {
+        "W": 6.29,
+        "UTIL": 1.36
+      }
+    },
+    "45314949": {
+      "drafted": 8.16,
+      "fpts": 4.5,
+      "slots": {
+        "W": 6.29,
+        "UTIL": 1.87
+      }
+    },
+    "45315055": {
+      "drafted": 6.12,
+      "fpts": 5.0,
+      "slots": {
+        "D": 5.95,
+        "UTIL": 0.17
+      }
+    },
+    "45314809": {
+      "drafted": 8.16,
+      "fpts": 1.3,
+      "slots": {
+        "C": 5.61,
+        "UTIL": 2.55
+      }
+    },
+    "45315141": {
+      "drafted": 5.27,
+      "fpts": 9.5,
+      "slots": {
+        "G": 5.27
+      }
+    },
+    "45314811": {
+      "drafted": 5.27,
+      "fpts": 11.3,
+      "slots": {
+        "C": 5.27
+      }
+    },
+    "45315031": {
+      "drafted": 5.61,
+      "fpts": 9.3,
+      "slots": {
+        "D": 5.1,
+        "UTIL": 0.51
+      }
+    },
+    "45315136": {
+      "drafted": 4.93,
+      "fpts": 10.2,
+      "slots": {
+        "G": 4.93
+      }
+    },
+    "45314813": {
+      "drafted": 4.76,
+      "fpts": 3.0,
+      "slots": {
+        "C": 4.42,
+        "UTIL": 0.34
+      }
+    },
+    "45315039": {
+      "drafted": 4.25,
+      "fpts": 9.1,
+      "slots": {
+        "D": 4.08,
+        "UTIL": 0.17
+      }
+    },
+    "45315047": {
+      "drafted": 4.25,
+      "fpts": 1.5,
+      "slots": {
+        "D": 4.08,
+        "UTIL": 0.17
+      }
+    },
+    "45315045": {
+      "drafted": 3.74,
+      "fpts": 6.0,
+      "slots": {
+        "D": 3.4,
+        "UTIL": 0.34
+      }
+    },
+    "45314913": {
+      "drafted": 3.74,
+      "fpts": 2.8,
+      "slots": {
+        "W": 3.4,
+        "UTIL": 0.34
+      }
+    },
+    "45314923": {
+      "drafted": 4.59,
+      "fpts": 16.5,
+      "slots": {
+        "W": 3.23,
+        "UTIL": 1.36
+      }
+    },
+    "45314819": {
+      "drafted": 5.1,
+      "fpts": 6.5,
+      "slots": {
+        "C": 3.23,
+        "UTIL": 1.87
+      }
+    },
+    "45314953": {
+      "drafted": 2.89,
+      "fpts": 0.0,
+      "slots": {
+        "W": 2.89
+      }
+    },
+    "45315053": {
+      "drafted": 3.57,
+      "fpts": 8.0,
+      "slots": {
+        "D": 2.89,
+        "UTIL": 0.68
+      }
+    },
+    "45314841": {
+      "drafted": 3.23,
+      "fpts": 4.3,
+      "slots": {
+        "C": 2.89,
+        "UTIL": 0.34
+      }
+    },
+    "45315049": {
+      "drafted": 2.72,
+      "fpts": 1.5,
+      "slots": {
+        "D": 2.55,
+        "UTIL": 0.17
+      }
+    },
+    "45314929": {
+      "drafted": 3.06,
+      "fpts": 2.8,
+      "slots": {
+        "W": 2.55,
+        "UTIL": 0.51
+      }
+    },
+    "45315041": {
+      "drafted": 2.21,
+      "fpts": 6.9,
+      "slots": {
+        "D": 2.21
+      }
+    },
+    "45315065": {
+      "drafted": 2.21,
+      "fpts": 17.8,
+      "slots": {
+        "D": 2.21
+      }
+    },
+    "45314933": {
+      "drafted": 2.38,
+      "fpts": 0.0,
+      "slots": {
+        "W": 2.21,
+        "UTIL": 0.17
+      }
+    },
+    "45314927": {
+      "drafted": 2.72,
+      "fpts": 0.0,
+      "slots": {
+        "W": 2.04,
+        "UTIL": 0.68
+      }
+    },
+    "45315140": {
+      "drafted": 2.04,
+      "fpts": 0.0,
+      "slots": {
+        "G": 2.04
+      }
+    },
+    "45314817": {
+      "drafted": 2.72,
+      "fpts": 3.0,
+      "slots": {
+        "C": 1.7,
+        "UTIL": 1.02
+      }
+    },
+    "45315033": {
+      "drafted": 2.04,
+      "fpts": 4.5,
+      "slots": {
+        "D": 1.7,
+        "UTIL": 0.34
+      }
+    },
+    "45314939": {
+      "drafted": 1.7,
+      "fpts": 2.8,
+      "slots": {
+        "W": 1.7
+      }
+    },
+    "45315043": {
+      "drafted": 1.87,
+      "fpts": 2.6,
+      "slots": {
+        "D": 1.53,
+        "UTIL": 0.34
+      }
+    },
+    "45315059": {
+      "drafted": 1.7,
+      "fpts": 7.1,
+      "slots": {
+        "D": 1.36,
+        "UTIL": 0.34
+      }
+    },
+    "45315037": {
+      "drafted": 1.36,
+      "fpts": 2.8,
+      "slots": {
+        "D": 1.36
+      }
+    },
+    "45315083": {
+      "drafted": 1.36,
+      "fpts": 4.1,
+      "slots": {
+        "D": 1.36
+      }
+    },
+    "45315143": {
+      "drafted": 1.36,
+      "fpts": 0.0,
+      "slots": {
+        "G": 1.36
+      }
+    },
+    "45315057": {
+      "drafted": 1.19,
+      "fpts": 13.5,
+      "slots": {
+        "D": 1.19
+      }
+    },
+    "45315063": {
+      "drafted": 1.36,
+      "fpts": 0.0,
+      "slots": {
+        "D": 1.19,
+        "UTIL": 0.17
+      }
+    },
+    "45314825": {
+      "drafted": 1.53,
+      "fpts": 1.5,
+      "slots": {
+        "C": 1.19,
+        "UTIL": 0.34
+      }
+    },
+    "45315051": {
+      "drafted": 1.02,
+      "fpts": 3.0,
+      "slots": {
+        "D": 1.02
+      }
+    },
+    "45314947": {
+      "drafted": 0.85,
+      "fpts": 7.3,
+      "slots": {
+        "W": 0.85
+      }
+    },
+    "45315135": {
+      "drafted": 0.85,
+      "fpts": 0.0,
+      "slots": {
+        "G": 0.85
+      }
+    },
+    "45315061": {
+      "drafted": 0.85,
+      "fpts": 4.1,
+      "slots": {
+        "D": 0.85
+      }
+    },
+    "45315089": {
+      "drafted": 1.19,
+      "fpts": 1.5,
+      "slots": {
+        "D": 0.85,
+        "UTIL": 0.34
+      }
+    },
+    "45314821": {
+      "drafted": 1.02,
+      "fpts": 0.0,
+      "slots": {
+        "C": 0.68,
+        "UTIL": 0.34
+      }
+    },
+    "45315131": {
+      "drafted": 0.68,
+      "fpts": 0.0,
+      "slots": {
+        "G": 0.68
+      }
+    },
+    "45314861": {
+      "drafted": 0.85,
+      "fpts": 0.0,
+      "slots": {
+        "C": 0.68,
+        "UTIL": 0.17
+      }
+    },
+    "45315073": {
+      "drafted": 0.68,
+      "fpts": 6.5,
+      "slots": {
+        "D": 0.51,
+        "UTIL": 0.17
+      }
+    },
+    "45315005": {
+      "drafted": 0.51,
+      "fpts": 1.5,
+      "slots": {
+        "W": 0.51
+      }
+    },
+    "45315077": {
+      "drafted": 0.51,
+      "fpts": 8.4,
+      "slots": {
+        "D": 0.51
+      }
+    },
+    "45314979": {
+      "drafted": 0.51,
+      "fpts": 6.9,
+      "slots": {
+        "W": 0.51
+      }
+    },
+    "45315134": {
+      "drafted": 0.34,
+      "fpts": 0.0,
+      "slots": {
+        "G": 0.34
+      }
+    },
+    "45314823": {
+      "drafted": 0.34,
+      "fpts": 1.5,
+      "slots": {
+        "C": 0.34
+      }
+    },
+    "45314941": {
+      "drafted": 0.34,
+      "fpts": 11.5,
+      "slots": {
+        "W": 0.34
+      }
+    },
+    "45314991": {
+      "drafted": 0.51,
+      "fpts": 2.8,
+      "slots": {
+        "UTIL": 0.34,
+        "W": 0.17
+      }
+    },
+    "45315071": {
+      "drafted": 0.34,
+      "fpts": 1.5,
+      "slots": {
+        "D": 0.34
+      }
+    },
+    "45314945": {
+      "drafted": 0.51,
+      "fpts": 0.0,
+      "slots": {
+        "W": 0.34,
+        "UTIL": 0.17
+      }
+    },
+    "45315123": {
+      "drafted": 0.34,
+      "fpts": 1.3,
+      "slots": {
+        "D": 0.34
+      }
+    },
+    "45314967": {
+      "drafted": 0.34,
+      "fpts": 0.0,
+      "slots": {
+        "W": 0.34
+      }
+    },
+    "45314863": {
+      "drafted": 0.34,
+      "fpts": 0.0,
+      "slots": {
+        "C": 0.34
+      }
+    },
+    "45315067": {
+      "drafted": 0.34,
+      "fpts": 8.2,
+      "slots": {
+        "D": 0.34
+      }
+    },
+    "45315009": {
+      "drafted": 0.17,
+      "fpts": 1.5,
+      "slots": {
+        "W": 0.17
+      }
+    },
+    "45314985": {
+      "drafted": 0.17,
+      "fpts": 0.0,
+      "slots": {
+        "W": 0.17
+      }
+    },
+    "45315069": {
+      "drafted": 0.17,
+      "fpts": 0.0,
+      "slots": {
+        "D": 0.17
+      }
+    },
+    "45315145": {
+      "drafted": 0.17,
+      "fpts": 0.0,
+      "slots": {
+        "G": 0.17
+      }
+    },
+    "45315007": {
+      "drafted": 0.17,
+      "fpts": 3.0,
+      "slots": {
+        "W": 0.17
+      }
+    },
+    "45314935": {
+      "drafted": 0.17,
+      "fpts": 11.3,
+      "slots": {
+        "W": 0.17
+      }
+    },
+    "45314835": {
+      "drafted": 0.17,
+      "fpts": 1.3,
+      "slots": {
+        "C": 0.17
+      }
+    },
+    "45314981": {
+      "drafted": 0.17,
+      "fpts": 3.0,
+      "slots": {
+        "W": 0.17
+      }
+    },
+    "45314983": {
+      "drafted": 0.17,
+      "fpts": 1.5,
+      "slots": {
+        "W": 0.17
+      }
+    },
+    "45314847": {
+      "drafted": 0.17,
+      "fpts": 1.5,
+      "slots": {
+        "C": 0.17
+      }
+    },
+    "45314951": {
+      "drafted": 0.17,
+      "fpts": 1.3,
+      "slots": {
+        "W": 0.17
+      }
+    },
+    "45314997": {
+      "drafted": 0.17,
+      "fpts": 3.0,
+      "slots": {
+        "W": 0.17
+      }
+    },
+    "45314875": {
+      "drafted": 0.0,
+      "fpts": null,
+      "slots": {}
+    },
+    "45315133": {
+      "drafted": 0.0,
+      "fpts": null,
+      "slots": {}
+    },
+    "45315137": {
+      "drafted": 0.0,
+      "fpts": null,
+      "slots": {}
+    },
+    "45315139": {
+      "drafted": 0.0,
+      "fpts": null,
+      "slots": {}
+    },
+    "45315142": {
+      "drafted": 0.0,
+      "fpts": null,
+      "slots": {}
+    },
+    "45314879": {
+      "drafted": 0.0,
+      "fpts": null,
+      "slots": {}
+    },
+    "45314887": {
+      "drafted": 0.0,
+      "fpts": null,
+      "slots": {}
+    },
+    "45314805": {
+      "drafted": 0.0,
+      "fpts": null,
+      "slots": {}
+    },
+    "45314903": {
+      "drafted": 0.0,
+      "fpts": null,
+      "slots": {}
+    },
+    "45314909": {
+      "drafted": 0.0,
+      "fpts": null,
+      "slots": {}
+    },
+    "45314921": {
+      "drafted": 0.0,
+      "fpts": null,
+      "slots": {}
+    },
+    "45314815": {
+      "drafted": 0.0,
+      "fpts": null,
+      "slots": {}
+    },
+    "45314931": {
+      "drafted": 0.0,
+      "fpts": null,
+      "slots": {}
+    },
+    "45314937": {
+      "drafted": 0.0,
+      "fpts": null,
+      "slots": {}
+    },
+    "45314943": {
+      "drafted": 0.0,
+      "fpts": null,
+      "slots": {}
+    },
+    "45315075": {
+      "drafted": 0.0,
+      "fpts": null,
+      "slots": {}
+    },
+    "45314827": {
+      "drafted": 0.0,
+      "fpts": null,
+      "slots": {}
+    },
+    "45314829": {
+      "drafted": 0.0,
+      "fpts": null,
+      "slots": {}
+    },
+    "45314831": {
+      "drafted": 0.0,
+      "fpts": null,
+      "slots": {}
+    },
+    "45314833": {
+      "drafted": 0.0,
+      "fpts": null,
+      "slots": {}
+    },
+    "45314837": {
+      "drafted": 0.0,
+      "fpts": null,
+      "slots": {}
+    },
+    "45314839": {
+      "drafted": 0.0,
+      "fpts": null,
+      "slots": {}
+    },
+    "45314843": {
+      "drafted": 0.0,
+      "fpts": null,
+      "slots": {}
+    },
+    "45314845": {
+      "drafted": 0.0,
+      "fpts": null,
+      "slots": {}
+    },
+    "45314849": {
+      "drafted": 0.0,
+      "fpts": null,
+      "slots": {}
+    },
+    "45314851": {
+      "drafted": 0.0,
+      "fpts": null,
+      "slots": {}
+    },
+    "45314853": {
+      "drafted": 0.0,
+      "fpts": null,
+      "slots": {}
+    },
+    "45314855": {
+      "drafted": 0.0,
+      "fpts": null,
+      "slots": {}
+    },
+    "45314857": {
+      "drafted": 0.0,
+      "fpts": null,
+      "slots": {}
+    },
+    "45314859": {
+      "drafted": 0.0,
+      "fpts": null,
+      "slots": {}
+    },
+    "45314865": {
+      "drafted": 0.0,
+      "fpts": null,
+      "slots": {}
+    },
+    "45314867": {
+      "drafted": 0.0,
+      "fpts": null,
+      "slots": {}
+    },
+    "45314869": {
+      "drafted": 0.0,
+      "fpts": null,
+      "slots": {}
+    },
+    "45314871": {
+      "drafted": 0.0,
+      "fpts": null,
+      "slots": {}
+    },
+    "45314955": {
+      "drafted": 0.0,
+      "fpts": null,
+      "slots": {}
+    },
+    "45314957": {
+      "drafted": 0.0,
+      "fpts": null,
+      "slots": {}
+    },
+    "45314959": {
+      "drafted": 0.0,
+      "fpts": null,
+      "slots": {}
+    },
+    "45314961": {
+      "drafted": 0.0,
+      "fpts": null,
+      "slots": {}
+    },
+    "45314963": {
+      "drafted": 0.0,
+      "fpts": null,
+      "slots": {}
+    },
+    "45314965": {
+      "drafted": 0.0,
+      "fpts": null,
+      "slots": {}
+    },
+    "45314969": {
+      "drafted": 0.0,
+      "fpts": null,
+      "slots": {}
+    },
+    "45314971": {
+      "drafted": 0.0,
+      "fpts": null,
+      "slots": {}
+    },
+    "45314973": {
+      "drafted": 0.0,
+      "fpts": null,
+      "slots": {}
+    },
+    "45314975": {
+      "drafted": 0.0,
+      "fpts": null,
+      "slots": {}
+    },
+    "45314977": {
+      "drafted": 0.0,
+      "fpts": null,
+      "slots": {}
+    },
+    "45314987": {
+      "drafted": 0.0,
+      "fpts": null,
+      "slots": {}
+    },
+    "45314989": {
+      "drafted": 0.0,
+      "fpts": null,
+      "slots": {}
+    },
+    "45314993": {
+      "drafted": 0.0,
+      "fpts": null,
+      "slots": {}
+    },
+    "45314995": {
+      "drafted": 0.0,
+      "fpts": null,
+      "slots": {}
+    },
+    "45314999": {
+      "drafted": 0.0,
+      "fpts": null,
+      "slots": {}
+    },
+    "45315001": {
+      "drafted": 0.0,
+      "fpts": null,
+      "slots": {}
+    },
+    "45315003": {
+      "drafted": 0.0,
+      "fpts": null,
+      "slots": {}
+    },
+    "45315011": {
+      "drafted": 0.0,
+      "fpts": null,
+      "slots": {}
+    },
+    "45315013": {
+      "drafted": 0.0,
+      "fpts": null,
+      "slots": {}
+    },
+    "45315015": {
+      "drafted": 0.0,
+      "fpts": null,
+      "slots": {}
+    },
+    "45315079": {
+      "drafted": 0.0,
+      "fpts": null,
+      "slots": {}
+    },
+    "45315081": {
+      "drafted": 0.0,
+      "fpts": null,
+      "slots": {}
+    },
+    "45315085": {
+      "drafted": 0.0,
+      "fpts": null,
+      "slots": {}
+    },
+    "45315087": {
+      "drafted": 0.0,
+      "fpts": null,
+      "slots": {}
+    },
+    "45315091": {
+      "drafted": 0.0,
+      "fpts": null,
+      "slots": {}
+    },
+    "45315093": {
+      "drafted": 0.0,
+      "fpts": null,
+      "slots": {}
+    },
+    "45315095": {
+      "drafted": 0.0,
+      "fpts": null,
+      "slots": {}
+    },
+    "45315097": {
+      "drafted": 0.0,
+      "fpts": null,
+      "slots": {}
+    },
+    "45315099": {
+      "drafted": 0.0,
+      "fpts": null,
+      "slots": {}
+    },
+    "45315101": {
+      "drafted": 0.0,
+      "fpts": null,
+      "slots": {}
+    },
+    "45315103": {
+      "drafted": 0.0,
+      "fpts": null,
+      "slots": {}
+    },
+    "45315105": {
+      "drafted": 0.0,
+      "fpts": null,
+      "slots": {}
+    },
+    "45315107": {
+      "drafted": 0.0,
+      "fpts": null,
+      "slots": {}
+    },
+    "45315109": {
+      "drafted": 0.0,
+      "fpts": null,
+      "slots": {}
+    },
+    "45315111": {
+      "drafted": 0.0,
+      "fpts": null,
+      "slots": {}
+    },
+    "45315113": {
+      "drafted": 0.0,
+      "fpts": null,
+      "slots": {}
+    },
+    "45315115": {
+      "drafted": 0.0,
+      "fpts": null,
+      "slots": {}
+    },
+    "45315117": {
+      "drafted": 0.0,
+      "fpts": null,
+      "slots": {}
+    },
+    "45315119": {
+      "drafted": 0.0,
+      "fpts": null,
+      "slots": {}
+    },
+    "45315121": {
+      "drafted": 0.0,
+      "fpts": null,
+      "slots": {}
+    },
+    "45315125": {
+      "drafted": 0.0,
+      "fpts": null,
+      "slots": {}
+    },
+    "45315127": {
+      "drafted": 0.0,
+      "fpts": null,
+      "slots": {}
+    },
+    "45315129": {
+      "drafted": 0.0,
+      "fpts": null,
+      "slots": {}
+    }
+  },
+  "unmatched": [],
+  "ambiguous": [],
+  "top": [
+    {
+      "rank": 1,
+      "entrant": "d13c8ca7e17f2e40",
+      "points": 181.40001
+    },
+    {
+      "rank": 2,
+      "entrant": "6773f4f54fdc32d1",
+      "points": 169.0
+    },
+    {
+      "rank": 3,
+      "entrant": "170f9149db141054",
+      "points": 162.8
+    }
+  ],
+  "pointsQuantiles": {
+    "p50": 93.7,
+    "p90": 133.6,
+    "p99": 161.8,
+    "max": 181.40001,
+    "min": 0.0
+  },
+  "winners": [
+    {
+      "rank": 1,
+      "entrant": "d13c8ca7e17f2e40",
+      "points": 181.40001,
+      "players": [
+        {
+          "slot": "C",
+          "name": "Auston Matthews",
+          "id": "45314787",
+          "fpts": 20.3
+        },
+        {
+          "slot": "C",
+          "name": "Leo Carlsson",
+          "id": "45314791",
+          "fpts": 40.0
+        },
+        {
+          "slot": "D",
+          "name": "John Carlson",
+          "id": "45315021",
+          "fpts": 24.5
+        },
+        {
+          "slot": "D",
+          "name": "Darren Raddysh",
+          "id": "45315023",
+          "fpts": 4.3
+        },
+        {
+          "slot": "G",
+          "name": "Jet Greaves",
+          "id": "45315146",
+          "fpts": 14.0
+        },
+        {
+          "slot": "UTIL",
+          "name": "Brayden Point",
+          "id": "45314883",
+          "fpts": 33.0
+        },
+        {
+          "slot": "W",
+          "name": "Jack Roslovic",
+          "id": "45314901",
+          "fpts": 15.8
+        },
+        {
+          "slot": "W",
+          "name": "Easton Cowan",
+          "id": "45314915",
+          "fpts": 5.0
+        },
+        {
+          "slot": "W",
+          "name": "Gage Goncalves",
+          "id": "45314925",
+          "fpts": 24.5
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "entrant": "6773f4f54fdc32d1",
+      "points": 169.0,
+      "players": [
+        {
+          "slot": "C",
+          "name": "Leo Carlsson",
+          "id": "45314791",
+          "fpts": 40.0
+        },
+        {
+          "slot": "C",
+          "name": "J.T. Miller",
+          "id": "45314797",
+          "fpts": 9.5
+        },
+        {
+          "slot": "D",
+          "name": "Adam Fox",
+          "id": "45315019",
+          "fpts": 5.8
+        },
+        {
+          "slot": "D",
+          "name": "Vladislav Gavrikov",
+          "id": "45315055",
+          "fpts": 5.0
+        },
+        {
+          "slot": "G",
+          "name": "Dylan Garand",
+          "id": "45315132",
+          "fpts": 17.2
+        },
+        {
+          "slot": "UTIL",
+          "name": "Gage Goncalves",
+          "id": "45314925",
+          "fpts": 24.5
+        },
+        {
+          "slot": "W",
+          "name": "Jake Guentzel",
+          "id": "45314877",
+          "fpts": 15.0
+        },
+        {
+          "slot": "W",
+          "name": "Brayden Point",
+          "id": "45314883",
+          "fpts": 33.0
+        },
+        {
+          "slot": "W",
+          "name": "Will Cuylle",
+          "id": "45314911",
+          "fpts": 19.0
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "entrant": "170f9149db141054",
+      "points": 162.8,
+      "players": [
+        {
+          "slot": "C",
+          "name": "Leo Carlsson",
+          "id": "45314791",
+          "fpts": 40.0
+        },
+        {
+          "slot": "C",
+          "name": "Mikael Granlund",
+          "id": "45314795",
+          "fpts": 1.5
+        },
+        {
+          "slot": "D",
+          "name": "John Carlson",
+          "id": "45315021",
+          "fpts": 24.5
+        },
+        {
+          "slot": "D",
+          "name": "Jackson LaCombe",
+          "id": "45315025",
+          "fpts": 14.1
+        },
+        {
+          "slot": "G",
+          "name": "Dennis Hildeby",
+          "id": "45315136",
+          "fpts": 10.2
+        },
+        {
+          "slot": "UTIL",
+          "name": "Brayden Point",
+          "id": "45314883",
+          "fpts": 33.0
+        },
+        {
+          "slot": "W",
+          "name": "Jake Guentzel",
+          "id": "45314877",
+          "fpts": 15.0
+        },
+        {
+          "slot": "W",
+          "name": "Gage Goncalves",
+          "id": "45314925",
+          "fpts": 24.5
+        },
+        {
+          "slot": "W",
+          "name": "Sean Monahan",
+          "id": "45314933",
+          "fpts": 0.0
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "entrant": "93f0f9eccbf051ac",
+      "points": 162.6,
+      "players": [
+        {
+          "slot": "C",
+          "name": "Mika Zibanejad",
+          "id": "45314789",
+          "fpts": 10.8
+        },
+        {
+          "slot": "C",
+          "name": "J.T. Miller",
+          "id": "45314797",
+          "fpts": 9.5
+        },
+        {
+          "slot": "D",
+          "name": "John Carlson",
+          "id": "45315021",
+          "fpts": 24.5
+        },
+        {
+          "slot": "D",
+          "name": "Morgan Rielly",
+          "id": "45315039",
+          "fpts": 9.1
+        },
+        {
+          "slot": "G",
+          "name": "Dylan Garand",
+          "id": "45315132",
+          "fpts": 17.2
+        },
+        {
+          "slot": "UTIL",
+          "name": "Gage Goncalves",
+          "id": "45314925",
+          "fpts": 24.5
+        },
+        {
+          "slot": "W",
+          "name": "Jake Guentzel",
+          "id": "45314877",
+          "fpts": 15.0
+        },
+        {
+          "slot": "W",
+          "name": "Brayden Point",
+          "id": "45314883",
+          "fpts": 33.0
+        },
+        {
+          "slot": "W",
+          "name": "Will Cuylle",
+          "id": "45314911",
+          "fpts": 19.0
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "entrant": "566341cf9f366c06",
+      "points": 161.90001,
+      "players": [
+        {
+          "slot": "C",
+          "name": "Leo Carlsson",
+          "id": "45314791",
+          "fpts": 40.0
+        },
+        {
+          "slot": "C",
+          "name": "J.T. Miller",
+          "id": "45314797",
+          "fpts": 9.5
+        },
+        {
+          "slot": "D",
+          "name": "John Carlson",
+          "id": "45315021",
+          "fpts": 24.5
+        },
+        {
+          "slot": "D",
+          "name": "Jackson LaCombe",
+          "id": "45315025",
+          "fpts": 14.1
+        },
+        {
+          "slot": "G",
+          "name": "Ville Husso",
+          "id": "45315141",
+          "fpts": 9.5
+        },
+        {
+          "slot": "UTIL",
+          "name": "Mikael Granlund",
+          "id": "45314795",
+          "fpts": 1.5
+        },
+        {
+          "slot": "W",
+          "name": "Cutter Gauthier",
+          "id": "45314873",
+          "fpts": 19.3
+        },
+        {
+          "slot": "W",
+          "name": "Will Cuylle",
+          "id": "45314911",
+          "fpts": 19.0
+        },
+        {
+          "slot": "W",
+          "name": "Gage Goncalves",
+          "id": "45314925",
+          "fpts": 24.5
+        }
+      ]
+    }
+  ],
+  "winnersUnmatched": []
+}
