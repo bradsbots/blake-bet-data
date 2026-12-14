@@ -1,0 +1,416 @@
+{
+  "sport": "nfl",
+  "slate": "157848",
+  "date": "2026-12-13",
+  "contest": {
+    "id": 198601989,
+    "label": "NFL $500K Flea Flicker [$100K to 1st]",
+    "entries": 118906
+  },
+  "generatedAt": "2026-12-14T09:40:33.850Z",
+  "winner": {
+    "rank": 1,
+    "entrant": "cc3f7124eb9947bf",
+    "points": 251.28,
+    "salary": 50000,
+    "players": [
+      {
+        "slot": "QB",
+        "id": 45241780,
+        "name": "Spencer Rattler",
+        "team": "NO",
+        "pos": "QB",
+        "salary": 4600,
+        "fpts": 35.88,
+        "own": 1.22
+      },
+      {
+        "slot": "RB",
+        "id": 45241846,
+        "name": "Chuba Hubbard",
+        "team": "CAR",
+        "pos": "RB",
+        "salary": 7200,
+        "fpts": 42.5,
+        "own": 37.38
+      },
+      {
+        "slot": "RB",
+        "id": 45241910,
+        "name": "Dylan Sampson",
+        "team": "CLE",
+        "pos": "RB",
+        "salary": 4900,
+        "fpts": 16.1,
+        "own": 12.23
+      },
+      {
+        "slot": "WR",
+        "id": 45242114,
+        "name": "Jaxon Smith-Njigba",
+        "team": "SEA",
+        "pos": "WR",
+        "salary": 9400,
+        "fpts": 45.1,
+        "own": 9.12
+      },
+      {
+        "slot": "WR",
+        "id": 45242116,
+        "name": "Amon-Ra St. Brown",
+        "team": "DET",
+        "pos": "WR",
+        "salary": 8400,
+        "fpts": 25.2,
+        "own": 30.27
+      },
+      {
+        "slot": "WR",
+        "id": 45242134,
+        "name": "Chris Olave",
+        "team": "NO",
+        "pos": "WR",
+        "salary": 6600,
+        "fpts": 30.6,
+        "own": 4.82
+      },
+      {
+        "slot": "TE",
+        "id": 45242630,
+        "name": "Gunnar Helm",
+        "team": "TEN",
+        "pos": "TE",
+        "salary": 3000,
+        "fpts": 14.3,
+        "own": 3.22
+      },
+      {
+        "slot": "FLEX",
+        "id": 45242236,
+        "name": "Quentin Johnston",
+        "team": "LAC",
+        "pos": "WR",
+        "salary": 3600,
+        "fpts": 27.6,
+        "own": 1.37
+      },
+      {
+        "slot": "DST",
+        "id": 45242892,
+        "name": "Chargers",
+        "team": "LAC",
+        "pos": "DST",
+        "salary": 2300,
+        "fpts": 14,
+        "own": 4.67
+      }
+    ]
+  },
+  "optimal": {
+    "points": 287.58,
+    "salary": 50000,
+    "players": [
+      {
+        "slot": "QB",
+        "id": 45241780,
+        "name": "Spencer Rattler",
+        "team": "NO",
+        "pos": "QB",
+        "salary": 4600,
+        "fpts": 35.88,
+        "own": 1.22
+      },
+      {
+        "slot": "RB",
+        "id": 45241846,
+        "name": "Chuba Hubbard",
+        "team": "CAR",
+        "pos": "RB",
+        "salary": 7200,
+        "fpts": 42.5,
+        "own": 37.38
+      },
+      {
+        "slot": "RB",
+        "id": 45241980,
+        "name": "Raheim Sanders",
+        "team": "CLE",
+        "pos": "RB",
+        "salary": 4000,
+        "fpts": 25.7,
+        "own": 0.33
+      },
+      {
+        "slot": "WR",
+        "id": 45242132,
+        "name": "Drake London",
+        "team": "ATL",
+        "pos": "WR",
+        "salary": 6700,
+        "fpts": 29.6,
+        "own": 1.5
+      },
+      {
+        "slot": "WR",
+        "id": 45242134,
+        "name": "Chris Olave",
+        "team": "NO",
+        "pos": "WR",
+        "salary": 6600,
+        "fpts": 30.6,
+        "own": 4.82
+      },
+      {
+        "slot": "WR",
+        "id": 45242142,
+        "name": "Jameson Williams",
+        "team": "DET",
+        "pos": "WR",
+        "salary": 6200,
+        "fpts": 34.5,
+        "own": 14.11
+      },
+      {
+        "slot": "TE",
+        "id": 45242636,
+        "name": "Tommy Tremble",
+        "team": "CAR",
+        "pos": "TE",
+        "salary": 2900,
+        "fpts": 25.7,
+        "own": 7.7
+      },
+      {
+        "slot": "FLEX",
+        "id": 45242114,
+        "name": "Jaxon Smith-Njigba",
+        "team": "SEA",
+        "pos": "WR",
+        "salary": 9400,
+        "fpts": 45.1,
+        "own": 9.12
+      },
+      {
+        "slot": "DST",
+        "id": 45242890,
+        "name": "Colts",
+        "team": "IND",
+        "pos": "DST",
+        "salary": 2400,
+        "fpts": 18,
+        "own": 6.98
+      }
+    ],
+    "assumedZero": 262
+  },
+  "paper": {
+    "variant": "stack",
+    "lineup": 4,
+    "finish": 66158,
+    "pctile": 44.34,
+    "points": 134.74,
+    "salary": 49800,
+    "players": [
+      {
+        "slot": "QB",
+        "id": 45241757,
+        "name": "Jared Goff",
+        "team": "DET",
+        "pos": "QB",
+        "salary": 6600,
+        "fpts": 25.84,
+        "own": 17.07
+      },
+      {
+        "slot": "RB",
+        "id": 45241846,
+        "name": "Chuba Hubbard",
+        "team": "CAR",
+        "pos": "RB",
+        "salary": 7200,
+        "fpts": 42.5,
+        "own": 37.38
+      },
+      {
+        "slot": "RB",
+        "id": 45241910,
+        "name": "Dylan Sampson",
+        "team": "CLE",
+        "pos": "RB",
+        "salary": 4900,
+        "fpts": 16.1,
+        "own": 12.23
+      },
+      {
+        "slot": "WR",
+        "id": 45242116,
+        "name": "Amon-Ra St. Brown",
+        "team": "DET",
+        "pos": "WR",
+        "salary": 8400,
+        "fpts": 25.2,
+        "own": 30.27
+      },
+      {
+        "slot": "WR",
+        "id": 45242128,
+        "name": "DeVonta Smith",
+        "team": "PHI",
+        "pos": "WR",
+        "salary": 6900,
+        "fpts": 0,
+        "own": 16.18
+      },
+      {
+        "slot": "WR",
+        "id": 45242278,
+        "name": "Xavier Restrepo",
+        "team": "TEN",
+        "pos": "WR",
+        "salary": 3200,
+        "fpts": 5.9,
+        "own": 14.6
+      },
+      {
+        "slot": "TE",
+        "id": 45242590,
+        "name": "Sam LaPorta",
+        "team": "DET",
+        "pos": "TE",
+        "salary": 4700,
+        "fpts": 5.8,
+        "own": 16.34
+      },
+      {
+        "slot": "FLEX",
+        "id": 45241918,
+        "name": "Sione Vaki",
+        "team": "DET",
+        "pos": "RB",
+        "salary": 4700,
+        "fpts": 6.4,
+        "own": 40.35
+      },
+      {
+        "slot": "DST",
+        "id": 45242878,
+        "name": "Browns",
+        "team": "CLE",
+        "pos": "DST",
+        "salary": 3200,
+        "fpts": 7,
+        "own": 12.71
+      }
+    ],
+    "money": {
+      "fee": 5,
+      "one": {
+        "won": 0,
+        "net": -5
+      },
+      "oneDefaults": {
+        "won": 0,
+        "net": -5
+      },
+      "portfolio": {
+        "n": 20,
+        "won": 0,
+        "net": -100,
+        "cashed": 0
+      }
+    }
+  },
+  "observationOnly": false,
+  "stacks": {
+    "winner": {
+      "teams": {
+        "LAC": 2,
+        "NO": 2,
+        "CAR": 1,
+        "CLE": 1,
+        "DET": 1,
+        "SEA": 1,
+        "TEN": 1
+      },
+      "games": {
+        "NO@CAR": 3,
+        "LAC@LV": 2,
+        "TEN@DET": 2,
+        "ATL@CLE": 1,
+        "NYG@SEA": 1
+      },
+      "nGames": 5,
+      "qb": {
+        "team": "NO",
+        "catchers": 1,
+        "bringBack": 1
+      },
+      "rbDst": [],
+      "summary": [
+        "QB NO + 1 · bring-back 1",
+        "LAC 2 · NO 2",
+        "5 games"
+      ]
+    },
+    "optimal": {
+      "teams": {
+        "CAR": 2,
+        "NO": 2,
+        "ATL": 1,
+        "CLE": 1,
+        "DET": 1,
+        "IND": 1,
+        "SEA": 1
+      },
+      "games": {
+        "NO@CAR": 4,
+        "ATL@CLE": 2,
+        "IND@PHI": 1,
+        "NYG@SEA": 1,
+        "TEN@DET": 1
+      },
+      "nGames": 5,
+      "qb": {
+        "team": "NO",
+        "catchers": 1,
+        "bringBack": 2
+      },
+      "rbDst": [],
+      "summary": [
+        "QB NO + 1 · bring-back 2",
+        "CAR 2 · NO 2",
+        "5 games"
+      ]
+    },
+    "paper": {
+      "teams": {
+        "DET": 4,
+        "CLE": 2,
+        "CAR": 1,
+        "PHI": 1,
+        "TEN": 1
+      },
+      "games": {
+        "TEN@DET": 5,
+        "ATL@CLE": 2,
+        "IND@PHI": 1,
+        "NO@CAR": 1
+      },
+      "nGames": 4,
+      "qb": {
+        "team": "DET",
+        "catchers": 2,
+        "bringBack": 1
+      },
+      "rbDst": [
+        "CLE"
+      ],
+      "summary": [
+        "QB DET + 2 · bring-back 1",
+        "RB+DST CLE",
+        "DET 4 · CLE 2",
+        "4 games"
+      ]
+    }
+  }
+}
