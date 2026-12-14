@@ -2,6 +2,55 @@
  "sport": "nhl",
  "slates": [
   {
+   "slate": "158131",
+   "date": "2026-12-13",
+   "label": "NHL $10K Overload [$2K to 1st]",
+   "entries": 588,
+   "source": "live",
+   "model": "v4",
+   "predictedAt": "2026-12-13T22:00:36+00:00",
+   "lockAt": "2026-12-13T23:00:00+00:00",
+   "minutesBeforeLock": 59,
+   "n": 161,
+   "mae": 2.184,
+   "mae5": 4.772,
+   "chalkMae": 8.271,
+   "spearman": 0.9029,
+   "top10": 0.7,
+   "chalk": {
+    "n": 12,
+    "caught": 9
+   },
+   "falseChalk": 1,
+   "misses": [
+    {
+     "name": "Auston Matthews",
+     "pos": "C",
+     "team": "TOR",
+     "pred": 22.16,
+     "actual": 41.5
+    },
+    {
+     "name": "Luca Del Bel Belluz",
+     "pos": "C",
+     "team": "CBJ",
+     "pred": 21.91,
+     "actual": 5.27
+    },
+    {
+     "name": "Dylan Garand",
+     "pos": "G",
+     "team": "NYR",
+     "pred": 12.81,
+     "actual": 27.89
+    }
+   ],
+   "evenSplit": {
+    "mae": 6.67,
+    "chalkMae": 22.611
+   }
+  },
+  {
    "slate": "158122",
    "date": "2026-12-12",
    "label": "NHL $35K Overload [$10K to 1st]",
@@ -2699,18 +2748,18 @@
  ],
  "recent": {
   "slates": 10,
-  "n": 3439,
-  "mae": 1.104,
-  "mae5": 3.81,
-  "chalkMae": 7.081,
+  "n": 2990,
+  "mae": 1.251,
+  "mae5": 3.975,
+  "chalkMae": 7.249,
   "chalk": {
-   "n": 73,
-   "caught": 57
+   "n": 85,
+   "caught": 66
   },
-  "falseChalk": 0,
+  "falseChalk": 1,
   "evenSplit": {
-   "mae": 3.091,
-   "chalkMae": 21.409
+   "mae": 3.535,
+   "chalkMae": 21.579
   }
  }
 }
