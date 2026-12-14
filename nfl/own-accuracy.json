@@ -2,6 +2,55 @@
  "sport": "nfl",
  "slates": [
   {
+   "slate": "157848",
+   "date": "2026-12-13",
+   "label": "NFL $500K Flea Flicker [$100K to 1st]",
+   "entries": 118906,
+   "source": "live",
+   "model": "v3",
+   "predictedAt": "2026-12-13T17:30:52+00:00",
+   "lockAt": "2026-12-13T18:00:00+00:00",
+   "minutesBeforeLock": 29,
+   "n": 507,
+   "mae": 0.941,
+   "mae5": 4.558,
+   "chalkMae": 16.498,
+   "spearman": 0.8878,
+   "top10": 0.7,
+   "chalk": {
+    "n": 6,
+    "caught": 3
+   },
+   "falseChalk": 0,
+   "misses": [
+    {
+     "name": "Kyle Monangai",
+     "pos": "RB",
+     "team": "CHI",
+     "pred": 14.33,
+     "actual": 37.95
+    },
+    {
+     "name": "Carnell Tate",
+     "pos": "WR",
+     "team": "TEN",
+     "pred": 13.3,
+     "actual": 35.69
+    },
+    {
+     "name": "Amon-Ra St. Brown",
+     "pos": "WR",
+     "team": "DET",
+     "pred": 8.67,
+     "actual": 30.27
+    }
+   ],
+   "evenSplit": {
+    "mae": 2.57,
+    "chalkMae": 32.155
+   }
+  },
+  {
    "slate": "157298",
    "date": "2026-12-06",
    "label": "NFL $500K Play-Action [20 Entry Max]",
@@ -395,19 +444,19 @@
   }
  ],
  "recent": {
-  "slates": 8,
-  "n": 3473,
-  "mae": 1.016,
-  "mae5": 4.517,
-  "chalkMae": 11.867,
+  "slates": 9,
+  "n": 3980,
+  "mae": 1.006,
+  "mae5": 4.521,
+  "chalkMae": 12.224,
   "chalk": {
-   "n": 72,
-   "caught": 41
+   "n": 78,
+   "caught": 44
   },
   "falseChalk": 1,
   "evenSplit": {
-   "mae": 2.905,
-   "chalkMae": 26.649
+   "mae": 2.862,
+   "chalkMae": 27.072
   }
  }
 }
