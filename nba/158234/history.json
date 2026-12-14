@@ -1,0 +1,357 @@
+{
+  "sport": "nba",
+  "slate": "158234",
+  "date": "2026-12-13",
+  "contest": {
+    "id": 198750408,
+    "label": "NBA $40K Fadeaway [$10K to 1st]",
+    "entries": 2231
+  },
+  "generatedAt": "2026-12-14T09:40:17.345Z",
+  "winner": {
+    "rank": 1,
+    "entrant": "598923f3bb76447d",
+    "points": 351.25,
+    "salary": 49900,
+    "players": [
+      {
+        "slot": "PG",
+        "id": 45313914,
+        "name": "Amen Thompson",
+        "team": "HOU",
+        "pos": "PG",
+        "salary": 7100,
+        "fpts": 44.25,
+        "own": 10.4
+      },
+      {
+        "slot": "SG",
+        "id": 45314147,
+        "name": "Braden Smith",
+        "team": "IND",
+        "pos": "PG",
+        "salary": 3400,
+        "fpts": 10.75,
+        "own": 14.12
+      },
+      {
+        "slot": "SF",
+        "id": 45314081,
+        "name": "Isaac Okoro",
+        "team": "CHI",
+        "pos": "SG",
+        "salary": 3900,
+        "fpts": 30.75,
+        "own": 2.96
+      },
+      {
+        "slot": "PF",
+        "id": 45313992,
+        "name": "John Collins",
+        "team": "DET",
+        "pos": "PF",
+        "salary": 5500,
+        "fpts": 41.75,
+        "own": 13.09
+      },
+      {
+        "slot": "C",
+        "id": 45313951,
+        "name": "Ivica Zubac",
+        "team": "IND",
+        "pos": "C",
+        "salary": 6200,
+        "fpts": 53.5,
+        "own": 22.59
+      },
+      {
+        "slot": "G",
+        "id": 45313923,
+        "name": "Brandon Ingram",
+        "team": "LAC",
+        "pos": "SG",
+        "salary": 6900,
+        "fpts": 39.5,
+        "own": 38.69
+      },
+      {
+        "slot": "F",
+        "id": 45314017,
+        "name": "Derik Queen",
+        "team": "NOP",
+        "pos": "PF",
+        "salary": 4900,
+        "fpts": 40.5,
+        "own": 19.28
+      },
+      {
+        "slot": "UTIL",
+        "id": 45313872,
+        "name": "Victor Wembanyama",
+        "team": "SAS",
+        "pos": "C",
+        "salary": 12000,
+        "fpts": 90.25,
+        "own": 24.47
+      }
+    ]
+  },
+  "optimal": {
+    "points": 394.75,
+    "salary": 49500,
+    "players": [
+      {
+        "slot": "PG",
+        "id": 45314275,
+        "name": "Ja'Kobi Gillespie",
+        "team": "SAS",
+        "pos": "PG",
+        "salary": 3000,
+        "fpts": 35.25,
+        "own": 0.13
+      },
+      {
+        "slot": "SG",
+        "id": 45314081,
+        "name": "Isaac Okoro",
+        "team": "CHI",
+        "pos": "SG",
+        "salary": 3900,
+        "fpts": 30.75,
+        "own": 2.96
+      },
+      {
+        "slot": "SF",
+        "id": 45314031,
+        "name": "Aaron Nesmith",
+        "team": "IND",
+        "pos": "SG",
+        "salary": 4800,
+        "fpts": 47,
+        "own": 16.95
+      },
+      {
+        "slot": "PF",
+        "id": 45313992,
+        "name": "John Collins",
+        "team": "DET",
+        "pos": "PF",
+        "salary": 5500,
+        "fpts": 41.75,
+        "own": 13.09
+      },
+      {
+        "slot": "C",
+        "id": 45313951,
+        "name": "Ivica Zubac",
+        "team": "IND",
+        "pos": "C",
+        "salary": 6200,
+        "fpts": 53.5,
+        "own": 22.59
+      },
+      {
+        "slot": "G",
+        "id": 45313881,
+        "name": "Darius Acuff Jr.",
+        "team": "SAC",
+        "pos": "PG",
+        "salary": 9200,
+        "fpts": 55.75,
+        "own": 22.9
+      },
+      {
+        "slot": "F",
+        "id": 45314017,
+        "name": "Derik Queen",
+        "team": "NOP",
+        "pos": "PF",
+        "salary": 4900,
+        "fpts": 40.5,
+        "own": 19.28
+      },
+      {
+        "slot": "UTIL",
+        "id": 45313872,
+        "name": "Victor Wembanyama",
+        "team": "SAS",
+        "pos": "C",
+        "salary": 12000,
+        "fpts": 90.25,
+        "own": 24.47
+      }
+    ],
+    "assumedZero": 52
+  },
+  "paper": {
+    "variant": "defaults",
+    "lineup": 1,
+    "finish": 2227,
+    "pctile": 0.18,
+    "points": 173.5,
+    "salary": 50000,
+    "players": [
+      {
+        "slot": "PG",
+        "id": 45313918,
+        "name": "Dylan Harper",
+        "team": "SAS",
+        "pos": "PG",
+        "salary": 7000,
+        "fpts": 0,
+        "own": 0.27
+      },
+      {
+        "slot": "SG",
+        "id": 45313923,
+        "name": "Brandon Ingram",
+        "team": "LAC",
+        "pos": "SG",
+        "salary": 6900,
+        "fpts": 39.5,
+        "own": 38.69
+      },
+      {
+        "slot": "SF",
+        "id": 45314036,
+        "name": "Kevin Huerter",
+        "team": "DET",
+        "pos": "SG",
+        "salary": 4700,
+        "fpts": 17.75,
+        "own": 13.53
+      },
+      {
+        "slot": "PF",
+        "id": 45313989,
+        "name": "Devin Vassell",
+        "team": "SAS",
+        "pos": "PF",
+        "salary": 5500,
+        "fpts": 25.75,
+        "own": 31.92
+      },
+      {
+        "slot": "C",
+        "id": 45314132,
+        "name": "Luke Kornet",
+        "team": "SAS",
+        "pos": "C",
+        "salary": 3500,
+        "fpts": 1.5,
+        "own": 3.58
+      },
+      {
+        "slot": "G",
+        "id": 45313887,
+        "name": "Stephon Castle",
+        "team": "SAS",
+        "pos": "SG",
+        "salary": 8100,
+        "fpts": 38,
+        "own": 49.4
+      },
+      {
+        "slot": "F",
+        "id": 45313932,
+        "name": "Isaiah Joe",
+        "team": "DET",
+        "pos": "SG",
+        "salary": 6400,
+        "fpts": 15.75,
+        "own": 22.64
+      },
+      {
+        "slot": "UTIL",
+        "id": 45313890,
+        "name": "Zion Williamson",
+        "team": "NOP",
+        "pos": "PF",
+        "salary": 7900,
+        "fpts": 35.25,
+        "own": 33.25
+      }
+    ],
+    "money": {
+      "fee": 18,
+      "one": {
+        "won": 0,
+        "net": -18
+      },
+      "oneDefaults": {
+        "won": 0,
+        "net": -18
+      },
+      "portfolio": {
+        "n": 20,
+        "won": 0,
+        "net": -360,
+        "cashed": 0
+      }
+    }
+  },
+  "observationOnly": false,
+  "stacks": {
+    "winner": {
+      "teams": {
+        "IND": 2,
+        "CHI": 1,
+        "DET": 1,
+        "HOU": 1,
+        "LAC": 1,
+        "NOP": 1,
+        "SAS": 1
+      },
+      "games": {
+        "DET@IND": 3,
+        "HOU@CHI": 2,
+        "LAC@SAS": 2,
+        "NOP@SAC": 1
+      },
+      "nGames": 4,
+      "summary": [
+        "IND 2",
+        "4 games"
+      ]
+    },
+    "optimal": {
+      "teams": {
+        "IND": 2,
+        "SAS": 2,
+        "CHI": 1,
+        "DET": 1,
+        "NOP": 1,
+        "SAC": 1
+      },
+      "games": {
+        "DET@IND": 3,
+        "LAC@SAS": 2,
+        "NOP@SAC": 2,
+        "HOU@CHI": 1
+      },
+      "nGames": 4,
+      "summary": [
+        "IND 2 · SAS 2",
+        "4 games"
+      ]
+    },
+    "paper": {
+      "teams": {
+        "SAS": 4,
+        "DET": 2,
+        "LAC": 1,
+        "NOP": 1
+      },
+      "games": {
+        "LAC@SAS": 5,
+        "DET@IND": 2,
+        "NOP@SAC": 1
+      },
+      "nGames": 3,
+      "summary": [
+        "SAS 4 · DET 2",
+        "3 games"
+      ]
+    }
+  }
+}
