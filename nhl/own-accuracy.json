@@ -2,6 +2,55 @@
  "sport": "nhl",
  "slates": [
   {
+   "slate": "158138",
+   "date": "2026-12-14",
+   "label": "NHL $30K Overload [$10K to 1st]",
+   "entries": 1763,
+   "source": "live",
+   "model": "v4",
+   "predictedAt": "2026-12-14T23:40:29+00:00",
+   "lockAt": "2026-12-15T00:00:00+00:00",
+   "minutesBeforeLock": 20,
+   "n": 209,
+   "mae": 2.04,
+   "mae5": 5.409,
+   "chalkMae": 10.877,
+   "spearman": 0.9226,
+   "top10": 0.4,
+   "chalk": {
+    "n": 8,
+    "caught": 7
+   },
+   "falseChalk": 2,
+   "misses": [
+    {
+     "name": "Macklin Celebrini",
+     "pos": "C",
+     "team": "SJS",
+     "pred": 26.43,
+     "actual": 45.83
+    },
+    {
+     "name": "Dmitri Simashev",
+     "pos": "D",
+     "team": "UTA",
+     "pred": 26.2,
+     "actual": 7.55
+    },
+    {
+     "name": "Travis Konecny",
+     "pos": "W",
+     "team": "PHI",
+     "pred": 23.14,
+     "actual": 7.43
+    }
+   ],
+   "evenSplit": {
+    "mae": 4.684,
+    "chalkMae": 24.827
+   }
+  },
+  {
    "slate": "158131",
    "date": "2026-12-13",
    "label": "NHL $10K Overload [$2K to 1st]",
@@ -2748,18 +2797,18 @@
  ],
  "recent": {
   "slates": 10,
-  "n": 2990,
-  "mae": 1.251,
-  "mae5": 3.975,
-  "chalkMae": 7.249,
+  "n": 2995,
+  "mae": 1.307,
+  "mae5": 4.204,
+  "chalkMae": 8.069,
   "chalk": {
-   "n": 85,
-   "caught": 66
+   "n": 81,
+   "caught": 61
   },
-  "falseChalk": 1,
+  "falseChalk": 3,
   "evenSplit": {
-   "mae": 3.535,
-   "chalkMae": 21.579
+   "mae": 3.494,
+   "chalkMae": 21.815
   }
  }
 }
