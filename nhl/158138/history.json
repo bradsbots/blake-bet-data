@@ -1,0 +1,279 @@
+{
+  "sport": "nhl",
+  "slate": "158138",
+  "date": "2026-12-14",
+  "contest": {
+    "id": 198720352,
+    "label": "NHL $30K Overload [$10K to 1st]",
+    "entries": 1763
+  },
+  "generatedAt": "2026-12-15T09:40:29.738Z",
+  "winner": {
+    "rank": 1,
+    "entrant": "170f9149db141054",
+    "points": 146.8,
+    "salary": 49700,
+    "players": [
+      {
+        "slot": "C",
+        "id": 45318775,
+        "name": "Dylan Larkin",
+        "team": "MTL",
+        "pos": "C",
+        "salary": 6000,
+        "fpts": 27.5,
+        "own": 6.64
+      },
+      {
+        "slot": "C",
+        "id": 45318791,
+        "name": "Ryan Nugent-Hopkins",
+        "team": "EDM",
+        "pos": "C",
+        "salary": 4000,
+        "fpts": 2.6,
+        "own": 12.59
+      },
+      {
+        "slot": "W",
+        "id": 45318887,
+        "name": "Will Smith",
+        "team": "SJS",
+        "pos": "W",
+        "salary": 5600,
+        "fpts": 21.5,
+        "own": 33.35
+      },
+      {
+        "slot": "W",
+        "id": 45318889,
+        "name": "Ivar Stenberg",
+        "team": "SJS",
+        "pos": "W",
+        "salary": 5500,
+        "fpts": 19.3,
+        "own": 28.47
+      },
+      {
+        "slot": "W",
+        "id": 45318945,
+        "name": "Alex Newhook",
+        "team": "MTL",
+        "pos": "W",
+        "salary": 3200,
+        "fpts": 6.3,
+        "own": 2.67
+      },
+      {
+        "slot": "D",
+        "id": 45319067,
+        "name": "Dmitri Simashev",
+        "team": "UTA",
+        "pos": "D",
+        "salary": 3900,
+        "fpts": 21.3,
+        "own": 7.55
+      },
+      {
+        "slot": "D",
+        "id": 45319073,
+        "name": "Luca Cagnoni",
+        "team": "SJS",
+        "pos": "D",
+        "salary": 3600,
+        "fpts": 14.5,
+        "own": 15.14
+      },
+      {
+        "slot": "G",
+        "id": 45319179,
+        "name": "Yaroslav Askarov",
+        "team": "SJS",
+        "pos": "G",
+        "salary": 8400,
+        "fpts": 19.3,
+        "own": 7.15
+      },
+      {
+        "slot": "UTIL",
+        "id": 45318765,
+        "name": "Macklin Celebrini",
+        "team": "SJS",
+        "pos": "C",
+        "salary": 9500,
+        "fpts": 14.5,
+        "own": 45.83
+      }
+    ]
+  },
+  "optimal": {
+    "points": 180.4,
+    "salary": 49200,
+    "players": [
+      {
+        "slot": "C",
+        "id": 45318785,
+        "name": "Sam Bennett",
+        "team": "FLA",
+        "pos": "C",
+        "salary": 4900,
+        "fpts": 13,
+        "own": 5.33
+      },
+      {
+        "slot": "C",
+        "id": 45318775,
+        "name": "Dylan Larkin",
+        "team": "MTL",
+        "pos": "C",
+        "salary": 6000,
+        "fpts": 27.5,
+        "own": 6.64
+      },
+      {
+        "slot": "W",
+        "id": 45318905,
+        "name": "Matvei Michkov",
+        "team": "PHI",
+        "pos": "W",
+        "salary": 4500,
+        "fpts": 18,
+        "own": 8
+      },
+      {
+        "slot": "W",
+        "id": 45318891,
+        "name": "Juraj Slafkovsky",
+        "team": "MTL",
+        "pos": "W",
+        "salary": 5400,
+        "fpts": 20.6,
+        "own": 11.06
+      },
+      {
+        "slot": "W",
+        "id": 45318887,
+        "name": "Will Smith",
+        "team": "SJS",
+        "pos": "W",
+        "salary": 5600,
+        "fpts": 21.5,
+        "own": 33.35
+      },
+      {
+        "slot": "D",
+        "id": 45319049,
+        "name": "Seth Jones",
+        "team": "FLA",
+        "pos": "D",
+        "salary": 5000,
+        "fpts": 19.9,
+        "own": 11.86
+      },
+      {
+        "slot": "D",
+        "id": 45319067,
+        "name": "Dmitri Simashev",
+        "team": "UTA",
+        "pos": "D",
+        "salary": 3900,
+        "fpts": 21.3,
+        "own": 7.55
+      },
+      {
+        "slot": "G",
+        "id": 45319179,
+        "name": "Yaroslav Askarov",
+        "team": "SJS",
+        "pos": "G",
+        "salary": 8400,
+        "fpts": 19.3,
+        "own": 7.15
+      },
+      {
+        "slot": "UTIL",
+        "id": 45318889,
+        "name": "Ivar Stenberg",
+        "team": "SJS",
+        "pos": "W",
+        "salary": 5500,
+        "fpts": 19.3,
+        "own": 28.47
+      }
+    ],
+    "assumedZero": 89
+  },
+  "paper": null,
+  "observationOnly": false,
+  "stacks": {
+    "winner": {
+      "teams": {
+        "SJS": 5,
+        "MTL": 2,
+        "EDM": 1,
+        "UTA": 1
+      },
+      "games": {
+        "VAN@SJS": 5,
+        "EDM@MTL": 3,
+        "UTA@COL": 1
+      },
+      "nGames": 3,
+      "lines": {
+        "SJS f1": 3,
+        "MTL f2": 2
+      },
+      "pp": {
+        "SJS pp1": 4
+      },
+      "goalie": {
+        "team": "SJS",
+        "opposing": 0
+      },
+      "summary": [
+        "SJS 5 · MTL 2",
+        "SJS f1 ×3",
+        "MTL f2 ×2",
+        "SJS pp1 ×4",
+        "G SJS",
+        "3 games"
+      ]
+    },
+    "optimal": {
+      "teams": {
+        "SJS": 3,
+        "FLA": 2,
+        "MTL": 2,
+        "PHI": 1,
+        "UTA": 1
+      },
+      "games": {
+        "FLA@PHI": 3,
+        "VAN@SJS": 3,
+        "EDM@MTL": 2,
+        "UTA@COL": 1
+      },
+      "nGames": 4,
+      "lines": {
+        "SJS f1": 2
+      },
+      "pp": {
+        "MTL pp1": 2,
+        "SJS pp1": 2
+      },
+      "goalie": {
+        "team": "SJS",
+        "opposing": 0
+      },
+      "summary": [
+        "SJS 3 · FLA 2 · MTL 2",
+        "SJS f1 ×2",
+        "MTL pp1 ×2",
+        "SJS pp1 ×2",
+        "G SJS",
+        "4 games"
+      ]
+    },
+    "paper": null
+  }
+}
