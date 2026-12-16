@@ -1,0 +1,435 @@
+{
+  "sport": "nhl",
+  "slate": "158146",
+  "date": "2026-12-15",
+  "contest": {
+    "id": 198810165,
+    "label": "NHL $50K Overload [$10K to 1st]",
+    "entries": 2941
+  },
+  "generatedAt": "2026-12-16T09:40:30.736Z",
+  "winner": {
+    "rank": 1,
+    "entrant": "1f565676c369f239",
+    "points": 179.9,
+    "salary": 49800,
+    "players": [
+      {
+        "slot": "C",
+        "id": 45337533,
+        "name": "Logan Stankoven",
+        "team": "CAR",
+        "pos": "C",
+        "salary": 6100,
+        "fpts": 29.5,
+        "own": 3.27
+      },
+      {
+        "slot": "C",
+        "id": 45337563,
+        "name": "Matty Beniers",
+        "team": "SEA",
+        "pos": "C",
+        "salary": 4600,
+        "fpts": 33,
+        "own": 2.85
+      },
+      {
+        "slot": "W",
+        "id": 45337817,
+        "name": "Jackson Blake",
+        "team": "CAR",
+        "pos": "W",
+        "salary": 6300,
+        "fpts": 33,
+        "own": 3.94
+      },
+      {
+        "slot": "W",
+        "id": 45337899,
+        "name": "Taylor Hall",
+        "team": "CAR",
+        "pos": "W",
+        "salary": 4300,
+        "fpts": 11.5,
+        "own": 2.35
+      },
+      {
+        "slot": "W",
+        "id": 45337901,
+        "name": "Jordan Eberle",
+        "team": "SEA",
+        "pos": "W",
+        "salary": 4300,
+        "fpts": 34.3,
+        "own": 1.09
+      },
+      {
+        "slot": "D",
+        "id": 45338271,
+        "name": "Zach Werenski",
+        "team": "CBJ",
+        "pos": "D",
+        "salary": 7600,
+        "fpts": 4.3,
+        "own": 2.55
+      },
+      {
+        "slot": "D",
+        "id": 45338303,
+        "name": "Shayne Gostisbehere",
+        "team": "CAR",
+        "pos": "D",
+        "salary": 5000,
+        "fpts": 4.1,
+        "own": 3.13
+      },
+      {
+        "slot": "G",
+        "id": 45338692,
+        "name": "Joel Hofer",
+        "team": "STL",
+        "pos": "G",
+        "salary": 7900,
+        "fpts": 20.2,
+        "own": 3.09
+      },
+      {
+        "slot": "UTIL",
+        "id": 45337943,
+        "name": "Kaapo Kakko",
+        "team": "SEA",
+        "pos": "W",
+        "salary": 3700,
+        "fpts": 10,
+        "own": 1.53
+      }
+    ]
+  },
+  "optimal": {
+    "points": 260.7,
+    "salary": 46100,
+    "players": [
+      {
+        "slot": "C",
+        "id": 45337533,
+        "name": "Logan Stankoven",
+        "team": "CAR",
+        "pos": "C",
+        "salary": 6100,
+        "fpts": 29.5,
+        "own": 3.27
+      },
+      {
+        "slot": "C",
+        "id": 45337563,
+        "name": "Matty Beniers",
+        "team": "SEA",
+        "pos": "C",
+        "salary": 4600,
+        "fpts": 33,
+        "own": 2.85
+      },
+      {
+        "slot": "W",
+        "id": 45337817,
+        "name": "Jackson Blake",
+        "team": "CAR",
+        "pos": "W",
+        "salary": 6300,
+        "fpts": 33,
+        "own": 3.94
+      },
+      {
+        "slot": "W",
+        "id": 45337837,
+        "name": "Alexis Lafreniere",
+        "team": "NYR",
+        "pos": "W",
+        "salary": 5700,
+        "fpts": 30.9,
+        "own": 0.58
+      },
+      {
+        "slot": "W",
+        "id": 45337901,
+        "name": "Jordan Eberle",
+        "team": "SEA",
+        "pos": "W",
+        "salary": 4300,
+        "fpts": 34.3,
+        "own": 1.09
+      },
+      {
+        "slot": "D",
+        "id": 45338371,
+        "name": "Conor Timmins",
+        "team": "BUF",
+        "pos": "D",
+        "salary": 3300,
+        "fpts": 18.6,
+        "own": 0.03
+      },
+      {
+        "slot": "D",
+        "id": 45338325,
+        "name": "Vince Dunn",
+        "team": "SEA",
+        "pos": "D",
+        "salary": 4300,
+        "fpts": 19.9,
+        "own": 1.53
+      },
+      {
+        "slot": "G",
+        "id": 45338700,
+        "name": "Michal Postava",
+        "team": "DET",
+        "pos": "G",
+        "salary": 7800,
+        "fpts": 31,
+        "own": 1.22
+      },
+      {
+        "slot": "UTIL",
+        "id": 45337597,
+        "name": "Ryan Hartman",
+        "team": "MIN",
+        "pos": "C",
+        "salary": 3700,
+        "fpts": 30.5,
+        "own": 9.52
+      }
+    ],
+    "assumedZero": 254
+  },
+  "paper": {
+    "variant": "stack",
+    "lineup": 4,
+    "finish": 2912,
+    "pctile": 0.99,
+    "points": 32.6,
+    "salary": 49900,
+    "players": [
+      {
+        "slot": "C",
+        "id": 45337509,
+        "name": "Jack Hughes",
+        "team": "NJD",
+        "pos": "C",
+        "salary": 9200,
+        "fpts": 5.8,
+        "own": 15.98
+      },
+      {
+        "slot": "C",
+        "id": 45337595,
+        "name": "Morgan Frost",
+        "team": "CGY",
+        "pos": "C",
+        "salary": 3700,
+        "fpts": 2.8,
+        "own": 5.88
+      },
+      {
+        "slot": "W",
+        "id": 45337799,
+        "name": "Timo Meier",
+        "team": "NJD",
+        "pos": "W",
+        "salary": 6900,
+        "fpts": 0,
+        "own": 12.24
+      },
+      {
+        "slot": "W",
+        "id": 45337893,
+        "name": "Matt Coronato",
+        "team": "CGY",
+        "pos": "W",
+        "salary": 4400,
+        "fpts": 3,
+        "own": 6.73
+      },
+      {
+        "slot": "W",
+        "id": 45337973,
+        "name": "Matvei Gridin",
+        "team": "CGY",
+        "pos": "W",
+        "salary": 3400,
+        "fpts": 9.3,
+        "own": 4.48
+      },
+      {
+        "slot": "D",
+        "id": 45338377,
+        "name": "Jonas Siegenthaler",
+        "team": "NJD",
+        "pos": "D",
+        "salary": 3200,
+        "fpts": 2.6,
+        "own": 1.9
+      },
+      {
+        "slot": "D",
+        "id": 45338275,
+        "name": "Roman Josi",
+        "team": "NSH",
+        "pos": "D",
+        "salary": 7000,
+        "fpts": 13.1,
+        "own": 11.62
+      },
+      {
+        "slot": "G",
+        "id": 45338681,
+        "name": "Juuse Saros",
+        "team": "NSH",
+        "pos": "G",
+        "salary": 8300,
+        "fpts": -10.5,
+        "own": 2.89
+      },
+      {
+        "slot": "UTIL",
+        "id": 45337937,
+        "name": "Mavrik Bourque",
+        "team": "NSH",
+        "pos": "W",
+        "salary": 3800,
+        "fpts": 6.5,
+        "own": 9.31
+      }
+    ],
+    "money": {
+      "fee": 20,
+      "one": {
+        "won": 0,
+        "net": -20
+      },
+      "oneDefaults": {
+        "won": 0,
+        "net": -20
+      },
+      "portfolio": {
+        "n": 20,
+        "won": 145,
+        "net": -255,
+        "cashed": 4
+      }
+    }
+  },
+  "observationOnly": false,
+  "stacks": {
+    "winner": {
+      "teams": {
+        "CAR": 4,
+        "SEA": 3,
+        "CBJ": 1,
+        "STL": 1
+      },
+      "games": {
+        "CAR@CBJ": 5,
+        "SEA@NSH": 3,
+        "WPG@STL": 1
+      },
+      "nGames": 3,
+      "lines": {
+        "CAR f2": 3,
+        "SEA f1": 3
+      },
+      "pp": {
+        "CAR pp1": 2,
+        "CAR pp2": 2,
+        "SEA pp1": 2
+      },
+      "goalie": {
+        "team": "STL",
+        "opposing": 0
+      },
+      "summary": [
+        "CAR 4 · SEA 3",
+        "CAR f2 ×3",
+        "SEA f1 ×3",
+        "CAR pp1 ×2",
+        "CAR pp2 ×2",
+        "SEA pp1 ×2",
+        "G STL",
+        "3 games"
+      ]
+    },
+    "optimal": {
+      "teams": {
+        "SEA": 3,
+        "CAR": 2,
+        "BUF": 1,
+        "DET": 1,
+        "MIN": 1,
+        "NYR": 1
+      },
+      "games": {
+        "SEA@NSH": 3,
+        "CAR@CBJ": 2,
+        "CGY@BUF": 1,
+        "LAK@DET": 1,
+        "NYR@NJD": 1,
+        "TOR@MIN": 1
+      },
+      "nGames": 6,
+      "lines": {
+        "CAR f2": 2,
+        "SEA f1": 2
+      },
+      "pp": {
+        "SEA pp2": 2
+      },
+      "goalie": {
+        "team": "DET",
+        "opposing": 0
+      },
+      "summary": [
+        "SEA 3 · CAR 2",
+        "CAR f2 ×2",
+        "SEA f1 ×2",
+        "SEA pp2 ×2",
+        "G DET",
+        "6 games"
+      ]
+    },
+    "paper": {
+      "teams": {
+        "CGY": 3,
+        "NJD": 3,
+        "NSH": 3
+      },
+      "games": {
+        "CGY@BUF": 3,
+        "NYR@NJD": 3,
+        "SEA@NSH": 3
+      },
+      "nGames": 3,
+      "lines": {
+        "CGY f1": 2,
+        "NJD f1": 2
+      },
+      "pp": {
+        "CGY pp1": 3,
+        "NJD pp1": 2
+      },
+      "goalie": {
+        "team": "NSH",
+        "opposing": 0
+      },
+      "summary": [
+        "CGY 3 · NJD 3 · NSH 3",
+        "CGY f1 ×2",
+        "NJD f1 ×2",
+        "CGY pp1 ×3",
+        "NJD pp1 ×2",
+        "G NSH",
+        "3 games"
+      ]
+    }
+  }
+}
