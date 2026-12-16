@@ -2,6 +2,55 @@
  "sport": "nba",
  "slates": [
   {
+   "slate": "158260",
+   "date": "2026-12-15",
+   "label": "NBA $300K Shootaround [$100K to 1st]",
+   "entries": 17647,
+   "source": "live",
+   "model": "v5",
+   "predictedAt": "2026-12-16T00:00:44+00:00",
+   "lockAt": "2026-12-16T01:00:00+00:00",
+   "minutesBeforeLock": 59,
+   "n": 58,
+   "mae": 5.377,
+   "mae5": 7.663,
+   "chalkMae": 8.162,
+   "spearman": 0.8752,
+   "top10": 0.7,
+   "chalk": {
+    "n": 18,
+    "caught": 15
+   },
+   "falseChalk": 0,
+   "misses": [
+    {
+     "name": "Carter Bryant",
+     "pos": "ALL",
+     "team": "SAS",
+     "pred": 3.43,
+     "actual": 32.52
+    },
+    {
+     "name": "Jamal Murray",
+     "pos": "ALL",
+     "team": "DEN",
+     "pred": 48.67,
+     "actual": 31.77
+    },
+    {
+     "name": "Donovan Mitchell",
+     "pos": "ALL",
+     "team": "CLE",
+     "pred": 35.81,
+     "actual": 19.56
+    }
+   ],
+   "evenSplit": {
+    "mae": 12.815,
+    "chalkMae": 19.48
+   }
+  },
+  {
    "slate": "158247",
    "date": "2026-12-14",
    "label": "NBA $200K Fadeaway [$50K to 1st]",
@@ -2062,18 +2111,18 @@
  ],
  "recent": {
   "slates": 10,
-  "n": 1273,
-  "mae": 2.819,
-  "mae5": 6.439,
-  "chalkMae": 9.907,
+  "n": 1245,
+  "mae": 2.901,
+  "mae5": 6.586,
+  "chalkMae": 10.082,
   "chalk": {
-   "n": 150,
-   "caught": 117
+   "n": 149,
+   "caught": 114
   },
   "falseChalk": 2,
   "evenSplit": {
-   "mae": 7.464,
-   "chalkMae": 24.52
+   "mae": 7.523,
+   "chalkMae": 24.442
   }
  }
 }
