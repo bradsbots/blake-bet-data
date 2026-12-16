@@ -1,0 +1,346 @@
+{
+  "sport": "nba",
+  "slate": "158260",
+  "date": "2026-12-15",
+  "contest": {
+    "id": 198821701,
+    "label": "NBA $300K Shootaround [$100K to 1st]",
+    "entries": 17647
+  },
+  "generatedAt": "2026-12-16T09:40:17.736Z",
+  "winner": {
+    "rank": 1,
+    "entrant": "2b7a473e3b7ad997",
+    "points": 290,
+    "salary": 49900,
+    "players": [
+      {
+        "slot": "PG",
+        "id": 45336703,
+        "name": "James Harden",
+        "team": "CLE",
+        "pos": "PG",
+        "salary": 7300,
+        "fpts": 44.25,
+        "own": 21.06
+      },
+      {
+        "slot": "SG",
+        "id": 45336694,
+        "name": "Stephon Castle",
+        "team": "SAS",
+        "pos": "SG",
+        "salary": 8400,
+        "fpts": 56,
+        "own": 19.55
+      },
+      {
+        "slot": "SF",
+        "id": 45336762,
+        "name": "Cameron Johnson",
+        "team": "DEN",
+        "pos": "SG",
+        "salary": 4700,
+        "fpts": 20.25,
+        "own": 21.1
+      },
+      {
+        "slot": "PF",
+        "id": 45336780,
+        "name": "Tobias Harris",
+        "team": "SAS",
+        "pos": "PF",
+        "salary": 4100,
+        "fpts": 25.5,
+        "own": 13.64
+      },
+      {
+        "slot": "C",
+        "id": 45336686,
+        "name": "Victor Wembanyama",
+        "team": "SAS",
+        "pos": "C",
+        "salary": 11700,
+        "fpts": 61.5,
+        "own": 65.49
+      },
+      {
+        "slot": "G",
+        "id": 45336822,
+        "name": "Julian Strawther",
+        "team": "DEN",
+        "pos": "SG",
+        "salary": 3300,
+        "fpts": 19.75,
+        "own": 33.04
+      },
+      {
+        "slot": "F",
+        "id": 45336793,
+        "name": "DeMar DeRozan",
+        "team": "DEN",
+        "pos": "SG",
+        "salary": 3900,
+        "fpts": 24.5,
+        "own": 17.48
+      },
+      {
+        "slot": "UTIL",
+        "id": 45336717,
+        "name": "Ja Morant",
+        "team": "POR",
+        "pos": "PG",
+        "salary": 6500,
+        "fpts": 38.25,
+        "own": 52.03
+      }
+    ]
+  },
+  "optimal": {
+    "points": 297,
+    "salary": 49100,
+    "players": [
+      {
+        "slot": "PG",
+        "id": 45336703,
+        "name": "James Harden",
+        "team": "CLE",
+        "pos": "PG",
+        "salary": 7300,
+        "fpts": 44.25,
+        "own": 21.06
+      },
+      {
+        "slot": "SG",
+        "id": 45336697,
+        "name": "Donovan Mitchell",
+        "team": "CLE",
+        "pos": "SG",
+        "salary": 8300,
+        "fpts": 48,
+        "own": 19.56
+      },
+      {
+        "slot": "SF",
+        "id": 45336793,
+        "name": "DeMar DeRozan",
+        "team": "DEN",
+        "pos": "SG",
+        "salary": 3900,
+        "fpts": 24.5,
+        "own": 17.48
+      },
+      {
+        "slot": "PF",
+        "id": 45336780,
+        "name": "Tobias Harris",
+        "team": "SAS",
+        "pos": "PF",
+        "salary": 4100,
+        "fpts": 25.5,
+        "own": 13.64
+      },
+      {
+        "slot": "C",
+        "id": 45336732,
+        "name": "Jarrett Allen",
+        "team": "CLE",
+        "pos": "C",
+        "salary": 5800,
+        "fpts": 35.5,
+        "own": 11
+      },
+      {
+        "slot": "G",
+        "id": 45336694,
+        "name": "Stephon Castle",
+        "team": "SAS",
+        "pos": "SG",
+        "salary": 8400,
+        "fpts": 56,
+        "own": 19.55
+      },
+      {
+        "slot": "F",
+        "id": 45336758,
+        "name": "Aaron Gordon",
+        "team": "DEN",
+        "pos": "PF",
+        "salary": 4800,
+        "fpts": 25,
+        "own": 15.14
+      },
+      {
+        "slot": "UTIL",
+        "id": 45336717,
+        "name": "Ja Morant",
+        "team": "POR",
+        "pos": "PG",
+        "salary": 6500,
+        "fpts": 38.25,
+        "own": 52.03
+      }
+    ],
+    "assumedZero": 11
+  },
+  "paper": {
+    "variant": "defaults",
+    "lineup": 1,
+    "finish": 10349,
+    "pctile": 40.8,
+    "points": 227.25,
+    "salary": 49900,
+    "players": [
+      {
+        "slot": "PG",
+        "id": 45336745,
+        "name": "Scoot Henderson",
+        "team": "POR",
+        "pos": "PG",
+        "salary": 5100,
+        "fpts": 22.5,
+        "own": 31.78
+      },
+      {
+        "slot": "SG",
+        "id": 45336822,
+        "name": "Julian Strawther",
+        "team": "DEN",
+        "pos": "SG",
+        "salary": 3300,
+        "fpts": 19.75,
+        "own": 33.04
+      },
+      {
+        "slot": "SF",
+        "id": 45336753,
+        "name": "Julian Champagnie",
+        "team": "SAS",
+        "pos": "SG",
+        "salary": 4900,
+        "fpts": 14.5,
+        "own": 38.95
+      },
+      {
+        "slot": "PF",
+        "id": 45336734,
+        "name": "Devin Vassell",
+        "team": "SAS",
+        "pos": "PF",
+        "salary": 5500,
+        "fpts": 21.5,
+        "own": 45.37
+      },
+      {
+        "slot": "C",
+        "id": 45336686,
+        "name": "Victor Wembanyama",
+        "team": "SAS",
+        "pos": "C",
+        "salary": 11700,
+        "fpts": 61.5,
+        "own": 65.49
+      },
+      {
+        "slot": "G",
+        "id": 45336717,
+        "name": "Ja Morant",
+        "team": "POR",
+        "pos": "PG",
+        "salary": 6500,
+        "fpts": 38.25,
+        "own": 52.03
+      },
+      {
+        "slot": "F",
+        "id": 45336762,
+        "name": "Cameron Johnson",
+        "team": "DEN",
+        "pos": "SG",
+        "salary": 4700,
+        "fpts": 20.25,
+        "own": 21.1
+      },
+      {
+        "slot": "UTIL",
+        "id": 45336700,
+        "name": "Jamal Murray",
+        "team": "DEN",
+        "pos": "PG",
+        "salary": 8200,
+        "fpts": 29,
+        "own": 31.77
+      }
+    ],
+    "money": {
+      "fee": 20,
+      "one": {
+        "won": 0,
+        "net": -20
+      },
+      "oneDefaults": {
+        "won": 0,
+        "net": -20
+      },
+      "portfolio": {
+        "n": 20,
+        "won": 190.84,
+        "net": -209.16,
+        "cashed": 7
+      }
+    }
+  },
+  "observationOnly": true,
+  "stacks": {
+    "winner": {
+      "teams": {
+        "DEN": 3,
+        "SAS": 3,
+        "CLE": 1,
+        "POR": 1
+      },
+      "games": {
+        "DEN@POR": 4,
+        "SAS@CLE": 4
+      },
+      "nGames": 2,
+      "summary": [
+        "DEN 3 · SAS 3",
+        "2 games"
+      ]
+    },
+    "optimal": {
+      "teams": {
+        "CLE": 3,
+        "DEN": 2,
+        "SAS": 2,
+        "POR": 1
+      },
+      "games": {
+        "SAS@CLE": 5,
+        "DEN@POR": 3
+      },
+      "nGames": 2,
+      "summary": [
+        "CLE 3 · DEN 2 · SAS 2",
+        "2 games"
+      ]
+    },
+    "paper": {
+      "teams": {
+        "DEN": 3,
+        "SAS": 3,
+        "POR": 2
+      },
+      "games": {
+        "DEN@POR": 5,
+        "SAS@CLE": 3
+      },
+      "nGames": 2,
+      "summary": [
+        "DEN 3 · SAS 3 · POR 2",
+        "2 games"
+      ]
+    }
+  }
+}
