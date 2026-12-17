@@ -1,0 +1,361 @@
+{
+  "sport": "nba",
+  "slate": "158376",
+  "date": "2026-12-16",
+  "contest": {
+    "id": 198863468,
+    "label": "NBA $300K Zone Special [$100K to 1st]",
+    "entries": 64542
+  },
+  "generatedAt": "2026-12-17T09:40:21.485Z",
+  "winner": {
+    "rank": 1,
+    "entrant": "ea05839fdae0b867",
+    "points": 349.25,
+    "salary": 50000,
+    "players": [
+      {
+        "slot": "PG",
+        "id": 45354068,
+        "name": "Mike Conley",
+        "team": "BOS",
+        "pos": "PG",
+        "salary": 3400,
+        "fpts": 31.5,
+        "own": 0.16
+      },
+      {
+        "slot": "SG",
+        "id": 45353749,
+        "name": "Baylor Scheierman",
+        "team": "BOS",
+        "pos": "SG",
+        "salary": 4400,
+        "fpts": 27.25,
+        "own": 14.96
+      },
+      {
+        "slot": "SF",
+        "id": 45353241,
+        "name": "Jayson Tatum",
+        "team": "BOS",
+        "pos": "SF",
+        "salary": 10000,
+        "fpts": 56.75,
+        "own": 19.9
+      },
+      {
+        "slot": "PF",
+        "id": 45353261,
+        "name": "Anthony Davis",
+        "team": "WAS",
+        "pos": "PF",
+        "salary": 9100,
+        "fpts": 64.25,
+        "own": 2.98
+      },
+      {
+        "slot": "C",
+        "id": 45353591,
+        "name": "Neemias Queta",
+        "team": "BOS",
+        "pos": "C",
+        "salary": 5400,
+        "fpts": 53.75,
+        "own": 2.7
+      },
+      {
+        "slot": "G",
+        "id": 45353415,
+        "name": "Cam Spencer",
+        "team": "MEM",
+        "pos": "PG",
+        "salary": 6600,
+        "fpts": 49.5,
+        "own": 20.76
+      },
+      {
+        "slot": "F",
+        "id": 45353500,
+        "name": "Aday Mara",
+        "team": "OKC",
+        "pos": "PF",
+        "salary": 6000,
+        "fpts": 47,
+        "own": 26.91
+      },
+      {
+        "slot": "UTIL",
+        "id": 45353637,
+        "name": "Derik Queen",
+        "team": "NOP",
+        "pos": "PF",
+        "salary": 5100,
+        "fpts": 19.25,
+        "own": 10.1
+      }
+    ]
+  },
+  "optimal": {
+    "points": 395.75,
+    "salary": 49800,
+    "players": [
+      {
+        "slot": "PG",
+        "id": 45354068,
+        "name": "Mike Conley",
+        "team": "BOS",
+        "pos": "PG",
+        "salary": 3400,
+        "fpts": 31.5,
+        "own": 0.16
+      },
+      {
+        "slot": "SG",
+        "id": 45353380,
+        "name": "Brandon Miller",
+        "team": "CHA",
+        "pos": "SG",
+        "salary": 6900,
+        "fpts": 52.25,
+        "own": 4.7
+      },
+      {
+        "slot": "SF",
+        "id": 45353647,
+        "name": "Kelly Oubre Jr.",
+        "team": "IND",
+        "pos": "SG",
+        "salary": 5100,
+        "fpts": 41,
+        "own": 1.92
+      },
+      {
+        "slot": "PF",
+        "id": 45353261,
+        "name": "Anthony Davis",
+        "team": "WAS",
+        "pos": "PF",
+        "salary": 9100,
+        "fpts": 64.25,
+        "own": 2.98
+      },
+      {
+        "slot": "C",
+        "id": 45353591,
+        "name": "Neemias Queta",
+        "team": "BOS",
+        "pos": "C",
+        "salary": 5400,
+        "fpts": 53.75,
+        "own": 2.7
+      },
+      {
+        "slot": "G",
+        "id": 45353236,
+        "name": "Cooper Flagg",
+        "team": "DAL",
+        "pos": "PG",
+        "salary": 10200,
+        "fpts": 73.75,
+        "own": 14.51
+      },
+      {
+        "slot": "F",
+        "id": 45353944,
+        "name": "Morez Johnson",
+        "team": "DAL",
+        "pos": "PF",
+        "salary": 3700,
+        "fpts": 32.25,
+        "own": 3.81
+      },
+      {
+        "slot": "UTIL",
+        "id": 45353500,
+        "name": "Aday Mara",
+        "team": "OKC",
+        "pos": "PF",
+        "salary": 6000,
+        "fpts": 47,
+        "own": 26.91
+      }
+    ],
+    "assumedZero": 90
+  },
+  "paper": {
+    "variant": "defaults",
+    "lineup": 1,
+    "finish": 35189,
+    "pctile": 45.17,
+    "points": 221.75,
+    "salary": 50000,
+    "players": [
+      {
+        "slot": "PG",
+        "id": 45353431,
+        "name": "Coby White",
+        "team": "CHA",
+        "pos": "PG",
+        "salary": 6500,
+        "fpts": 30.25,
+        "own": 13.17
+      },
+      {
+        "slot": "SG",
+        "id": 45353575,
+        "name": "Payton Pritchard",
+        "team": "BOS",
+        "pos": "PG",
+        "salary": 5500,
+        "fpts": 0,
+        "own": 43.85
+      },
+      {
+        "slot": "SF",
+        "id": 45353385,
+        "name": "Desmond Bane",
+        "team": "ORL",
+        "pos": "SG",
+        "salary": 6800,
+        "fpts": 32.75,
+        "own": 11.63
+      },
+      {
+        "slot": "PF",
+        "id": 45353690,
+        "name": "Tristan da Silva",
+        "team": "ORL",
+        "pos": "SF",
+        "salary": 4800,
+        "fpts": 8.25,
+        "own": 22.54
+      },
+      {
+        "slot": "C",
+        "id": 45353272,
+        "name": "Karl-Anthony Towns",
+        "team": "NYK",
+        "pos": "C",
+        "salary": 8700,
+        "fpts": 38.75,
+        "own": 19.08
+      },
+      {
+        "slot": "G",
+        "id": 45353415,
+        "name": "Cam Spencer",
+        "team": "MEM",
+        "pos": "PG",
+        "salary": 6600,
+        "fpts": 49.5,
+        "own": 20.76
+      },
+      {
+        "slot": "F",
+        "id": 45353958,
+        "name": "Caris LeVert",
+        "team": "MIL",
+        "pos": "PG",
+        "salary": 3700,
+        "fpts": 15.75,
+        "own": 1.08
+      },
+      {
+        "slot": "UTIL",
+        "id": 45353341,
+        "name": "Cedric Coward",
+        "team": "MEM",
+        "pos": "SG",
+        "salary": 7400,
+        "fpts": 46.5,
+        "own": 33.55
+      }
+    ],
+    "money": {
+      "fee": 5,
+      "one": {
+        "won": 0,
+        "net": -5
+      },
+      "oneDefaults": {
+        "won": 0,
+        "net": -5
+      },
+      "portfolio": {
+        "n": 20,
+        "won": 44,
+        "net": -56,
+        "cashed": 5
+      }
+    }
+  },
+  "observationOnly": false,
+  "stacks": {
+    "winner": {
+      "teams": {
+        "BOS": 4,
+        "MEM": 1,
+        "NOP": 1,
+        "OKC": 1,
+        "WAS": 1
+      },
+      "games": {
+        "WAS@BOS": 5,
+        "MIA@MEM": 1,
+        "NYK@NOP": 1,
+        "SAC@OKC": 1
+      },
+      "nGames": 4,
+      "summary": [
+        "BOS 4",
+        "4 games"
+      ]
+    },
+    "optimal": {
+      "teams": {
+        "BOS": 2,
+        "DAL": 2,
+        "CHA": 1,
+        "IND": 1,
+        "OKC": 1,
+        "WAS": 1
+      },
+      "games": {
+        "WAS@BOS": 3,
+        "DAL@BKN": 2,
+        "GSW@IND": 1,
+        "LAC@CHA": 1,
+        "SAC@OKC": 1
+      },
+      "nGames": 5,
+      "summary": [
+        "BOS 2 · DAL 2",
+        "5 games"
+      ]
+    },
+    "paper": {
+      "teams": {
+        "MEM": 2,
+        "ORL": 2,
+        "BOS": 1,
+        "CHA": 1,
+        "MIL": 1,
+        "NYK": 1
+      },
+      "games": {
+        "CLE@ORL": 2,
+        "MIA@MEM": 2,
+        "LAC@CHA": 1,
+        "MIL@HOU": 1,
+        "NYK@NOP": 1,
+        "WAS@BOS": 1
+      },
+      "nGames": 6,
+      "summary": [
+        "MEM 2 · ORL 2",
+        "6 games"
+      ]
+    }
+  }
+}
