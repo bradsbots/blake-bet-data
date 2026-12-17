@@ -1,0 +1,421 @@
+{
+  "sport": "nhl",
+  "slate": "158155",
+  "date": "2026-12-16",
+  "contest": {
+    "id": 198845795,
+    "label": "NHL $35K Overload [$10K to 1st]",
+    "entries": 2058
+  },
+  "generatedAt": "2026-12-17T09:40:34.292Z",
+  "winner": {
+    "rank": 1,
+    "entrant": "307438cc4a2e47ac",
+    "points": 167.1,
+    "salary": 49900,
+    "players": [
+      {
+        "slot": "C",
+        "id": 45352789,
+        "name": "Nazem Kadri",
+        "team": "COL",
+        "pos": "C",
+        "salary": 5300,
+        "fpts": 3,
+        "own": 17.49
+      },
+      {
+        "slot": "C",
+        "id": 45352819,
+        "name": "Sean Couturier",
+        "team": "PHI",
+        "pos": "C",
+        "salary": 2600,
+        "fpts": 18.4,
+        "own": 0.64
+      },
+      {
+        "slot": "W",
+        "id": 45352875,
+        "name": "Cutter Gauthier",
+        "team": "ANA",
+        "pos": "W",
+        "salary": 9000,
+        "fpts": 24.8,
+        "own": 37.37
+      },
+      {
+        "slot": "W",
+        "id": 45352879,
+        "name": "Martin Necas",
+        "team": "COL",
+        "pos": "W",
+        "salary": 6500,
+        "fpts": 17.3,
+        "own": 11.9
+      },
+      {
+        "slot": "W",
+        "id": 45352957,
+        "name": "Nicolas Roy",
+        "team": "COL",
+        "pos": "W",
+        "salary": 3100,
+        "fpts": 37.5,
+        "own": 4.76
+      },
+      {
+        "slot": "D",
+        "id": 45353059,
+        "name": "Cale Makar",
+        "team": "COL",
+        "pos": "D",
+        "salary": 7700,
+        "fpts": 35.4,
+        "own": 25.07
+      },
+      {
+        "slot": "D",
+        "id": 45353127,
+        "name": "Brett Kulak",
+        "team": "COL",
+        "pos": "D",
+        "salary": 2800,
+        "fpts": 11.9,
+        "own": 2.38
+      },
+      {
+        "slot": "G",
+        "id": 45353207,
+        "name": "Ilya D. Nabokov",
+        "team": "COL",
+        "pos": "G",
+        "salary": 8000,
+        "fpts": 15.8,
+        "own": 26.24
+      },
+      {
+        "slot": "UTIL",
+        "id": 45352903,
+        "name": "Gabriel Landeskog",
+        "team": "COL",
+        "pos": "W",
+        "salary": 4900,
+        "fpts": 3,
+        "own": 11.47
+      }
+    ]
+  },
+  "optimal": {
+    "points": 223.7,
+    "salary": 48600,
+    "players": [
+      {
+        "slot": "C",
+        "id": 45352819,
+        "name": "Sean Couturier",
+        "team": "PHI",
+        "pos": "C",
+        "salary": 2600,
+        "fpts": 18.4,
+        "own": 0.64
+      },
+      {
+        "slot": "C",
+        "id": 45352815,
+        "name": "Parker Kelly",
+        "team": "COL",
+        "pos": "C",
+        "salary": 2800,
+        "fpts": 19.9,
+        "own": 0.82
+      },
+      {
+        "slot": "W",
+        "id": 45352889,
+        "name": "Alexis Lafreniere",
+        "team": "NYR",
+        "pos": "W",
+        "salary": 5800,
+        "fpts": 27.5,
+        "own": 7.24
+      },
+      {
+        "slot": "W",
+        "id": 45352875,
+        "name": "Cutter Gauthier",
+        "team": "ANA",
+        "pos": "W",
+        "salary": 9000,
+        "fpts": 24.8,
+        "own": 37.37
+      },
+      {
+        "slot": "W",
+        "id": 45352883,
+        "name": "Artturi Lehkonen",
+        "team": "COL",
+        "pos": "W",
+        "salary": 6100,
+        "fpts": 24.8,
+        "own": 8.41
+      },
+      {
+        "slot": "D",
+        "id": 45353059,
+        "name": "Cale Makar",
+        "team": "COL",
+        "pos": "D",
+        "salary": 7700,
+        "fpts": 35.4,
+        "own": 25.07
+      },
+      {
+        "slot": "D",
+        "id": 45353083,
+        "name": "Rasmus Andersson",
+        "team": "VGK",
+        "pos": "D",
+        "salary": 4000,
+        "fpts": 18.9,
+        "own": 9.04
+      },
+      {
+        "slot": "G",
+        "id": 45353214,
+        "name": "Joseph Woll",
+        "team": "PHI",
+        "pos": "G",
+        "salary": 7500,
+        "fpts": 16.5,
+        "own": 22.11
+      },
+      {
+        "slot": "UTIL",
+        "id": 45352957,
+        "name": "Nicolas Roy",
+        "team": "COL",
+        "pos": "W",
+        "salary": 3100,
+        "fpts": 37.5,
+        "own": 4.76
+      }
+    ],
+    "assumedZero": 95
+  },
+  "paper": {
+    "variant": "stack",
+    "lineup": 4,
+    "finish": 553,
+    "pctile": 73.18,
+    "points": 98.1,
+    "salary": 49900,
+    "players": [
+      {
+        "slot": "C",
+        "id": 45352781,
+        "name": "Brock Nelson",
+        "team": "COL",
+        "pos": "C",
+        "salary": 5900,
+        "fpts": 4.3,
+        "own": 10.98
+      },
+      {
+        "slot": "C",
+        "id": 45352773,
+        "name": "Jack Eichel",
+        "team": "VGK",
+        "pos": "C",
+        "salary": 7700,
+        "fpts": 4.5,
+        "own": 37.18
+      },
+      {
+        "slot": "W",
+        "id": 45352925,
+        "name": "T.J. Hughes",
+        "team": "COL",
+        "pos": "W",
+        "salary": 4000,
+        "fpts": 4.5,
+        "own": 7.97
+      },
+      {
+        "slot": "W",
+        "id": 45352953,
+        "name": "Liam Ohgren",
+        "team": "VAN",
+        "pos": "W",
+        "salary": 3200,
+        "fpts": 6.5,
+        "own": 5.35
+      },
+      {
+        "slot": "W",
+        "id": 45352881,
+        "name": "Mitch Marner",
+        "team": "VGK",
+        "pos": "W",
+        "salary": 6300,
+        "fpts": 10.8,
+        "own": 22.11
+      },
+      {
+        "slot": "D",
+        "id": 45353059,
+        "name": "Cale Makar",
+        "team": "COL",
+        "pos": "D",
+        "salary": 7700,
+        "fpts": 35.4,
+        "own": 25.07
+      },
+      {
+        "slot": "D",
+        "id": 45353093,
+        "name": "Tony DeAngelo",
+        "team": "NYI",
+        "pos": "D",
+        "salary": 3500,
+        "fpts": 0,
+        "own": 0.54
+      },
+      {
+        "slot": "G",
+        "id": 45353214,
+        "name": "Joseph Woll",
+        "team": "PHI",
+        "pos": "G",
+        "salary": 7500,
+        "fpts": 16.5,
+        "own": 22.11
+      },
+      {
+        "slot": "UTIL",
+        "id": 45353079,
+        "name": "Shea Theodore",
+        "team": "VGK",
+        "pos": "D",
+        "salary": 4100,
+        "fpts": 15.6,
+        "own": 16.77
+      }
+    ],
+    "money": {
+      "fee": 20,
+      "one": {
+        "won": 0,
+        "net": -20
+      },
+      "oneDefaults": {
+        "won": 0,
+        "net": -20
+      },
+      "portfolio": {
+        "n": 20,
+        "won": 30,
+        "net": -370,
+        "cashed": 1
+      }
+    }
+  },
+  "observationOnly": false,
+  "stacks": {
+    "winner": {
+      "teams": {
+        "COL": 7,
+        "ANA": 1,
+        "PHI": 1
+      },
+      "games": {
+        "NYI@COL": 7,
+        "NYR@PHI": 1,
+        "VAN@ANA": 1
+      },
+      "nGames": 3,
+      "lines": {
+        "COL f2": 3
+      },
+      "pp": {
+        "COL pp1": 5
+      },
+      "goalie": {
+        "team": "COL",
+        "opposing": 0
+      },
+      "summary": [
+        "COL 7",
+        "COL f2 ×3",
+        "COL pp1 ×5",
+        "G COL",
+        "3 games"
+      ]
+    },
+    "optimal": {
+      "teams": {
+        "COL": 4,
+        "PHI": 2,
+        "ANA": 1,
+        "NYR": 1,
+        "VGK": 1
+      },
+      "games": {
+        "NYI@COL": 4,
+        "NYR@PHI": 3,
+        "SJS@VGK": 1,
+        "VAN@ANA": 1
+      },
+      "nGames": 4,
+      "lines": {},
+      "pp": {
+        "COL pp1": 2
+      },
+      "goalie": {
+        "team": "PHI",
+        "opposing": 1
+      },
+      "summary": [
+        "COL 4 · PHI 2",
+        "COL pp1 ×2",
+        "G PHI · 1 skater vs G",
+        "4 games"
+      ]
+    },
+    "paper": {
+      "teams": {
+        "COL": 3,
+        "VGK": 3,
+        "NYI": 1,
+        "PHI": 1,
+        "VAN": 1
+      },
+      "games": {
+        "NYI@COL": 4,
+        "SJS@VGK": 3,
+        "NYR@PHI": 1,
+        "VAN@ANA": 1
+      },
+      "nGames": 4,
+      "lines": {
+        "COL f1": 2
+      },
+      "pp": {
+        "VGK pp1": 3,
+        "COL pp2": 2
+      },
+      "goalie": {
+        "team": "PHI",
+        "opposing": 0
+      },
+      "summary": [
+        "COL 3 · VGK 3",
+        "COL f1 ×2",
+        "VGK pp1 ×3",
+        "COL pp2 ×2",
+        "G PHI",
+        "4 games"
+      ]
+    }
+  }
+}
