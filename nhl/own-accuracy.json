@@ -2,6 +2,55 @@
  "sport": "nhl",
  "slates": [
   {
+   "slate": "158155",
+   "date": "2026-12-16",
+   "label": "NHL $35K Overload [$10K to 1st]",
+   "entries": 2058,
+   "source": "live",
+   "model": "v4",
+   "predictedAt": "2026-12-17T00:15:27+00:00",
+   "lockAt": "2026-12-17T00:30:00+00:00",
+   "minutesBeforeLock": 15,
+   "n": 216,
+   "mae": 1.542,
+   "mae5": 3.966,
+   "chalkMae": 7.301,
+   "spearman": 0.903,
+   "top10": 0.8,
+   "chalk": {
+    "n": 11,
+    "caught": 8
+   },
+   "falseChalk": 0,
+   "misses": [
+    {
+     "name": "Ilya D. Nabokov",
+     "pos": "G",
+     "team": "COL",
+     "pred": 0.21,
+     "actual": 26.24
+    },
+    {
+     "name": "Ivan Barbashev",
+     "pos": "W",
+     "team": "VGK",
+     "pred": 9.32,
+     "actual": 21.09
+    },
+    {
+     "name": "Jack Eichel",
+     "pos": "C",
+     "team": "VGK",
+     "pred": 26.41,
+     "actual": 37.18
+    }
+   ],
+   "evenSplit": {
+    "mae": 4.847,
+    "chalkMae": 22.773
+   }
+  },
+  {
    "slate": "158146",
    "date": "2026-12-15",
    "label": "NHL $50K Overload [$10K to 1st]",
@@ -2846,18 +2895,18 @@
  ],
  "recent": {
   "slates": 10,
-  "n": 3221,
-  "mae": 1.25,
-  "mae5": 4.244,
-  "chalkMae": 8.381,
+  "n": 3234,
+  "mae": 1.233,
+  "mae5": 4.211,
+  "chalkMae": 8.404,
   "chalk": {
-   "n": 72,
-   "caught": 53
+   "n": 79,
+   "caught": 58
   },
   "falseChalk": 3,
   "evenSplit": {
-   "mae": 3.261,
-   "chalkMae": 21.783
+   "mae": 3.283,
+   "chalkMae": 21.902
   }
  }
 }
