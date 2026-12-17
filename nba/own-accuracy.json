@@ -2,6 +2,55 @@
  "sport": "nba",
  "slates": [
   {
+   "slate": "158376",
+   "date": "2026-12-16",
+   "label": "NBA $300K Zone Special [$100K to 1st]",
+   "entries": 64542,
+   "source": "live",
+   "model": "v5",
+   "predictedAt": "2026-12-16T23:45:43+00:00",
+   "lockAt": "2026-12-17T00:00:00+00:00",
+   "minutesBeforeLock": 14,
+   "n": 352,
+   "mae": 1.246,
+   "mae5": 5.055,
+   "chalkMae": 12.219,
+   "spearman": 0.9104,
+   "top10": 0.5,
+   "chalk": {
+    "n": 8,
+    "caught": 4
+   },
+   "falseChalk": 0,
+   "misses": [
+    {
+     "name": "Aday Mara",
+     "pos": "ALL",
+     "team": "OKC",
+     "pred": 2.22,
+     "actual": 26.91
+    },
+    {
+     "name": "Goga Bitadze",
+     "pos": "ALL",
+     "team": "ORL",
+     "pred": 4.78,
+     "actual": 20.38
+    },
+    {
+     "name": "Payton Pritchard",
+     "pos": "ALL",
+     "team": "BOS",
+     "pred": 58.37,
+     "actual": 43.85
+    }
+   ],
+   "evenSplit": {
+    "mae": 2.995,
+    "chalkMae": 24.929
+   }
+  },
+  {
    "slate": "158260",
    "date": "2026-12-15",
    "label": "NBA $300K Shootaround [$100K to 1st]",
@@ -2111,18 +2160,18 @@
  ],
  "recent": {
   "slates": 10,
-  "n": 1245,
-  "mae": 2.901,
-  "mae5": 6.586,
-  "chalkMae": 10.082,
+  "n": 1539,
+  "mae": 2.472,
+  "mae5": 6.413,
+  "chalkMae": 10.376,
   "chalk": {
-   "n": 149,
-   "caught": 114
+   "n": 141,
+   "caught": 105
   },
   "falseChalk": 2,
   "evenSplit": {
-   "mae": 7.523,
-   "chalkMae": 24.442
+   "mae": 6.241,
+   "chalkMae": 24.562
   }
  }
 }
