@@ -1,0 +1,350 @@
+{
+  "sport": "nba",
+  "slate": "158388",
+  "date": "2026-12-17",
+  "contest": {
+    "id": 198921836,
+    "label": "NBA $150K Fadeaway [$50K to 1st]",
+    "entries": 9803
+  },
+  "generatedAt": "2026-12-18T09:40:19.573Z",
+  "winner": {
+    "rank": 1,
+    "entrant": "b8ef3b2c81fd883b",
+    "points": 337.25,
+    "salary": 49700,
+    "players": [
+      {
+        "slot": "PG",
+        "id": 45380055,
+        "name": "Kingston Flemings",
+        "team": "ATL",
+        "pos": "PG",
+        "salary": 5200,
+        "fpts": 33,
+        "own": 41.84
+      },
+      {
+        "slot": "SG",
+        "id": 45380001,
+        "name": "Nickeil Alexander-Walker",
+        "team": "ATL",
+        "pos": "PG",
+        "salary": 7200,
+        "fpts": 46,
+        "own": 16.27
+      },
+      {
+        "slot": "SF",
+        "id": 45380103,
+        "name": "Luguentz Dort",
+        "team": "ATL",
+        "pos": "SF",
+        "salary": 4100,
+        "fpts": 26.25,
+        "own": 18.1
+      },
+      {
+        "slot": "PF",
+        "id": 45380107,
+        "name": "Santi Aldama",
+        "team": "DAL",
+        "pos": "PF",
+        "salary": 4100,
+        "fpts": 42.25,
+        "own": 0.41
+      },
+      {
+        "slot": "C",
+        "id": 45379958,
+        "name": "Nikola Jokic",
+        "team": "DEN",
+        "pos": "C",
+        "salary": 11000,
+        "fpts": 59.75,
+        "own": 52.25
+      },
+      {
+        "slot": "G",
+        "id": 45379974,
+        "name": "Jamal Murray",
+        "team": "DEN",
+        "pos": "PG",
+        "salary": 8200,
+        "fpts": 62.25,
+        "own": 30.94
+      },
+      {
+        "slot": "F",
+        "id": 45380180,
+        "name": "Trevon Brazile",
+        "team": "DEN",
+        "pos": "PF",
+        "salary": 3300,
+        "fpts": 26.75,
+        "own": 41.82
+      },
+      {
+        "slot": "UTIL",
+        "id": 45380012,
+        "name": "Onyeka Okongwu",
+        "team": "ATL",
+        "pos": "C",
+        "salary": 6600,
+        "fpts": 41,
+        "own": 19.21
+      }
+    ]
+  },
+  "optimal": {
+    "points": 361,
+    "salary": 49900,
+    "players": [
+      {
+        "slot": "PG",
+        "id": 45380008,
+        "name": "Ja Morant",
+        "team": "POR",
+        "pos": "PG",
+        "salary": 6800,
+        "fpts": 50.25,
+        "own": 42.24
+      },
+      {
+        "slot": "SG",
+        "id": 45380028,
+        "name": "VJ Edgecombe",
+        "team": "PHI",
+        "pos": "PG",
+        "salary": 6100,
+        "fpts": 37.75,
+        "own": 10.18
+      },
+      {
+        "slot": "SF",
+        "id": 45380184,
+        "name": "Jalen Slawson",
+        "team": "IND",
+        "pos": "SF",
+        "salary": 3200,
+        "fpts": 31.75,
+        "own": 0.73
+      },
+      {
+        "slot": "PF",
+        "id": 45380180,
+        "name": "Trevon Brazile",
+        "team": "DEN",
+        "pos": "PF",
+        "salary": 3300,
+        "fpts": 26.75,
+        "own": 41.82
+      },
+      {
+        "slot": "C",
+        "id": 45380107,
+        "name": "Santi Aldama",
+        "team": "DAL",
+        "pos": "PF",
+        "salary": 4100,
+        "fpts": 42.25,
+        "own": 0.41
+      },
+      {
+        "slot": "G",
+        "id": 45379983,
+        "name": "Dyson Daniels",
+        "team": "ATL",
+        "pos": "SG",
+        "salary": 7800,
+        "fpts": 49.25,
+        "own": 25.14
+      },
+      {
+        "slot": "F",
+        "id": 45379960,
+        "name": "Cooper Flagg",
+        "team": "DAL",
+        "pos": "PG",
+        "salary": 10400,
+        "fpts": 60.75,
+        "own": 45.82
+      },
+      {
+        "slot": "UTIL",
+        "id": 45379974,
+        "name": "Jamal Murray",
+        "team": "DEN",
+        "pos": "PG",
+        "salary": 8200,
+        "fpts": 62.25,
+        "own": 30.94
+      }
+    ],
+    "assumedZero": 29
+  },
+  "paper": {
+    "variant": "defaults",
+    "lineup": 1,
+    "finish": 3829,
+    "pctile": 60.48,
+    "points": 274.25,
+    "salary": 49800,
+    "players": [
+      {
+        "slot": "PG",
+        "id": 45380055,
+        "name": "Kingston Flemings",
+        "team": "ATL",
+        "pos": "PG",
+        "salary": 5200,
+        "fpts": 33,
+        "own": 41.84
+      },
+      {
+        "slot": "SG",
+        "id": 45380148,
+        "name": "Braden Smith",
+        "team": "IND",
+        "pos": "PG",
+        "salary": 3700,
+        "fpts": 1.75,
+        "own": 5.87
+      },
+      {
+        "slot": "SF",
+        "id": 45379960,
+        "name": "Cooper Flagg",
+        "team": "DAL",
+        "pos": "PG",
+        "salary": 10400,
+        "fpts": 60.75,
+        "own": 45.82
+      },
+      {
+        "slot": "PF",
+        "id": 45380084,
+        "name": "Naji Marshall",
+        "team": "DAL",
+        "pos": "SF",
+        "salary": 4300,
+        "fpts": 23,
+        "own": 25.12
+      },
+      {
+        "slot": "C",
+        "id": 45380144,
+        "name": "Morez Johnson",
+        "team": "DAL",
+        "pos": "PF",
+        "salary": 3700,
+        "fpts": 7,
+        "own": 67.32
+      },
+      {
+        "slot": "G",
+        "id": 45379974,
+        "name": "Jamal Murray",
+        "team": "DEN",
+        "pos": "PG",
+        "salary": 8200,
+        "fpts": 62.25,
+        "own": 30.94
+      },
+      {
+        "slot": "F",
+        "id": 45380180,
+        "name": "Trevon Brazile",
+        "team": "DEN",
+        "pos": "PF",
+        "salary": 3300,
+        "fpts": 26.75,
+        "own": 41.82
+      },
+      {
+        "slot": "UTIL",
+        "id": 45379958,
+        "name": "Nikola Jokic",
+        "team": "DEN",
+        "pos": "C",
+        "salary": 11000,
+        "fpts": 59.75,
+        "own": 52.25
+      }
+    ],
+    "money": {
+      "fee": 18,
+      "one": {
+        "won": 0,
+        "net": -18
+      },
+      "oneDefaults": {
+        "won": 0,
+        "net": -18
+      },
+      "portfolio": {
+        "n": 20,
+        "won": 40,
+        "net": -320,
+        "cashed": 1
+      }
+    }
+  },
+  "observationOnly": true,
+  "stacks": {
+    "winner": {
+      "teams": {
+        "ATL": 4,
+        "DEN": 3,
+        "DAL": 1
+      },
+      "games": {
+        "ATL@DEN": 7,
+        "DAL@PHI": 1
+      },
+      "nGames": 2,
+      "summary": [
+        "ATL 4 · DEN 3",
+        "2 games"
+      ]
+    },
+    "optimal": {
+      "teams": {
+        "DAL": 2,
+        "DEN": 2,
+        "ATL": 1,
+        "IND": 1,
+        "PHI": 1,
+        "POR": 1
+      },
+      "games": {
+        "ATL@DEN": 3,
+        "DAL@PHI": 3,
+        "POR@IND": 2
+      },
+      "nGames": 3,
+      "summary": [
+        "DAL 2 · DEN 2",
+        "3 games"
+      ]
+    },
+    "paper": {
+      "teams": {
+        "DAL": 3,
+        "DEN": 3,
+        "ATL": 1,
+        "IND": 1
+      },
+      "games": {
+        "ATL@DEN": 4,
+        "DAL@PHI": 3,
+        "POR@IND": 1
+      },
+      "nGames": 3,
+      "summary": [
+        "DAL 3 · DEN 3",
+        "3 games"
+      ]
+    }
+  }
+}
