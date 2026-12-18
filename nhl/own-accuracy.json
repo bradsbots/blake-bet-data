@@ -2,6 +2,55 @@
  "sport": "nhl",
  "slates": [
   {
+   "slate": "158433",
+   "date": "2026-12-17",
+   "label": "NHL $35K Overload [$10K to 1st]",
+   "entries": 2058,
+   "source": "live",
+   "model": "v4",
+   "predictedAt": "2026-12-17T23:55:32+00:00",
+   "lockAt": "2026-12-18T00:00:00+00:00",
+   "minutesBeforeLock": 4,
+   "n": 425,
+   "mae": 1.329,
+   "mae5": 4.616,
+   "chalkMae": 13.104,
+   "spearman": 0.8901,
+   "top10": 0.2,
+   "chalk": {
+    "n": 2,
+    "caught": 0
+   },
+   "falseChalk": 0,
+   "misses": [
+    {
+     "name": "Nikita Kucherov",
+     "pos": "W",
+     "team": "TBL",
+     "pred": 7.5,
+     "actual": 21.08
+    },
+    {
+     "name": "Zach Werenski",
+     "pos": "D",
+     "team": "CBJ",
+     "pred": 12.45,
+     "actual": 25.08
+    },
+    {
+     "name": "Jake Guentzel",
+     "pos": "W",
+     "team": "TBL",
+     "pred": 4.63,
+     "actual": 17.1
+    }
+   ],
+   "evenSplit": {
+    "mae": 2.455,
+    "chalkMae": 21.184
+   }
+  },
+  {
    "slate": "158155",
    "date": "2026-12-16",
    "label": "NHL $35K Overload [$10K to 1st]",
@@ -2895,18 +2944,18 @@
  ],
  "recent": {
   "slates": 10,
-  "n": 3234,
-  "mae": 1.233,
-  "mae5": 4.211,
-  "chalkMae": 8.404,
+  "n": 3513,
+  "mae": 1.21,
+  "mae5": 4.237,
+  "chalkMae": 9.085,
   "chalk": {
-   "n": 79,
-   "caught": 58
+   "n": 66,
+   "caught": 44
   },
   "falseChalk": 3,
   "evenSplit": {
-   "mae": 3.283,
-   "chalkMae": 21.902
+   "mae": 3.027,
+   "chalkMae": 22.412
   }
  }
 }
