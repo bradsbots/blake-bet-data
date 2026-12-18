@@ -2,6 +2,55 @@
  "sport": "nba",
  "slates": [
   {
+   "slate": "158388",
+   "date": "2026-12-17",
+   "label": "NBA $150K Fadeaway [$50K to 1st]",
+   "entries": 9803,
+   "source": "live",
+   "model": "v5",
+   "predictedAt": "2026-12-17T23:45:08+00:00",
+   "lockAt": "2026-12-18T00:00:00+00:00",
+   "minutesBeforeLock": 15,
+   "n": 78,
+   "mae": 4.473,
+   "mae5": 7.449,
+   "chalkMae": 14.274,
+   "spearman": 0.9325,
+   "top10": 0.8,
+   "chalk": {
+    "n": 13,
+    "caught": 13
+   },
+   "falseChalk": 1,
+   "misses": [
+    {
+     "name": "Zaccharie Risacher",
+     "pos": "ALL",
+     "team": "DAL",
+     "pred": 58.34,
+     "actual": 29.24
+    },
+    {
+     "name": "Trevon Brazile",
+     "pos": "ALL",
+     "team": "DEN",
+     "pred": 70.0,
+     "actual": 41.82
+    },
+    {
+     "name": "Nikola Jokic",
+     "pos": "ALL",
+     "team": "DEN",
+     "pred": 25.55,
+     "actual": 52.25
+    }
+   ],
+   "evenSplit": {
+    "mae": 10.831,
+    "chalkMae": 26.557
+   }
+  },
+  {
    "slate": "158376",
    "date": "2026-12-16",
    "label": "NBA $300K Zone Special [$100K to 1st]",
@@ -2160,18 +2209,18 @@
  ],
  "recent": {
   "slates": 10,
-  "n": 1539,
-  "mae": 2.472,
-  "mae5": 6.413,
-  "chalkMae": 10.376,
+  "n": 1559,
+  "mae": 2.507,
+  "mae5": 6.51,
+  "chalkMae": 11.17,
   "chalk": {
-   "n": 141,
-   "caught": 105
+   "n": 136,
+   "caught": 103
   },
-  "falseChalk": 2,
+  "falseChalk": 3,
   "evenSplit": {
-   "mae": 6.241,
-   "chalkMae": 24.562
+   "mae": 6.151,
+   "chalkMae": 24.986
   }
  }
 }
