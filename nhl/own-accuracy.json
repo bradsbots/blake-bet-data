@@ -2,6 +2,55 @@
  "sport": "nhl",
  "slates": [
   {
+   "slate": "158441",
+   "date": "2026-12-18",
+   "label": "NHL $40K Overload [$10K to 1st]",
+   "entries": 2352,
+   "source": "live",
+   "model": "v4",
+   "predictedAt": "2026-12-18T23:45:31+00:00",
+   "lockAt": "2026-12-19T00:00:00+00:00",
+   "minutesBeforeLock": 14,
+   "n": 364,
+   "mae": 1.386,
+   "mae5": 4.529,
+   "chalkMae": 16.246,
+   "spearman": 0.9162,
+   "top10": 0.1,
+   "chalk": {
+    "n": 6,
+    "caught": 0
+   },
+   "falseChalk": 0,
+   "misses": [
+    {
+     "name": "Bryan Rust",
+     "pos": "W",
+     "team": "PIT",
+     "pred": 6.83,
+     "actual": 26.53
+    },
+    {
+     "name": "Matt Boldy",
+     "pos": "W",
+     "team": "MIN",
+     "pred": 7.44,
+     "actual": 26.28
+    },
+    {
+     "name": "Erik Karlsson",
+     "pos": "D",
+     "team": "PIT",
+     "pred": 9.29,
+     "actual": 25.94
+    }
+   ],
+   "evenSplit": {
+    "mae": 2.928,
+    "chalkMae": 22.818
+   }
+  },
+  {
    "slate": "158433",
    "date": "2026-12-17",
    "label": "NHL $35K Overload [$10K to 1st]",
@@ -2944,18 +2993,18 @@
  ],
  "recent": {
   "slates": 10,
-  "n": 3513,
-  "mae": 1.21,
-  "mae5": 4.237,
-  "chalkMae": 9.085,
+  "n": 3353,
+  "mae": 1.302,
+  "mae5": 4.414,
+  "chalkMae": 9.702,
   "chalk": {
-   "n": 66,
-   "caught": 44
+   "n": 71,
+   "caught": 43
   },
   "falseChalk": 3,
   "evenSplit": {
-   "mae": 3.027,
-   "chalkMae": 22.412
+   "mae": 3.162,
+   "chalkMae": 22.442
   }
  }
 }
