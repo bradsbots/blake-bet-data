@@ -1,0 +1,362 @@
+{
+  "sport": "nba",
+  "slate": "158396",
+  "date": "2026-12-18",
+  "contest": {
+    "id": 198944655,
+    "label": "NBA $300K Fadeaway [$100K to 1st]",
+    "entries": 18869
+  },
+  "generatedAt": "2026-12-19T09:40:19.730Z",
+  "winner": {
+    "rank": 1,
+    "entrant": "9dcb76a969738dab",
+    "points": 363,
+    "salary": 49800,
+    "players": [
+      {
+        "slot": "PG",
+        "id": 45390464,
+        "name": "Jalen Suggs",
+        "team": "ORL",
+        "pos": "PG",
+        "salary": 6500,
+        "fpts": 67.75,
+        "own": 6.28
+      },
+      {
+        "slot": "SG",
+        "id": 45390286,
+        "name": "Devin Booker",
+        "team": "PHX",
+        "pos": "SG",
+        "salary": 8000,
+        "fpts": 52.75,
+        "own": 13.21
+      },
+      {
+        "slot": "SF",
+        "id": 45390375,
+        "name": "Brandon Miller",
+        "team": "CHA",
+        "pos": "SG",
+        "salary": 7000,
+        "fpts": 19.75,
+        "own": 17.94
+      },
+      {
+        "slot": "PF",
+        "id": 45390728,
+        "name": "Collin Murray-Boyles",
+        "team": "TOR",
+        "pos": "PF",
+        "salary": 4500,
+        "fpts": 49.75,
+        "own": 8.1
+      },
+      {
+        "slot": "C",
+        "id": 45391111,
+        "name": "Nikola Vucevic",
+        "team": "ORL",
+        "pos": "PF",
+        "salary": 3200,
+        "fpts": 22.75,
+        "own": 27.9
+      },
+      {
+        "slot": "G",
+        "id": 45390543,
+        "name": "Brayden Burries",
+        "team": "MIL",
+        "pos": "PG",
+        "salary": 5700,
+        "fpts": 36,
+        "own": 19.36
+      },
+      {
+        "slot": "F",
+        "id": 45390226,
+        "name": "Jayson Tatum",
+        "team": "BOS",
+        "pos": "SF",
+        "salary": 10500,
+        "fpts": 67,
+        "own": 8.39
+      },
+      {
+        "slot": "UTIL",
+        "id": 45390745,
+        "name": "Precious Achiuwa",
+        "team": "SAC",
+        "pos": "PF",
+        "salary": 4400,
+        "fpts": 47.25,
+        "own": 3.22
+      }
+    ]
+  },
+  "optimal": {
+    "points": 420.5,
+    "salary": 50000,
+    "players": [
+      {
+        "slot": "PG",
+        "id": 45390464,
+        "name": "Jalen Suggs",
+        "team": "ORL",
+        "pos": "PG",
+        "salary": 6500,
+        "fpts": 67.75,
+        "own": 6.28
+      },
+      {
+        "slot": "SG",
+        "id": 45390270,
+        "name": "Austin Reaves",
+        "team": "LAL",
+        "pos": "PG",
+        "salary": 8500,
+        "fpts": 62.75,
+        "own": 4.86
+      },
+      {
+        "slot": "SF",
+        "id": 45391106,
+        "name": "Gary Payton II",
+        "team": "GSW",
+        "pos": "SG",
+        "salary": 3200,
+        "fpts": 32.25,
+        "own": 0.03
+      },
+      {
+        "slot": "PF",
+        "id": 45390728,
+        "name": "Collin Murray-Boyles",
+        "team": "TOR",
+        "pos": "PF",
+        "salary": 4500,
+        "fpts": 49.75,
+        "own": 8.1
+      },
+      {
+        "slot": "C",
+        "id": 45391053,
+        "name": "Ryan Kalkbrenner",
+        "team": "CHA",
+        "pos": "C",
+        "salary": 3300,
+        "fpts": 34.25,
+        "own": 0.17
+      },
+      {
+        "slot": "G",
+        "id": 45390220,
+        "name": "Luka Doncic",
+        "team": "LAL",
+        "pos": "PG",
+        "salary": 11900,
+        "fpts": 70.75,
+        "own": 6.77
+      },
+      {
+        "slot": "F",
+        "id": 45390745,
+        "name": "Precious Achiuwa",
+        "team": "SAC",
+        "pos": "PF",
+        "salary": 4400,
+        "fpts": 47.25,
+        "own": 3.22
+      },
+      {
+        "slot": "UTIL",
+        "id": 45390322,
+        "name": "Domantas Sabonis",
+        "team": "SAC",
+        "pos": "C",
+        "salary": 7700,
+        "fpts": 55.75,
+        "own": 0.51
+      }
+    ],
+    "assumedZero": 150
+  },
+  "paper": {
+    "variant": "defaults",
+    "lineup": 1,
+    "finish": 7094,
+    "pctile": 62.13,
+    "points": 262.25,
+    "salary": 50000,
+    "players": [
+      {
+        "slot": "PG",
+        "id": 45390766,
+        "name": "Jamal Shead",
+        "team": "TOR",
+        "pos": "PG",
+        "salary": 4300,
+        "fpts": 18.75,
+        "own": 22.04
+      },
+      {
+        "slot": "SG",
+        "id": 45390440,
+        "name": "Kyshawn George",
+        "team": "WAS",
+        "pos": "SG",
+        "salary": 6400,
+        "fpts": 41,
+        "own": 11.11
+      },
+      {
+        "slot": "SF",
+        "id": 45390420,
+        "name": "AJ Dybantsa",
+        "team": "WAS",
+        "pos": "SF",
+        "salary": 6600,
+        "fpts": 29,
+        "own": 25.45
+      },
+      {
+        "slot": "PF",
+        "id": 45390631,
+        "name": "Derik Queen",
+        "team": "NOP",
+        "pos": "PF",
+        "salary": 5100,
+        "fpts": 14.25,
+        "own": 10.07
+      },
+      {
+        "slot": "C",
+        "id": 45390256,
+        "name": "Karl-Anthony Towns",
+        "team": "NYK",
+        "pos": "C",
+        "salary": 9000,
+        "fpts": 48.75,
+        "own": 15.49
+      },
+      {
+        "slot": "G",
+        "id": 45390610,
+        "name": "Jalen Green",
+        "team": "NOP",
+        "pos": "PG",
+        "salary": 5200,
+        "fpts": 41.25,
+        "own": 11.36
+      },
+      {
+        "slot": "F",
+        "id": 45390330,
+        "name": "Zion Williamson",
+        "team": "NOP",
+        "pos": "PF",
+        "salary": 7500,
+        "fpts": 31,
+        "own": 24.71
+      },
+      {
+        "slot": "UTIL",
+        "id": 45390524,
+        "name": "Ryan Rollins",
+        "team": "MIL",
+        "pos": "PG",
+        "salary": 5900,
+        "fpts": 38.25,
+        "own": 14.02
+      }
+    ],
+    "money": {
+      "fee": 18,
+      "one": {
+        "won": 0,
+        "net": -18
+      },
+      "oneDefaults": {
+        "won": 0,
+        "net": -18
+      },
+      "portfolio": {
+        "n": 20,
+        "won": 35,
+        "net": -325,
+        "cashed": 1
+      }
+    }
+  },
+  "observationOnly": false,
+  "stacks": {
+    "winner": {
+      "teams": {
+        "ORL": 2,
+        "BOS": 1,
+        "CHA": 1,
+        "MIL": 1,
+        "PHX": 1,
+        "SAC": 1,
+        "TOR": 1
+      },
+      "games": {
+        "ORL@BKN": 2,
+        "PHX@MIL": 2,
+        "GSW@TOR": 1,
+        "OKC@CHA": 1,
+        "SAC@NOP": 1,
+        "UTA@BOS": 1
+      },
+      "nGames": 6,
+      "summary": [
+        "ORL 2",
+        "6 games"
+      ]
+    },
+    "optimal": {
+      "teams": {
+        "LAL": 2,
+        "SAC": 2,
+        "CHA": 1,
+        "GSW": 1,
+        "ORL": 1,
+        "TOR": 1
+      },
+      "games": {
+        "GSW@TOR": 2,
+        "LAL@MIN": 2,
+        "SAC@NOP": 2,
+        "OKC@CHA": 1,
+        "ORL@BKN": 1
+      },
+      "nGames": 5,
+      "summary": [
+        "LAL 2 · SAC 2",
+        "5 games"
+      ]
+    },
+    "paper": {
+      "teams": {
+        "NOP": 3,
+        "WAS": 2,
+        "MIL": 1,
+        "NYK": 1,
+        "TOR": 1
+      },
+      "games": {
+        "NYK@WAS": 3,
+        "SAC@NOP": 3,
+        "GSW@TOR": 1,
+        "PHX@MIL": 1
+      },
+      "nGames": 4,
+      "summary": [
+        "NOP 3 · WAS 2",
+        "4 games"
+      ]
+    }
+  }
+}
