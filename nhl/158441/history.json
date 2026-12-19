@@ -1,0 +1,283 @@
+{
+  "sport": "nhl",
+  "slate": "158441",
+  "date": "2026-12-18",
+  "contest": {
+    "id": 198933853,
+    "label": "NHL $40K Overload [$10K to 1st]",
+    "entries": 2352
+  },
+  "generatedAt": "2026-12-19T09:40:35.271Z",
+  "winner": {
+    "rank": 1,
+    "entrant": "4579fde51de085cc",
+    "points": 209.9,
+    "salary": 49900,
+    "players": [
+      {
+        "slot": "C",
+        "id": 45391744,
+        "name": "Tage Thompson",
+        "team": "BUF",
+        "pos": "C",
+        "salary": 8100,
+        "fpts": 24.5,
+        "own": 13.22
+      },
+      {
+        "slot": "C",
+        "id": 45391782,
+        "name": "Matty Beniers",
+        "team": "SEA",
+        "pos": "C",
+        "salary": 4500,
+        "fpts": 24.5,
+        "own": 7.02
+      },
+      {
+        "slot": "W",
+        "id": 45391932,
+        "name": "Zach Benson",
+        "team": "BUF",
+        "pos": "W",
+        "salary": 6300,
+        "fpts": 19.5,
+        "own": 9.15
+      },
+      {
+        "slot": "W",
+        "id": 45391976,
+        "name": "Josh Doan",
+        "team": "BUF",
+        "pos": "W",
+        "salary": 4500,
+        "fpts": 18.3,
+        "own": 9.06
+      },
+      {
+        "slot": "W",
+        "id": 45392024,
+        "name": "Kaapo Kakko",
+        "team": "SEA",
+        "pos": "W",
+        "salary": 3600,
+        "fpts": 10,
+        "own": 3.49
+      },
+      {
+        "slot": "D",
+        "id": 45392234,
+        "name": "Quinn Hughes",
+        "team": "MIN",
+        "pos": "D",
+        "salary": 6800,
+        "fpts": 9.1,
+        "own": 24.79
+      },
+      {
+        "slot": "D",
+        "id": 45392252,
+        "name": "Erik Karlsson",
+        "team": "PIT",
+        "pos": "D",
+        "salary": 4700,
+        "fpts": 39.8,
+        "own": 25.94
+      },
+      {
+        "slot": "G",
+        "id": 45392506,
+        "name": "Ilya Sorokin",
+        "team": "NYI",
+        "pos": "G",
+        "salary": 7200,
+        "fpts": 27.2,
+        "own": 11.44
+      },
+      {
+        "slot": "UTIL",
+        "id": 45391990,
+        "name": "Jordan Eberle",
+        "team": "SEA",
+        "pos": "W",
+        "salary": 4200,
+        "fpts": 37,
+        "own": 4.72
+      }
+    ]
+  },
+  "optimal": {
+    "points": 267.3,
+    "salary": 47500,
+    "players": [
+      {
+        "slot": "C",
+        "id": 45391810,
+        "name": "Denver Barkey",
+        "team": "PHI",
+        "pos": "C",
+        "salary": 3300,
+        "fpts": 32.1,
+        "own": 4.13
+      },
+      {
+        "slot": "C",
+        "id": 45391786,
+        "name": "Ryan Hartman",
+        "team": "MIN",
+        "pos": "C",
+        "salary": 4300,
+        "fpts": 29.6,
+        "own": 14.84
+      },
+      {
+        "slot": "W",
+        "id": 45391990,
+        "name": "Jordan Eberle",
+        "team": "SEA",
+        "pos": "W",
+        "salary": 4200,
+        "fpts": 37,
+        "own": 4.72
+      },
+      {
+        "slot": "W",
+        "id": 45392076,
+        "name": "Cole Knuble",
+        "team": "PHI",
+        "pos": "W",
+        "salary": 2800,
+        "fpts": 22.1,
+        "own": 0.47
+      },
+      {
+        "slot": "W",
+        "id": 45391928,
+        "name": "Mitch Marner",
+        "team": "VGK",
+        "pos": "W",
+        "salary": 6500,
+        "fpts": 27,
+        "own": 8.59
+      },
+      {
+        "slot": "D",
+        "id": 45392252,
+        "name": "Erik Karlsson",
+        "team": "PIT",
+        "pos": "D",
+        "salary": 4700,
+        "fpts": 39.8,
+        "own": 25.94
+      },
+      {
+        "slot": "D",
+        "id": 45392232,
+        "name": "Rasmus Dahlin",
+        "team": "BUF",
+        "pos": "D",
+        "salary": 6600,
+        "fpts": 25.3,
+        "own": 10.37
+      },
+      {
+        "slot": "G",
+        "id": 45392506,
+        "name": "Ilya Sorokin",
+        "team": "NYI",
+        "pos": "G",
+        "salary": 7200,
+        "fpts": 27.2,
+        "own": 11.44
+      },
+      {
+        "slot": "UTIL",
+        "id": 45392226,
+        "name": "Cale Makar",
+        "team": "COL",
+        "pos": "D",
+        "salary": 7900,
+        "fpts": 27.2,
+        "own": 5.61
+      }
+    ],
+    "assumedZero": 152
+  },
+  "paper": null,
+  "observationOnly": false,
+  "stacks": {
+    "winner": {
+      "teams": {
+        "BUF": 3,
+        "SEA": 3,
+        "MIN": 1,
+        "NYI": 1,
+        "PIT": 1
+      },
+      "games": {
+        "SEA@PIT": 4,
+        "MTL@BUF": 3,
+        "ANA@MIN": 1,
+        "NYI@VGK": 1
+      },
+      "nGames": 4,
+      "lines": {
+        "BUF f1": 3,
+        "SEA f1": 3
+      },
+      "pp": {
+        "BUF pp1": 3,
+        "SEA pp1": 2
+      },
+      "goalie": {
+        "team": "NYI",
+        "opposing": 0
+      },
+      "summary": [
+        "BUF 3 · SEA 3",
+        "BUF f1 ×3",
+        "SEA f1 ×3",
+        "BUF pp1 ×3",
+        "SEA pp1 ×2",
+        "G NYI",
+        "4 games"
+      ]
+    },
+    "optimal": {
+      "teams": {
+        "PHI": 2,
+        "BUF": 1,
+        "COL": 1,
+        "MIN": 1,
+        "NYI": 1,
+        "PIT": 1,
+        "SEA": 1,
+        "VGK": 1
+      },
+      "games": {
+        "DET@PHI": 2,
+        "NYI@VGK": 2,
+        "SEA@PIT": 2,
+        "ANA@MIN": 1,
+        "CAR@COL": 1,
+        "MTL@BUF": 1
+      },
+      "nGames": 6,
+      "lines": {
+        "PHI f3": 2
+      },
+      "pp": {},
+      "goalie": {
+        "team": "NYI",
+        "opposing": 1
+      },
+      "summary": [
+        "PHI 2",
+        "PHI f3 ×2",
+        "G NYI · 1 skater vs G",
+        "6 games"
+      ]
+    },
+    "paper": null
+  }
+}
