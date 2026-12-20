@@ -1,0 +1,351 @@
+{
+  "sport": "nba",
+  "slate": "158408",
+  "date": "2026-12-19",
+  "contest": {
+    "id": 198972380,
+    "label": "NBA $60K Fadeaway [$20K to 1st]",
+    "entries": 4705
+  },
+  "generatedAt": "2026-12-20T09:40:41.469Z",
+  "winner": {
+    "rank": 1,
+    "entrant": "ff82ad62c662f1ae",
+    "points": 342.25,
+    "salary": 50000,
+    "players": [
+      {
+        "slot": "PG",
+        "id": 45405449,
+        "name": "Jamal Murray",
+        "team": "DEN",
+        "pos": "PG",
+        "salary": 8300,
+        "fpts": 59.25,
+        "own": 26.97
+      },
+      {
+        "slot": "SG",
+        "id": 45405445,
+        "name": "Austin Reaves",
+        "team": "LAL",
+        "pos": "PG",
+        "salary": 8400,
+        "fpts": 49,
+        "own": 59.85
+      },
+      {
+        "slot": "SF",
+        "id": 45405608,
+        "name": "Naji Marshall",
+        "team": "DAL",
+        "pos": "SF",
+        "salary": 4500,
+        "fpts": 22.75,
+        "own": 25.77
+      },
+      {
+        "slot": "PF",
+        "id": 45405646,
+        "name": "Morez Johnson",
+        "team": "DAL",
+        "pos": "PF",
+        "salary": 4100,
+        "fpts": 40.75,
+        "own": 20.38
+      },
+      {
+        "slot": "C",
+        "id": 45405662,
+        "name": "Santi Aldama",
+        "team": "DAL",
+        "pos": "PF",
+        "salary": 4000,
+        "fpts": 24.5,
+        "own": 43.62
+      },
+      {
+        "slot": "G",
+        "id": 45405515,
+        "name": "Jalen Suggs",
+        "team": "ORL",
+        "pos": "PG",
+        "salary": 6200,
+        "fpts": 35.25,
+        "own": 42.77
+      },
+      {
+        "slot": "F",
+        "id": 45405429,
+        "name": "Cooper Flagg",
+        "team": "DAL",
+        "pos": "PG",
+        "salary": 10900,
+        "fpts": 77.75,
+        "own": 57.61
+      },
+      {
+        "slot": "UTIL",
+        "id": 45405696,
+        "name": "Ziaire Williams",
+        "team": "LAL",
+        "pos": "SG",
+        "salary": 3600,
+        "fpts": 33,
+        "own": 13.49
+      }
+    ]
+  },
+  "optimal": {
+    "points": 378.25,
+    "salary": 49900,
+    "players": [
+      {
+        "slot": "PG",
+        "id": 45405496,
+        "name": "Coby White",
+        "team": "CHA",
+        "pos": "PG",
+        "salary": 6600,
+        "fpts": 42.25,
+        "own": 9.42
+      },
+      {
+        "slot": "SG",
+        "id": 45405696,
+        "name": "Ziaire Williams",
+        "team": "LAL",
+        "pos": "SG",
+        "salary": 3600,
+        "fpts": 33,
+        "own": 13.49
+      },
+      {
+        "slot": "SF",
+        "id": 45405429,
+        "name": "Cooper Flagg",
+        "team": "DAL",
+        "pos": "PG",
+        "salary": 10900,
+        "fpts": 77.75,
+        "own": 57.61
+      },
+      {
+        "slot": "PF",
+        "id": 45405477,
+        "name": "Naz Reid",
+        "team": "CHA",
+        "pos": "PF",
+        "salary": 6900,
+        "fpts": 51,
+        "own": 7.12
+      },
+      {
+        "slot": "C",
+        "id": 45405709,
+        "name": "Robert Williams",
+        "team": "POR",
+        "pos": "C",
+        "salary": 3400,
+        "fpts": 32.5,
+        "own": 0.96
+      },
+      {
+        "slot": "G",
+        "id": 45405520,
+        "name": "Quentin Grimes",
+        "team": "LAL",
+        "pos": "SG",
+        "salary": 6100,
+        "fpts": 41.75,
+        "own": 22.57
+      },
+      {
+        "slot": "F",
+        "id": 45405646,
+        "name": "Morez Johnson",
+        "team": "DAL",
+        "pos": "PF",
+        "salary": 4100,
+        "fpts": 40.75,
+        "own": 20.38
+      },
+      {
+        "slot": "UTIL",
+        "id": 45405449,
+        "name": "Jamal Murray",
+        "team": "DEN",
+        "pos": "PG",
+        "salary": 8300,
+        "fpts": 59.25,
+        "own": 26.97
+      }
+    ],
+    "assumedZero": 52
+  },
+  "paper": {
+    "variant": "defaults",
+    "lineup": 1,
+    "finish": 2123,
+    "pctile": 54.6,
+    "points": 269.25,
+    "salary": 50000,
+    "players": [
+      {
+        "slot": "PG",
+        "id": 45405515,
+        "name": "Jalen Suggs",
+        "team": "ORL",
+        "pos": "PG",
+        "salary": 6200,
+        "fpts": 35.25,
+        "own": 42.77
+      },
+      {
+        "slot": "SG",
+        "id": 45405527,
+        "name": "Anthony Black",
+        "team": "ORL",
+        "pos": "PG",
+        "salary": 6000,
+        "fpts": 18.25,
+        "own": 18.46
+      },
+      {
+        "slot": "SF",
+        "id": 45405429,
+        "name": "Cooper Flagg",
+        "team": "DAL",
+        "pos": "PG",
+        "salary": 10900,
+        "fpts": 77.75,
+        "own": 57.61
+      },
+      {
+        "slot": "PF",
+        "id": 45405608,
+        "name": "Naji Marshall",
+        "team": "DAL",
+        "pos": "SF",
+        "salary": 4500,
+        "fpts": 22.75,
+        "own": 25.77
+      },
+      {
+        "slot": "C",
+        "id": 45405584,
+        "name": "Goga Bitadze",
+        "team": "ORL",
+        "pos": "C",
+        "salary": 4900,
+        "fpts": 19.5,
+        "own": 29.89
+      },
+      {
+        "slot": "G",
+        "id": 45405631,
+        "name": "Collin Sexton",
+        "team": "LAL",
+        "pos": "PG",
+        "salary": 4200,
+        "fpts": 23.5,
+        "own": 26.7
+      },
+      {
+        "slot": "F",
+        "id": 45405586,
+        "name": "Cameron Johnson",
+        "team": "DEN",
+        "pos": "SG",
+        "salary": 4900,
+        "fpts": 23.25,
+        "own": 3.02
+      },
+      {
+        "slot": "UTIL",
+        "id": 45405445,
+        "name": "Austin Reaves",
+        "team": "LAL",
+        "pos": "PG",
+        "salary": 8400,
+        "fpts": 49,
+        "own": 59.85
+      }
+    ],
+    "money": {
+      "fee": 15,
+      "one": {
+        "won": 0,
+        "net": -15
+      },
+      "oneDefaults": {
+        "won": 0,
+        "net": -15
+      },
+      "portfolio": {
+        "n": 20,
+        "won": 50,
+        "net": -250,
+        "cashed": 2
+      }
+    }
+  },
+  "observationOnly": false,
+  "stacks": {
+    "winner": {
+      "teams": {
+        "DAL": 4,
+        "LAL": 2,
+        "DEN": 1,
+        "ORL": 1
+      },
+      "games": {
+        "CHI@DAL": 4,
+        "LAL@DEN": 3,
+        "ORL@ATL": 1
+      },
+      "nGames": 3,
+      "summary": [
+        "DAL 4 · LAL 2",
+        "3 games"
+      ]
+    },
+    "optimal": {
+      "teams": {
+        "CHA": 2,
+        "DAL": 2,
+        "LAL": 2,
+        "DEN": 1,
+        "POR": 1
+      },
+      "games": {
+        "LAL@DEN": 3,
+        "POR@CHA": 3,
+        "CHI@DAL": 2
+      },
+      "nGames": 3,
+      "summary": [
+        "CHA 2 · DAL 2 · LAL 2",
+        "3 games"
+      ]
+    },
+    "paper": {
+      "teams": {
+        "ORL": 3,
+        "DAL": 2,
+        "LAL": 2,
+        "DEN": 1
+      },
+      "games": {
+        "LAL@DEN": 3,
+        "ORL@ATL": 3,
+        "CHI@DAL": 2
+      },
+      "nGames": 3,
+      "summary": [
+        "ORL 3 · DAL 2 · LAL 2",
+        "3 games"
+      ]
+    }
+  }
+}
