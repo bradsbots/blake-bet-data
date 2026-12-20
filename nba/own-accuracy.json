@@ -2,6 +2,55 @@
  "sport": "nba",
  "slates": [
   {
+   "slate": "158408",
+   "date": "2026-12-19",
+   "label": "NBA $60K Fadeaway [$20K to 1st]",
+   "entries": 4705,
+   "source": "live",
+   "model": "v5",
+   "predictedAt": "2026-12-19T22:45:39+00:00",
+   "lockAt": "2026-12-19T23:00:00+00:00",
+   "minutesBeforeLock": 14,
+   "n": 119,
+   "mae": 3.231,
+   "mae5": 6.615,
+   "chalkMae": 10.149,
+   "spearman": 0.9241,
+   "top10": 0.8,
+   "chalk": {
+    "n": 15,
+    "caught": 11
+   },
+   "falseChalk": 1,
+   "misses": [
+    {
+     "name": "Santi Aldama",
+     "pos": "ALL",
+     "team": "DAL",
+     "pred": 20.03,
+     "actual": 43.62
+    },
+    {
+     "name": "Cooper Flagg",
+     "pos": "ALL",
+     "team": "DAL",
+     "pred": 37.98,
+     "actual": 57.61
+    },
+    {
+     "name": "Cameron Johnson",
+     "pos": "ALL",
+     "team": "DEN",
+     "pred": 21.82,
+     "actual": 3.02
+    }
+   ],
+   "evenSplit": {
+    "mae": 8.2,
+    "chalkMae": 26.543
+   }
+  },
+  {
    "slate": "158396",
    "date": "2026-12-18",
    "label": "NBA $300K Fadeaway [$100K to 1st]",
@@ -2258,18 +2307,18 @@
  ],
  "recent": {
   "slates": 10,
-  "n": 1796,
-  "mae": 2.304,
-  "mae5": 6.639,
-  "chalkMae": 11.604,
+  "n": 1794,
+  "mae": 2.273,
+  "mae5": 6.47,
+  "chalkMae": 11.174,
   "chalk": {
-   "n": 129,
-   "caught": 93
+   "n": 130,
+   "caught": 92
   },
   "falseChalk": 4,
   "evenSplit": {
-   "mae": 5.44,
-   "chalkMae": 25.147
+   "mae": 5.398,
+   "chalkMae": 24.543
   }
  }
 }
