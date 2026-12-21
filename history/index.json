@@ -18,6 +18,24 @@
     "observationOnly": false
   },
   {
+    "sport": "nfl",
+    "slate": "157983",
+    "date": "2026-12-20",
+    "label": "NFL $500K Flea Flicker [$100K to 1st]",
+    "contestId": 198794563,
+    "entries": 118906,
+    "winnerPoints": 223.8,
+    "optimalPoints": 229.1,
+    "paperPoints": 156.2,
+    "paperPctile": 84.85,
+    "paperNet1": 3,
+    "paperNet1Defaults": 3,
+    "portfolioNet": -54,
+    "portfolioCashed": 5,
+    "portfolioN": 20,
+    "observationOnly": false
+  },
+  {
     "sport": "nba",
     "slate": "158408",
     "date": "2026-12-19",

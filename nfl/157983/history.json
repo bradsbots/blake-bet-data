@@ -1,0 +1,417 @@
+{
+  "sport": "nfl",
+  "slate": "157983",
+  "date": "2026-12-20",
+  "contest": {
+    "id": 198794563,
+    "label": "NFL $500K Flea Flicker [$100K to 1st]",
+    "entries": 118906
+  },
+  "generatedAt": "2026-12-21T09:40:35.970Z",
+  "winner": {
+    "rank": 1,
+    "entrant": "36e84ecb63caa720",
+    "points": 223.8,
+    "salary": 49800,
+    "players": [
+      {
+        "slot": "QB",
+        "id": 45327350,
+        "name": "Bryce Young",
+        "team": "CAR",
+        "pos": "QB",
+        "salary": 6300,
+        "fpts": 33.5,
+        "own": 7.88
+      },
+      {
+        "slot": "RB",
+        "id": 45327432,
+        "name": "Blake Corum",
+        "team": "LAR",
+        "pos": "RB",
+        "salary": 7000,
+        "fpts": 26.4,
+        "own": 35.55
+      },
+      {
+        "slot": "RB",
+        "id": 45327528,
+        "name": "Sean Tucker",
+        "team": "TB",
+        "pos": "RB",
+        "salary": 4200,
+        "fpts": 21.3,
+        "own": 52.3
+      },
+      {
+        "slot": "WR",
+        "id": 45327678,
+        "name": "Ja'Marr Chase",
+        "team": "CIN",
+        "pos": "WR",
+        "salary": 8100,
+        "fpts": 30.1,
+        "own": 43.43
+      },
+      {
+        "slot": "WR",
+        "id": 45327704,
+        "name": "Tetairoa McMillan",
+        "team": "CAR",
+        "pos": "WR",
+        "salary": 6400,
+        "fpts": 37.1,
+        "own": 13.81
+      },
+      {
+        "slot": "WR",
+        "id": 45327718,
+        "name": "Pat Bryant",
+        "team": "DEN",
+        "pos": "WR",
+        "salary": 5300,
+        "fpts": 21.4,
+        "own": 11.68
+      },
+      {
+        "slot": "TE",
+        "id": 45328108,
+        "name": "Brock Bowers",
+        "team": "LV",
+        "pos": "TE",
+        "salary": 6600,
+        "fpts": 23,
+        "own": 5.17
+      },
+      {
+        "slot": "FLEX",
+        "id": 45328128,
+        "name": "Tommy Tremble",
+        "team": "CAR",
+        "pos": "TE",
+        "salary": 3700,
+        "fpts": 17,
+        "own": 27.05
+      },
+      {
+        "slot": "DST",
+        "id": 45328393,
+        "name": "Saints",
+        "team": "NO",
+        "pos": "DST",
+        "salary": 2200,
+        "fpts": 14,
+        "own": 3.79
+      }
+    ]
+  },
+  "optimal": {
+    "points": 229.1,
+    "salary": 49800,
+    "players": [
+      {
+        "slot": "QB",
+        "id": 45327350,
+        "name": "Bryce Young",
+        "team": "CAR",
+        "pos": "QB",
+        "salary": 6300,
+        "fpts": 33.5,
+        "own": 7.88
+      },
+      {
+        "slot": "RB",
+        "id": 45327422,
+        "name": "Chuba Hubbard",
+        "team": "CAR",
+        "pos": "RB",
+        "salary": 8000,
+        "fpts": 29,
+        "own": 18.02
+      },
+      {
+        "slot": "RB",
+        "id": 45327528,
+        "name": "Sean Tucker",
+        "team": "TB",
+        "pos": "RB",
+        "salary": 4200,
+        "fpts": 21.3,
+        "own": 52.3
+      },
+      {
+        "slot": "WR",
+        "id": 45327678,
+        "name": "Ja'Marr Chase",
+        "team": "CIN",
+        "pos": "WR",
+        "salary": 8100,
+        "fpts": 30.1,
+        "own": 43.43
+      },
+      {
+        "slot": "WR",
+        "id": 45327704,
+        "name": "Tetairoa McMillan",
+        "team": "CAR",
+        "pos": "WR",
+        "salary": 6400,
+        "fpts": 37.1,
+        "own": 13.81
+      },
+      {
+        "slot": "WR",
+        "id": 45327718,
+        "name": "Pat Bryant",
+        "team": "DEN",
+        "pos": "WR",
+        "salary": 5300,
+        "fpts": 21.4,
+        "own": 11.68
+      },
+      {
+        "slot": "TE",
+        "id": 45328112,
+        "name": "Harold Fannin Jr.",
+        "team": "CLE",
+        "pos": "TE",
+        "salary": 5300,
+        "fpts": 21.4,
+        "own": 5.98
+      },
+      {
+        "slot": "FLEX",
+        "id": 45327610,
+        "name": "Audric Estime",
+        "team": "NO",
+        "pos": "RB",
+        "salary": 4000,
+        "fpts": 21.3,
+        "own": 0.02
+      },
+      {
+        "slot": "DST",
+        "id": 45328393,
+        "name": "Saints",
+        "team": "NO",
+        "pos": "DST",
+        "salary": 2200,
+        "fpts": 14,
+        "own": 3.79
+      }
+    ],
+    "assumedZero": 243
+  },
+  "paper": {
+    "variant": "stack",
+    "lineup": 4,
+    "finish": 17989,
+    "pctile": 84.85,
+    "points": 156.2,
+    "salary": 49700,
+    "players": [
+      {
+        "slot": "QB",
+        "id": 45327357,
+        "name": "Anthony Richardson Sr.",
+        "team": "IND",
+        "pos": "QB",
+        "salary": 5500,
+        "fpts": 16.4,
+        "own": 14
+      },
+      {
+        "slot": "RB",
+        "id": 45327442,
+        "name": "Josh Jacobs",
+        "team": "GB",
+        "pos": "RB",
+        "salary": 6300,
+        "fpts": 17.5,
+        "own": 24.63
+      },
+      {
+        "slot": "RB",
+        "id": 45327528,
+        "name": "Sean Tucker",
+        "team": "TB",
+        "pos": "RB",
+        "salary": 4200,
+        "fpts": 21.3,
+        "own": 52.3
+      },
+      {
+        "slot": "WR",
+        "id": 45327678,
+        "name": "Ja'Marr Chase",
+        "team": "CIN",
+        "pos": "WR",
+        "salary": 8100,
+        "fpts": 30.1,
+        "own": 43.43
+      },
+      {
+        "slot": "WR",
+        "id": 45327694,
+        "name": "Carnell Tate",
+        "team": "TEN",
+        "pos": "WR",
+        "salary": 6900,
+        "fpts": 5.1,
+        "own": 26
+      },
+      {
+        "slot": "WR",
+        "id": 45327740,
+        "name": "Konata Mumpfield",
+        "team": "LAR",
+        "pos": "WR",
+        "salary": 4600,
+        "fpts": 16.9,
+        "own": 14.76
+      },
+      {
+        "slot": "TE",
+        "id": 45328114,
+        "name": "Tyler Warren",
+        "team": "IND",
+        "pos": "TE",
+        "salary": 4300,
+        "fpts": 13.5,
+        "own": 10.46
+      },
+      {
+        "slot": "FLEX",
+        "id": 45327432,
+        "name": "Blake Corum",
+        "team": "LAR",
+        "pos": "RB",
+        "salary": 7000,
+        "fpts": 26.4,
+        "own": 35.55
+      },
+      {
+        "slot": "DST",
+        "id": 45328383,
+        "name": "Steelers",
+        "team": "PIT",
+        "pos": "DST",
+        "salary": 2800,
+        "fpts": 9,
+        "own": 12.93
+      }
+    ],
+    "money": {
+      "fee": 5,
+      "one": {
+        "won": 8,
+        "net": 3
+      },
+      "oneDefaults": {
+        "won": 8,
+        "net": 3
+      },
+      "portfolio": {
+        "n": 20,
+        "won": 46,
+        "net": -54,
+        "cashed": 5
+      }
+    }
+  },
+  "observationOnly": false,
+  "stacks": {
+    "winner": {
+      "teams": {
+        "CAR": 3,
+        "CIN": 1,
+        "DEN": 1,
+        "LAR": 1,
+        "LV": 1,
+        "NO": 1,
+        "TB": 1
+      },
+      "games": {
+        "CIN@CAR": 4,
+        "DEN@LV": 2,
+        "NO@TB": 2,
+        "DAL@LAR": 1
+      },
+      "nGames": 4,
+      "qb": {
+        "team": "CAR",
+        "catchers": 2,
+        "bringBack": 1
+      },
+      "rbDst": [],
+      "summary": [
+        "QB CAR + 2 · bring-back 1",
+        "CAR 3",
+        "4 games"
+      ]
+    },
+    "optimal": {
+      "teams": {
+        "CAR": 3,
+        "NO": 2,
+        "CIN": 1,
+        "CLE": 1,
+        "DEN": 1,
+        "TB": 1
+      },
+      "games": {
+        "CIN@CAR": 4,
+        "NO@TB": 3,
+        "CLE@NYG": 1,
+        "DEN@LV": 1
+      },
+      "nGames": 4,
+      "qb": {
+        "team": "CAR",
+        "catchers": 1,
+        "bringBack": 1
+      },
+      "rbDst": [
+        "NO"
+      ],
+      "summary": [
+        "QB CAR + 1 · bring-back 1",
+        "RB+DST NO",
+        "CAR 3 · NO 2",
+        "4 games"
+      ]
+    },
+    "paper": {
+      "teams": {
+        "IND": 2,
+        "LAR": 2,
+        "CIN": 1,
+        "GB": 1,
+        "PIT": 1,
+        "TB": 1,
+        "TEN": 1
+      },
+      "games": {
+        "IND@TEN": 3,
+        "DAL@LAR": 2,
+        "BAL@PIT": 1,
+        "CIN@CAR": 1,
+        "MIA@GB": 1,
+        "NO@TB": 1
+      },
+      "nGames": 6,
+      "qb": {
+        "team": "IND",
+        "catchers": 1,
+        "bringBack": 1
+      },
+      "rbDst": [],
+      "summary": [
+        "QB IND + 1 · bring-back 1",
+        "IND 2 · LAR 2",
+        "6 games"
+      ]
+    }
+  }
+}
