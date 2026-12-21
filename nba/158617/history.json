@@ -1,0 +1,361 @@
+{
+  "sport": "nba",
+  "slate": "158617",
+  "date": "2026-12-20",
+  "contest": {
+    "id": 199001433,
+    "label": "NBA $60K Fadeaway [$20K to 1st]",
+    "entries": 4705
+  },
+  "generatedAt": "2026-12-21T09:40:19.773Z",
+  "winner": {
+    "rank": 1,
+    "entrant": "f739558e2e00c63a",
+    "points": 344.5,
+    "salary": 50000,
+    "players": [
+      {
+        "slot": "PG",
+        "id": 45416665,
+        "name": "Keyonte George",
+        "team": "UTA",
+        "pos": "PG",
+        "salary": 7000,
+        "fpts": 52.5,
+        "own": 12.1
+      },
+      {
+        "slot": "SG",
+        "id": 45416817,
+        "name": "Julian Champagnie",
+        "team": "SAS",
+        "pos": "SG",
+        "salary": 4900,
+        "fpts": 40.25,
+        "own": 6.04
+      },
+      {
+        "slot": "SF",
+        "id": 45416899,
+        "name": "Gui Santos",
+        "team": "GSW",
+        "pos": "SF",
+        "salary": 4200,
+        "fpts": 13.75,
+        "own": 10.71
+      },
+      {
+        "slot": "PF",
+        "id": 45416600,
+        "name": "Giannis Antetokounmpo",
+        "team": "MIA",
+        "pos": "PF",
+        "salary": 11200,
+        "fpts": 73,
+        "own": 15.47
+      },
+      {
+        "slot": "C",
+        "id": 45416629,
+        "name": "Bam Adebayo",
+        "team": "MIA",
+        "pos": "C",
+        "salary": 8200,
+        "fpts": 60.75,
+        "own": 8.53
+      },
+      {
+        "slot": "G",
+        "id": 45416712,
+        "name": "Ryan Rollins",
+        "team": "MIL",
+        "pos": "PG",
+        "salary": 6100,
+        "fpts": 45.75,
+        "own": 24.25
+      },
+      {
+        "slot": "F",
+        "id": 45416881,
+        "name": "Precious Achiuwa",
+        "team": "SAC",
+        "pos": "PF",
+        "salary": 4300,
+        "fpts": 15.75,
+        "own": 48.65
+      },
+      {
+        "slot": "UTIL",
+        "id": 45416906,
+        "name": "Mitchell Robinson",
+        "team": "BOS",
+        "pos": "C",
+        "salary": 4100,
+        "fpts": 42.75,
+        "own": 5.84
+      }
+    ]
+  },
+  "optimal": {
+    "points": 387,
+    "salary": 49700,
+    "players": [
+      {
+        "slot": "PG",
+        "id": 45417086,
+        "name": "Craig Porter Jr.",
+        "team": "CLE",
+        "pos": "PG",
+        "salary": 3200,
+        "fpts": 32.25,
+        "own": 0.02
+      },
+      {
+        "slot": "SG",
+        "id": 45416817,
+        "name": "Julian Champagnie",
+        "team": "SAS",
+        "pos": "SG",
+        "salary": 4900,
+        "fpts": 40.25,
+        "own": 6.04
+      },
+      {
+        "slot": "SF",
+        "id": 45416760,
+        "name": "Devin Vassell",
+        "team": "SAS",
+        "pos": "SF",
+        "salary": 5400,
+        "fpts": 41.5,
+        "own": 4.58
+      },
+      {
+        "slot": "PF",
+        "id": 45416600,
+        "name": "Giannis Antetokounmpo",
+        "team": "MIA",
+        "pos": "PF",
+        "salary": 11200,
+        "fpts": 73,
+        "own": 15.47
+      },
+      {
+        "slot": "C",
+        "id": 45416629,
+        "name": "Bam Adebayo",
+        "team": "MIA",
+        "pos": "C",
+        "salary": 8200,
+        "fpts": 60.75,
+        "own": 8.53
+      },
+      {
+        "slot": "G",
+        "id": 45416665,
+        "name": "Keyonte George",
+        "team": "UTA",
+        "pos": "PG",
+        "salary": 7000,
+        "fpts": 52.5,
+        "own": 12.1
+      },
+      {
+        "slot": "F",
+        "id": 45417111,
+        "name": "Gary Trent Jr.",
+        "team": "MIL",
+        "pos": "SG",
+        "salary": 3100,
+        "fpts": 29.75,
+        "own": 0.59
+      },
+      {
+        "slot": "UTIL",
+        "id": 45416683,
+        "name": "Onyeka Okongwu",
+        "team": "ATL",
+        "pos": "C",
+        "salary": 6700,
+        "fpts": 57,
+        "own": 3.96
+      }
+    ],
+    "assumedZero": 77
+  },
+  "paper": {
+    "variant": "defaults",
+    "lineup": 1,
+    "finish": 1409,
+    "pctile": 69.69,
+    "points": 264,
+    "salary": 50000,
+    "players": [
+      {
+        "slot": "PG",
+        "id": 45416773,
+        "name": "Kingston Flemings",
+        "team": "ATL",
+        "pos": "PG",
+        "salary": 5300,
+        "fpts": 36,
+        "own": 25.08
+      },
+      {
+        "slot": "SG",
+        "id": 45416795,
+        "name": "Jared McCain",
+        "team": "OKC",
+        "pos": "PG",
+        "salary": 5100,
+        "fpts": 30.5,
+        "own": 25.53
+      },
+      {
+        "slot": "SF",
+        "id": 45416930,
+        "name": "Sam Merrill",
+        "team": "CLE",
+        "pos": "SG",
+        "salary": 3900,
+        "fpts": 16.25,
+        "own": 22.71
+      },
+      {
+        "slot": "PF",
+        "id": 45416760,
+        "name": "Devin Vassell",
+        "team": "SAS",
+        "pos": "SF",
+        "salary": 5400,
+        "fpts": 41.5,
+        "own": 4.58
+      },
+      {
+        "slot": "C",
+        "id": 45416719,
+        "name": "Isaiah Hartenstein",
+        "team": "OKC",
+        "pos": "C",
+        "salary": 6100,
+        "fpts": 38.5,
+        "own": 18.1
+      },
+      {
+        "slot": "G",
+        "id": 45416658,
+        "name": "Nickeil Alexander-Walker",
+        "team": "ATL",
+        "pos": "PG",
+        "salary": 7200,
+        "fpts": 29.75,
+        "own": 24.53
+      },
+      {
+        "slot": "F",
+        "id": 45416839,
+        "name": "Kyle Kuzma",
+        "team": "MIL",
+        "pos": "PF",
+        "salary": 4800,
+        "fpts": 20,
+        "own": 29.92
+      },
+      {
+        "slot": "UTIL",
+        "id": 45416598,
+        "name": "Victor Wembanyama",
+        "team": "SAS",
+        "pos": "C",
+        "salary": 12200,
+        "fpts": 51.5,
+        "own": 46.61
+      }
+    ],
+    "money": {
+      "fee": 15,
+      "one": {
+        "won": 0,
+        "net": -15
+      },
+      "oneDefaults": {
+        "won": 0,
+        "net": -15
+      },
+      "portfolio": {
+        "n": 20,
+        "won": 307.33,
+        "net": 7.33,
+        "cashed": 9
+      }
+    }
+  },
+  "observationOnly": false,
+  "stacks": {
+    "winner": {
+      "teams": {
+        "MIA": 2,
+        "BOS": 1,
+        "GSW": 1,
+        "MIL": 1,
+        "SAC": 1,
+        "SAS": 1,
+        "UTA": 1
+      },
+      "games": {
+        "SAC@MIA": 3,
+        "GSW@MIL": 2,
+        "DET@BOS": 1,
+        "SAS@NOP": 1,
+        "UTA@CLE": 1
+      },
+      "nGames": 5,
+      "summary": [
+        "MIA 2",
+        "5 games"
+      ]
+    },
+    "optimal": {
+      "teams": {
+        "MIA": 2,
+        "SAS": 2,
+        "ATL": 1,
+        "CLE": 1,
+        "MIL": 1,
+        "UTA": 1
+      },
+      "games": {
+        "SAC@MIA": 2,
+        "SAS@NOP": 2,
+        "UTA@CLE": 2,
+        "GSW@MIL": 1,
+        "OKC@ATL": 1
+      },
+      "nGames": 5,
+      "summary": [
+        "MIA 2 · SAS 2",
+        "5 games"
+      ]
+    },
+    "paper": {
+      "teams": {
+        "ATL": 2,
+        "OKC": 2,
+        "SAS": 2,
+        "CLE": 1,
+        "MIL": 1
+      },
+      "games": {
+        "OKC@ATL": 4,
+        "SAS@NOP": 2,
+        "GSW@MIL": 1,
+        "UTA@CLE": 1
+      },
+      "nGames": 4,
+      "summary": [
+        "ATL 2 · OKC 2 · SAS 2",
+        "4 games"
+      ]
+    }
+  }
+}
