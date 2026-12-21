@@ -2,6 +2,55 @@
  "sport": "nba",
  "slates": [
   {
+   "slate": "158617",
+   "date": "2026-12-20",
+   "label": "NBA $60K Fadeaway [$20K to 1st]",
+   "entries": 4705,
+   "source": "live",
+   "model": "v5",
+   "predictedAt": "2026-12-20T22:45:35+00:00",
+   "lockAt": "2026-12-20T23:00:00+00:00",
+   "minutesBeforeLock": 14,
+   "n": 174,
+   "mae": 2.841,
+   "mae5": 6.725,
+   "chalkMae": 12.842,
+   "spearman": 0.8683,
+   "top10": 0.6,
+   "chalk": {
+    "n": 13,
+    "caught": 9
+   },
+   "falseChalk": 1,
+   "misses": [
+    {
+     "name": "Victor Wembanyama",
+     "pos": "ALL",
+     "team": "SAS",
+     "pred": 18.2,
+     "actual": 46.61
+    },
+    {
+     "name": "Sam Merrill",
+     "pos": "ALL",
+     "team": "CLE",
+     "pred": 45.84,
+     "actual": 22.71
+    },
+    {
+     "name": "Corey Kispert",
+     "pos": "ALL",
+     "team": "ATL",
+     "pred": 4.43,
+     "actual": 25.69
+    }
+   ],
+   "evenSplit": {
+    "mae": 5.685,
+    "chalkMae": 23.041
+   }
+  },
+  {
    "slate": "158408",
    "date": "2026-12-19",
    "label": "NBA $60K Fadeaway [$20K to 1st]",
@@ -2307,18 +2356,18 @@
  ],
  "recent": {
   "slates": 10,
-  "n": 1794,
-  "mae": 2.273,
-  "mae5": 6.47,
-  "chalkMae": 11.174,
+  "n": 1909,
+  "mae": 2.296,
+  "mae5": 6.607,
+  "chalkMae": 12.238,
   "chalk": {
-   "n": 130,
-   "caught": 92
+   "n": 125,
+   "caught": 84
   },
-  "falseChalk": 4,
+  "falseChalk": 5,
   "evenSplit": {
-   "mae": 5.398,
-   "chalkMae": 24.543
+   "mae": 5.158,
+   "chalkMae": 24.639
   }
  }
 }
