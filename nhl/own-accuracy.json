@@ -2,6 +2,55 @@
  "sport": "nhl",
  "slates": [
   {
+   "slate": "158458",
+   "date": "2026-12-20",
+   "label": "NHL $15K Overload  [$5K to 1st]",
+   "entries": 882,
+   "source": "live",
+   "model": "v4",
+   "predictedAt": "2026-12-20T21:01:50+00:00",
+   "lockAt": "2026-12-20T22:00:00+00:00",
+   "minutesBeforeLock": 58,
+   "n": 370,
+   "mae": 1.318,
+   "mae5": 4.08,
+   "chalkMae": 4.695,
+   "spearman": 0.8696,
+   "top10": 0.6,
+   "chalk": {
+    "n": 4,
+    "caught": 3
+   },
+   "falseChalk": 0,
+   "misses": [
+    {
+     "name": "Cale Makar",
+     "pos": "D",
+     "team": "COL",
+     "pred": 30.61,
+     "actual": 15.3
+    },
+    {
+     "name": "Jack Hughes",
+     "pos": "C",
+     "team": "NJD",
+     "pred": 18.7,
+     "actual": 5.67
+    },
+    {
+     "name": "Timo Meier",
+     "pos": "W",
+     "team": "NJD",
+     "pred": 15.32,
+     "actual": 4.2
+    }
+   ],
+   "evenSplit": {
+    "mae": 2.759,
+    "chalkMae": 19.99
+   }
+  },
+  {
    "slate": "158450",
    "date": "2026-12-19",
    "label": "NHL $25K Overload [$5K to 1st]",
@@ -3042,18 +3091,18 @@
  ],
  "recent": {
   "slates": 10,
-  "n": 3515,
-  "mae": 1.266,
-  "mae5": 4.353,
-  "chalkMae": 10.205,
+  "n": 3325,
+  "mae": 1.348,
+  "mae5": 4.387,
+  "chalkMae": 9.884,
   "chalk": {
-   "n": 64,
-   "caught": 36
+   "n": 65,
+   "caught": 38
   },
   "falseChalk": 3,
   "evenSplit": {
-   "mae": 3.04,
-   "chalkMae": 22.885
+   "mae": 3.183,
+   "chalkMae": 22.731
   }
  }
 }
