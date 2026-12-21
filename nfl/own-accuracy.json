@@ -2,6 +2,55 @@
  "sport": "nfl",
  "slates": [
   {
+   "slate": "157983",
+   "date": "2026-12-20",
+   "label": "NFL $500K Flea Flicker [$100K to 1st]",
+   "entries": 118906,
+   "source": "live",
+   "model": "v3",
+   "predictedAt": "2026-12-20T17:31:16+00:00",
+   "lockAt": "2026-12-20T18:00:00+00:00",
+   "minutesBeforeLock": 29,
+   "n": 473,
+   "mae": 1.046,
+   "mae5": 4.584,
+   "chalkMae": 15.269,
+   "spearman": 0.8955,
+   "top10": 0.6,
+   "chalk": {
+    "n": 9,
+    "caught": 4
+   },
+   "falseChalk": 0,
+   "misses": [
+    {
+     "name": "Ja'Marr Chase",
+     "pos": "WR",
+     "team": "CIN",
+     "pred": 12.14,
+     "actual": 43.43
+    },
+    {
+     "name": "Sean Tucker",
+     "pos": "RB",
+     "team": "TB",
+     "pred": 27.46,
+     "actual": 52.3
+    },
+    {
+     "name": "Blake Corum",
+     "pos": "RB",
+     "team": "LAR",
+     "pred": 14.19,
+     "actual": 35.55
+    }
+   ],
+   "evenSplit": {
+    "mae": 2.755,
+    "chalkMae": 28.415
+   }
+  },
+  {
    "slate": "157848",
    "date": "2026-12-13",
    "label": "NFL $500K Flea Flicker [$100K to 1st]",
@@ -444,19 +493,19 @@
   }
  ],
  "recent": {
-  "slates": 9,
-  "n": 3980,
-  "mae": 1.006,
-  "mae5": 4.521,
-  "chalkMae": 12.224,
+  "slates": 10,
+  "n": 4453,
+  "mae": 1.01,
+  "mae5": 4.528,
+  "chalkMae": 12.539,
   "chalk": {
-   "n": 78,
-   "caught": 44
+   "n": 87,
+   "caught": 48
   },
   "falseChalk": 1,
   "evenSplit": {
-   "mae": 2.862,
-   "chalkMae": 27.072
+   "mae": 2.851,
+   "chalkMae": 27.211
   }
  }
 }
