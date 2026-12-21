@@ -1,0 +1,47 @@
+{
+ "archivedAt": "2026-12-21T00:01:34+00:00",
+ "days": 3,
+ "bytes": 1216,
+ "removed": [
+  {
+   "path": "snapshots/20261216T160442Z.json",
+   "bytes": 59
+  },
+  {
+   "path": "snapshots/20261216T170027Z.json",
+   "bytes": 59
+  },
+  {
+   "path": "snapshots/20261216T180007Z.json",
+   "bytes": 59
+  },
+  {
+   "path": "snapshots/20261216T190033Z.json",
+   "bytes": 59
+  },
+  {
+   "path": "snapshots/20261216T200023Z.json",
+   "bytes": 59
+  },
+  {
+   "path": "snapshots/20261216T210027Z.json",
+   "bytes": 59
+  },
+  {
+   "path": "snapshots/20261216T220006Z.json",
+   "bytes": 59
+  },
+  {
+   "path": "snapshots/20261216T230025Z.json",
+   "bytes": 59
+  },
+  {
+   "path": "snapshots/20261217T000026Z.json",
+   "bytes": 59
+  },
+  {
+   "path": "timeline.json",
+   "bytes": 685
+  }
+ ]
+}
