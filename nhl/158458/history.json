@@ -1,0 +1,431 @@
+{
+  "sport": "nhl",
+  "slate": "158458",
+  "date": "2026-12-20",
+  "contest": {
+    "id": 198959860,
+    "label": "NHL $15K Overload  [$5K to 1st]",
+    "entries": 882
+  },
+  "generatedAt": "2026-12-21T09:40:47.853Z",
+  "winner": {
+    "rank": 1,
+    "entrant": "c2eb10fea69f5e0a",
+    "points": 168.6,
+    "salary": 50000,
+    "players": [
+      {
+        "slot": "C",
+        "id": 45421320,
+        "name": "Nathan MacKinnon",
+        "team": "COL",
+        "pos": "C",
+        "salary": 8000,
+        "fpts": 29,
+        "own": 20.86
+      },
+      {
+        "slot": "C",
+        "id": 45421348,
+        "name": "Nazem Kadri",
+        "team": "COL",
+        "pos": "C",
+        "salary": 5200,
+        "fpts": 14.5,
+        "own": 9.75
+      },
+      {
+        "slot": "W",
+        "id": 45421518,
+        "name": "Alex DeBrincat",
+        "team": "DET",
+        "pos": "W",
+        "salary": 6900,
+        "fpts": 13,
+        "own": 8.62
+      },
+      {
+        "slot": "W",
+        "id": 45421562,
+        "name": "Josh Doan",
+        "team": "BUF",
+        "pos": "W",
+        "salary": 4700,
+        "fpts": 27.5,
+        "own": 17.01
+      },
+      {
+        "slot": "W",
+        "id": 45421648,
+        "name": "Jamie Benn",
+        "team": "DAL",
+        "pos": "W",
+        "salary": 3000,
+        "fpts": 30.8,
+        "own": 13.16
+      },
+      {
+        "slot": "D",
+        "id": 45421848,
+        "name": "Thomas Harley",
+        "team": "DAL",
+        "pos": "D",
+        "salary": 4200,
+        "fpts": 12.3,
+        "own": 8.39
+      },
+      {
+        "slot": "D",
+        "id": 45421912,
+        "name": "Connor Murphy",
+        "team": "EDM",
+        "pos": "D",
+        "salary": 2900,
+        "fpts": 6.9,
+        "own": 4.65
+      },
+      {
+        "slot": "G",
+        "id": 45422096,
+        "name": "Justus Annunen",
+        "team": "NSH",
+        "pos": "G",
+        "salary": 7200,
+        "fpts": 12.3,
+        "own": 13.95
+      },
+      {
+        "slot": "UTIL",
+        "id": 45421810,
+        "name": "Cale Makar",
+        "team": "COL",
+        "pos": "D",
+        "salary": 7900,
+        "fpts": 22.3,
+        "own": 15.3
+      }
+    ]
+  },
+  "optimal": {
+    "points": 222.9,
+    "salary": 49900,
+    "players": [
+      {
+        "slot": "C",
+        "id": 45421492,
+        "name": "Sam Steel",
+        "team": "DAL",
+        "pos": "C",
+        "salary": 2500,
+        "fpts": 13,
+        "own": 0.11
+      },
+      {
+        "slot": "C",
+        "id": 45421320,
+        "name": "Nathan MacKinnon",
+        "team": "COL",
+        "pos": "C",
+        "salary": 8000,
+        "fpts": 29,
+        "own": 20.86
+      },
+      {
+        "slot": "W",
+        "id": 45421648,
+        "name": "Jamie Benn",
+        "team": "DAL",
+        "pos": "W",
+        "salary": 3000,
+        "fpts": 30.8,
+        "own": 13.16
+      },
+      {
+        "slot": "W",
+        "id": 45421530,
+        "name": "Zach Benson",
+        "team": "BUF",
+        "pos": "W",
+        "salary": 6300,
+        "fpts": 30.6,
+        "own": 15.08
+      },
+      {
+        "slot": "W",
+        "id": 45421562,
+        "name": "Josh Doan",
+        "team": "BUF",
+        "pos": "W",
+        "salary": 4700,
+        "fpts": 27.5,
+        "own": 17.01
+      },
+      {
+        "slot": "D",
+        "id": 45421852,
+        "name": "Justin Faulk",
+        "team": "DET",
+        "pos": "D",
+        "salary": 4000,
+        "fpts": 19.5,
+        "own": 1.59
+      },
+      {
+        "slot": "D",
+        "id": 45421812,
+        "name": "Matthew Schaefer",
+        "team": "NYI",
+        "pos": "D",
+        "salary": 7400,
+        "fpts": 25.6,
+        "own": 10.54
+      },
+      {
+        "slot": "G",
+        "id": 45422071,
+        "name": "Devon Levi",
+        "team": "EDM",
+        "pos": "G",
+        "salary": 8100,
+        "fpts": 22.8,
+        "own": 4.31
+      },
+      {
+        "slot": "UTIL",
+        "id": 45421538,
+        "name": "Alexis Lafreniere",
+        "team": "NYR",
+        "pos": "W",
+        "salary": 5900,
+        "fpts": 24.1,
+        "own": 2.38
+      }
+    ],
+    "assumedZero": 172
+  },
+  "paper": {
+    "variant": "stack",
+    "lineup": 4,
+    "finish": 100,
+    "pctile": 88.66,
+    "points": 123,
+    "salary": 49900,
+    "players": [
+      {
+        "slot": "C",
+        "id": 45421324,
+        "name": "Wyatt Johnston",
+        "team": "DAL",
+        "pos": "C",
+        "salary": 7200,
+        "fpts": 16.5,
+        "own": 6.01
+      },
+      {
+        "slot": "C",
+        "id": 45421328,
+        "name": "Alex Laferriere",
+        "team": "LAK",
+        "pos": "C",
+        "salary": 6700,
+        "fpts": 4.3,
+        "own": 6.35
+      },
+      {
+        "slot": "W",
+        "id": 45421618,
+        "name": "Justin Hryckowian",
+        "team": "DAL",
+        "pos": "W",
+        "salary": 3300,
+        "fpts": 1.5,
+        "own": 2.84
+      },
+      {
+        "slot": "W",
+        "id": 45421648,
+        "name": "Jamie Benn",
+        "team": "DAL",
+        "pos": "W",
+        "salary": 3000,
+        "fpts": 30.8,
+        "own": 13.16
+      },
+      {
+        "slot": "W",
+        "id": 45421534,
+        "name": "Adrian Kempe",
+        "team": "LAK",
+        "pos": "W",
+        "salary": 6100,
+        "fpts": 6,
+        "own": 6.01
+      },
+      {
+        "slot": "D",
+        "id": 45421822,
+        "name": "Moritz Seider",
+        "team": "DET",
+        "pos": "D",
+        "salary": 5900,
+        "fpts": 14.9,
+        "own": 6.01
+      },
+      {
+        "slot": "D",
+        "id": 45421832,
+        "name": "Brandt Clarke",
+        "team": "LAK",
+        "pos": "D",
+        "salary": 5000,
+        "fpts": 9.9,
+        "own": 5.11
+      },
+      {
+        "slot": "G",
+        "id": 45422077,
+        "name": "Casey DeSmith",
+        "team": "DAL",
+        "pos": "G",
+        "salary": 8000,
+        "fpts": 11.6,
+        "own": 1.81
+      },
+      {
+        "slot": "UTIL",
+        "id": 45421562,
+        "name": "Josh Doan",
+        "team": "BUF",
+        "pos": "W",
+        "salary": 4700,
+        "fpts": 27.5,
+        "own": 17.01
+      }
+    ],
+    "money": {
+      "fee": 20,
+      "one": {
+        "won": 30,
+        "net": 10
+      },
+      "oneDefaults": {
+        "won": 0,
+        "net": -20
+      },
+      "portfolio": {
+        "n": 20,
+        "won": 170,
+        "net": -230,
+        "cashed": 5
+      }
+    }
+  },
+  "observationOnly": false,
+  "stacks": {
+    "winner": {
+      "teams": {
+        "COL": 3,
+        "DAL": 2,
+        "BUF": 1,
+        "DET": 1,
+        "EDM": 1,
+        "NSH": 1
+      },
+      "games": {
+        "SEA@COL": 3,
+        "DAL@WPG": 2,
+        "ANA@EDM": 1,
+        "LAK@BUF": 1,
+        "NSH@NJD": 1,
+        "TBL@DET": 1
+      },
+      "nGames": 6,
+      "lines": {},
+      "pp": {
+        "COL pp1": 3
+      },
+      "goalie": {
+        "team": "NSH",
+        "opposing": 0
+      },
+      "summary": [
+        "COL 3 · DAL 2",
+        "COL pp1 ×3",
+        "G NSH",
+        "6 games"
+      ]
+    },
+    "optimal": {
+      "teams": {
+        "BUF": 2,
+        "DAL": 2,
+        "COL": 1,
+        "DET": 1,
+        "EDM": 1,
+        "NYI": 1,
+        "NYR": 1
+      },
+      "games": {
+        "DAL@WPG": 2,
+        "LAK@BUF": 2,
+        "NYR@NYI": 2,
+        "ANA@EDM": 1,
+        "SEA@COL": 1,
+        "TBL@DET": 1
+      },
+      "nGames": 6,
+      "lines": {
+        "BUF f1": 2
+      },
+      "pp": {
+        "BUF pp1": 2
+      },
+      "goalie": {
+        "team": "EDM",
+        "opposing": 0
+      },
+      "summary": [
+        "BUF 2 · DAL 2",
+        "BUF f1 ×2",
+        "BUF pp1 ×2",
+        "G EDM",
+        "6 games"
+      ]
+    },
+    "paper": {
+      "teams": {
+        "DAL": 4,
+        "LAK": 3,
+        "BUF": 1,
+        "DET": 1
+      },
+      "games": {
+        "DAL@WPG": 4,
+        "LAK@BUF": 4,
+        "TBL@DET": 1
+      },
+      "nGames": 3,
+      "lines": {
+        "DAL f1": 3,
+        "LAK f1": 2
+      },
+      "pp": {
+        "LAK pp1": 3,
+        "DAL pp1": 2
+      },
+      "goalie": {
+        "team": "DAL",
+        "opposing": 0
+      },
+      "summary": [
+        "DAL 4 · LAK 3",
+        "DAL f1 ×3",
+        "LAK f1 ×2",
+        "LAK pp1 ×3",
+        "DAL pp1 ×2",
+        "G DAL",
+        "3 games"
+      ]
+    }
+  }
+}
