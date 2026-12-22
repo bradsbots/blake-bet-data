@@ -1,0 +1,231 @@
+{
+  "sport": "nfl",
+  "source": "bovada",
+  "exportedAt": "2026-12-22T19:33:35+00:00",
+  "games": [
+    {
+      "id": "HOU@PHI",
+      "away": "HOU",
+      "home": "PHI",
+      "kickoff": "2026-12-25T01:15:00+00:00",
+      "spread": 7.0,
+      "moneyline": {
+        "away": "-360",
+        "home": "+285"
+      },
+      "total": {
+        "line": 36.5
+      }
+    },
+    {
+      "id": "GB@CHI",
+      "away": "GB",
+      "home": "CHI",
+      "kickoff": "2026-12-25T18:00:00+00:00",
+      "spread": -3.5,
+      "moneyline": {
+        "away": "+165",
+        "home": "-190"
+      },
+      "total": {
+        "line": 48.5
+      }
+    },
+    {
+      "id": "BUF@DEN",
+      "away": "BUF",
+      "home": "DEN",
+      "kickoff": "2026-12-25T21:30:00+00:00",
+      "spread": 3.0,
+      "moneyline": {
+        "away": "-178",
+        "home": "+153"
+      },
+      "total": {
+        "line": 53.0
+      }
+    },
+    {
+      "id": "LAR@SEA",
+      "away": "LAR",
+      "home": "SEA",
+      "kickoff": "2026-12-26T01:15:00+00:00",
+      "spread": -3.5,
+      "moneyline": {
+        "away": "+163",
+        "home": "-188"
+      },
+      "total": {
+        "line": 40.5
+      }
+    },
+    {
+      "id": "CIN@IND",
+      "away": "CIN",
+      "home": "IND",
+      "kickoff": "2026-12-26T21:30:00+00:00",
+      "spread": 7.0,
+      "moneyline": {
+        "away": "-330",
+        "home": "+265"
+      },
+      "total": {
+        "line": 53.5
+      }
+    },
+    {
+      "id": "WAS@MIN",
+      "away": "WAS",
+      "home": "MIN",
+      "kickoff": "2026-12-27T01:00:00+00:00",
+      "spread": -7.0,
+      "moneyline": {
+        "away": "+270",
+        "home": "-340"
+      },
+      "total": {
+        "line": 42.0
+      }
+    },
+    {
+      "id": "ARI@NO",
+      "away": "ARI",
+      "home": "NO",
+      "kickoff": "2026-12-27T18:00:00+00:00",
+      "spread": -6.0,
+      "moneyline": {
+        "away": "+225",
+        "home": "-275"
+      },
+      "total": {
+        "line": 45.0
+      }
+    },
+    {
+      "id": "CAR@PIT",
+      "away": "CAR",
+      "home": "PIT",
+      "kickoff": "2026-12-27T18:00:00+00:00",
+      "spread": 3.0,
+      "moneyline": {
+        "away": "-163",
+        "home": "+138"
+      },
+      "total": {
+        "line": 43.0
+      }
+    },
+    {
+      "id": "CLE@BAL",
+      "away": "CLE",
+      "home": "BAL",
+      "kickoff": "2026-12-27T18:00:00+00:00",
+      "spread": -2.5,
+      "moneyline": {
+        "away": "+130",
+        "home": "-150"
+      },
+      "total": {
+        "line": 41.0
+      }
+    },
+    {
+      "id": "LAC@MIA",
+      "away": "LAC",
+      "home": "MIA",
+      "kickoff": "2026-12-27T18:00:00+00:00",
+      "spread": 4.0,
+      "moneyline": {
+        "away": "-225",
+        "home": "+185"
+      },
+      "total": {
+        "line": 41.0
+      }
+    },
+    {
+      "id": "NE@NYJ",
+      "away": "NE",
+      "home": "NYJ",
+      "kickoff": "2026-12-27T18:00:00+00:00",
+      "spread": -1.5,
+      "moneyline": {
+        "away": "+115",
+        "home": "-135"
+      },
+      "total": {
+        "line": 40.5
+      }
+    },
+    {
+      "id": "TB@ATL",
+      "away": "TB",
+      "home": "ATL",
+      "kickoff": "2026-12-27T18:00:00+00:00",
+      "spread": 3.0,
+      "moneyline": {
+        "away": "-155",
+        "home": "+132"
+      },
+      "total": {
+        "line": 43.0
+      }
+    },
+    {
+      "id": "TEN@LV",
+      "away": "TEN",
+      "home": "LV",
+      "kickoff": "2026-12-27T21:05:00+00:00",
+      "spread": -2.5,
+      "moneyline": {
+        "away": "+127",
+        "home": "-147"
+      },
+      "total": {
+        "line": 51.5
+      }
+    },
+    {
+      "id": "SF@KC",
+      "away": "SF",
+      "home": "KC",
+      "kickoff": "2026-12-27T21:25:00+00:00",
+      "spread": 3.0,
+      "moneyline": {
+        "away": "-173",
+        "home": "+148"
+      },
+      "total": {
+        "line": 46.5
+      }
+    },
+    {
+      "id": "JAX@DAL",
+      "away": "JAX",
+      "home": "DAL",
+      "kickoff": "2026-12-28T01:20:00+00:00",
+      "spread": 3.5,
+      "moneyline": {
+        "away": "-205",
+        "home": "+172"
+      },
+      "total": {
+        "line": 54.5
+      }
+    },
+    {
+      "id": "NYG@DET",
+      "away": "NYG",
+      "home": "DET",
+      "kickoff": "2026-12-29T01:15:00+00:00",
+      "spread": -5.0,
+      "moneyline": {
+        "away": "+210",
+        "home": "-250"
+      },
+      "total": {
+        "line": 50.0
+      }
+    }
+  ]
+}
