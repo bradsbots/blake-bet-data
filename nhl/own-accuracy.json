@@ -2,6 +2,55 @@
  "sport": "nhl",
  "slates": [
   {
+   "slate": "158465",
+   "date": "2026-12-21",
+   "label": "NHL $30K Overload [$10K to 1st]",
+   "entries": 1764,
+   "source": "live",
+   "model": "v4",
+   "predictedAt": "2026-12-21T23:45:31+00:00",
+   "lockAt": "2026-12-22T00:00:00+00:00",
+   "minutesBeforeLock": 14,
+   "n": 211,
+   "mae": 1.62,
+   "mae5": 3.776,
+   "chalkMae": 7.076,
+   "spearman": 0.9479,
+   "top10": 0.7,
+   "chalk": {
+    "n": 11,
+    "caught": 11
+   },
+   "falseChalk": 0,
+   "misses": [
+    {
+     "name": "Clayton Keller",
+     "pos": "W",
+     "team": "UTA",
+     "pred": 17.39,
+     "actual": 31.3
+    },
+    {
+     "name": "Matthew Tkachuk",
+     "pos": "W",
+     "team": "FLA",
+     "pred": 15.56,
+     "actual": 26.13
+    },
+    {
+     "name": "Brady Tkachuk",
+     "pos": "W",
+     "team": "FLA",
+     "pred": 17.55,
+     "actual": 28.11
+    }
+   ],
+   "evenSplit": {
+    "mae": 4.899,
+    "chalkMae": 23.41
+   }
+  },
+  {
    "slate": "158458",
    "date": "2026-12-20",
    "label": "NHL $15K Overload  [$5K to 1st]",
@@ -3092,17 +3141,17 @@
  "recent": {
   "slates": 10,
   "n": 3325,
-  "mae": 1.348,
-  "mae5": 4.387,
-  "chalkMae": 9.884,
+  "mae": 1.305,
+  "mae5": 4.205,
+  "chalkMae": 9.24,
   "chalk": {
-   "n": 65,
-   "caught": 38
+   "n": 63,
+   "caught": 43
   },
   "falseChalk": 3,
   "evenSplit": {
-   "mae": 3.183,
-   "chalkMae": 22.731
+   "mae": 3.167,
+   "chalkMae": 23.055
   }
  }
 }
