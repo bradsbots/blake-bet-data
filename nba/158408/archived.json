@@ -1,0 +1,99 @@
+{
+ "archivedAt": "2026-12-22T23:02:01+00:00",
+ "days": 3,
+ "bytes": 561174,
+ "removed": [
+  {
+   "path": "snapshots/20261219T150142Z.json",
+   "bytes": 11507
+  },
+  {
+   "path": "snapshots/20261219T160140Z.json",
+   "bytes": 11507
+  },
+  {
+   "path": "snapshots/20261219T170137Z.json",
+   "bytes": 11509
+  },
+  {
+   "path": "snapshots/20261219T180005Z.json",
+   "bytes": 11510
+  },
+  {
+   "path": "snapshots/20261219T190005Z.json",
+   "bytes": 11767
+  },
+  {
+   "path": "snapshots/20261219T200138Z.json",
+   "bytes": 11936
+  },
+  {
+   "path": "snapshots/20261219T210137Z.json",
+   "bytes": 9565
+  },
+  {
+   "path": "snapshots/20261219T220010Z.json",
+   "bytes": 13061
+  },
+  {
+   "path": "snapshots/20261219T221505Z.json",
+   "bytes": 13090
+  },
+  {
+   "path": "snapshots/20261219T223036Z.json",
+   "bytes": 13092
+  },
+  {
+   "path": "snapshots/20261219T224535Z.json",
+   "bytes": 13089
+  },
+  {
+   "path": "sportsline/20261219T150143Z.json",
+   "bytes": 39102
+  },
+  {
+   "path": "sportsline/20261219T160141Z.json",
+   "bytes": 39104
+  },
+  {
+   "path": "sportsline/20261219T170139Z.json",
+   "bytes": 39104
+  },
+  {
+   "path": "sportsline/20261219T180008Z.json",
+   "bytes": 39104
+  },
+  {
+   "path": "sportsline/20261219T190006Z.json",
+   "bytes": 39104
+  },
+  {
+   "path": "sportsline/20261219T200139Z.json",
+   "bytes": 39104
+  },
+  {
+   "path": "sportsline/20261219T210139Z.json",
+   "bytes": 39107
+  },
+  {
+   "path": "sportsline/20261219T220012Z.json",
+   "bytes": 39107
+  },
+  {
+   "path": "sportsline/20261219T221506Z.json",
+   "bytes": 38619
+  },
+  {
+   "path": "sportsline/20261219T223038Z.json",
+   "bytes": 38619
+  },
+  {
+   "path": "sportsline/20261219T224537Z.json",
+   "bytes": 38619
+  },
+  {
+   "path": "timeline.json",
+   "bytes": 848
+  }
+ ]
+}
