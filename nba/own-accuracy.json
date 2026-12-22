@@ -2,6 +2,55 @@
  "sport": "nba",
  "slates": [
   {
+   "slate": "158630",
+   "date": "2026-12-21",
+   "label": "NBA $150K Fadeaway [$50K to 1st]",
+   "entries": 9803,
+   "source": "live",
+   "model": "v5",
+   "predictedAt": "2026-12-21T23:45:50+00:00",
+   "lockAt": "2026-12-22T00:00:00+00:00",
+   "minutesBeforeLock": 14,
+   "n": 227,
+   "mae": 2.441,
+   "mae5": 8.564,
+   "chalkMae": 21.52,
+   "spearman": 0.8888,
+   "top10": 0.8,
+   "chalk": {
+    "n": 12,
+    "caught": 7
+   },
+   "falseChalk": 0,
+   "misses": [
+    {
+     "name": "Tobias Harris",
+     "pos": "ALL",
+     "team": "SAS",
+     "pred": 70.0,
+     "actual": 26.68
+    },
+    {
+     "name": "Egor Demin",
+     "pos": "ALL",
+     "team": "BKN",
+     "pred": 12.89,
+     "actual": 51.78
+    },
+    {
+     "name": "Karl-Anthony Towns",
+     "pos": "ALL",
+     "team": "NYK",
+     "pred": 9.49,
+     "actual": 42.24
+    }
+   ],
+   "evenSplit": {
+    "mae": 5.035,
+    "chalkMae": 32.899
+   }
+  },
+  {
    "slate": "158617",
    "date": "2026-12-20",
    "label": "NBA $60K Fadeaway [$20K to 1st]",
@@ -2356,18 +2405,18 @@
  ],
  "recent": {
   "slates": 10,
-  "n": 1909,
-  "mae": 2.296,
-  "mae5": 6.607,
-  "chalkMae": 12.238,
+  "n": 1897,
+  "mae": 2.398,
+  "mae5": 6.979,
+  "chalkMae": 13.226,
   "chalk": {
-   "n": 125,
-   "caught": 84
+   "n": 124,
+   "caught": 83
   },
   "falseChalk": 5,
   "evenSplit": {
-   "mae": 5.158,
-   "chalkMae": 24.639
+   "mae": 5.238,
+   "chalkMae": 25.462
   }
  }
 }
