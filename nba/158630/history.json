@@ -1,0 +1,360 @@
+{
+  "sport": "nba",
+  "slate": "158630",
+  "date": "2026-12-21",
+  "contest": {
+    "id": 199050225,
+    "label": "NBA $150K Fadeaway [$50K to 1st]",
+    "entries": 9803
+  },
+  "generatedAt": "2026-12-22T09:40:20.040Z",
+  "winner": {
+    "rank": 1,
+    "entrant": "f178db2c24428da0",
+    "points": 376.25,
+    "salary": 50000,
+    "players": [
+      {
+        "slot": "PG",
+        "id": 45426233,
+        "name": "Josh Giddey",
+        "team": "CHI",
+        "pos": "PG",
+        "salary": 7300,
+        "fpts": 55.5,
+        "own": 4.57
+      },
+      {
+        "slot": "SG",
+        "id": 45426669,
+        "name": "Egor Demin",
+        "team": "BKN",
+        "pos": "PG",
+        "salary": 3500,
+        "fpts": 29.5,
+        "own": 51.78
+      },
+      {
+        "slot": "SF",
+        "id": 45426586,
+        "name": "Carter Bryant",
+        "team": "SAS",
+        "pos": "SF",
+        "salary": 3900,
+        "fpts": 42,
+        "own": 14.4
+      },
+      {
+        "slot": "PF",
+        "id": 45426530,
+        "name": "Nikola Vucevic",
+        "team": "ORL",
+        "pos": "PF",
+        "salary": 4200,
+        "fpts": 35.75,
+        "own": 46.06
+      },
+      {
+        "slot": "C",
+        "id": 45426161,
+        "name": "Karl-Anthony Towns",
+        "team": "NYK",
+        "pos": "C",
+        "salary": 9000,
+        "fpts": 57.25,
+        "own": 42.24
+      },
+      {
+        "slot": "G",
+        "id": 45426182,
+        "name": "LaMelo Ball",
+        "team": "MIN",
+        "pos": "PG",
+        "salary": 8300,
+        "fpts": 61,
+        "own": 13.21
+      },
+      {
+        "slot": "F",
+        "id": 45426269,
+        "name": "Naz Reid",
+        "team": "CHA",
+        "pos": "PF",
+        "salary": 6800,
+        "fpts": 47,
+        "own": 6.86
+      },
+      {
+        "slot": "UTIL",
+        "id": 45426259,
+        "name": "Dylan Harper",
+        "team": "SAS",
+        "pos": "PG",
+        "salary": 7000,
+        "fpts": 48.25,
+        "own": 42.94
+      }
+    ]
+  },
+  "optimal": {
+    "points": 391,
+    "salary": 49500,
+    "players": [
+      {
+        "slot": "PG",
+        "id": 45426233,
+        "name": "Josh Giddey",
+        "team": "CHI",
+        "pos": "PG",
+        "salary": 7300,
+        "fpts": 55.5,
+        "own": 4.57
+      },
+      {
+        "slot": "SG",
+        "id": 45426259,
+        "name": "Dylan Harper",
+        "team": "SAS",
+        "pos": "PG",
+        "salary": 7000,
+        "fpts": 48.25,
+        "own": 42.94
+      },
+      {
+        "slot": "SF",
+        "id": 45426559,
+        "name": "Sam Merrill",
+        "team": "CLE",
+        "pos": "SG",
+        "salary": 4100,
+        "fpts": 37.5,
+        "own": 0.85
+      },
+      {
+        "slot": "PF",
+        "id": 45426586,
+        "name": "Carter Bryant",
+        "team": "SAS",
+        "pos": "SF",
+        "salary": 3900,
+        "fpts": 42,
+        "own": 14.4
+      },
+      {
+        "slot": "C",
+        "id": 45426472,
+        "name": "Nic Claxton",
+        "team": "CHI",
+        "pos": "C",
+        "salary": 4700,
+        "fpts": 38.25,
+        "own": 0.86
+      },
+      {
+        "slot": "G",
+        "id": 45426196,
+        "name": "Devin Booker",
+        "team": "PHX",
+        "pos": "SG",
+        "salary": 8000,
+        "fpts": 57,
+        "own": 15.24
+      },
+      {
+        "slot": "F",
+        "id": 45426323,
+        "name": "Norman Powell",
+        "team": "CHI",
+        "pos": "SG",
+        "salary": 6200,
+        "fpts": 51.5,
+        "own": 12.1
+      },
+      {
+        "slot": "UTIL",
+        "id": 45426182,
+        "name": "LaMelo Ball",
+        "team": "MIN",
+        "pos": "PG",
+        "salary": 8300,
+        "fpts": 61,
+        "own": 13.21
+      }
+    ],
+    "assumedZero": 112
+  },
+  "paper": {
+    "variant": "defaults",
+    "lineup": 1,
+    "finish": 8489,
+    "pctile": 13.27,
+    "points": 246,
+    "salary": 49900,
+    "players": [
+      {
+        "slot": "PG",
+        "id": 45426666,
+        "name": "Tyler Kolek",
+        "team": "NYK",
+        "pos": "PG",
+        "salary": 3500,
+        "fpts": 18.25,
+        "own": 50.3
+      },
+      {
+        "slot": "SG",
+        "id": 45426259,
+        "name": "Dylan Harper",
+        "team": "SAS",
+        "pos": "PG",
+        "salary": 7000,
+        "fpts": 48.25,
+        "own": 42.94
+      },
+      {
+        "slot": "SF",
+        "id": 45426368,
+        "name": "Josh Hart",
+        "team": "NYK",
+        "pos": "SG",
+        "salary": 5800,
+        "fpts": 30.5,
+        "own": 18.69
+      },
+      {
+        "slot": "PF",
+        "id": 45426346,
+        "name": "OG Anunoby",
+        "team": "NYK",
+        "pos": "PF",
+        "salary": 6000,
+        "fpts": 26.75,
+        "own": 27.74
+      },
+      {
+        "slot": "C",
+        "id": 45426214,
+        "name": "Bam Adebayo",
+        "team": "MIA",
+        "pos": "C",
+        "salary": 7700,
+        "fpts": 37.5,
+        "own": 21.81
+      },
+      {
+        "slot": "G",
+        "id": 45426187,
+        "name": "Stephon Castle",
+        "team": "SAS",
+        "pos": "SG",
+        "salary": 8200,
+        "fpts": 40.25,
+        "own": 39.15
+      },
+      {
+        "slot": "F",
+        "id": 45426219,
+        "name": "Julius Randle",
+        "team": "BKN",
+        "pos": "PF",
+        "salary": 7600,
+        "fpts": 17.25,
+        "own": 24.67
+      },
+      {
+        "slot": "UTIL",
+        "id": 45426564,
+        "name": "Tobias Harris",
+        "team": "SAS",
+        "pos": "PF",
+        "salary": 4100,
+        "fpts": 27.25,
+        "own": 26.68
+      }
+    ],
+    "money": {
+      "fee": 18,
+      "one": {
+        "won": 0,
+        "net": -18
+      },
+      "oneDefaults": {
+        "won": 0,
+        "net": -18
+      },
+      "portfolio": {
+        "n": 20,
+        "won": 160,
+        "net": -200,
+        "cashed": 5
+      }
+    }
+  },
+  "observationOnly": false,
+  "stacks": {
+    "winner": {
+      "teams": {
+        "SAS": 2,
+        "BKN": 1,
+        "CHA": 1,
+        "CHI": 1,
+        "MIN": 1,
+        "NYK": 1,
+        "ORL": 1
+      },
+      "games": {
+        "MIL@SAS": 2,
+        "CHI@MIA": 1,
+        "NYK@CLE": 1,
+        "PHI@CHA": 1,
+        "PHX@MIN": 1,
+        "POR@BKN": 1,
+        "SAC@ORL": 1
+      },
+      "nGames": 7,
+      "summary": [
+        "SAS 2",
+        "7 games"
+      ]
+    },
+    "optimal": {
+      "teams": {
+        "CHI": 3,
+        "SAS": 2,
+        "CLE": 1,
+        "MIN": 1,
+        "PHX": 1
+      },
+      "games": {
+        "CHI@MIA": 3,
+        "MIL@SAS": 2,
+        "PHX@MIN": 2,
+        "NYK@CLE": 1
+      },
+      "nGames": 4,
+      "summary": [
+        "CHI 3 · SAS 2",
+        "4 games"
+      ]
+    },
+    "paper": {
+      "teams": {
+        "NYK": 3,
+        "SAS": 3,
+        "BKN": 1,
+        "MIA": 1
+      },
+      "games": {
+        "MIL@SAS": 3,
+        "NYK@CLE": 3,
+        "CHI@MIA": 1,
+        "POR@BKN": 1
+      },
+      "nGames": 4,
+      "summary": [
+        "NYK 3 · SAS 3",
+        "4 games"
+      ]
+    }
+  }
+}
