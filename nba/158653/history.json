@@ -1,0 +1,351 @@
+{
+  "sport": "nba",
+  "slate": "158653",
+  "date": "2026-12-22",
+  "contest": {
+    "id": 199078776,
+    "label": "NBA $300K Fadeaway [$100K to 1st]",
+    "entries": 19607
+  },
+  "generatedAt": "2026-12-23T09:40:41.417Z",
+  "winner": {
+    "rank": 1,
+    "entrant": "6ee8207f5d55d784",
+    "points": 367,
+    "salary": 50000,
+    "players": [
+      {
+        "slot": "PG",
+        "id": 45433379,
+        "name": "Immanuel Quickley",
+        "team": "TOR",
+        "pos": "PG",
+        "salary": 7800,
+        "fpts": 58.25,
+        "own": 25.53
+      },
+      {
+        "slot": "SG",
+        "id": 45433467,
+        "name": "Duncan Robinson",
+        "team": "DET",
+        "pos": "SG",
+        "salary": 4700,
+        "fpts": 34.25,
+        "own": 17.47
+      },
+      {
+        "slot": "SF",
+        "id": 45433347,
+        "name": "Cooper Flagg",
+        "team": "DAL",
+        "pos": "PG",
+        "salary": 11100,
+        "fpts": 55,
+        "own": 61.71
+      },
+      {
+        "slot": "PF",
+        "id": 45433437,
+        "name": "Collin Murray-Boyles",
+        "team": "TOR",
+        "pos": "PF",
+        "salary": 5400,
+        "fpts": 55.75,
+        "own": 69.99
+      },
+      {
+        "slot": "C",
+        "id": 45433516,
+        "name": "Morez Johnson",
+        "team": "DAL",
+        "pos": "PF",
+        "salary": 4100,
+        "fpts": 38.75,
+        "own": 37.19
+      },
+      {
+        "slot": "G",
+        "id": 45433414,
+        "name": "Daniss Jenkins",
+        "team": "DET",
+        "pos": "PG",
+        "salary": 5900,
+        "fpts": 38.25,
+        "own": 27.02
+      },
+      {
+        "slot": "F",
+        "id": 45433509,
+        "name": "Gui Santos",
+        "team": "GSW",
+        "pos": "SF",
+        "salary": 4300,
+        "fpts": 29.25,
+        "own": 19.54
+      },
+      {
+        "slot": "UTIL",
+        "id": 45433399,
+        "name": "Brandin Podziemski",
+        "team": "GSW",
+        "pos": "PG",
+        "salary": 6700,
+        "fpts": 57.5,
+        "own": 32.01
+      }
+    ]
+  },
+  "optimal": {
+    "points": 376,
+    "salary": 50000,
+    "players": [
+      {
+        "slot": "PG",
+        "id": 45433379,
+        "name": "Immanuel Quickley",
+        "team": "TOR",
+        "pos": "PG",
+        "salary": 7800,
+        "fpts": 58.25,
+        "own": 25.53
+      },
+      {
+        "slot": "SG",
+        "id": 45433578,
+        "name": "Max Christie",
+        "team": "DAL",
+        "pos": "SG",
+        "salary": 3300,
+        "fpts": 31.5,
+        "own": 0.08
+      },
+      {
+        "slot": "SF",
+        "id": 45433392,
+        "name": "Ausar Thompson",
+        "team": "DET",
+        "pos": "SF",
+        "salary": 7100,
+        "fpts": 44.75,
+        "own": 26.1
+      },
+      {
+        "slot": "PF",
+        "id": 45433516,
+        "name": "Morez Johnson",
+        "team": "DAL",
+        "pos": "PF",
+        "salary": 4100,
+        "fpts": 38.75,
+        "own": 37.19
+      },
+      {
+        "slot": "C",
+        "id": 45433437,
+        "name": "Collin Murray-Boyles",
+        "team": "TOR",
+        "pos": "PF",
+        "salary": 5400,
+        "fpts": 55.75,
+        "own": 69.99
+      },
+      {
+        "slot": "G",
+        "id": 45433399,
+        "name": "Brandin Podziemski",
+        "team": "GSW",
+        "pos": "PG",
+        "salary": 6700,
+        "fpts": 57.5,
+        "own": 32.01
+      },
+      {
+        "slot": "F",
+        "id": 45433487,
+        "name": "Zaccharie Risacher",
+        "team": "DAL",
+        "pos": "SG",
+        "salary": 4500,
+        "fpts": 34.5,
+        "own": 13.29
+      },
+      {
+        "slot": "UTIL",
+        "id": 45433347,
+        "name": "Cooper Flagg",
+        "team": "DAL",
+        "pos": "PG",
+        "salary": 11100,
+        "fpts": 55,
+        "own": 61.71
+      }
+    ],
+    "assumedZero": 33
+  },
+  "paper": {
+    "variant": "defaults",
+    "lineup": 1,
+    "finish": 3187,
+    "pctile": 83.53,
+    "points": 311.75,
+    "salary": 49900,
+    "players": [
+      {
+        "slot": "PG",
+        "id": 45433550,
+        "name": "Brandon Williams",
+        "team": "GSW",
+        "pos": "PG",
+        "salary": 3600,
+        "fpts": 14.75,
+        "own": 31.6
+      },
+      {
+        "slot": "SG",
+        "id": 45433520,
+        "name": "Caleb Martin",
+        "team": "DAL",
+        "pos": "SG",
+        "salary": 4000,
+        "fpts": 28.25,
+        "own": 6.98
+      },
+      {
+        "slot": "SF",
+        "id": 45433392,
+        "name": "Ausar Thompson",
+        "team": "DET",
+        "pos": "SF",
+        "salary": 7100,
+        "fpts": 44.75,
+        "own": 26.1
+      },
+      {
+        "slot": "PF",
+        "id": 45433437,
+        "name": "Collin Murray-Boyles",
+        "team": "TOR",
+        "pos": "PF",
+        "salary": 5400,
+        "fpts": 55.75,
+        "own": 69.99
+      },
+      {
+        "slot": "C",
+        "id": 45433461,
+        "name": "Paul Reed",
+        "team": "DET",
+        "pos": "C",
+        "salary": 4900,
+        "fpts": 30.5,
+        "own": 8.35
+      },
+      {
+        "slot": "G",
+        "id": 45433347,
+        "name": "Cooper Flagg",
+        "team": "DAL",
+        "pos": "PG",
+        "salary": 11100,
+        "fpts": 55,
+        "own": 61.71
+      },
+      {
+        "slot": "F",
+        "id": 45433360,
+        "name": "Anthony Davis",
+        "team": "WAS",
+        "pos": "PF",
+        "salary": 9700,
+        "fpts": 44,
+        "own": 37.74
+      },
+      {
+        "slot": "UTIL",
+        "id": 45433516,
+        "name": "Morez Johnson",
+        "team": "DAL",
+        "pos": "PF",
+        "salary": 4100,
+        "fpts": 38.75,
+        "own": 37.19
+      }
+    ],
+    "money": {
+      "fee": 18,
+      "one": {
+        "won": 30,
+        "net": 12
+      },
+      "oneDefaults": {
+        "won": 30,
+        "net": 12
+      },
+      "portfolio": {
+        "n": 20,
+        "won": 35,
+        "net": -325,
+        "cashed": 1
+      }
+    }
+  },
+  "observationOnly": true,
+  "stacks": {
+    "winner": {
+      "teams": {
+        "DAL": 2,
+        "DET": 2,
+        "GSW": 2,
+        "TOR": 2
+      },
+      "games": {
+        "DAL@GSW": 4,
+        "DET@OKC": 2,
+        "TOR@WAS": 2
+      },
+      "nGames": 3,
+      "summary": [
+        "DAL 2 · DET 2 · GSW 2 · TOR 2",
+        "3 games"
+      ]
+    },
+    "optimal": {
+      "teams": {
+        "DAL": 4,
+        "TOR": 2,
+        "DET": 1,
+        "GSW": 1
+      },
+      "games": {
+        "DAL@GSW": 5,
+        "TOR@WAS": 2,
+        "DET@OKC": 1
+      },
+      "nGames": 3,
+      "summary": [
+        "DAL 4 · TOR 2",
+        "3 games"
+      ]
+    },
+    "paper": {
+      "teams": {
+        "DAL": 3,
+        "DET": 2,
+        "GSW": 1,
+        "TOR": 1,
+        "WAS": 1
+      },
+      "games": {
+        "DAL@GSW": 4,
+        "DET@OKC": 2,
+        "TOR@WAS": 2
+      },
+      "nGames": 3,
+      "summary": [
+        "DAL 3 · DET 2",
+        "3 games"
+      ]
+    }
+  }
+}
