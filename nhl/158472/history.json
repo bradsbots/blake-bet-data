@@ -1,0 +1,438 @@
+{
+  "sport": "nhl",
+  "slate": "158472",
+  "date": "2026-12-22",
+  "contest": {
+    "id": 199064872,
+    "label": "NHL $50K Overload [$10K to 1st]",
+    "entries": 2941
+  },
+  "generatedAt": "2026-12-23T09:40:54.669Z",
+  "winner": {
+    "rank": 1,
+    "entrant": "5786bd8cdde1cdff",
+    "points": 204,
+    "salary": 50000,
+    "players": [
+      {
+        "slot": "C",
+        "id": 45448047,
+        "name": "Alex Laferriere",
+        "team": "LAK",
+        "pos": "C",
+        "salary": 6400,
+        "fpts": 31,
+        "own": 1.53
+      },
+      {
+        "slot": "C",
+        "id": 45448073,
+        "name": "Mathew Barzal",
+        "team": "NYI",
+        "pos": "C",
+        "salary": 5200,
+        "fpts": 4.1,
+        "own": 12.85
+      },
+      {
+        "slot": "W",
+        "id": 45448335,
+        "name": "Artemi Panarin",
+        "team": "LAK",
+        "pos": "W",
+        "salary": 6900,
+        "fpts": 28,
+        "own": 1.16
+      },
+      {
+        "slot": "W",
+        "id": 45448413,
+        "name": "Simon Holmstrom",
+        "team": "NYI",
+        "pos": "W",
+        "salary": 4400,
+        "fpts": 19.5,
+        "own": 7.24
+      },
+      {
+        "slot": "W",
+        "id": 45448579,
+        "name": "Ondrej Palat",
+        "team": "NYI",
+        "pos": "W",
+        "salary": 2600,
+        "fpts": 6.3,
+        "own": 10.17
+      },
+      {
+        "slot": "D",
+        "id": 45448809,
+        "name": "Matthew Schaefer",
+        "team": "NYI",
+        "pos": "D",
+        "salary": 7200,
+        "fpts": 31.8,
+        "own": 17.75
+      },
+      {
+        "slot": "D",
+        "id": 45448849,
+        "name": "Thomas Harley",
+        "team": "DAL",
+        "pos": "D",
+        "salary": 4500,
+        "fpts": 13,
+        "own": 8.4
+      },
+      {
+        "slot": "G",
+        "id": 45449259,
+        "name": "Joel Hofer",
+        "team": "STL",
+        "pos": "G",
+        "salary": 6900,
+        "fpts": 22.8,
+        "own": 14.55
+      },
+      {
+        "slot": "UTIL",
+        "id": 45448359,
+        "name": "Adrian Kempe",
+        "team": "LAK",
+        "pos": "W",
+        "salary": 5900,
+        "fpts": 47.5,
+        "own": 1.77
+      }
+    ]
+  },
+  "optimal": {
+    "points": 257,
+    "salary": 49300,
+    "players": [
+      {
+        "slot": "C",
+        "id": 45448165,
+        "name": "Kirby Dach",
+        "team": "DET",
+        "pos": "C",
+        "salary": 2600,
+        "fpts": 20.8,
+        "own": 0.17
+      },
+      {
+        "slot": "C",
+        "id": 45448047,
+        "name": "Alex Laferriere",
+        "team": "LAK",
+        "pos": "C",
+        "salary": 6400,
+        "fpts": 31,
+        "own": 1.53
+      },
+      {
+        "slot": "W",
+        "id": 45448359,
+        "name": "Adrian Kempe",
+        "team": "LAK",
+        "pos": "W",
+        "salary": 5900,
+        "fpts": 47.5,
+        "own": 1.77
+      },
+      {
+        "slot": "W",
+        "id": 45448311,
+        "name": "Cutter Gauthier",
+        "team": "ANA",
+        "pos": "W",
+        "salary": 8700,
+        "fpts": 32.3,
+        "own": 3.91
+      },
+      {
+        "slot": "W",
+        "id": 45448463,
+        "name": "Kiefer Sherwood",
+        "team": "SJS",
+        "pos": "W",
+        "salary": 3700,
+        "fpts": 22.8,
+        "own": 0.85
+      },
+      {
+        "slot": "D",
+        "id": 45448809,
+        "name": "Matthew Schaefer",
+        "team": "NYI",
+        "pos": "D",
+        "salary": 7200,
+        "fpts": 31.8,
+        "own": 17.75
+      },
+      {
+        "slot": "D",
+        "id": 45448925,
+        "name": "Ivan Provorov",
+        "team": "CBJ",
+        "pos": "D",
+        "salary": 3100,
+        "fpts": 23.4,
+        "own": 1.08
+      },
+      {
+        "slot": "G",
+        "id": 45449220,
+        "name": "Juuse Saros",
+        "team": "NSH",
+        "pos": "G",
+        "salary": 8000,
+        "fpts": 23.9,
+        "own": 4.25
+      },
+      {
+        "slot": "UTIL",
+        "id": 45448115,
+        "name": "Morgan Barron",
+        "team": "WPG",
+        "pos": "C",
+        "salary": 3700,
+        "fpts": 23.5,
+        "own": 1.13
+      }
+    ],
+    "assumedZero": 281
+  },
+  "paper": {
+    "variant": "stack",
+    "lineup": 4,
+    "finish": 34,
+    "pctile": 98.88,
+    "points": 141.9,
+    "salary": 50000,
+    "players": [
+      {
+        "slot": "C",
+        "id": 45448047,
+        "name": "Alex Laferriere",
+        "team": "LAK",
+        "pos": "C",
+        "salary": 6400,
+        "fpts": 31,
+        "own": 1.53
+      },
+      {
+        "slot": "C",
+        "id": 45448095,
+        "name": "Ryan Hartman",
+        "team": "MIN",
+        "pos": "C",
+        "salary": 4500,
+        "fpts": 3,
+        "own": 6.36
+      },
+      {
+        "slot": "W",
+        "id": 45448365,
+        "name": "Alexis Lafreniere",
+        "team": "NYR",
+        "pos": "W",
+        "salary": 5700,
+        "fpts": 5,
+        "own": 2.31
+      },
+      {
+        "slot": "W",
+        "id": 45448359,
+        "name": "Adrian Kempe",
+        "team": "LAK",
+        "pos": "W",
+        "salary": 5900,
+        "fpts": 47.5,
+        "own": 1.77
+      },
+      {
+        "slot": "W",
+        "id": 45448465,
+        "name": "Max Shabanov",
+        "team": "MIN",
+        "pos": "W",
+        "salary": 3700,
+        "fpts": 3,
+        "own": 2.31
+      },
+      {
+        "slot": "D",
+        "id": 45448817,
+        "name": "Moritz Seider",
+        "team": "DET",
+        "pos": "D",
+        "salary": 6200,
+        "fpts": 13.4,
+        "own": 3.67
+      },
+      {
+        "slot": "D",
+        "id": 45448839,
+        "name": "Brandt Clarke",
+        "team": "LAK",
+        "pos": "D",
+        "salary": 4900,
+        "fpts": 10.8,
+        "own": 3.2
+      },
+      {
+        "slot": "G",
+        "id": 45449220,
+        "name": "Juuse Saros",
+        "team": "NSH",
+        "pos": "G",
+        "salary": 8000,
+        "fpts": 23.9,
+        "own": 4.25
+      },
+      {
+        "slot": "UTIL",
+        "id": 45448843,
+        "name": "Brock Faber",
+        "team": "MIN",
+        "pos": "D",
+        "salary": 4700,
+        "fpts": 4.3,
+        "own": 4.96
+      }
+    ],
+    "money": {
+      "fee": 20,
+      "one": {
+        "won": 80,
+        "net": 60
+      },
+      "oneDefaults": {
+        "won": 150,
+        "net": 130
+      },
+      "portfolio": {
+        "n": 20,
+        "won": 930,
+        "net": 530,
+        "cashed": 12
+      }
+    }
+  },
+  "observationOnly": false,
+  "stacks": {
+    "winner": {
+      "teams": {
+        "NYI": 4,
+        "LAK": 3,
+        "DAL": 1,
+        "STL": 1
+      },
+      "games": {
+        "BOS@NYI": 4,
+        "LAK@MIN": 3,
+        "CGY@DAL": 1,
+        "STL@TBL": 1
+      },
+      "nGames": 4,
+      "lines": {
+        "LAK f1": 3,
+        "NYI f1": 3
+      },
+      "pp": {
+        "NYI pp1": 4,
+        "LAK pp1": 3
+      },
+      "goalie": {
+        "team": "STL",
+        "opposing": 0
+      },
+      "summary": [
+        "NYI 4 · LAK 3",
+        "LAK f1 ×3",
+        "NYI f1 ×3",
+        "NYI pp1 ×4",
+        "LAK pp1 ×3",
+        "G STL",
+        "4 games"
+      ]
+    },
+    "optimal": {
+      "teams": {
+        "LAK": 2,
+        "ANA": 1,
+        "CBJ": 1,
+        "DET": 1,
+        "NSH": 1,
+        "NYI": 1,
+        "SJS": 1,
+        "WPG": 1
+      },
+      "games": {
+        "LAK@MIN": 2,
+        "WPG@NSH": 2,
+        "BOS@NYI": 1,
+        "MTL@CBJ": 1,
+        "SJS@SEA": 1,
+        "TOR@DET": 1,
+        "VGK@ANA": 1
+      },
+      "nGames": 7,
+      "lines": {
+        "LAK f1": 2
+      },
+      "pp": {
+        "LAK pp1": 2
+      },
+      "goalie": {
+        "team": "NSH",
+        "opposing": 1
+      },
+      "summary": [
+        "LAK 2",
+        "LAK f1 ×2",
+        "LAK pp1 ×2",
+        "G NSH · 1 skater vs G",
+        "7 games"
+      ]
+    },
+    "paper": {
+      "teams": {
+        "LAK": 3,
+        "MIN": 3,
+        "DET": 1,
+        "NSH": 1,
+        "NYR": 1
+      },
+      "games": {
+        "LAK@MIN": 6,
+        "NJD@NYR": 1,
+        "TOR@DET": 1,
+        "WPG@NSH": 1
+      },
+      "nGames": 4,
+      "lines": {
+        "LAK f1": 2,
+        "MIN f2": 2
+      },
+      "pp": {
+        "LAK pp1": 3,
+        "MIN pp2": 2
+      },
+      "goalie": {
+        "team": "NSH",
+        "opposing": 0
+      },
+      "summary": [
+        "LAK 3 · MIN 3",
+        "LAK f1 ×2",
+        "MIN f2 ×2",
+        "LAK pp1 ×3",
+        "MIN pp2 ×2",
+        "G NSH",
+        "4 games"
+      ]
+    }
+  }
+}
