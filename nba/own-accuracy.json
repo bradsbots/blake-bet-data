@@ -2,6 +2,55 @@
  "sport": "nba",
  "slates": [
   {
+   "slate": "158653",
+   "date": "2026-12-22",
+   "label": "NBA $300K Fadeaway [$100K to 1st]",
+   "entries": 19607,
+   "source": "live",
+   "model": "v6",
+   "predictedAt": "2026-12-22T23:45:53+00:00",
+   "lockAt": "2026-12-23T00:00:00+00:00",
+   "minutesBeforeLock": 14,
+   "n": 79,
+   "mae": 4.711,
+   "mae5": 8.56,
+   "chalkMae": 10.798,
+   "spearman": 0.9094,
+   "top10": 0.4,
+   "chalk": {
+    "n": 17,
+    "caught": 13
+   },
+   "falseChalk": 2,
+   "misses": [
+    {
+     "name": "Paul Reed",
+     "pos": "ALL",
+     "team": "DET",
+     "pred": 49.74,
+     "actual": 8.35
+    },
+    {
+     "name": "Caleb Martin",
+     "pos": "ALL",
+     "team": "DAL",
+     "pred": 40.68,
+     "actual": 6.98
+    },
+    {
+     "name": "Cooper Flagg",
+     "pos": "ALL",
+     "team": "DAL",
+     "pred": 35.36,
+     "actual": 61.71
+    }
+   ],
+   "evenSplit": {
+    "mae": 10.92,
+    "chalkMae": 22.222
+   }
+  },
+  {
    "slate": "158630",
    "date": "2026-12-21",
    "label": "NBA $150K Fadeaway [$50K to 1st]",
@@ -2405,18 +2454,18 @@
  ],
  "recent": {
   "slates": 10,
-  "n": 1897,
-  "mae": 2.398,
-  "mae5": 6.979,
-  "chalkMae": 13.226,
+  "n": 1795,
+  "mae": 2.504,
+  "mae5": 7.237,
+  "chalkMae": 13.179,
   "chalk": {
-   "n": 124,
-   "caught": 83
+   "n": 129,
+   "caught": 88
   },
-  "falseChalk": 5,
+  "falseChalk": 7,
   "evenSplit": {
-   "mae": 5.238,
-   "chalkMae": 25.462
+   "mae": 5.447,
+   "chalkMae": 25.071
   }
  }
 }
