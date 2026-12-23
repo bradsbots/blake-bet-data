@@ -2,6 +2,55 @@
  "sport": "nhl",
  "slates": [
   {
+   "slate": "158472",
+   "date": "2026-12-22",
+   "label": "NHL $50K Overload [$10K to 1st]",
+   "entries": 2941,
+   "source": "live",
+   "model": "v4",
+   "predictedAt": "2026-12-22T23:45:36+00:00",
+   "lockAt": "2026-12-23T00:00:00+00:00",
+   "minutesBeforeLock": 14,
+   "n": 575,
+   "mae": 0.768,
+   "mae5": 3.615,
+   "chalkMae": null,
+   "spearman": 0.9141,
+   "top10": 0.3,
+   "chalk": {
+    "n": 0,
+    "caught": 0
+   },
+   "falseChalk": 0,
+   "misses": [
+    {
+     "name": "Matthew Schaefer",
+     "pos": "D",
+     "team": "NYI",
+     "pred": 7.02,
+     "actual": 17.75
+    },
+    {
+     "name": "Joel Hofer",
+     "pos": "G",
+     "team": "STL",
+     "pred": 4.18,
+     "actual": 14.55
+    },
+    {
+     "name": "Wyatt Johnston",
+     "pos": "C",
+     "team": "DAL",
+     "pred": 7.63,
+     "actual": 17.31
+    }
+   ],
+   "evenSplit": {
+    "mae": 1.912,
+    "chalkMae": null
+   }
+  },
+  {
    "slate": "158465",
    "date": "2026-12-21",
    "label": "NHL $30K Overload [$10K to 1st]",
@@ -3140,18 +3189,18 @@
  ],
  "recent": {
   "slates": 10,
-  "n": 3325,
-  "mae": 1.305,
-  "mae5": 4.205,
-  "chalkMae": 9.24,
+  "n": 3424,
+  "mae": 1.234,
+  "mae5": 4.156,
+  "chalkMae": 8.963,
   "chalk": {
-   "n": 63,
-   "caught": 43
+   "n": 60,
+   "caught": 42
   },
   "falseChalk": 3,
   "evenSplit": {
-   "mae": 3.167,
-   "chalkMae": 23.055
+   "mae": 3.082,
+   "chalkMae": 23.013
   }
  }
 }
