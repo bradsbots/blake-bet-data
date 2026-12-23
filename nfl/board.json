@@ -1,7 +1,7 @@
 {
   "sport": "nfl",
   "source": "bovada",
-  "exportedAt": "2026-12-23T09:15:02+00:00",
+  "exportedAt": "2026-12-23T11:00:15+00:00",
   "games": [
     {
       "id": "HOU@PHI",
@@ -148,13 +148,13 @@
       "away": "NE",
       "home": "NYJ",
       "kickoff": "2026-12-27T18:00:00+00:00",
-      "spread": -1.5,
+      "spread": -2.0,
       "moneyline": {
         "away": "+110",
         "home": "-130"
       },
       "total": {
-        "line": 40.5
+        "line": 41.0
       }
     },
     {
@@ -192,11 +192,11 @@
       "kickoff": "2026-12-27T21:25:00+00:00",
       "spread": 3.0,
       "moneyline": {
-        "away": "-180",
-        "home": "+155"
+        "away": "-175",
+        "home": "+150"
       },
       "total": {
-        "line": 46.5
+        "line": 47.0
       }
     },
     {
