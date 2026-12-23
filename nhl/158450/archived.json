@@ -1,0 +1,19 @@
+{
+ "archivedAt": "2026-12-23T00:02:03+00:00",
+ "days": 3,
+ "bytes": 113849,
+ "removed": [
+  {
+   "path": "snapshots/20261219T220028Z.json",
+   "bytes": 56846
+  },
+  {
+   "path": "snapshots/20261219T230025Z.json",
+   "bytes": 56846
+  },
+  {
+   "path": "timeline.json",
+   "bytes": 157
+  }
+ ]
+}
