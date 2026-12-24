@@ -1,0 +1,369 @@
+{
+  "sport": "nba",
+  "slate": "158664",
+  "date": "2026-12-23",
+  "contest": {
+    "id": 199114666,
+    "label": "NBA $200K Fadeaway [$50K to 1st]",
+    "entries": 13071
+  },
+  "generatedAt": "2026-12-24T09:40:20.650Z",
+  "winner": {
+    "rank": 1,
+    "entrant": "8087056d48bc0bd8",
+    "points": 335,
+    "salary": 49700,
+    "players": [
+      {
+        "slot": "PG",
+        "id": 45464267,
+        "name": "Nickeil Alexander-Walker",
+        "team": "ATL",
+        "pos": "PG",
+        "salary": 7400,
+        "fpts": 35.5,
+        "own": 4.67
+      },
+      {
+        "slot": "SG",
+        "id": 45464362,
+        "name": "Brandon Miller",
+        "team": "CHA",
+        "pos": "SG",
+        "salary": 6400,
+        "fpts": 48.25,
+        "own": 9.01
+      },
+      {
+        "slot": "SF",
+        "id": 45464537,
+        "name": "Saddiq Bey",
+        "team": "NOP",
+        "pos": "SG",
+        "salary": 5100,
+        "fpts": 37,
+        "own": 3.81
+      },
+      {
+        "slot": "PF",
+        "id": 45464338,
+        "name": "Aday Mara",
+        "team": "OKC",
+        "pos": "PF",
+        "salary": 6500,
+        "fpts": 52.25,
+        "own": 9.4
+      },
+      {
+        "slot": "C",
+        "id": 45464360,
+        "name": "Rudy Gobert",
+        "team": "MIN",
+        "pos": "C",
+        "salary": 6400,
+        "fpts": 57.5,
+        "own": 2.14
+      },
+      {
+        "slot": "G",
+        "id": 45464437,
+        "name": "Anthony Black",
+        "team": "ORL",
+        "pos": "PG",
+        "salary": 5900,
+        "fpts": 35.25,
+        "own": 0.83
+      },
+      {
+        "slot": "F",
+        "id": 45464479,
+        "name": "Mikal Bridges",
+        "team": "NYK",
+        "pos": "SF",
+        "salary": 5600,
+        "fpts": 39.75,
+        "own": 4.15
+      },
+      {
+        "slot": "UTIL",
+        "id": 45464357,
+        "name": "Davion Mitchell",
+        "team": "MIA",
+        "pos": "PG",
+        "salary": 6400,
+        "fpts": 29.5,
+        "own": 5.49
+      }
+    ]
+  },
+  "optimal": {
+    "points": 413.5,
+    "salary": 49600,
+    "players": [
+      {
+        "slot": "PG",
+        "id": 45464286,
+        "name": "Keyonte George",
+        "team": "UTA",
+        "pos": "PG",
+        "salary": 7200,
+        "fpts": 56,
+        "own": 2.88
+      },
+      {
+        "slot": "SG",
+        "id": 45464598,
+        "name": "Buddy Hield",
+        "team": "CHI",
+        "pos": "SG",
+        "salary": 4700,
+        "fpts": 46,
+        "own": 0.19
+      },
+      {
+        "slot": "SF",
+        "id": 45464165,
+        "name": "Deni Avdija",
+        "team": "POR",
+        "pos": "SF",
+        "salary": 9700,
+        "fpts": 60.5,
+        "own": 1.44
+      },
+      {
+        "slot": "PF",
+        "id": 45464620,
+        "name": "Luguentz Dort",
+        "team": "ATL",
+        "pos": "SF",
+        "salary": 4600,
+        "fpts": 47.25,
+        "own": 2.18
+      },
+      {
+        "slot": "C",
+        "id": 45464360,
+        "name": "Rudy Gobert",
+        "team": "MIN",
+        "pos": "C",
+        "salary": 6400,
+        "fpts": 57.5,
+        "own": 2.14
+      },
+      {
+        "slot": "G",
+        "id": 45464949,
+        "name": "Scotty Pippen Jr.",
+        "team": "MEM",
+        "pos": "PG",
+        "salary": 3300,
+        "fpts": 38.75,
+        "own": 0.06
+      },
+      {
+        "slot": "F",
+        "id": 45464338,
+        "name": "Aday Mara",
+        "team": "OKC",
+        "pos": "PF",
+        "salary": 6500,
+        "fpts": 52.25,
+        "own": 9.4
+      },
+      {
+        "slot": "UTIL",
+        "id": 45464282,
+        "name": "Kel'el Ware",
+        "team": "MIL",
+        "pos": "PF",
+        "salary": 7200,
+        "fpts": 55.25,
+        "own": 2.82
+      }
+    ],
+    "assumedZero": 146
+  },
+  "paper": {
+    "variant": "defaults",
+    "lineup": 1,
+    "finish": 6488,
+    "pctile": 49.87,
+    "points": 248.5,
+    "salary": 49900,
+    "players": [
+      {
+        "slot": "PG",
+        "id": 45464202,
+        "name": "Tyrese Maxey",
+        "team": "PHI",
+        "pos": "PG",
+        "salary": 8200,
+        "fpts": 30,
+        "own": 14.5
+      },
+      {
+        "slot": "SG",
+        "id": 45464482,
+        "name": "Jalen Green",
+        "team": "NOP",
+        "pos": "PG",
+        "salary": 5600,
+        "fpts": 20,
+        "own": 28.97
+      },
+      {
+        "slot": "SF",
+        "id": 45464311,
+        "name": "Jaylen Brown",
+        "team": "PHI",
+        "pos": "SG",
+        "salary": 7000,
+        "fpts": 40.75,
+        "own": 36.28
+      },
+      {
+        "slot": "PF",
+        "id": 45464562,
+        "name": "Derik Queen",
+        "team": "NOP",
+        "pos": "PF",
+        "salary": 5000,
+        "fpts": 28.5,
+        "own": 26.82
+      },
+      {
+        "slot": "C",
+        "id": 45464880,
+        "name": "Ryan Kalkbrenner",
+        "team": "CHA",
+        "pos": "C",
+        "salary": 3400,
+        "fpts": 32.75,
+        "own": 44.96
+      },
+      {
+        "slot": "G",
+        "id": 45464354,
+        "name": "Ryan Rollins",
+        "team": "MIL",
+        "pos": "PG",
+        "salary": 6400,
+        "fpts": 37.25,
+        "own": 20.04
+      },
+      {
+        "slot": "F",
+        "id": 45464455,
+        "name": "Collin Murray-Boyles",
+        "team": "TOR",
+        "pos": "PF",
+        "salary": 5800,
+        "fpts": 32.5,
+        "own": 54.12
+      },
+      {
+        "slot": "UTIL",
+        "id": 45464189,
+        "name": "LaMelo Ball",
+        "team": "MIN",
+        "pos": "PG",
+        "salary": 8500,
+        "fpts": 26.75,
+        "own": 24.58
+      }
+    ],
+    "money": {
+      "fee": 18,
+      "one": {
+        "won": 0,
+        "net": -18
+      },
+      "oneDefaults": {
+        "won": 0,
+        "net": -18
+      },
+      "portfolio": {
+        "n": 20,
+        "won": 0,
+        "net": -360,
+        "cashed": 0
+      }
+    }
+  },
+  "observationOnly": false,
+  "stacks": {
+    "winner": {
+      "teams": {
+        "ATL": 1,
+        "CHA": 1,
+        "MIA": 1,
+        "MIN": 1,
+        "NOP": 1,
+        "NYK": 1,
+        "OKC": 1,
+        "ORL": 1
+      },
+      "games": {
+        "CHA@ORL": 2,
+        "OKC@NOP": 2,
+        "CHI@MIA": 1,
+        "DET@ATL": 1,
+        "MIN@MIL": 1,
+        "UTA@NYK": 1
+      },
+      "nGames": 6,
+      "summary": [
+        "no team stack",
+        "6 games"
+      ]
+    },
+    "optimal": {
+      "teams": {
+        "ATL": 1,
+        "CHI": 1,
+        "MEM": 1,
+        "MIL": 1,
+        "MIN": 1,
+        "OKC": 1,
+        "POR": 1,
+        "UTA": 1
+      },
+      "games": {
+        "MIN@MIL": 2,
+        "CHI@MIA": 1,
+        "DET@ATL": 1,
+        "OKC@NOP": 1,
+        "POR@BOS": 1,
+        "TOR@MEM": 1,
+        "UTA@NYK": 1
+      },
+      "nGames": 7,
+      "summary": [
+        "no team stack",
+        "7 games"
+      ]
+    },
+    "paper": {
+      "teams": {
+        "NOP": 2,
+        "PHI": 2,
+        "CHA": 1,
+        "MIL": 1,
+        "MIN": 1,
+        "TOR": 1
+      },
+      "games": {
+        "HOU@PHI": 2,
+        "MIN@MIL": 2,
+        "OKC@NOP": 2,
+        "CHA@ORL": 1,
+        "TOR@MEM": 1
+      },
+      "nGames": 5,
+      "summary": [
+        "NOP 2 · PHI 2",
+        "5 games"
+      ]
+    }
+  }
+}
