@@ -1,7 +1,7 @@
 {
   "sport": "nfl",
   "source": "bovada",
-  "exportedAt": "2026-12-24T01:15:36+00:00",
+  "exportedAt": "2026-12-24T03:15:03+00:00",
   "games": [
     {
       "id": "HOU@PHI",
@@ -10,8 +10,8 @@
       "kickoff": "2026-12-25T01:15:00+00:00",
       "spread": 7.0,
       "moneyline": {
-        "away": "-355",
-        "home": "+280"
+        "away": "-340",
+        "home": "+270"
       },
       "total": {
         "line": 35.5
@@ -24,8 +24,8 @@
       "kickoff": "2026-12-25T18:00:00+00:00",
       "spread": -3.0,
       "moneyline": {
-        "away": "+160",
-        "home": "-185"
+        "away": "+163",
+        "home": "-188"
       },
       "total": {
         "line": 48.0
@@ -52,8 +52,8 @@
       "kickoff": "2026-12-26T01:15:00+00:00",
       "spread": -3.5,
       "moneyline": {
-        "away": "+170",
-        "home": "-200"
+        "away": "+165",
+        "home": "-190"
       },
       "total": {
         "line": 40.0
@@ -64,10 +64,10 @@
       "away": "CIN",
       "home": "IND",
       "kickoff": "2026-12-26T21:30:00+00:00",
-      "spread": 7.0,
+      "spread": 7.5,
       "moneyline": {
-        "away": "-350",
-        "home": "+275"
+        "away": "-380",
+        "home": "+295"
       },
       "total": {
         "line": 54.0
@@ -80,8 +80,8 @@
       "kickoff": "2026-12-27T01:00:00+00:00",
       "spread": -7.0,
       "moneyline": {
-        "away": "+270",
-        "home": "-340"
+        "away": "+275",
+        "home": "-350"
       },
       "total": {
         "line": 42.0
@@ -122,8 +122,8 @@
       "kickoff": "2026-12-27T18:00:00+00:00",
       "spread": -3.0,
       "moneyline": {
-        "away": "+145",
-        "home": "-170"
+        "away": "+148",
+        "home": "-173"
       },
       "total": {
         "line": 41.5
@@ -140,7 +140,7 @@
         "home": "+190"
       },
       "total": {
-        "line": 41.0
+        "line": 41.5
       }
     },
     {
@@ -150,11 +150,11 @@
       "kickoff": "2026-12-27T18:00:00+00:00",
       "spread": -2.5,
       "moneyline": {
-        "away": "+125",
-        "home": "-145"
+        "away": "+130",
+        "home": "-150"
       },
       "total": {
-        "line": 41.0
+        "line": 41.5
       }
     },
     {
@@ -178,8 +178,8 @@
       "kickoff": "2026-12-27T21:05:00+00:00",
       "spread": -3.0,
       "moneyline": {
-        "away": "+130",
-        "home": "-150"
+        "away": "+132",
+        "home": "-155"
       },
       "total": {
         "line": 51.5
@@ -218,10 +218,10 @@
       "away": "NYG",
       "home": "DET",
       "kickoff": "2026-12-29T01:15:00+00:00",
-      "spread": -5.5,
+      "spread": -6.0,
       "moneyline": {
-        "away": "+220",
-        "home": "-270"
+        "away": "+225",
+        "home": "-275"
       },
       "total": {
         "line": 50.0
