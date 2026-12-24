@@ -1,7 +1,7 @@
 {
   "sport": "nfl",
   "source": "bovada",
-  "exportedAt": "2026-12-23T23:15:16+00:00",
+  "exportedAt": "2026-12-24T01:15:36+00:00",
   "games": [
     {
       "id": "HOU@PHI",
@@ -38,8 +38,8 @@
       "kickoff": "2026-12-25T21:30:00+00:00",
       "spread": 3.0,
       "moneyline": {
-        "away": "-175",
-        "home": "+150"
+        "away": "-173",
+        "home": "+148"
       },
       "total": {
         "line": 52.5
@@ -52,8 +52,8 @@
       "kickoff": "2026-12-26T01:15:00+00:00",
       "spread": -3.5,
       "moneyline": {
-        "away": "+165",
-        "home": "-190"
+        "away": "+170",
+        "home": "-200"
       },
       "total": {
         "line": 40.0
@@ -70,7 +70,7 @@
         "home": "+275"
       },
       "total": {
-        "line": 53.5
+        "line": 54.0
       }
     },
     {
@@ -98,7 +98,7 @@
         "home": "-275"
       },
       "total": {
-        "line": 44.5
+        "line": 45.0
       }
     },
     {
@@ -154,7 +154,7 @@
         "home": "-145"
       },
       "total": {
-        "line": 40.5
+        "line": 41.0
       }
     },
     {
