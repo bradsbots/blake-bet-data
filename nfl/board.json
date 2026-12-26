@@ -1,22 +1,8 @@
 {
   "sport": "nfl",
   "source": "bovada",
-  "exportedAt": "2026-12-25T23:15:49+00:00",
+  "exportedAt": "2026-12-26T01:15:03+00:00",
   "games": [
-    {
-      "id": "GB@CHI",
-      "away": "GB",
-      "home": "CHI",
-      "kickoff": "2026-12-25T18:00:00+00:00",
-      "spread": -3.0,
-      "moneyline": {
-        "away": "+150",
-        "home": "-175"
-      },
-      "total": {
-        "line": 47.5
-      }
-    },
     {
       "id": "BUF@DEN",
       "away": "BUF",
@@ -56,7 +42,7 @@
         "home": "+315"
       },
       "total": {
-        "line": 53.5
+        "line": 54.0
       }
     },
     {
@@ -176,10 +162,10 @@
       "away": "SF",
       "home": "KC",
       "kickoff": "2026-12-27T21:25:00+00:00",
-      "spread": 3.0,
+      "spread": 2.5,
       "moneyline": {
-        "away": "-160",
-        "home": "+135"
+        "away": "-155",
+        "home": "+132"
       },
       "total": {
         "line": 47.0
