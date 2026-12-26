@@ -3,8 +3,8 @@
   "slate": "158835",
   "model": "v6",
   "modelFile": "/blake-bet/pipeline/models/ownership_nba_v6.json",
-  "predictedAt": "2026-12-26T20:00:11+00:00",
-  "slateExportedAt": "2026-12-26T20:00:09.355559+00:00",
+  "predictedAt": "2026-12-26T21:01:30+00:00",
+  "slateExportedAt": "2026-12-26T21:01:29.090659+00:00",
   "lockAt": "2026-12-26T23:00:00+00:00",
   "budgets": {
     "ALL": 800.0
@@ -14,7 +14,7 @@
   "ownCap": 70.0,
   "memory": {
     "baseSha": "f857fdc68654ccad",
-    "asof": "2026-12-26T20:00:11.043957+00:00",
+    "asof": "2026-12-26T21:01:30.408482+00:00",
     "priorSlates": 66,
     "applied": true
   },
