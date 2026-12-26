@@ -2,6 +2,55 @@
  "sport": "nba",
  "slates": [
   {
+   "slate": "158679",
+   "date": "2026-12-25",
+   "label": "NBA $100K Zone [$20K to 1st]",
+   "entries": 23781,
+   "source": "live",
+   "model": "v6",
+   "predictedAt": "2026-12-25T16:00:10+00:00",
+   "lockAt": "2026-12-25T17:00:00+00:00",
+   "minutesBeforeLock": 60,
+   "n": 148,
+   "mae": 2.641,
+   "mae5": 6.032,
+   "chalkMae": 7.694,
+   "spearman": 0.8862,
+   "top10": 0.7,
+   "chalk": {
+    "n": 10,
+    "caught": 9
+   },
+   "falseChalk": 2,
+   "misses": [
+    {
+     "name": "Kris Dunn",
+     "pos": "ALL",
+     "team": "DEN",
+     "pred": 4.2,
+     "actual": 26.3
+    },
+    {
+     "name": "Shai Gilgeous-Alexander",
+     "pos": "ALL",
+     "team": "OKC",
+     "pred": 20.23,
+     "actual": 4.13
+    },
+    {
+     "name": "Giannis Antetokounmpo",
+     "pos": "ALL",
+     "team": "MIA",
+     "pred": 21.49,
+     "actual": 6.74
+    }
+   ],
+   "evenSplit": {
+    "mae": 6.335,
+    "chalkMae": 25.931
+   }
+  },
+  {
    "slate": "158664",
    "date": "2026-12-23",
    "label": "NBA $200K Fadeaway [$50K to 1st]",
@@ -2503,18 +2552,18 @@
  ],
  "recent": {
   "slates": 10,
-  "n": 1984,
-  "mae": 2.267,
-  "mae5": 7.0,
-  "chalkMae": 13.42,
+  "n": 1897,
+  "mae": 2.321,
+  "mae5": 6.939,
+  "chalkMae": 12.784,
   "chalk": {
    "n": 122,
-   "caught": 83
+   "caught": 87
   },
-  "falseChalk": 6,
+  "falseChalk": 8,
   "evenSplit": {
-   "mae": 4.993,
-   "chalkMae": 25.709
+   "mae": 5.134,
+   "chalkMae": 25.063
   }
  }
 }
