@@ -1,17 +1,17 @@
 {
   "sport": "nfl",
   "source": "bovada",
-  "exportedAt": "2026-12-26T19:15:02+00:00",
+  "exportedAt": "2026-12-26T21:15:03+00:00",
   "games": [
     {
       "id": "CIN@IND",
       "away": "CIN",
       "home": "IND",
-      "kickoff": "2026-12-26T21:30:00+00:00",
-      "spread": 9.5,
+      "kickoff": "2026-12-26T21:37:00+00:00",
+      "spread": 9.0,
       "moneyline": {
-        "away": "-450",
-        "home": "+350"
+        "away": "-430",
+        "home": "+330"
       },
       "total": {
         "line": 53.5
@@ -24,8 +24,8 @@
       "kickoff": "2026-12-27T01:00:00+00:00",
       "spread": -7.0,
       "moneyline": {
-        "away": "+275",
-        "home": "-350"
+        "away": "+265",
+        "home": "-330"
       },
       "total": {
         "line": 42.0
@@ -52,8 +52,8 @@
       "kickoff": "2026-12-27T18:00:00+00:00",
       "spread": 3.0,
       "moneyline": {
-        "away": "-160",
-        "home": "+135"
+        "away": "-155",
+        "home": "+132"
       },
       "total": {
         "line": 43.0
@@ -94,8 +94,8 @@
       "kickoff": "2026-12-27T18:00:00+00:00",
       "spread": -2.5,
       "moneyline": {
-        "away": "+122",
-        "home": "-142"
+        "away": "+120",
+        "home": "-140"
       },
       "total": {
         "line": 41.5
@@ -108,8 +108,8 @@
       "kickoff": "2026-12-27T18:00:00+00:00",
       "spread": 3.0,
       "moneyline": {
-        "away": "-173",
-        "home": "+148"
+        "away": "-178",
+        "home": "+153"
       },
       "total": {
         "line": 41.0
@@ -134,7 +134,7 @@
       "away": "SF",
       "home": "KC",
       "kickoff": "2026-12-27T21:25:00+00:00",
-      "spread": 3.0,
+      "spread": 2.5,
       "moneyline": {
         "away": "-160",
         "home": "+135"
