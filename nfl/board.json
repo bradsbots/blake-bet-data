@@ -1,22 +1,8 @@
 {
   "sport": "nfl",
   "source": "bovada",
-  "exportedAt": "2026-12-26T03:15:02+00:00",
+  "exportedAt": "2026-12-26T05:15:03+00:00",
   "games": [
-    {
-      "id": "BUF@DEN",
-      "away": "BUF",
-      "home": "DEN",
-      "kickoff": "2026-12-25T21:30:00+00:00",
-      "spread": 3.0,
-      "moneyline": {
-        "away": "-173",
-        "home": "+148"
-      },
-      "total": {
-        "line": 53.0
-      }
-    },
     {
       "id": "LAR@SEA",
       "away": "LAR",
@@ -94,8 +80,8 @@
       "kickoff": "2026-12-27T18:00:00+00:00",
       "spread": -3.0,
       "moneyline": {
-        "away": "+153",
-        "home": "-178"
+        "away": "+148",
+        "home": "-173"
       },
       "total": {
         "line": 41.5
@@ -162,10 +148,10 @@
       "away": "SF",
       "home": "KC",
       "kickoff": "2026-12-27T21:25:00+00:00",
-      "spread": 2.5,
+      "spread": 3.0,
       "moneyline": {
-        "away": "-150",
-        "home": "+130"
+        "away": "-160",
+        "home": "+135"
       },
       "total": {
         "line": 47.0
