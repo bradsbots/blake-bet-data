@@ -1,7 +1,7 @@
 {
   "sport": "nfl",
   "source": "bovada",
-  "exportedAt": "2026-12-26T17:15:03+00:00",
+  "exportedAt": "2026-12-26T19:15:02+00:00",
   "games": [
     {
       "id": "CIN@IND",
@@ -10,11 +10,11 @@
       "kickoff": "2026-12-26T21:30:00+00:00",
       "spread": 9.5,
       "moneyline": {
-        "away": "-440",
-        "home": "+340"
+        "away": "-450",
+        "home": "+350"
       },
       "total": {
-        "line": 54.5
+        "line": 53.5
       }
     },
     {
@@ -28,7 +28,7 @@
         "home": "-350"
       },
       "total": {
-        "line": 43.0
+        "line": 42.0
       }
     },
     {
@@ -134,10 +134,10 @@
       "away": "SF",
       "home": "KC",
       "kickoff": "2026-12-27T21:25:00+00:00",
-      "spread": 2.5,
+      "spread": 3.0,
       "moneyline": {
-        "away": "-155",
-        "home": "+132"
+        "away": "-160",
+        "home": "+135"
       },
       "total": {
         "line": 47.0
