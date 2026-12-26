@@ -1,0 +1,354 @@
+{
+  "sport": "nba",
+  "slate": "158679",
+  "date": "2026-12-25",
+  "contest": {
+    "id": 199143025,
+    "label": "NBA $100K Zone [$20K to 1st]",
+    "entries": 23781
+  },
+  "generatedAt": "2026-12-26T09:40:21.138Z",
+  "winner": {
+    "rank": 1,
+    "entrant": "28fbc446303f2a69",
+    "points": 330.75,
+    "salary": 49800,
+    "players": [
+      {
+        "slot": "PG",
+        "id": 45483084,
+        "name": "Donte DiVincenzo",
+        "team": "MIN",
+        "pos": "PG",
+        "salary": 3000,
+        "fpts": 23,
+        "own": 11.76
+      },
+      {
+        "slot": "SG",
+        "id": 45482602,
+        "name": "VJ Edgecombe",
+        "team": "PHI",
+        "pos": "PG",
+        "salary": 6200,
+        "fpts": 41,
+        "own": 8.01
+      },
+      {
+        "slot": "SF",
+        "id": 45482692,
+        "name": "Cameron Johnson",
+        "team": "DEN",
+        "pos": "SG",
+        "salary": 4600,
+        "fpts": 30.25,
+        "own": 22.4
+      },
+      {
+        "slot": "PF",
+        "id": 45482563,
+        "name": "LeBron James",
+        "team": "PHI",
+        "pos": "PF",
+        "salary": 7300,
+        "fpts": 51,
+        "own": 36.61
+      },
+      {
+        "slot": "C",
+        "id": 45482648,
+        "name": "Neemias Queta",
+        "team": "BOS",
+        "pos": "C",
+        "salary": 5500,
+        "fpts": 35.75,
+        "own": 7.21
+      },
+      {
+        "slot": "G",
+        "id": 45482540,
+        "name": "Jamal Murray",
+        "team": "DEN",
+        "pos": "PG",
+        "salary": 8100,
+        "fpts": 49.25,
+        "own": 32.27
+      },
+      {
+        "slot": "F",
+        "id": 45482724,
+        "name": "Derrick Jones Jr.",
+        "team": "DEN",
+        "pos": "PF",
+        "salary": 4200,
+        "fpts": 30,
+        "own": 18.21
+      },
+      {
+        "slot": "UTIL",
+        "id": 45482510,
+        "name": "Nikola Jokic",
+        "team": "DEN",
+        "pos": "C",
+        "salary": 10900,
+        "fpts": 70.5,
+        "own": 17.2
+      }
+    ]
+  },
+  "optimal": {
+    "points": 344,
+    "salary": 50000,
+    "players": [
+      {
+        "slot": "PG",
+        "id": 45482644,
+        "name": "Jared McCain",
+        "team": "OKC",
+        "pos": "PG",
+        "salary": 5500,
+        "fpts": 42.75,
+        "own": 10.84
+      },
+      {
+        "slot": "SG",
+        "id": 45482755,
+        "name": "Collin Sexton",
+        "team": "LAL",
+        "pos": "PG",
+        "salary": 4000,
+        "fpts": 28.5,
+        "own": 25.82
+      },
+      {
+        "slot": "SF",
+        "id": 45482799,
+        "name": "Julian Strawther",
+        "team": "DEN",
+        "pos": "SG",
+        "salary": 3800,
+        "fpts": 27.75,
+        "own": 10.47
+      },
+      {
+        "slot": "PF",
+        "id": 45482563,
+        "name": "LeBron James",
+        "team": "PHI",
+        "pos": "PF",
+        "salary": 7300,
+        "fpts": 51,
+        "own": 36.61
+      },
+      {
+        "slot": "C",
+        "id": 45482510,
+        "name": "Nikola Jokic",
+        "team": "DEN",
+        "pos": "C",
+        "salary": 10900,
+        "fpts": 70.5,
+        "own": 17.2
+      },
+      {
+        "slot": "G",
+        "id": 45482516,
+        "name": "Shai Gilgeous-Alexander",
+        "team": "OKC",
+        "pos": "PG",
+        "salary": 10000,
+        "fpts": 64,
+        "own": 4.13
+      },
+      {
+        "slot": "F",
+        "id": 45482724,
+        "name": "Derrick Jones Jr.",
+        "team": "DEN",
+        "pos": "PF",
+        "salary": 4200,
+        "fpts": 30,
+        "own": 18.21
+      },
+      {
+        "slot": "UTIL",
+        "id": 45482706,
+        "name": "Gui Santos",
+        "team": "GSW",
+        "pos": "SF",
+        "salary": 4300,
+        "fpts": 29.5,
+        "own": 3.9
+      }
+    ],
+    "assumedZero": 38
+  },
+  "paper": {
+    "variant": "defaults",
+    "lineup": 1,
+    "finish": 3005,
+    "pctile": 87.1,
+    "points": 274,
+    "salary": 49900,
+    "players": [
+      {
+        "slot": "PG",
+        "id": 45482755,
+        "name": "Collin Sexton",
+        "team": "LAL",
+        "pos": "PG",
+        "salary": 4000,
+        "fpts": 28.5,
+        "own": 25.82
+      },
+      {
+        "slot": "SG",
+        "id": 45482841,
+        "name": "Jordan Walsh",
+        "team": "BOS",
+        "pos": "SG",
+        "salary": 3500,
+        "fpts": 25.25,
+        "own": 0.38
+      },
+      {
+        "slot": "SF",
+        "id": 45482639,
+        "name": "Quentin Grimes",
+        "team": "LAL",
+        "pos": "SG",
+        "salary": 5600,
+        "fpts": 28,
+        "own": 38.33
+      },
+      {
+        "slot": "PF",
+        "id": 45482563,
+        "name": "LeBron James",
+        "team": "PHI",
+        "pos": "PF",
+        "salary": 7300,
+        "fpts": 51,
+        "own": 36.61
+      },
+      {
+        "slot": "C",
+        "id": 45482609,
+        "name": "Aday Mara",
+        "team": "OKC",
+        "pos": "PF",
+        "salary": 6100,
+        "fpts": 30.5,
+        "own": 32.84
+      },
+      {
+        "slot": "G",
+        "id": 45482527,
+        "name": "Austin Reaves",
+        "team": "LAL",
+        "pos": "PG",
+        "salary": 8500,
+        "fpts": 40.25,
+        "own": 40.71
+      },
+      {
+        "slot": "F",
+        "id": 45482575,
+        "name": "Jaylen Brown",
+        "team": "PHI",
+        "pos": "SG",
+        "salary": 6800,
+        "fpts": 21.25,
+        "own": 37.5
+      },
+      {
+        "slot": "UTIL",
+        "id": 45482540,
+        "name": "Jamal Murray",
+        "team": "DEN",
+        "pos": "PG",
+        "salary": 8100,
+        "fpts": 49.25,
+        "own": 32.27
+      }
+    ],
+    "money": {
+      "fee": 5,
+      "one": {
+        "won": 9,
+        "net": 4
+      },
+      "oneDefaults": {
+        "won": 9,
+        "net": 4
+      },
+      "portfolio": {
+        "n": 20,
+        "won": 65.14,
+        "net": -34.86,
+        "cashed": 8
+      }
+    }
+  },
+  "observationOnly": false,
+  "stacks": {
+    "winner": {
+      "teams": {
+        "DEN": 4,
+        "PHI": 2,
+        "BOS": 1,
+        "MIN": 1
+      },
+      "games": {
+        "DEN@GSW": 4,
+        "PHI@LAL": 2,
+        "MIA@BOS": 1,
+        "OKC@MIN": 1
+      },
+      "nGames": 4,
+      "summary": [
+        "DEN 4 · PHI 2",
+        "4 games"
+      ]
+    },
+    "optimal": {
+      "teams": {
+        "DEN": 3,
+        "OKC": 2,
+        "GSW": 1,
+        "LAL": 1,
+        "PHI": 1
+      },
+      "games": {
+        "DEN@GSW": 4,
+        "OKC@MIN": 2,
+        "PHI@LAL": 2
+      },
+      "nGames": 3,
+      "summary": [
+        "DEN 3 · OKC 2",
+        "3 games"
+      ]
+    },
+    "paper": {
+      "teams": {
+        "LAL": 3,
+        "PHI": 2,
+        "BOS": 1,
+        "DEN": 1,
+        "OKC": 1
+      },
+      "games": {
+        "PHI@LAL": 5,
+        "DEN@GSW": 1,
+        "MIA@BOS": 1,
+        "OKC@MIN": 1
+      },
+      "nGames": 4,
+      "summary": [
+        "LAL 3 · PHI 2",
+        "4 games"
+      ]
+    }
+  }
+}
