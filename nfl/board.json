@@ -1,22 +1,8 @@
 {
   "sport": "nfl",
   "source": "bovada",
-  "exportedAt": "2026-12-26T05:15:03+00:00",
+  "exportedAt": "2026-12-26T07:15:03+00:00",
   "games": [
-    {
-      "id": "LAR@SEA",
-      "away": "LAR",
-      "home": "SEA",
-      "kickoff": "2026-12-26T01:15:00+00:00",
-      "spread": -4.0,
-      "moneyline": {
-        "away": "+172",
-        "home": "-205"
-      },
-      "total": {
-        "line": 38.0
-      }
-    },
     {
       "id": "CIN@IND",
       "away": "CIN",
