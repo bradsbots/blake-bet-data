@@ -1,7 +1,7 @@
 {
   "sport": "nfl",
   "source": "bovada",
-  "exportedAt": "2026-12-27T12:00:22+00:00",
+  "exportedAt": "2026-12-27T13:00:24+00:00",
   "games": [
     {
       "id": "ARI@NO",
@@ -52,8 +52,8 @@
       "kickoff": "2026-12-27T18:00:00+00:00",
       "spread": 4.5,
       "moneyline": {
-        "away": "-230",
-        "home": "+190"
+        "away": "-225",
+        "home": "+185"
       },
       "total": {
         "line": 42.0
@@ -66,8 +66,8 @@
       "kickoff": "2026-12-27T18:00:00+00:00",
       "spread": -2.5,
       "moneyline": {
-        "away": "+122",
-        "home": "-142"
+        "away": "+125",
+        "home": "-145"
       },
       "total": {
         "line": 41.5
@@ -80,8 +80,8 @@
       "kickoff": "2026-12-27T18:00:00+00:00",
       "spread": 3.5,
       "moneyline": {
-        "away": "-183",
-        "home": "+158"
+        "away": "-180",
+        "home": "+155"
       },
       "total": {
         "line": 41.0
@@ -94,8 +94,8 @@
       "kickoff": "2026-12-27T21:05:00+00:00",
       "spread": -3.0,
       "moneyline": {
-        "away": "+135",
-        "home": "-160"
+        "away": "+132",
+        "home": "-155"
       },
       "total": {
         "line": 51.5
@@ -122,8 +122,8 @@
       "kickoff": "2026-12-28T01:20:00+00:00",
       "spread": 3.5,
       "moneyline": {
-        "away": "-188",
-        "home": "+163"
+        "away": "-185",
+        "home": "+160"
       },
       "total": {
         "line": 55.0
