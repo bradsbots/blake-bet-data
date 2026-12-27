@@ -1,0 +1,356 @@
+{
+  "sport": "nba",
+  "slate": "158835",
+  "date": "2026-12-26",
+  "contest": {
+    "id": 199196522,
+    "label": "NBA $70K Fadeaway [$20K to 1st]",
+    "entries": 5490
+  },
+  "generatedAt": "2026-12-27T09:40:21.038Z",
+  "winner": {
+    "rank": 1,
+    "entrant": "778ee70038504e7f",
+    "points": 326.5,
+    "salary": 50000,
+    "players": [
+      {
+        "slot": "PG",
+        "id": 45497130,
+        "name": "Mikel Brown Jr.",
+        "team": "BKN",
+        "pos": "PG",
+        "salary": 5600,
+        "fpts": 39,
+        "own": 47.07
+      },
+      {
+        "slot": "SG",
+        "id": 45497096,
+        "name": "Trey Murphy III",
+        "team": "BKN",
+        "pos": "SG",
+        "salary": 6300,
+        "fpts": 44.25,
+        "own": 18.73
+      },
+      {
+        "slot": "SF",
+        "id": 45497107,
+        "name": "Anthony Black",
+        "team": "ORL",
+        "pos": "SG",
+        "salary": 6000,
+        "fpts": 42.75,
+        "own": 13.55
+      },
+      {
+        "slot": "PF",
+        "id": 45497079,
+        "name": "Collin Murray-Boyles",
+        "team": "TOR",
+        "pos": "PF",
+        "salary": 6800,
+        "fpts": 37.25,
+        "own": 21.58
+      },
+      {
+        "slot": "C",
+        "id": 45497244,
+        "name": "Santi Aldama",
+        "team": "DAL",
+        "pos": "PF",
+        "salary": 4200,
+        "fpts": 24.75,
+        "own": 5.83
+      },
+      {
+        "slot": "G",
+        "id": 45497016,
+        "name": "Cooper Flagg",
+        "team": "DAL",
+        "pos": "PG",
+        "salary": 11500,
+        "fpts": 74.75,
+        "own": 48.32
+      },
+      {
+        "slot": "F",
+        "id": 45497139,
+        "name": "Isaiah Joe",
+        "team": "DET",
+        "pos": "SG",
+        "salary": 5500,
+        "fpts": 37.5,
+        "own": 14.46
+      },
+      {
+        "slot": "UTIL",
+        "id": 45497256,
+        "name": "Jordan Goodwin",
+        "team": "PHX",
+        "pos": "SG",
+        "salary": 4100,
+        "fpts": 26.25,
+        "own": 12.09
+      }
+    ]
+  },
+  "optimal": {
+    "points": 351,
+    "salary": 49700,
+    "players": [
+      {
+        "slot": "PG",
+        "id": 45497130,
+        "name": "Mikel Brown Jr.",
+        "team": "BKN",
+        "pos": "PG",
+        "salary": 5600,
+        "fpts": 39,
+        "own": 47.07
+      },
+      {
+        "slot": "SG",
+        "id": 45497107,
+        "name": "Anthony Black",
+        "team": "ORL",
+        "pos": "SG",
+        "salary": 6000,
+        "fpts": 42.75,
+        "own": 13.55
+      },
+      {
+        "slot": "SF",
+        "id": 45497096,
+        "name": "Trey Murphy III",
+        "team": "BKN",
+        "pos": "SG",
+        "salary": 6300,
+        "fpts": 44.25,
+        "own": 18.73
+      },
+      {
+        "slot": "PF",
+        "id": 45497046,
+        "name": "Julius Randle",
+        "team": "BKN",
+        "pos": "PF",
+        "salary": 7800,
+        "fpts": 51.25,
+        "own": 25.73
+      },
+      {
+        "slot": "C",
+        "id": 45497187,
+        "name": "Nic Claxton",
+        "team": "CHI",
+        "pos": "C",
+        "salary": 4900,
+        "fpts": 39.25,
+        "own": 10.07
+      },
+      {
+        "slot": "G",
+        "id": 45497256,
+        "name": "Jordan Goodwin",
+        "team": "PHX",
+        "pos": "SG",
+        "salary": 4100,
+        "fpts": 26.25,
+        "own": 12.09
+      },
+      {
+        "slot": "F",
+        "id": 45497307,
+        "name": "Ronald Holland II",
+        "team": "DET",
+        "pos": "SF",
+        "salary": 3500,
+        "fpts": 33.5,
+        "own": 2.01
+      },
+      {
+        "slot": "UTIL",
+        "id": 45497016,
+        "name": "Cooper Flagg",
+        "team": "DAL",
+        "pos": "PG",
+        "salary": 11500,
+        "fpts": 74.75,
+        "own": 48.32
+      }
+    ],
+    "assumedZero": 50
+  },
+  "paper": {
+    "variant": "defaults",
+    "lineup": 1,
+    "finish": 1863,
+    "pctile": 65.83,
+    "points": 261.25,
+    "salary": 50000,
+    "players": [
+      {
+        "slot": "PG",
+        "id": 45497130,
+        "name": "Mikel Brown Jr.",
+        "team": "BKN",
+        "pos": "PG",
+        "salary": 5600,
+        "fpts": 39,
+        "own": 47.07
+      },
+      {
+        "slot": "SG",
+        "id": 45497032,
+        "name": "Devin Booker",
+        "team": "PHX",
+        "pos": "SG",
+        "salary": 8500,
+        "fpts": 48.25,
+        "own": 41.57
+      },
+      {
+        "slot": "SF",
+        "id": 45497139,
+        "name": "Isaiah Joe",
+        "team": "DET",
+        "pos": "SG",
+        "salary": 5500,
+        "fpts": 37.5,
+        "own": 14.46
+      },
+      {
+        "slot": "PF",
+        "id": 45497195,
+        "name": "Morez Johnson",
+        "team": "DAL",
+        "pos": "PF",
+        "salary": 4700,
+        "fpts": 23,
+        "own": 50.77
+      },
+      {
+        "slot": "C",
+        "id": 45497244,
+        "name": "Santi Aldama",
+        "team": "DAL",
+        "pos": "PF",
+        "salary": 4200,
+        "fpts": 24.75,
+        "own": 5.83
+      },
+      {
+        "slot": "G",
+        "id": 45497189,
+        "name": "Dejounte Murray",
+        "team": "PHX",
+        "pos": "PG",
+        "salary": 4900,
+        "fpts": 14,
+        "own": 44.9
+      },
+      {
+        "slot": "F",
+        "id": 45497166,
+        "name": "John Collins",
+        "team": "DET",
+        "pos": "PF",
+        "salary": 5100,
+        "fpts": 0,
+        "own": 36.57
+      },
+      {
+        "slot": "UTIL",
+        "id": 45497016,
+        "name": "Cooper Flagg",
+        "team": "DAL",
+        "pos": "PG",
+        "salary": 11500,
+        "fpts": 74.75,
+        "own": 48.32
+      }
+    ],
+    "money": {
+      "fee": 15,
+      "one": {
+        "won": 0,
+        "net": -15
+      },
+      "oneDefaults": {
+        "won": 0,
+        "net": -15
+      },
+      "portfolio": {
+        "n": 20,
+        "won": 165,
+        "net": -135,
+        "cashed": 6
+      }
+    }
+  },
+  "observationOnly": false,
+  "stacks": {
+    "winner": {
+      "teams": {
+        "BKN": 2,
+        "DAL": 2,
+        "DET": 1,
+        "ORL": 1,
+        "PHX": 1,
+        "TOR": 1
+      },
+      "games": {
+        "PHX@DAL": 3,
+        "NOP@BKN": 2,
+        "TOR@ORL": 2,
+        "DET@CHI": 1
+      },
+      "nGames": 4,
+      "summary": [
+        "BKN 2 · DAL 2",
+        "4 games"
+      ]
+    },
+    "optimal": {
+      "teams": {
+        "BKN": 3,
+        "CHI": 1,
+        "DAL": 1,
+        "DET": 1,
+        "ORL": 1,
+        "PHX": 1
+      },
+      "games": {
+        "NOP@BKN": 3,
+        "DET@CHI": 2,
+        "PHX@DAL": 2,
+        "TOR@ORL": 1
+      },
+      "nGames": 4,
+      "summary": [
+        "BKN 3",
+        "4 games"
+      ]
+    },
+    "paper": {
+      "teams": {
+        "DAL": 3,
+        "DET": 2,
+        "PHX": 2,
+        "BKN": 1
+      },
+      "games": {
+        "PHX@DAL": 5,
+        "DET@CHI": 2,
+        "NOP@BKN": 1
+      },
+      "nGames": 3,
+      "summary": [
+        "DAL 3 · DET 2 · PHX 2",
+        "3 games"
+      ]
+    }
+  }
+}
