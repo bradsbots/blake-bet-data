@@ -1,7 +1,7 @@
 {
   "sport": "nfl",
   "source": "bovada",
-  "exportedAt": "2026-12-27T09:15:02+00:00",
+  "exportedAt": "2026-12-27T11:15:02+00:00",
   "games": [
     {
       "id": "ARI@NO",
@@ -50,7 +50,7 @@
       "away": "LAC",
       "home": "MIA",
       "kickoff": "2026-12-27T18:00:00+00:00",
-      "spread": 4.0,
+      "spread": 4.5,
       "moneyline": {
         "away": "-230",
         "home": "+190"
