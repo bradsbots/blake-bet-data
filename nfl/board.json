@@ -1,7 +1,7 @@
 {
   "sport": "nfl",
   "source": "bovada",
-  "exportedAt": "2026-12-26T23:15:29+00:00",
+  "exportedAt": "2026-12-27T01:15:03+00:00",
   "games": [
     {
       "id": "CIN@IND",
@@ -70,7 +70,7 @@
         "home": "-165"
       },
       "total": {
-        "line": 41.5
+        "line": 42.0
       }
     },
     {
@@ -148,7 +148,7 @@
       "away": "JAX",
       "home": "DAL",
       "kickoff": "2026-12-28T01:20:00+00:00",
-      "spread": 4.0,
+      "spread": 3.5,
       "moneyline": {
         "away": "-205",
         "home": "+172"
