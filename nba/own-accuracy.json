@@ -2,6 +2,55 @@
  "sport": "nba",
  "slates": [
   {
+   "slate": "158835",
+   "date": "2026-12-26",
+   "label": "NBA $70K Fadeaway [$20K to 1st]",
+   "entries": 5490,
+   "source": "live",
+   "model": "v6",
+   "predictedAt": "2026-12-26T22:45:29+00:00",
+   "lockAt": "2026-12-26T23:00:00+00:00",
+   "minutesBeforeLock": 15,
+   "n": 119,
+   "mae": 3.109,
+   "mae5": 6.954,
+   "chalkMae": 11.606,
+   "spearman": 0.9086,
+   "top10": 0.7,
+   "chalk": {
+    "n": 14,
+    "caught": 11
+   },
+   "falseChalk": 0,
+   "misses": [
+    {
+     "name": "Nikola Vucevic",
+     "pos": "ALL",
+     "team": "ORL",
+     "pred": 2.89,
+     "actual": 26.46
+    },
+    {
+     "name": "Devin Booker",
+     "pos": "ALL",
+     "team": "PHX",
+     "pred": 21.66,
+     "actual": 41.57
+    },
+    {
+     "name": "Dejounte Murray",
+     "pos": "ALL",
+     "team": "PHX",
+     "pred": 64.42,
+     "actual": 44.9
+    }
+   ],
+   "evenSplit": {
+    "mae": 8.242,
+    "chalkMae": 26.952
+   }
+  },
+  {
    "slate": "158679",
    "date": "2026-12-25",
    "label": "NBA $100K Zone [$20K to 1st]",
@@ -2552,18 +2601,18 @@
  ],
  "recent": {
   "slates": 10,
-  "n": 1897,
-  "mae": 2.321,
-  "mae5": 6.939,
-  "chalkMae": 12.784,
+  "n": 1958,
+  "mae": 2.279,
+  "mae5": 6.889,
+  "chalkMae": 13.35,
   "chalk": {
-   "n": 122,
-   "caught": 87
+   "n": 118,
+   "caught": 83
   },
   "falseChalk": 8,
   "evenSplit": {
-   "mae": 5.134,
-   "chalkMae": 25.063
+   "mae": 5.095,
+   "chalkMae": 26.139
   }
  }
 }
