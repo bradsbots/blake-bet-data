@@ -2,6 +2,55 @@
  "sport": "nhl",
  "slates": [
   {
+   "slate": "158718",
+   "date": "2026-12-26",
+   "label": "NHL $25K Overload [$5K to 1st]",
+   "entries": 1470,
+   "source": "live",
+   "model": "v4",
+   "predictedAt": "2026-12-26T23:50:17+00:00",
+   "lockAt": "2026-12-27T00:00:00+00:00",
+   "minutesBeforeLock": 10,
+   "n": 524,
+   "mae": 1.081,
+   "mae5": 4.425,
+   "chalkMae": 13.974,
+   "spearman": 0.902,
+   "top10": 0.2,
+   "chalk": {
+    "n": 2,
+    "caught": 0
+   },
+   "falseChalk": 0,
+   "misses": [
+    {
+     "name": "Matt Coronato",
+     "pos": "W",
+     "team": "CGY",
+     "pred": 1.51,
+     "actual": 17.55
+    },
+    {
+     "name": "Simon Nemec",
+     "pos": "D",
+     "team": "CGY",
+     "pred": 10.82,
+     "actual": 25.78
+    },
+    {
+     "name": "Joel Farabee",
+     "pos": "W",
+     "team": "CGY",
+     "pred": 3.47,
+     "actual": 17.34
+    }
+   ],
+   "evenSplit": {
+    "mae": 2.125,
+    "chalkMae": 22.714
+   }
+  },
+  {
    "slate": "158472",
    "date": "2026-12-22",
    "label": "NHL $50K Overload [$10K to 1st]",
@@ -3189,18 +3238,18 @@
  ],
  "recent": {
   "slates": 10,
-  "n": 3424,
-  "mae": 1.234,
-  "mae5": 4.156,
-  "chalkMae": 8.963,
+  "n": 3787,
+  "mae": 1.173,
+  "mae5": 4.138,
+  "chalkMae": 9.33,
   "chalk": {
-   "n": 60,
-   "caught": 42
+   "n": 50,
+   "caught": 33
   },
-  "falseChalk": 3,
+  "falseChalk": 2,
   "evenSplit": {
-   "mae": 3.082,
-   "chalkMae": 23.013
+   "mae": 2.797,
+   "chalkMae": 23.097
   }
  }
 }
