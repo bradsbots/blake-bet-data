@@ -1,0 +1,3597 @@
+{
+  "slate": "158533",
+  "sport": "nfl",
+  "swappedAt": "2026-12-27T20:30:08.925Z",
+  "source": "2026-12-27T20:30:05+00:00",
+  "base": "2026-12-27.json",
+  "slateSize": {
+    "nGames": 8,
+    "minGames": 0,
+    "observationOnly": false
+  },
+  "lockedGames": [
+    "ARI@NO",
+    "CAR@PIT",
+    "CLE@BAL",
+    "LAC@MIA",
+    "NE@NYJ",
+    "TB@ATL"
+  ],
+  "openGames": [
+    "TEN@LV",
+    "SF@KC"
+  ],
+  "note": "Paper only, never entered. Late swap of the pre-lock record: in each lineup a player whose game had not kicked off and whose DK status turned OUT/IR after lock is replaced; every other player keeps his slot; the vacated slots are re-solved with the frozen pre-lock projections under the variant's settings (DK rules only when those are infeasible: `relaxed`). Grade with pipeline/ownership.py --paper.",
+  "lineups": [
+    {
+      "variant": "defaults",
+      "index": 1,
+      "swapped": false,
+      "out": [],
+      "in": [],
+      "salary": 50000,
+      "proj": 138.44,
+      "sumOwnPred": 218.9,
+      "players": [
+        {
+          "slot": "QB",
+          "id": 45432217,
+          "name": "Fernando Mendoza",
+          "team": "LV",
+          "pos": "QB",
+          "salary": 5700,
+          "proj": 20.46,
+          "own": 16.444
+        },
+        {
+          "slot": "RB",
+          "id": 45432282,
+          "name": "Rhamondre Stevenson",
+          "team": "NE",
+          "pos": "RB",
+          "salary": 6300,
+          "proj": 16.77,
+          "own": 15.959
+        },
+        {
+          "slot": "RB",
+          "id": 45432278,
+          "name": "Tony Pollard",
+          "team": "TEN",
+          "pos": "RB",
+          "salary": 7200,
+          "proj": 20.27,
+          "own": 34.305
+        },
+        {
+          "slot": "WR",
+          "id": 45432474,
+          "name": "Chris Olave",
+          "team": "NO",
+          "pos": "WR",
+          "salary": 6900,
+          "proj": 15.9,
+          "own": 29.957
+        },
+        {
+          "slot": "WR",
+          "id": 45432518,
+          "name": "Caleb Douglas",
+          "team": "MIA",
+          "pos": "WR",
+          "salary": 4400,
+          "proj": 10.18,
+          "own": 14.08
+        },
+        {
+          "slot": "WR",
+          "id": 45432532,
+          "name": "Xavier Restrepo",
+          "team": "TEN",
+          "pos": "WR",
+          "salary": 4100,
+          "proj": 12.11,
+          "own": 42.369
+        },
+        {
+          "slot": "TE",
+          "id": 45432778,
+          "name": "Brock Bowers",
+          "team": "LV",
+          "pos": "TE",
+          "salary": 6800,
+          "proj": 19.09,
+          "own": 31.435
+        },
+        {
+          "slot": "FLEX",
+          "id": 45432280,
+          "name": "Ashton Jeanty",
+          "team": "LV",
+          "pos": "RB",
+          "salary": 6400,
+          "proj": 17.76,
+          "own": 28.946
+        },
+        {
+          "slot": "DST",
+          "id": 45432977,
+          "name": "Dolphins",
+          "team": "MIA",
+          "pos": "DST",
+          "salary": 2200,
+          "proj": 5.9,
+          "own": 5.404
+        }
+      ]
+    },
+    {
+      "variant": "defaults",
+      "index": 2,
+      "swapped": false,
+      "out": [],
+      "in": [],
+      "salary": 49900,
+      "proj": 128.16,
+      "sumOwnPred": 152.52,
+      "players": [
+        {
+          "slot": "QB",
+          "id": 45432221,
+          "name": "Spencer Rattler",
+          "team": "NO",
+          "pos": "QB",
+          "salary": 5300,
+          "proj": 19.24,
+          "own": 13.604
+        },
+        {
+          "slot": "RB",
+          "id": 45432270,
+          "name": "Chuba Hubbard",
+          "team": "CAR",
+          "pos": "RB",
+          "salary": 8200,
+          "proj": 20.14,
+          "own": 20.448
+        },
+        {
+          "slot": "RB",
+          "id": 45432286,
+          "name": "Omarion Hampton",
+          "team": "LAC",
+          "pos": "RB",
+          "salary": 6100,
+          "proj": 15.81,
+          "own": 17.561
+        },
+        {
+          "slot": "WR",
+          "id": 45432478,
+          "name": "Ladd McConkey",
+          "team": "LAC",
+          "pos": "WR",
+          "salary": 6100,
+          "proj": 13.59,
+          "own": 21.64
+        },
+        {
+          "slot": "WR",
+          "id": 45432508,
+          "name": "Harrison Wallace III",
+          "team": "ARI",
+          "pos": "WR",
+          "salary": 4700,
+          "proj": 11.27,
+          "own": 17.433
+        },
+        {
+          "slot": "WR",
+          "id": 45432502,
+          "name": "Keenan Allen",
+          "team": "SF",
+          "pos": "WR",
+          "salary": 4800,
+          "proj": 11.16,
+          "own": 19.783
+        },
+        {
+          "slot": "TE",
+          "id": 45432800,
+          "name": "Juwan Johnson",
+          "team": "NO",
+          "pos": "TE",
+          "salary": 3600,
+          "proj": 9.09,
+          "own": 8.884
+        },
+        {
+          "slot": "FLEX",
+          "id": 45432268,
+          "name": "Christian McCaffrey",
+          "team": "SF",
+          "pos": "RB",
+          "salary": 8500,
+          "proj": 20.46,
+          "own": 19.211
+        },
+        {
+          "slot": "DST",
+          "id": 45432972,
+          "name": "Jets",
+          "team": "NYJ",
+          "pos": "DST",
+          "salary": 2600,
+          "proj": 7.4,
+          "own": 13.956
+        }
+      ]
+    },
+    {
+      "variant": "defaults",
+      "index": 3,
+      "swapped": false,
+      "out": [],
+      "in": [],
+      "salary": 49900,
+      "proj": 124.78,
+      "sumOwnPred": 144.13,
+      "players": [
+        {
+          "slot": "QB",
+          "id": 45432214,
+          "name": "Cam Ward",
+          "team": "TEN",
+          "pos": "QB",
+          "salary": 6100,
+          "proj": 19.47,
+          "own": 12.492
+        },
+        {
+          "slot": "RB",
+          "id": 45432290,
+          "name": "Sean Tucker",
+          "team": "TB",
+          "pos": "RB",
+          "salary": 5900,
+          "proj": 15.12,
+          "own": 18.153
+        },
+        {
+          "slot": "RB",
+          "id": 45432272,
+          "name": "Kenneth Walker III",
+          "team": "KC",
+          "pos": "RB",
+          "salary": 7700,
+          "proj": 18.73,
+          "own": 22.543
+        },
+        {
+          "slot": "WR",
+          "id": 45432480,
+          "name": "Garrett Wilson",
+          "team": "NYJ",
+          "pos": "WR",
+          "salary": 6000,
+          "proj": 12.91,
+          "own": 17.658
+        },
+        {
+          "slot": "WR",
+          "id": 45432550,
+          "name": "Ja'Kobi Lane",
+          "team": "BAL",
+          "pos": "WR",
+          "salary": 3700,
+          "proj": 8.61,
+          "own": 8.523
+        },
+        {
+          "slot": "WR",
+          "id": 45432494,
+          "name": "Elic Ayomanor",
+          "team": "TEN",
+          "pos": "WR",
+          "salary": 5100,
+          "proj": 11.79,
+          "own": 22.148
+        },
+        {
+          "slot": "TE",
+          "id": 45432780,
+          "name": "Trey McBride",
+          "team": "ARI",
+          "pos": "TE",
+          "salary": 6500,
+          "proj": 15.6,
+          "own": 14.467
+        },
+        {
+          "slot": "FLEX",
+          "id": 45432782,
+          "name": "George Kittle",
+          "team": "SF",
+          "pos": "TE",
+          "salary": 6300,
+          "proj": 15.55,
+          "own": 17.921
+        },
+        {
+          "slot": "DST",
+          "id": 45432971,
+          "name": "Panthers",
+          "team": "CAR",
+          "pos": "DST",
+          "salary": 2600,
+          "proj": 7,
+          "own": 10.225
+        }
+      ]
+    },
+    {
+      "variant": "stack",
+      "index": 1,
+      "swapped": false,
+      "out": [],
+      "in": [],
+      "salary": 50000,
+      "proj": 138.44,
+      "sumOwnPred": 218.9,
+      "players": [
+        {
+          "slot": "QB",
+          "id": 45432217,
+          "name": "Fernando Mendoza",
+          "team": "LV",
+          "pos": "QB",
+          "salary": 5700,
+          "proj": 20.46,
+          "own": 16.444
+        },
+        {
+          "slot": "RB",
+          "id": 45432282,
+          "name": "Rhamondre Stevenson",
+          "team": "NE",
+          "pos": "RB",
+          "salary": 6300,
+          "proj": 16.77,
+          "own": 15.959
+        },
+        {
+          "slot": "RB",
+          "id": 45432278,
+          "name": "Tony Pollard",
+          "team": "TEN",
+          "pos": "RB",
+          "salary": 7200,
+          "proj": 20.27,
+          "own": 34.305
+        },
+        {
+          "slot": "WR",
+          "id": 45432474,
+          "name": "Chris Olave",
+          "team": "NO",
+          "pos": "WR",
+          "salary": 6900,
+          "proj": 15.9,
+          "own": 29.957
+        },
+        {
+          "slot": "WR",
+          "id": 45432518,
+          "name": "Caleb Douglas",
+          "team": "MIA",
+          "pos": "WR",
+          "salary": 4400,
+          "proj": 10.18,
+          "own": 14.08
+        },
+        {
+          "slot": "WR",
+          "id": 45432532,
+          "name": "Xavier Restrepo",
+          "team": "TEN",
+          "pos": "WR",
+          "salary": 4100,
+          "proj": 12.11,
+          "own": 42.369
+        },
+        {
+          "slot": "TE",
+          "id": 45432778,
+          "name": "Brock Bowers",
+          "team": "LV",
+          "pos": "TE",
+          "salary": 6800,
+          "proj": 19.09,
+          "own": 31.435
+        },
+        {
+          "slot": "FLEX",
+          "id": 45432280,
+          "name": "Ashton Jeanty",
+          "team": "LV",
+          "pos": "RB",
+          "salary": 6400,
+          "proj": 17.76,
+          "own": 28.946
+        },
+        {
+          "slot": "DST",
+          "id": 45432977,
+          "name": "Dolphins",
+          "team": "MIA",
+          "pos": "DST",
+          "salary": 2200,
+          "proj": 5.9,
+          "own": 5.404
+        }
+      ]
+    },
+    {
+      "variant": "stack",
+      "index": 2,
+      "swapped": false,
+      "out": [],
+      "in": [],
+      "salary": 49900,
+      "proj": 128.16,
+      "sumOwnPred": 152.52,
+      "players": [
+        {
+          "slot": "QB",
+          "id": 45432221,
+          "name": "Spencer Rattler",
+          "team": "NO",
+          "pos": "QB",
+          "salary": 5300,
+          "proj": 19.24,
+          "own": 13.604
+        },
+        {
+          "slot": "RB",
+          "id": 45432270,
+          "name": "Chuba Hubbard",
+          "team": "CAR",
+          "pos": "RB",
+          "salary": 8200,
+          "proj": 20.14,
+          "own": 20.448
+        },
+        {
+          "slot": "RB",
+          "id": 45432286,
+          "name": "Omarion Hampton",
+          "team": "LAC",
+          "pos": "RB",
+          "salary": 6100,
+          "proj": 15.81,
+          "own": 17.561
+        },
+        {
+          "slot": "WR",
+          "id": 45432478,
+          "name": "Ladd McConkey",
+          "team": "LAC",
+          "pos": "WR",
+          "salary": 6100,
+          "proj": 13.59,
+          "own": 21.64
+        },
+        {
+          "slot": "WR",
+          "id": 45432508,
+          "name": "Harrison Wallace III",
+          "team": "ARI",
+          "pos": "WR",
+          "salary": 4700,
+          "proj": 11.27,
+          "own": 17.433
+        },
+        {
+          "slot": "WR",
+          "id": 45432502,
+          "name": "Keenan Allen",
+          "team": "SF",
+          "pos": "WR",
+          "salary": 4800,
+          "proj": 11.16,
+          "own": 19.783
+        },
+        {
+          "slot": "TE",
+          "id": 45432800,
+          "name": "Juwan Johnson",
+          "team": "NO",
+          "pos": "TE",
+          "salary": 3600,
+          "proj": 9.09,
+          "own": 8.884
+        },
+        {
+          "slot": "FLEX",
+          "id": 45432268,
+          "name": "Christian McCaffrey",
+          "team": "SF",
+          "pos": "RB",
+          "salary": 8500,
+          "proj": 20.46,
+          "own": 19.211
+        },
+        {
+          "slot": "DST",
+          "id": 45432972,
+          "name": "Jets",
+          "team": "NYJ",
+          "pos": "DST",
+          "salary": 2600,
+          "proj": 7.4,
+          "own": 13.956
+        }
+      ]
+    },
+    {
+      "variant": "stack",
+      "index": 3,
+      "swapped": false,
+      "out": [],
+      "in": [],
+      "salary": 50000,
+      "proj": 123.46,
+      "sumOwnPred": 137.95,
+      "players": [
+        {
+          "slot": "QB",
+          "id": 45432211,
+          "name": "Brock Purdy",
+          "team": "SF",
+          "pos": "QB",
+          "salary": 7000,
+          "proj": 20.32,
+          "own": 10.234
+        },
+        {
+          "slot": "RB",
+          "id": 45432290,
+          "name": "Sean Tucker",
+          "team": "TB",
+          "pos": "RB",
+          "salary": 5900,
+          "proj": 15.12,
+          "own": 18.153
+        },
+        {
+          "slot": "RB",
+          "id": 45432272,
+          "name": "Kenneth Walker III",
+          "team": "KC",
+          "pos": "RB",
+          "salary": 7700,
+          "proj": 18.73,
+          "own": 22.543
+        },
+        {
+          "slot": "WR",
+          "id": 45432470,
+          "name": "Zay Flowers",
+          "team": "BAL",
+          "pos": "WR",
+          "salary": 7200,
+          "proj": 15.5,
+          "own": 19.891
+        },
+        {
+          "slot": "WR",
+          "id": 45432480,
+          "name": "Garrett Wilson",
+          "team": "NYJ",
+          "pos": "WR",
+          "salary": 6000,
+          "proj": 12.91,
+          "own": 17.658
+        },
+        {
+          "slot": "WR",
+          "id": 45432550,
+          "name": "Ja'Kobi Lane",
+          "team": "BAL",
+          "pos": "WR",
+          "salary": 3700,
+          "proj": 8.61,
+          "own": 8.523
+        },
+        {
+          "slot": "TE",
+          "id": 45432798,
+          "name": "Gunnar Helm",
+          "team": "TEN",
+          "pos": "TE",
+          "salary": 3700,
+          "proj": 9.92,
+          "own": 12.623
+        },
+        {
+          "slot": "FLEX",
+          "id": 45432782,
+          "name": "George Kittle",
+          "team": "SF",
+          "pos": "TE",
+          "salary": 6300,
+          "proj": 15.55,
+          "own": 17.921
+        },
+        {
+          "slot": "DST",
+          "id": 45432974,
+          "name": "Steelers",
+          "team": "PIT",
+          "pos": "DST",
+          "salary": 2500,
+          "proj": 6.8,
+          "own": 10.408
+        }
+      ]
+    },
+    {
+      "variant": "leverage",
+      "index": 1,
+      "swapped": false,
+      "out": [],
+      "in": [],
+      "salary": 49900,
+      "proj": 134.11,
+      "sumOwnPred": 167.61,
+      "players": [
+        {
+          "slot": "QB",
+          "id": 45432217,
+          "name": "Fernando Mendoza",
+          "team": "LV",
+          "pos": "QB",
+          "salary": 5700,
+          "proj": 20.46,
+          "own": 16.444
+        },
+        {
+          "slot": "RB",
+          "id": 45432282,
+          "name": "Rhamondre Stevenson",
+          "team": "NE",
+          "pos": "RB",
+          "salary": 6300,
+          "proj": 16.77,
+          "own": 15.959
+        },
+        {
+          "slot": "RB",
+          "id": 45432278,
+          "name": "Tony Pollard",
+          "team": "TEN",
+          "pos": "RB",
+          "salary": 7200,
+          "proj": 20.27,
+          "own": 34.305
+        },
+        {
+          "slot": "WR",
+          "id": 45432508,
+          "name": "Harrison Wallace III",
+          "team": "ARI",
+          "pos": "WR",
+          "salary": 4700,
+          "proj": 11.27,
+          "own": 17.433
+        },
+        {
+          "slot": "WR",
+          "id": 45432518,
+          "name": "Caleb Douglas",
+          "team": "MIA",
+          "pos": "WR",
+          "salary": 4400,
+          "proj": 10.18,
+          "own": 14.08
+        },
+        {
+          "slot": "WR",
+          "id": 45432550,
+          "name": "Ja'Kobi Lane",
+          "team": "BAL",
+          "pos": "WR",
+          "salary": 3700,
+          "proj": 8.61,
+          "own": 8.523
+        },
+        {
+          "slot": "TE",
+          "id": 45432778,
+          "name": "Brock Bowers",
+          "team": "LV",
+          "pos": "TE",
+          "salary": 6800,
+          "proj": 19.09,
+          "own": 31.435
+        },
+        {
+          "slot": "FLEX",
+          "id": 45432268,
+          "name": "Christian McCaffrey",
+          "team": "SF",
+          "pos": "RB",
+          "salary": 8500,
+          "proj": 20.46,
+          "own": 19.211
+        },
+        {
+          "slot": "DST",
+          "id": 45432971,
+          "name": "Panthers",
+          "team": "CAR",
+          "pos": "DST",
+          "salary": 2600,
+          "proj": 7,
+          "own": 10.225
+        }
+      ]
+    },
+    {
+      "variant": "leverage",
+      "index": 2,
+      "swapped": false,
+      "out": [],
+      "in": [],
+      "salary": 50000,
+      "proj": 128.89,
+      "sumOwnPred": 151.52,
+      "players": [
+        {
+          "slot": "QB",
+          "id": 45432221,
+          "name": "Spencer Rattler",
+          "team": "NO",
+          "pos": "QB",
+          "salary": 5300,
+          "proj": 19.24,
+          "own": 13.604
+        },
+        {
+          "slot": "RB",
+          "id": 45432270,
+          "name": "Chuba Hubbard",
+          "team": "CAR",
+          "pos": "RB",
+          "salary": 8200,
+          "proj": 20.14,
+          "own": 20.448
+        },
+        {
+          "slot": "RB",
+          "id": 45432286,
+          "name": "Omarion Hampton",
+          "team": "LAC",
+          "pos": "RB",
+          "salary": 6100,
+          "proj": 15.81,
+          "own": 17.561
+        },
+        {
+          "slot": "WR",
+          "id": 45432474,
+          "name": "Chris Olave",
+          "team": "NO",
+          "pos": "WR",
+          "salary": 6900,
+          "proj": 15.9,
+          "own": 29.957
+        },
+        {
+          "slot": "WR",
+          "id": 45432512,
+          "name": "Quentin Johnston",
+          "team": "LAC",
+          "pos": "WR",
+          "salary": 4600,
+          "proj": 9.56,
+          "own": 7.115
+        },
+        {
+          "slot": "WR",
+          "id": 45432566,
+          "name": "Zachariah Branch",
+          "team": "ATL",
+          "pos": "WR",
+          "salary": 3400,
+          "proj": 7.48,
+          "own": 5.47
+        },
+        {
+          "slot": "TE",
+          "id": 45432780,
+          "name": "Trey McBride",
+          "team": "ARI",
+          "pos": "TE",
+          "salary": 6500,
+          "proj": 15.6,
+          "own": 14.467
+        },
+        {
+          "slot": "FLEX",
+          "id": 45432280,
+          "name": "Ashton Jeanty",
+          "team": "LV",
+          "pos": "RB",
+          "salary": 6400,
+          "proj": 17.76,
+          "own": 28.946
+        },
+        {
+          "slot": "DST",
+          "id": 45432972,
+          "name": "Jets",
+          "team": "NYJ",
+          "pos": "DST",
+          "salary": 2600,
+          "proj": 7.4,
+          "own": 13.956
+        }
+      ]
+    },
+    {
+      "variant": "leverage",
+      "index": 3,
+      "swapped": false,
+      "out": [],
+      "in": [],
+      "salary": 50000,
+      "proj": 122.38,
+      "sumOwnPred": 129.91,
+      "players": [
+        {
+          "slot": "QB",
+          "id": 45432218,
+          "name": "Justin Herbert",
+          "team": "LAC",
+          "pos": "QB",
+          "salary": 5600,
+          "proj": 18.43,
+          "own": 9.115
+        },
+        {
+          "slot": "RB",
+          "id": 45432290,
+          "name": "Sean Tucker",
+          "team": "TB",
+          "pos": "RB",
+          "salary": 5900,
+          "proj": 15.12,
+          "own": 18.153
+        },
+        {
+          "slot": "RB",
+          "id": 45432292,
+          "name": "Travis Etienne Jr.",
+          "team": "NO",
+          "pos": "RB",
+          "salary": 5800,
+          "proj": 13.6,
+          "own": 9.775
+        },
+        {
+          "slot": "WR",
+          "id": 45432468,
+          "name": "Tetairoa McMillan",
+          "team": "CAR",
+          "pos": "WR",
+          "salary": 7400,
+          "proj": 15.19,
+          "own": 15.349
+        },
+        {
+          "slot": "WR",
+          "id": 45432478,
+          "name": "Ladd McConkey",
+          "team": "LAC",
+          "pos": "WR",
+          "salary": 6100,
+          "proj": 13.59,
+          "own": 21.64
+        },
+        {
+          "slot": "WR",
+          "id": 45432502,
+          "name": "Keenan Allen",
+          "team": "SF",
+          "pos": "WR",
+          "salary": 4800,
+          "proj": 11.16,
+          "own": 19.783
+        },
+        {
+          "slot": "TE",
+          "id": 45432782,
+          "name": "George Kittle",
+          "team": "SF",
+          "pos": "TE",
+          "salary": 6300,
+          "proj": 15.55,
+          "own": 17.921
+        },
+        {
+          "slot": "FLEX",
+          "id": 45432304,
+          "name": "Ollie Gordon II",
+          "team": "MIA",
+          "pos": "RB",
+          "salary": 5400,
+          "proj": 12.74,
+          "own": 10.036
+        },
+        {
+          "slot": "DST",
+          "id": 45432969,
+          "name": "Browns",
+          "team": "CLE",
+          "pos": "DST",
+          "salary": 2700,
+          "proj": 7,
+          "own": 8.142
+        }
+      ]
+    },
+    {
+      "variant": "portfolio",
+      "index": 1,
+      "swapped": false,
+      "out": [],
+      "in": [],
+      "salary": 49900,
+      "proj": 134.11,
+      "sumOwnPred": 167.61,
+      "players": [
+        {
+          "slot": "QB",
+          "id": 45432217,
+          "name": "Fernando Mendoza",
+          "team": "LV",
+          "pos": "QB",
+          "salary": 5700,
+          "proj": 20.46,
+          "own": 16.444
+        },
+        {
+          "slot": "RB",
+          "id": 45432282,
+          "name": "Rhamondre Stevenson",
+          "team": "NE",
+          "pos": "RB",
+          "salary": 6300,
+          "proj": 16.77,
+          "own": 15.959
+        },
+        {
+          "slot": "RB",
+          "id": 45432278,
+          "name": "Tony Pollard",
+          "team": "TEN",
+          "pos": "RB",
+          "salary": 7200,
+          "proj": 20.27,
+          "own": 34.305
+        },
+        {
+          "slot": "WR",
+          "id": 45432508,
+          "name": "Harrison Wallace III",
+          "team": "ARI",
+          "pos": "WR",
+          "salary": 4700,
+          "proj": 11.27,
+          "own": 17.433
+        },
+        {
+          "slot": "WR",
+          "id": 45432518,
+          "name": "Caleb Douglas",
+          "team": "MIA",
+          "pos": "WR",
+          "salary": 4400,
+          "proj": 10.18,
+          "own": 14.08
+        },
+        {
+          "slot": "WR",
+          "id": 45432550,
+          "name": "Ja'Kobi Lane",
+          "team": "BAL",
+          "pos": "WR",
+          "salary": 3700,
+          "proj": 8.61,
+          "own": 8.523
+        },
+        {
+          "slot": "TE",
+          "id": 45432778,
+          "name": "Brock Bowers",
+          "team": "LV",
+          "pos": "TE",
+          "salary": 6800,
+          "proj": 19.09,
+          "own": 31.435
+        },
+        {
+          "slot": "FLEX",
+          "id": 45432268,
+          "name": "Christian McCaffrey",
+          "team": "SF",
+          "pos": "RB",
+          "salary": 8500,
+          "proj": 20.46,
+          "own": 19.211
+        },
+        {
+          "slot": "DST",
+          "id": 45432971,
+          "name": "Panthers",
+          "team": "CAR",
+          "pos": "DST",
+          "salary": 2600,
+          "proj": 7,
+          "own": 10.225
+        }
+      ]
+    },
+    {
+      "variant": "portfolio",
+      "index": 2,
+      "swapped": false,
+      "out": [],
+      "in": [],
+      "salary": 50000,
+      "proj": 133.29,
+      "sumOwnPred": 160.83,
+      "players": [
+        {
+          "slot": "QB",
+          "id": 45432217,
+          "name": "Fernando Mendoza",
+          "team": "LV",
+          "pos": "QB",
+          "salary": 5700,
+          "proj": 20.46,
+          "own": 16.444
+        },
+        {
+          "slot": "RB",
+          "id": 45432282,
+          "name": "Rhamondre Stevenson",
+          "team": "NE",
+          "pos": "RB",
+          "salary": 6300,
+          "proj": 16.77,
+          "own": 15.959
+        },
+        {
+          "slot": "RB",
+          "id": 45432278,
+          "name": "Tony Pollard",
+          "team": "TEN",
+          "pos": "RB",
+          "salary": 7200,
+          "proj": 20.27,
+          "own": 34.305
+        },
+        {
+          "slot": "WR",
+          "id": 45432508,
+          "name": "Harrison Wallace III",
+          "team": "ARI",
+          "pos": "WR",
+          "salary": 4700,
+          "proj": 11.27,
+          "own": 17.433
+        },
+        {
+          "slot": "WR",
+          "id": 45432512,
+          "name": "Quentin Johnston",
+          "team": "LAC",
+          "pos": "WR",
+          "salary": 4600,
+          "proj": 9.56,
+          "own": 7.115
+        },
+        {
+          "slot": "WR",
+          "id": 45432550,
+          "name": "Ja'Kobi Lane",
+          "team": "BAL",
+          "pos": "WR",
+          "salary": 3700,
+          "proj": 8.61,
+          "own": 8.523
+        },
+        {
+          "slot": "TE",
+          "id": 45432778,
+          "name": "Brock Bowers",
+          "team": "LV",
+          "pos": "TE",
+          "salary": 6800,
+          "proj": 19.09,
+          "own": 31.435
+        },
+        {
+          "slot": "FLEX",
+          "id": 45432268,
+          "name": "Christian McCaffrey",
+          "team": "SF",
+          "pos": "RB",
+          "salary": 8500,
+          "proj": 20.46,
+          "own": 19.211
+        },
+        {
+          "slot": "DST",
+          "id": 45432974,
+          "name": "Steelers",
+          "team": "PIT",
+          "pos": "DST",
+          "salary": 2500,
+          "proj": 6.8,
+          "own": 10.408
+        }
+      ]
+    },
+    {
+      "variant": "portfolio",
+      "index": 3,
+      "swapped": false,
+      "out": [],
+      "in": [],
+      "salary": 49900,
+      "proj": 133.89,
+      "sumOwnPred": 166,
+      "players": [
+        {
+          "slot": "QB",
+          "id": 45432217,
+          "name": "Fernando Mendoza",
+          "team": "LV",
+          "pos": "QB",
+          "salary": 5700,
+          "proj": 20.46,
+          "own": 16.444
+        },
+        {
+          "slot": "RB",
+          "id": 45432270,
+          "name": "Chuba Hubbard",
+          "team": "CAR",
+          "pos": "RB",
+          "salary": 8200,
+          "proj": 20.14,
+          "own": 20.448
+        },
+        {
+          "slot": "RB",
+          "id": 45432282,
+          "name": "Rhamondre Stevenson",
+          "team": "NE",
+          "pos": "RB",
+          "salary": 6300,
+          "proj": 16.77,
+          "own": 15.959
+        },
+        {
+          "slot": "WR",
+          "id": 45432508,
+          "name": "Harrison Wallace III",
+          "team": "ARI",
+          "pos": "WR",
+          "salary": 4700,
+          "proj": 11.27,
+          "own": 17.433
+        },
+        {
+          "slot": "WR",
+          "id": 45432518,
+          "name": "Caleb Douglas",
+          "team": "MIA",
+          "pos": "WR",
+          "salary": 4400,
+          "proj": 10.18,
+          "own": 14.08
+        },
+        {
+          "slot": "WR",
+          "id": 45432550,
+          "name": "Ja'Kobi Lane",
+          "team": "BAL",
+          "pos": "WR",
+          "salary": 3700,
+          "proj": 8.61,
+          "own": 8.523
+        },
+        {
+          "slot": "TE",
+          "id": 45432778,
+          "name": "Brock Bowers",
+          "team": "LV",
+          "pos": "TE",
+          "salary": 6800,
+          "proj": 19.09,
+          "own": 31.435
+        },
+        {
+          "slot": "FLEX",
+          "id": 45432278,
+          "name": "Tony Pollard",
+          "team": "TEN",
+          "pos": "RB",
+          "salary": 7200,
+          "proj": 20.27,
+          "own": 34.305
+        },
+        {
+          "slot": "DST",
+          "id": 45432967,
+          "name": "Ravens",
+          "team": "BAL",
+          "pos": "DST",
+          "salary": 2900,
+          "proj": 7.1,
+          "own": 7.37
+        }
+      ]
+    },
+    {
+      "variant": "portfolio",
+      "index": 4,
+      "swapped": false,
+      "out": [],
+      "in": [],
+      "salary": 50000,
+      "proj": 134.77,
+      "sumOwnPred": 174.55,
+      "players": [
+        {
+          "slot": "QB",
+          "id": 45432217,
+          "name": "Fernando Mendoza",
+          "team": "LV",
+          "pos": "QB",
+          "salary": 5700,
+          "proj": 20.46,
+          "own": 16.444
+        },
+        {
+          "slot": "RB",
+          "id": 45432270,
+          "name": "Chuba Hubbard",
+          "team": "CAR",
+          "pos": "RB",
+          "salary": 8200,
+          "proj": 20.14,
+          "own": 20.448
+        },
+        {
+          "slot": "RB",
+          "id": 45432282,
+          "name": "Rhamondre Stevenson",
+          "team": "NE",
+          "pos": "RB",
+          "salary": 6300,
+          "proj": 16.77,
+          "own": 15.959
+        },
+        {
+          "slot": "WR",
+          "id": 45432508,
+          "name": "Harrison Wallace III",
+          "team": "ARI",
+          "pos": "WR",
+          "salary": 4700,
+          "proj": 11.27,
+          "own": 17.433
+        },
+        {
+          "slot": "WR",
+          "id": 45432550,
+          "name": "Ja'Kobi Lane",
+          "team": "BAL",
+          "pos": "WR",
+          "salary": 3700,
+          "proj": 8.61,
+          "own": 8.523
+        },
+        {
+          "slot": "WR",
+          "id": 45432502,
+          "name": "Keenan Allen",
+          "team": "SF",
+          "pos": "WR",
+          "salary": 4800,
+          "proj": 11.16,
+          "own": 19.783
+        },
+        {
+          "slot": "TE",
+          "id": 45432778,
+          "name": "Brock Bowers",
+          "team": "LV",
+          "pos": "TE",
+          "salary": 6800,
+          "proj": 19.09,
+          "own": 31.435
+        },
+        {
+          "slot": "FLEX",
+          "id": 45432278,
+          "name": "Tony Pollard",
+          "team": "TEN",
+          "pos": "RB",
+          "salary": 7200,
+          "proj": 20.27,
+          "own": 34.305
+        },
+        {
+          "slot": "DST",
+          "id": 45432971,
+          "name": "Panthers",
+          "team": "CAR",
+          "pos": "DST",
+          "salary": 2600,
+          "proj": 7,
+          "own": 10.225
+        }
+      ]
+    },
+    {
+      "variant": "portfolio",
+      "index": 5,
+      "swapped": false,
+      "out": [],
+      "in": [],
+      "salary": 50000,
+      "proj": 133.69,
+      "sumOwnPred": 168.42,
+      "players": [
+        {
+          "slot": "QB",
+          "id": 45432217,
+          "name": "Fernando Mendoza",
+          "team": "LV",
+          "pos": "QB",
+          "salary": 5700,
+          "proj": 20.46,
+          "own": 16.444
+        },
+        {
+          "slot": "RB",
+          "id": 45432282,
+          "name": "Rhamondre Stevenson",
+          "team": "NE",
+          "pos": "RB",
+          "salary": 6300,
+          "proj": 16.77,
+          "own": 15.959
+        },
+        {
+          "slot": "RB",
+          "id": 45432286,
+          "name": "Omarion Hampton",
+          "team": "LAC",
+          "pos": "RB",
+          "salary": 6100,
+          "proj": 15.81,
+          "own": 17.561
+        },
+        {
+          "slot": "WR",
+          "id": 45432470,
+          "name": "Zay Flowers",
+          "team": "BAL",
+          "pos": "WR",
+          "salary": 7200,
+          "proj": 15.5,
+          "own": 19.891
+        },
+        {
+          "slot": "WR",
+          "id": 45432518,
+          "name": "Caleb Douglas",
+          "team": "MIA",
+          "pos": "WR",
+          "salary": 4400,
+          "proj": 10.18,
+          "own": 14.08
+        },
+        {
+          "slot": "WR",
+          "id": 45432550,
+          "name": "Ja'Kobi Lane",
+          "team": "BAL",
+          "pos": "WR",
+          "salary": 3700,
+          "proj": 8.61,
+          "own": 8.523
+        },
+        {
+          "slot": "TE",
+          "id": 45432778,
+          "name": "Brock Bowers",
+          "team": "LV",
+          "pos": "TE",
+          "salary": 6800,
+          "proj": 19.09,
+          "own": 31.435
+        },
+        {
+          "slot": "FLEX",
+          "id": 45432278,
+          "name": "Tony Pollard",
+          "team": "TEN",
+          "pos": "RB",
+          "salary": 7200,
+          "proj": 20.27,
+          "own": 34.305
+        },
+        {
+          "slot": "DST",
+          "id": 45432971,
+          "name": "Panthers",
+          "team": "CAR",
+          "pos": "DST",
+          "salary": 2600,
+          "proj": 7,
+          "own": 10.225
+        }
+      ]
+    },
+    {
+      "variant": "portfolio",
+      "index": 6,
+      "swapped": false,
+      "out": [],
+      "in": [],
+      "salary": 50000,
+      "proj": 132.58,
+      "sumOwnPred": 157.03,
+      "players": [
+        {
+          "slot": "QB",
+          "id": 45432217,
+          "name": "Fernando Mendoza",
+          "team": "LV",
+          "pos": "QB",
+          "salary": 5700,
+          "proj": 20.46,
+          "own": 16.444
+        },
+        {
+          "slot": "RB",
+          "id": 45432270,
+          "name": "Chuba Hubbard",
+          "team": "CAR",
+          "pos": "RB",
+          "salary": 8200,
+          "proj": 20.14,
+          "own": 20.448
+        },
+        {
+          "slot": "RB",
+          "id": 45432282,
+          "name": "Rhamondre Stevenson",
+          "team": "NE",
+          "pos": "RB",
+          "salary": 6300,
+          "proj": 16.77,
+          "own": 15.959
+        },
+        {
+          "slot": "WR",
+          "id": 45432512,
+          "name": "Quentin Johnston",
+          "team": "LAC",
+          "pos": "WR",
+          "salary": 4600,
+          "proj": 9.56,
+          "own": 7.115
+        },
+        {
+          "slot": "WR",
+          "id": 45432518,
+          "name": "Caleb Douglas",
+          "team": "MIA",
+          "pos": "WR",
+          "salary": 4400,
+          "proj": 10.18,
+          "own": 14.08
+        },
+        {
+          "slot": "WR",
+          "id": 45432550,
+          "name": "Ja'Kobi Lane",
+          "team": "BAL",
+          "pos": "WR",
+          "salary": 3700,
+          "proj": 8.61,
+          "own": 8.523
+        },
+        {
+          "slot": "TE",
+          "id": 45432778,
+          "name": "Brock Bowers",
+          "team": "LV",
+          "pos": "TE",
+          "salary": 6800,
+          "proj": 19.09,
+          "own": 31.435
+        },
+        {
+          "slot": "FLEX",
+          "id": 45432278,
+          "name": "Tony Pollard",
+          "team": "TEN",
+          "pos": "RB",
+          "salary": 7200,
+          "proj": 20.27,
+          "own": 34.305
+        },
+        {
+          "slot": "DST",
+          "id": 45432965,
+          "name": "Buccaneers",
+          "team": "TB",
+          "pos": "DST",
+          "salary": 3100,
+          "proj": 7.5,
+          "own": 8.716
+        }
+      ]
+    },
+    {
+      "variant": "portfolio",
+      "index": 7,
+      "swapped": false,
+      "out": [],
+      "in": [],
+      "salary": 50000,
+      "proj": 133.03,
+      "sumOwnPred": 159.57,
+      "players": [
+        {
+          "slot": "QB",
+          "id": 45432217,
+          "name": "Fernando Mendoza",
+          "team": "LV",
+          "pos": "QB",
+          "salary": 5700,
+          "proj": 20.46,
+          "own": 16.444
+        },
+        {
+          "slot": "RB",
+          "id": 45432270,
+          "name": "Chuba Hubbard",
+          "team": "CAR",
+          "pos": "RB",
+          "salary": 8200,
+          "proj": 20.14,
+          "own": 20.448
+        },
+        {
+          "slot": "RB",
+          "id": 45432282,
+          "name": "Rhamondre Stevenson",
+          "team": "NE",
+          "pos": "RB",
+          "salary": 6300,
+          "proj": 16.77,
+          "own": 15.959
+        },
+        {
+          "slot": "WR",
+          "id": 45432508,
+          "name": "Harrison Wallace III",
+          "team": "ARI",
+          "pos": "WR",
+          "salary": 4700,
+          "proj": 11.27,
+          "own": 17.433
+        },
+        {
+          "slot": "WR",
+          "id": 45432520,
+          "name": "Ted Hurst III",
+          "team": "TB",
+          "pos": "WR",
+          "salary": 4400,
+          "proj": 8.92,
+          "own": 6.183
+        },
+        {
+          "slot": "WR",
+          "id": 45432550,
+          "name": "Ja'Kobi Lane",
+          "team": "BAL",
+          "pos": "WR",
+          "salary": 3700,
+          "proj": 8.61,
+          "own": 8.523
+        },
+        {
+          "slot": "TE",
+          "id": 45432778,
+          "name": "Brock Bowers",
+          "team": "LV",
+          "pos": "TE",
+          "salary": 6800,
+          "proj": 19.09,
+          "own": 31.435
+        },
+        {
+          "slot": "FLEX",
+          "id": 45432278,
+          "name": "Tony Pollard",
+          "team": "TEN",
+          "pos": "RB",
+          "salary": 7200,
+          "proj": 20.27,
+          "own": 34.305
+        },
+        {
+          "slot": "DST",
+          "id": 45432966,
+          "name": "Chargers",
+          "team": "LAC",
+          "pos": "DST",
+          "salary": 3000,
+          "proj": 7.5,
+          "own": 8.844
+        }
+      ]
+    },
+    {
+      "variant": "portfolio",
+      "index": 8,
+      "swapped": false,
+      "out": [],
+      "in": [],
+      "salary": 50000,
+      "proj": 133.47,
+      "sumOwnPred": 165.77,
+      "players": [
+        {
+          "slot": "QB",
+          "id": 45432217,
+          "name": "Fernando Mendoza",
+          "team": "LV",
+          "pos": "QB",
+          "salary": 5700,
+          "proj": 20.46,
+          "own": 16.444
+        },
+        {
+          "slot": "RB",
+          "id": 45432282,
+          "name": "Rhamondre Stevenson",
+          "team": "NE",
+          "pos": "RB",
+          "salary": 6300,
+          "proj": 16.77,
+          "own": 15.959
+        },
+        {
+          "slot": "RB",
+          "id": 45432278,
+          "name": "Tony Pollard",
+          "team": "TEN",
+          "pos": "RB",
+          "salary": 7200,
+          "proj": 20.27,
+          "own": 34.305
+        },
+        {
+          "slot": "WR",
+          "id": 45432508,
+          "name": "Harrison Wallace III",
+          "team": "ARI",
+          "pos": "WR",
+          "salary": 4700,
+          "proj": 11.27,
+          "own": 17.433
+        },
+        {
+          "slot": "WR",
+          "id": 45432518,
+          "name": "Caleb Douglas",
+          "team": "MIA",
+          "pos": "WR",
+          "salary": 4400,
+          "proj": 10.18,
+          "own": 14.08
+        },
+        {
+          "slot": "WR",
+          "id": 45432540,
+          "name": "Jahan Dotson",
+          "team": "ATL",
+          "pos": "WR",
+          "salary": 3900,
+          "proj": 8.17,
+          "own": 6.494
+        },
+        {
+          "slot": "TE",
+          "id": 45432778,
+          "name": "Brock Bowers",
+          "team": "LV",
+          "pos": "TE",
+          "salary": 6800,
+          "proj": 19.09,
+          "own": 31.435
+        },
+        {
+          "slot": "FLEX",
+          "id": 45432268,
+          "name": "Christian McCaffrey",
+          "team": "SF",
+          "pos": "RB",
+          "salary": 8500,
+          "proj": 20.46,
+          "own": 19.211
+        },
+        {
+          "slot": "DST",
+          "id": 45432974,
+          "name": "Steelers",
+          "team": "PIT",
+          "pos": "DST",
+          "salary": 2500,
+          "proj": 6.8,
+          "own": 10.408
+        }
+      ]
+    },
+    {
+      "variant": "portfolio",
+      "index": 9,
+      "swapped": false,
+      "out": [],
+      "in": [],
+      "salary": 49900,
+      "proj": 133.8,
+      "sumOwnPred": 170.15,
+      "players": [
+        {
+          "slot": "QB",
+          "id": 45432217,
+          "name": "Fernando Mendoza",
+          "team": "LV",
+          "pos": "QB",
+          "salary": 5700,
+          "proj": 20.46,
+          "own": 16.444
+        },
+        {
+          "slot": "RB",
+          "id": 45432282,
+          "name": "Rhamondre Stevenson",
+          "team": "NE",
+          "pos": "RB",
+          "salary": 6300,
+          "proj": 16.77,
+          "own": 15.959
+        },
+        {
+          "slot": "RB",
+          "id": 45432278,
+          "name": "Tony Pollard",
+          "team": "TEN",
+          "pos": "RB",
+          "salary": 7200,
+          "proj": 20.27,
+          "own": 34.305
+        },
+        {
+          "slot": "WR",
+          "id": 45432518,
+          "name": "Caleb Douglas",
+          "team": "MIA",
+          "pos": "WR",
+          "salary": 4400,
+          "proj": 10.18,
+          "own": 14.08
+        },
+        {
+          "slot": "WR",
+          "id": 45432550,
+          "name": "Ja'Kobi Lane",
+          "team": "BAL",
+          "pos": "WR",
+          "salary": 3700,
+          "proj": 8.61,
+          "own": 8.523
+        },
+        {
+          "slot": "WR",
+          "id": 45432502,
+          "name": "Keenan Allen",
+          "team": "SF",
+          "pos": "WR",
+          "salary": 4800,
+          "proj": 11.16,
+          "own": 19.783
+        },
+        {
+          "slot": "TE",
+          "id": 45432778,
+          "name": "Brock Bowers",
+          "team": "LV",
+          "pos": "TE",
+          "salary": 6800,
+          "proj": 19.09,
+          "own": 31.435
+        },
+        {
+          "slot": "FLEX",
+          "id": 45432268,
+          "name": "Christian McCaffrey",
+          "team": "SF",
+          "pos": "RB",
+          "salary": 8500,
+          "proj": 20.46,
+          "own": 19.211
+        },
+        {
+          "slot": "DST",
+          "id": 45432974,
+          "name": "Steelers",
+          "team": "PIT",
+          "pos": "DST",
+          "salary": 2500,
+          "proj": 6.8,
+          "own": 10.408
+        }
+      ]
+    },
+    {
+      "variant": "portfolio",
+      "index": 10,
+      "swapped": false,
+      "out": [],
+      "in": [],
+      "salary": 50000,
+      "proj": 134.31,
+      "sumOwnPred": 173.57,
+      "players": [
+        {
+          "slot": "QB",
+          "id": 45432217,
+          "name": "Fernando Mendoza",
+          "team": "LV",
+          "pos": "QB",
+          "salary": 5700,
+          "proj": 20.46,
+          "own": 16.444
+        },
+        {
+          "slot": "RB",
+          "id": 45432270,
+          "name": "Chuba Hubbard",
+          "team": "CAR",
+          "pos": "RB",
+          "salary": 8200,
+          "proj": 20.14,
+          "own": 20.448
+        },
+        {
+          "slot": "RB",
+          "id": 45432282,
+          "name": "Rhamondre Stevenson",
+          "team": "NE",
+          "pos": "RB",
+          "salary": 6300,
+          "proj": 16.77,
+          "own": 15.959
+        },
+        {
+          "slot": "WR",
+          "id": 45432518,
+          "name": "Caleb Douglas",
+          "team": "MIA",
+          "pos": "WR",
+          "salary": 4400,
+          "proj": 10.18,
+          "own": 14.08
+        },
+        {
+          "slot": "WR",
+          "id": 45432550,
+          "name": "Ja'Kobi Lane",
+          "team": "BAL",
+          "pos": "WR",
+          "salary": 3700,
+          "proj": 8.61,
+          "own": 8.523
+        },
+        {
+          "slot": "WR",
+          "id": 45432494,
+          "name": "Elic Ayomanor",
+          "team": "TEN",
+          "pos": "WR",
+          "salary": 5100,
+          "proj": 11.79,
+          "own": 22.148
+        },
+        {
+          "slot": "TE",
+          "id": 45432778,
+          "name": "Brock Bowers",
+          "team": "LV",
+          "pos": "TE",
+          "salary": 6800,
+          "proj": 19.09,
+          "own": 31.435
+        },
+        {
+          "slot": "FLEX",
+          "id": 45432278,
+          "name": "Tony Pollard",
+          "team": "TEN",
+          "pos": "RB",
+          "salary": 7200,
+          "proj": 20.27,
+          "own": 34.305
+        },
+        {
+          "slot": "DST",
+          "id": 45432971,
+          "name": "Panthers",
+          "team": "CAR",
+          "pos": "DST",
+          "salary": 2600,
+          "proj": 7,
+          "own": 10.225
+        }
+      ]
+    },
+    {
+      "variant": "portfolio",
+      "index": 11,
+      "swapped": false,
+      "out": [],
+      "in": [],
+      "salary": 50000,
+      "proj": 126.19,
+      "sumOwnPred": 124.32,
+      "players": [
+        {
+          "slot": "QB",
+          "id": 45432221,
+          "name": "Spencer Rattler",
+          "team": "NO",
+          "pos": "QB",
+          "salary": 5300,
+          "proj": 19.24,
+          "own": 13.604
+        },
+        {
+          "slot": "RB",
+          "id": 45432270,
+          "name": "Chuba Hubbard",
+          "team": "CAR",
+          "pos": "RB",
+          "salary": 8200,
+          "proj": 20.14,
+          "own": 20.448
+        },
+        {
+          "slot": "RB",
+          "id": 45432286,
+          "name": "Omarion Hampton",
+          "team": "LAC",
+          "pos": "RB",
+          "salary": 6100,
+          "proj": 15.81,
+          "own": 17.561
+        },
+        {
+          "slot": "WR",
+          "id": 45432506,
+          "name": "Jordyn Tyson",
+          "team": "NO",
+          "pos": "WR",
+          "salary": 4700,
+          "proj": 9.15,
+          "own": 6.201
+        },
+        {
+          "slot": "WR",
+          "id": 45432518,
+          "name": "Caleb Douglas",
+          "team": "MIA",
+          "pos": "WR",
+          "salary": 4400,
+          "proj": 10.18,
+          "own": 14.08
+        },
+        {
+          "slot": "WR",
+          "id": 45432550,
+          "name": "Ja'Kobi Lane",
+          "team": "BAL",
+          "pos": "WR",
+          "salary": 3700,
+          "proj": 8.61,
+          "own": 8.523
+        },
+        {
+          "slot": "TE",
+          "id": 45432780,
+          "name": "Trey McBride",
+          "team": "ARI",
+          "pos": "TE",
+          "salary": 6500,
+          "proj": 15.6,
+          "own": 14.467
+        },
+        {
+          "slot": "FLEX",
+          "id": 45432268,
+          "name": "Christian McCaffrey",
+          "team": "SF",
+          "pos": "RB",
+          "salary": 8500,
+          "proj": 20.46,
+          "own": 19.211
+        },
+        {
+          "slot": "DST",
+          "id": 45432971,
+          "name": "Panthers",
+          "team": "CAR",
+          "pos": "DST",
+          "salary": 2600,
+          "proj": 7,
+          "own": 10.225
+        }
+      ]
+    },
+    {
+      "variant": "portfolio",
+      "index": 12,
+      "swapped": false,
+      "out": [],
+      "in": [],
+      "salary": 50000,
+      "proj": 126.15,
+      "sumOwnPred": 124.62,
+      "players": [
+        {
+          "slot": "QB",
+          "id": 45432221,
+          "name": "Spencer Rattler",
+          "team": "NO",
+          "pos": "QB",
+          "salary": 5300,
+          "proj": 19.24,
+          "own": 13.604
+        },
+        {
+          "slot": "RB",
+          "id": 45432270,
+          "name": "Chuba Hubbard",
+          "team": "CAR",
+          "pos": "RB",
+          "salary": 8200,
+          "proj": 20.14,
+          "own": 20.448
+        },
+        {
+          "slot": "RB",
+          "id": 45432286,
+          "name": "Omarion Hampton",
+          "team": "LAC",
+          "pos": "RB",
+          "salary": 6100,
+          "proj": 15.81,
+          "own": 17.561
+        },
+        {
+          "slot": "WR",
+          "id": 45432506,
+          "name": "Jordyn Tyson",
+          "team": "NO",
+          "pos": "WR",
+          "salary": 4700,
+          "proj": 9.15,
+          "own": 6.201
+        },
+        {
+          "slot": "WR",
+          "id": 45432508,
+          "name": "Harrison Wallace III",
+          "team": "ARI",
+          "pos": "WR",
+          "salary": 4700,
+          "proj": 11.27,
+          "own": 17.433
+        },
+        {
+          "slot": "WR",
+          "id": 45432566,
+          "name": "Zachariah Branch",
+          "team": "ATL",
+          "pos": "WR",
+          "salary": 3400,
+          "proj": 7.48,
+          "own": 5.47
+        },
+        {
+          "slot": "TE",
+          "id": 45432780,
+          "name": "Trey McBride",
+          "team": "ARI",
+          "pos": "TE",
+          "salary": 6500,
+          "proj": 15.6,
+          "own": 14.467
+        },
+        {
+          "slot": "FLEX",
+          "id": 45432268,
+          "name": "Christian McCaffrey",
+          "team": "SF",
+          "pos": "RB",
+          "salary": 8500,
+          "proj": 20.46,
+          "own": 19.211
+        },
+        {
+          "slot": "DST",
+          "id": 45432971,
+          "name": "Panthers",
+          "team": "CAR",
+          "pos": "DST",
+          "salary": 2600,
+          "proj": 7,
+          "own": 10.225
+        }
+      ]
+    },
+    {
+      "variant": "portfolio",
+      "index": 13,
+      "swapped": false,
+      "out": [],
+      "in": [],
+      "salary": 50000,
+      "proj": 127.01,
+      "sumOwnPred": 132.65,
+      "players": [
+        {
+          "slot": "QB",
+          "id": 45432221,
+          "name": "Spencer Rattler",
+          "team": "NO",
+          "pos": "QB",
+          "salary": 5300,
+          "proj": 19.24,
+          "own": 13.604
+        },
+        {
+          "slot": "RB",
+          "id": 45432270,
+          "name": "Chuba Hubbard",
+          "team": "CAR",
+          "pos": "RB",
+          "salary": 8200,
+          "proj": 20.14,
+          "own": 20.448
+        },
+        {
+          "slot": "RB",
+          "id": 45432280,
+          "name": "Ashton Jeanty",
+          "team": "LV",
+          "pos": "RB",
+          "salary": 6400,
+          "proj": 17.76,
+          "own": 28.946
+        },
+        {
+          "slot": "WR",
+          "id": 45432506,
+          "name": "Jordyn Tyson",
+          "team": "NO",
+          "pos": "WR",
+          "salary": 4700,
+          "proj": 9.15,
+          "own": 6.201
+        },
+        {
+          "slot": "WR",
+          "id": 45432518,
+          "name": "Caleb Douglas",
+          "team": "MIA",
+          "pos": "WR",
+          "salary": 4400,
+          "proj": 10.18,
+          "own": 14.08
+        },
+        {
+          "slot": "WR",
+          "id": 45432566,
+          "name": "Zachariah Branch",
+          "team": "ATL",
+          "pos": "WR",
+          "salary": 3400,
+          "proj": 7.48,
+          "own": 5.47
+        },
+        {
+          "slot": "TE",
+          "id": 45432780,
+          "name": "Trey McBride",
+          "team": "ARI",
+          "pos": "TE",
+          "salary": 6500,
+          "proj": 15.6,
+          "own": 14.467
+        },
+        {
+          "slot": "FLEX",
+          "id": 45432268,
+          "name": "Christian McCaffrey",
+          "team": "SF",
+          "pos": "RB",
+          "salary": 8500,
+          "proj": 20.46,
+          "own": 19.211
+        },
+        {
+          "slot": "DST",
+          "id": 45432971,
+          "name": "Panthers",
+          "team": "CAR",
+          "pos": "DST",
+          "salary": 2600,
+          "proj": 7,
+          "own": 10.225
+        }
+      ]
+    },
+    {
+      "variant": "portfolio",
+      "index": 14,
+      "swapped": false,
+      "out": [],
+      "in": [],
+      "salary": 50000,
+      "proj": 126.07,
+      "sumOwnPred": 132.06,
+      "players": [
+        {
+          "slot": "QB",
+          "id": 45432221,
+          "name": "Spencer Rattler",
+          "team": "NO",
+          "pos": "QB",
+          "salary": 5300,
+          "proj": 19.24,
+          "own": 13.604
+        },
+        {
+          "slot": "RB",
+          "id": 45432270,
+          "name": "Chuba Hubbard",
+          "team": "CAR",
+          "pos": "RB",
+          "salary": 8200,
+          "proj": 20.14,
+          "own": 20.448
+        },
+        {
+          "slot": "RB",
+          "id": 45432300,
+          "name": "Brian Robinson Jr.",
+          "team": "ATL",
+          "pos": "RB",
+          "salary": 5500,
+          "proj": 13.19,
+          "own": 8.284
+        },
+        {
+          "slot": "WR",
+          "id": 45432470,
+          "name": "Zay Flowers",
+          "team": "BAL",
+          "pos": "WR",
+          "salary": 7200,
+          "proj": 15.5,
+          "own": 19.891
+        },
+        {
+          "slot": "WR",
+          "id": 45432508,
+          "name": "Harrison Wallace III",
+          "team": "ARI",
+          "pos": "WR",
+          "salary": 4700,
+          "proj": 11.27,
+          "own": 17.433
+        },
+        {
+          "slot": "WR",
+          "id": 45432518,
+          "name": "Caleb Douglas",
+          "team": "MIA",
+          "pos": "WR",
+          "salary": 4400,
+          "proj": 10.18,
+          "own": 14.08
+        },
+        {
+          "slot": "TE",
+          "id": 45432800,
+          "name": "Juwan Johnson",
+          "team": "NO",
+          "pos": "TE",
+          "salary": 3600,
+          "proj": 9.09,
+          "own": 8.884
+        },
+        {
+          "slot": "FLEX",
+          "id": 45432268,
+          "name": "Christian McCaffrey",
+          "team": "SF",
+          "pos": "RB",
+          "salary": 8500,
+          "proj": 20.46,
+          "own": 19.211
+        },
+        {
+          "slot": "DST",
+          "id": 45432971,
+          "name": "Panthers",
+          "team": "CAR",
+          "pos": "DST",
+          "salary": 2600,
+          "proj": 7,
+          "own": 10.225
+        }
+      ]
+    },
+    {
+      "variant": "portfolio",
+      "index": 15,
+      "swapped": false,
+      "out": [],
+      "in": [],
+      "salary": 50000,
+      "proj": 126.49,
+      "sumOwnPred": 131.35,
+      "players": [
+        {
+          "slot": "QB",
+          "id": 45432221,
+          "name": "Spencer Rattler",
+          "team": "NO",
+          "pos": "QB",
+          "salary": 5300,
+          "proj": 19.24,
+          "own": 13.604
+        },
+        {
+          "slot": "RB",
+          "id": 45432270,
+          "name": "Chuba Hubbard",
+          "team": "CAR",
+          "pos": "RB",
+          "salary": 8200,
+          "proj": 20.14,
+          "own": 20.448
+        },
+        {
+          "slot": "RB",
+          "id": 45432286,
+          "name": "Omarion Hampton",
+          "team": "LAC",
+          "pos": "RB",
+          "salary": 6100,
+          "proj": 15.81,
+          "own": 17.561
+        },
+        {
+          "slot": "WR",
+          "id": 45432470,
+          "name": "Zay Flowers",
+          "team": "BAL",
+          "pos": "WR",
+          "salary": 7200,
+          "proj": 15.5,
+          "own": 19.891
+        },
+        {
+          "slot": "WR",
+          "id": 45432508,
+          "name": "Harrison Wallace III",
+          "team": "ARI",
+          "pos": "WR",
+          "salary": 4700,
+          "proj": 11.27,
+          "own": 17.433
+        },
+        {
+          "slot": "WR",
+          "id": 45432566,
+          "name": "Zachariah Branch",
+          "team": "ATL",
+          "pos": "WR",
+          "salary": 3400,
+          "proj": 7.48,
+          "own": 5.47
+        },
+        {
+          "slot": "TE",
+          "id": 45432800,
+          "name": "Juwan Johnson",
+          "team": "NO",
+          "pos": "TE",
+          "salary": 3600,
+          "proj": 9.09,
+          "own": 8.884
+        },
+        {
+          "slot": "FLEX",
+          "id": 45432268,
+          "name": "Christian McCaffrey",
+          "team": "SF",
+          "pos": "RB",
+          "salary": 8500,
+          "proj": 20.46,
+          "own": 19.211
+        },
+        {
+          "slot": "DST",
+          "id": 45432966,
+          "name": "Chargers",
+          "team": "LAC",
+          "pos": "DST",
+          "salary": 3000,
+          "proj": 7.5,
+          "own": 8.844
+        }
+      ]
+    },
+    {
+      "variant": "portfolio",
+      "index": 16,
+      "swapped": false,
+      "out": [],
+      "in": [],
+      "salary": 50000,
+      "proj": 126.89,
+      "sumOwnPred": 139.03,
+      "players": [
+        {
+          "slot": "QB",
+          "id": 45432221,
+          "name": "Spencer Rattler",
+          "team": "NO",
+          "pos": "QB",
+          "salary": 5300,
+          "proj": 19.24,
+          "own": 13.604
+        },
+        {
+          "slot": "RB",
+          "id": 45432286,
+          "name": "Omarion Hampton",
+          "team": "LAC",
+          "pos": "RB",
+          "salary": 6100,
+          "proj": 15.81,
+          "own": 17.561
+        },
+        {
+          "slot": "RB",
+          "id": 45432280,
+          "name": "Ashton Jeanty",
+          "team": "LV",
+          "pos": "RB",
+          "salary": 6400,
+          "proj": 17.76,
+          "own": 28.946
+        },
+        {
+          "slot": "WR",
+          "id": 45432490,
+          "name": "KC Concepcion Jr.",
+          "team": "CLE",
+          "pos": "WR",
+          "salary": 5300,
+          "proj": 10.8,
+          "own": 11.196
+        },
+        {
+          "slot": "WR",
+          "id": 45432506,
+          "name": "Jordyn Tyson",
+          "team": "NO",
+          "pos": "WR",
+          "salary": 4700,
+          "proj": 9.15,
+          "own": 6.201
+        },
+        {
+          "slot": "WR",
+          "id": 45432508,
+          "name": "Harrison Wallace III",
+          "team": "ARI",
+          "pos": "WR",
+          "salary": 4700,
+          "proj": 11.27,
+          "own": 17.433
+        },
+        {
+          "slot": "TE",
+          "id": 45432780,
+          "name": "Trey McBride",
+          "team": "ARI",
+          "pos": "TE",
+          "salary": 6500,
+          "proj": 15.6,
+          "own": 14.467
+        },
+        {
+          "slot": "FLEX",
+          "id": 45432268,
+          "name": "Christian McCaffrey",
+          "team": "SF",
+          "pos": "RB",
+          "salary": 8500,
+          "proj": 20.46,
+          "own": 19.211
+        },
+        {
+          "slot": "DST",
+          "id": 45432974,
+          "name": "Steelers",
+          "team": "PIT",
+          "pos": "DST",
+          "salary": 2500,
+          "proj": 6.8,
+          "own": 10.408
+        }
+      ]
+    },
+    {
+      "variant": "portfolio",
+      "index": 17,
+      "swapped": false,
+      "out": [],
+      "in": [],
+      "salary": 50000,
+      "proj": 125.98,
+      "sumOwnPred": 140.24,
+      "players": [
+        {
+          "slot": "QB",
+          "id": 45432221,
+          "name": "Spencer Rattler",
+          "team": "NO",
+          "pos": "QB",
+          "salary": 5300,
+          "proj": 19.24,
+          "own": 13.604
+        },
+        {
+          "slot": "RB",
+          "id": 45432286,
+          "name": "Omarion Hampton",
+          "team": "LAC",
+          "pos": "RB",
+          "salary": 6100,
+          "proj": 15.81,
+          "own": 17.561
+        },
+        {
+          "slot": "RB",
+          "id": 45432290,
+          "name": "Sean Tucker",
+          "team": "TB",
+          "pos": "RB",
+          "salary": 5900,
+          "proj": 15.12,
+          "own": 18.153
+        },
+        {
+          "slot": "WR",
+          "id": 45432470,
+          "name": "Zay Flowers",
+          "team": "BAL",
+          "pos": "WR",
+          "salary": 7200,
+          "proj": 15.5,
+          "own": 19.891
+        },
+        {
+          "slot": "WR",
+          "id": 45432490,
+          "name": "KC Concepcion Jr.",
+          "team": "CLE",
+          "pos": "WR",
+          "salary": 5300,
+          "proj": 10.8,
+          "own": 11.196
+        },
+        {
+          "slot": "WR",
+          "id": 45432506,
+          "name": "Jordyn Tyson",
+          "team": "NO",
+          "pos": "WR",
+          "salary": 4700,
+          "proj": 9.15,
+          "own": 6.201
+        },
+        {
+          "slot": "TE",
+          "id": 45432780,
+          "name": "Trey McBride",
+          "team": "ARI",
+          "pos": "TE",
+          "salary": 6500,
+          "proj": 15.6,
+          "own": 14.467
+        },
+        {
+          "slot": "FLEX",
+          "id": 45432280,
+          "name": "Ashton Jeanty",
+          "team": "LV",
+          "pos": "RB",
+          "salary": 6400,
+          "proj": 17.76,
+          "own": 28.946
+        },
+        {
+          "slot": "DST",
+          "id": 45432971,
+          "name": "Panthers",
+          "team": "CAR",
+          "pos": "DST",
+          "salary": 2600,
+          "proj": 7,
+          "own": 10.225
+        }
+      ]
+    },
+    {
+      "variant": "portfolio",
+      "index": 18,
+      "swapped": false,
+      "out": [],
+      "in": [],
+      "salary": 49900,
+      "proj": 127.48,
+      "sumOwnPred": 148.41,
+      "players": [
+        {
+          "slot": "QB",
+          "id": 45432221,
+          "name": "Spencer Rattler",
+          "team": "NO",
+          "pos": "QB",
+          "salary": 5300,
+          "proj": 19.24,
+          "own": 13.604
+        },
+        {
+          "slot": "RB",
+          "id": 45432286,
+          "name": "Omarion Hampton",
+          "team": "LAC",
+          "pos": "RB",
+          "salary": 6100,
+          "proj": 15.81,
+          "own": 17.561
+        },
+        {
+          "slot": "RB",
+          "id": 45432300,
+          "name": "Brian Robinson Jr.",
+          "team": "ATL",
+          "pos": "RB",
+          "salary": 5500,
+          "proj": 13.19,
+          "own": 8.284
+        },
+        {
+          "slot": "WR",
+          "id": 45432470,
+          "name": "Zay Flowers",
+          "team": "BAL",
+          "pos": "WR",
+          "salary": 7200,
+          "proj": 15.5,
+          "own": 19.891
+        },
+        {
+          "slot": "WR",
+          "id": 45432474,
+          "name": "Chris Olave",
+          "team": "NO",
+          "pos": "WR",
+          "salary": 6900,
+          "proj": 15.9,
+          "own": 29.957
+        },
+        {
+          "slot": "WR",
+          "id": 45432566,
+          "name": "Zachariah Branch",
+          "team": "ATL",
+          "pos": "WR",
+          "salary": 3400,
+          "proj": 7.48,
+          "own": 5.47
+        },
+        {
+          "slot": "TE",
+          "id": 45432780,
+          "name": "Trey McBride",
+          "team": "ARI",
+          "pos": "TE",
+          "salary": 6500,
+          "proj": 15.6,
+          "own": 14.467
+        },
+        {
+          "slot": "FLEX",
+          "id": 45432280,
+          "name": "Ashton Jeanty",
+          "team": "LV",
+          "pos": "RB",
+          "salary": 6400,
+          "proj": 17.76,
+          "own": 28.946
+        },
+        {
+          "slot": "DST",
+          "id": 45432971,
+          "name": "Panthers",
+          "team": "CAR",
+          "pos": "DST",
+          "salary": 2600,
+          "proj": 7,
+          "own": 10.225
+        }
+      ]
+    },
+    {
+      "variant": "portfolio",
+      "index": 19,
+      "swapped": false,
+      "out": [],
+      "in": [],
+      "salary": 49900,
+      "proj": 124.93,
+      "sumOwnPred": 130.24,
+      "players": [
+        {
+          "slot": "QB",
+          "id": 45432221,
+          "name": "Spencer Rattler",
+          "team": "NO",
+          "pos": "QB",
+          "salary": 5300,
+          "proj": 19.24,
+          "own": 13.604
+        },
+        {
+          "slot": "RB",
+          "id": 45432286,
+          "name": "Omarion Hampton",
+          "team": "LAC",
+          "pos": "RB",
+          "salary": 6100,
+          "proj": 15.81,
+          "own": 17.561
+        },
+        {
+          "slot": "RB",
+          "id": 45432290,
+          "name": "Sean Tucker",
+          "team": "TB",
+          "pos": "RB",
+          "salary": 5900,
+          "proj": 15.12,
+          "own": 18.153
+        },
+        {
+          "slot": "WR",
+          "id": 45432468,
+          "name": "Tetairoa McMillan",
+          "team": "CAR",
+          "pos": "WR",
+          "salary": 7400,
+          "proj": 15.19,
+          "own": 15.349
+        },
+        {
+          "slot": "WR",
+          "id": 45432506,
+          "name": "Jordyn Tyson",
+          "team": "NO",
+          "pos": "WR",
+          "salary": 4700,
+          "proj": 9.15,
+          "own": 6.201
+        },
+        {
+          "slot": "WR",
+          "id": 45432512,
+          "name": "Quentin Johnston",
+          "team": "LAC",
+          "pos": "WR",
+          "salary": 4600,
+          "proj": 9.56,
+          "own": 7.115
+        },
+        {
+          "slot": "TE",
+          "id": 45432780,
+          "name": "Trey McBride",
+          "team": "ARI",
+          "pos": "TE",
+          "salary": 6500,
+          "proj": 15.6,
+          "own": 14.467
+        },
+        {
+          "slot": "FLEX",
+          "id": 45432280,
+          "name": "Ashton Jeanty",
+          "team": "LV",
+          "pos": "RB",
+          "salary": 6400,
+          "proj": 17.76,
+          "own": 28.946
+        },
+        {
+          "slot": "DST",
+          "id": 45432966,
+          "name": "Chargers",
+          "team": "LAC",
+          "pos": "DST",
+          "salary": 3000,
+          "proj": 7.5,
+          "own": 8.844
+        }
+      ]
+    },
+    {
+      "variant": "portfolio",
+      "index": 20,
+      "swapped": false,
+      "out": [],
+      "in": [],
+      "salary": 50000,
+      "proj": 127.29,
+      "sumOwnPred": 149.84,
+      "players": [
+        {
+          "slot": "QB",
+          "id": 45432221,
+          "name": "Spencer Rattler",
+          "team": "NO",
+          "pos": "QB",
+          "salary": 5300,
+          "proj": 19.24,
+          "own": 13.604
+        },
+        {
+          "slot": "RB",
+          "id": 45432286,
+          "name": "Omarion Hampton",
+          "team": "LAC",
+          "pos": "RB",
+          "salary": 6100,
+          "proj": 15.81,
+          "own": 17.561
+        },
+        {
+          "slot": "RB",
+          "id": 45432290,
+          "name": "Sean Tucker",
+          "team": "TB",
+          "pos": "RB",
+          "salary": 5900,
+          "proj": 15.12,
+          "own": 18.153
+        },
+        {
+          "slot": "WR",
+          "id": 45432474,
+          "name": "Chris Olave",
+          "team": "NO",
+          "pos": "WR",
+          "salary": 6900,
+          "proj": 15.9,
+          "own": 29.957
+        },
+        {
+          "slot": "WR",
+          "id": 45432490,
+          "name": "KC Concepcion Jr.",
+          "team": "CLE",
+          "pos": "WR",
+          "salary": 5300,
+          "proj": 10.8,
+          "own": 11.196
+        },
+        {
+          "slot": "WR",
+          "id": 45432512,
+          "name": "Quentin Johnston",
+          "team": "LAC",
+          "pos": "WR",
+          "salary": 4600,
+          "proj": 9.56,
+          "own": 7.115
+        },
+        {
+          "slot": "TE",
+          "id": 45432780,
+          "name": "Trey McBride",
+          "team": "ARI",
+          "pos": "TE",
+          "salary": 6500,
+          "proj": 15.6,
+          "own": 14.467
+        },
+        {
+          "slot": "FLEX",
+          "id": 45432280,
+          "name": "Ashton Jeanty",
+          "team": "LV",
+          "pos": "RB",
+          "salary": 6400,
+          "proj": 17.76,
+          "own": 28.946
+        },
+        {
+          "slot": "DST",
+          "id": 45432966,
+          "name": "Chargers",
+          "team": "LAC",
+          "pos": "DST",
+          "salary": 3000,
+          "proj": 7.5,
+          "own": 8.844
+        }
+      ]
+    },
+    {
+      "variant": "nocap",
+      "index": 1,
+      "swapped": false,
+      "out": [],
+      "in": [],
+      "salary": 50000,
+      "proj": 138.44,
+      "sumOwnPred": 218.9,
+      "players": [
+        {
+          "slot": "QB",
+          "id": 45432217,
+          "name": "Fernando Mendoza",
+          "team": "LV",
+          "pos": "QB",
+          "salary": 5700,
+          "proj": 20.46,
+          "own": 16.444
+        },
+        {
+          "slot": "RB",
+          "id": 45432282,
+          "name": "Rhamondre Stevenson",
+          "team": "NE",
+          "pos": "RB",
+          "salary": 6300,
+          "proj": 16.77,
+          "own": 15.959
+        },
+        {
+          "slot": "RB",
+          "id": 45432278,
+          "name": "Tony Pollard",
+          "team": "TEN",
+          "pos": "RB",
+          "salary": 7200,
+          "proj": 20.27,
+          "own": 34.305
+        },
+        {
+          "slot": "WR",
+          "id": 45432474,
+          "name": "Chris Olave",
+          "team": "NO",
+          "pos": "WR",
+          "salary": 6900,
+          "proj": 15.9,
+          "own": 29.957
+        },
+        {
+          "slot": "WR",
+          "id": 45432518,
+          "name": "Caleb Douglas",
+          "team": "MIA",
+          "pos": "WR",
+          "salary": 4400,
+          "proj": 10.18,
+          "own": 14.08
+        },
+        {
+          "slot": "WR",
+          "id": 45432532,
+          "name": "Xavier Restrepo",
+          "team": "TEN",
+          "pos": "WR",
+          "salary": 4100,
+          "proj": 12.11,
+          "own": 42.369
+        },
+        {
+          "slot": "TE",
+          "id": 45432778,
+          "name": "Brock Bowers",
+          "team": "LV",
+          "pos": "TE",
+          "salary": 6800,
+          "proj": 19.09,
+          "own": 31.435
+        },
+        {
+          "slot": "FLEX",
+          "id": 45432280,
+          "name": "Ashton Jeanty",
+          "team": "LV",
+          "pos": "RB",
+          "salary": 6400,
+          "proj": 17.76,
+          "own": 28.946
+        },
+        {
+          "slot": "DST",
+          "id": 45432977,
+          "name": "Dolphins",
+          "team": "MIA",
+          "pos": "DST",
+          "salary": 2200,
+          "proj": 5.9,
+          "own": 5.404
+        }
+      ]
+    },
+    {
+      "variant": "nocap",
+      "index": 2,
+      "swapped": false,
+      "out": [],
+      "in": [],
+      "salary": 49900,
+      "proj": 138.32,
+      "sumOwnPred": 218.76,
+      "players": [
+        {
+          "slot": "QB",
+          "id": 45432217,
+          "name": "Fernando Mendoza",
+          "team": "LV",
+          "pos": "QB",
+          "salary": 5700,
+          "proj": 20.46,
+          "own": 16.444
+        },
+        {
+          "slot": "RB",
+          "id": 45432282,
+          "name": "Rhamondre Stevenson",
+          "team": "NE",
+          "pos": "RB",
+          "salary": 6300,
+          "proj": 16.77,
+          "own": 15.959
+        },
+        {
+          "slot": "RB",
+          "id": 45432278,
+          "name": "Tony Pollard",
+          "team": "TEN",
+          "pos": "RB",
+          "salary": 7200,
+          "proj": 20.27,
+          "own": 34.305
+        },
+        {
+          "slot": "WR",
+          "id": 45432478,
+          "name": "Ladd McConkey",
+          "team": "LAC",
+          "pos": "WR",
+          "salary": 6100,
+          "proj": 13.59,
+          "own": 21.64
+        },
+        {
+          "slot": "WR",
+          "id": 45432508,
+          "name": "Harrison Wallace III",
+          "team": "ARI",
+          "pos": "WR",
+          "salary": 4700,
+          "proj": 11.27,
+          "own": 17.433
+        },
+        {
+          "slot": "WR",
+          "id": 45432532,
+          "name": "Xavier Restrepo",
+          "team": "TEN",
+          "pos": "WR",
+          "salary": 4100,
+          "proj": 12.11,
+          "own": 42.369
+        },
+        {
+          "slot": "TE",
+          "id": 45432778,
+          "name": "Brock Bowers",
+          "team": "LV",
+          "pos": "TE",
+          "salary": 6800,
+          "proj": 19.09,
+          "own": 31.435
+        },
+        {
+          "slot": "FLEX",
+          "id": 45432280,
+          "name": "Ashton Jeanty",
+          "team": "LV",
+          "pos": "RB",
+          "salary": 6400,
+          "proj": 17.76,
+          "own": 28.946
+        },
+        {
+          "slot": "DST",
+          "id": 45432971,
+          "name": "Panthers",
+          "team": "CAR",
+          "pos": "DST",
+          "salary": 2600,
+          "proj": 7,
+          "own": 10.225
+        }
+      ]
+    },
+    {
+      "variant": "nocap",
+      "index": 3,
+      "swapped": false,
+      "out": [],
+      "in": [],
+      "salary": 50000,
+      "proj": 138.32,
+      "sumOwnPred": 220.88,
+      "players": [
+        {
+          "slot": "QB",
+          "id": 45432221,
+          "name": "Spencer Rattler",
+          "team": "NO",
+          "pos": "QB",
+          "salary": 5300,
+          "proj": 19.24,
+          "own": 13.604
+        },
+        {
+          "slot": "RB",
+          "id": 45432282,
+          "name": "Rhamondre Stevenson",
+          "team": "NE",
+          "pos": "RB",
+          "salary": 6300,
+          "proj": 16.77,
+          "own": 15.959
+        },
+        {
+          "slot": "RB",
+          "id": 45432278,
+          "name": "Tony Pollard",
+          "team": "TEN",
+          "pos": "RB",
+          "salary": 7200,
+          "proj": 20.27,
+          "own": 34.305
+        },
+        {
+          "slot": "WR",
+          "id": 45432474,
+          "name": "Chris Olave",
+          "team": "NO",
+          "pos": "WR",
+          "salary": 6900,
+          "proj": 15.9,
+          "own": 29.957
+        },
+        {
+          "slot": "WR",
+          "id": 45432518,
+          "name": "Caleb Douglas",
+          "team": "MIA",
+          "pos": "WR",
+          "salary": 4400,
+          "proj": 10.18,
+          "own": 14.08
+        },
+        {
+          "slot": "WR",
+          "id": 45432532,
+          "name": "Xavier Restrepo",
+          "team": "TEN",
+          "pos": "WR",
+          "salary": 4100,
+          "proj": 12.11,
+          "own": 42.369
+        },
+        {
+          "slot": "TE",
+          "id": 45432778,
+          "name": "Brock Bowers",
+          "team": "LV",
+          "pos": "TE",
+          "salary": 6800,
+          "proj": 19.09,
+          "own": 31.435
+        },
+        {
+          "slot": "FLEX",
+          "id": 45432280,
+          "name": "Ashton Jeanty",
+          "team": "LV",
+          "pos": "RB",
+          "salary": 6400,
+          "proj": 17.76,
+          "own": 28.946
+        },
+        {
+          "slot": "DST",
+          "id": 45432971,
+          "name": "Panthers",
+          "team": "CAR",
+          "pos": "DST",
+          "salary": 2600,
+          "proj": 7,
+          "own": 10.225
+        }
+      ]
+    },
+    {
+      "variant": "levtie",
+      "index": 1,
+      "swapped": false,
+      "out": [],
+      "in": [],
+      "salary": 50000,
+      "proj": 136.87,
+      "sumOwnPred": 205.99,
+      "players": [
+        {
+          "slot": "QB",
+          "id": 45432217,
+          "name": "Fernando Mendoza",
+          "team": "LV",
+          "pos": "QB",
+          "salary": 5700,
+          "proj": 20.46,
+          "own": 16.444
+        },
+        {
+          "slot": "RB",
+          "id": 45432282,
+          "name": "Rhamondre Stevenson",
+          "team": "NE",
+          "pos": "RB",
+          "salary": 6300,
+          "proj": 16.77,
+          "own": 15.959
+        },
+        {
+          "slot": "RB",
+          "id": 45432286,
+          "name": "Omarion Hampton",
+          "team": "LAC",
+          "pos": "RB",
+          "salary": 6100,
+          "proj": 15.81,
+          "own": 17.561
+        },
+        {
+          "slot": "WR",
+          "id": 45432478,
+          "name": "Ladd McConkey",
+          "team": "LAC",
+          "pos": "WR",
+          "salary": 6100,
+          "proj": 13.59,
+          "own": 21.64
+        },
+        {
+          "slot": "WR",
+          "id": 45432508,
+          "name": "Harrison Wallace III",
+          "team": "ARI",
+          "pos": "WR",
+          "salary": 4700,
+          "proj": 11.27,
+          "own": 17.433
+        },
+        {
+          "slot": "WR",
+          "id": 45432532,
+          "name": "Xavier Restrepo",
+          "team": "TEN",
+          "pos": "WR",
+          "salary": 4100,
+          "proj": 12.11,
+          "own": 42.369
+        },
+        {
+          "slot": "TE",
+          "id": 45432778,
+          "name": "Brock Bowers",
+          "team": "LV",
+          "pos": "TE",
+          "salary": 6800,
+          "proj": 19.09,
+          "own": 31.435
+        },
+        {
+          "slot": "FLEX",
+          "id": 45432278,
+          "name": "Tony Pollard",
+          "team": "TEN",
+          "pos": "RB",
+          "salary": 7200,
+          "proj": 20.27,
+          "own": 34.305
+        },
+        {
+          "slot": "DST",
+          "id": 45432966,
+          "name": "Chargers",
+          "team": "LAC",
+          "pos": "DST",
+          "salary": 3000,
+          "proj": 7.5,
+          "own": 8.844
+        }
+      ]
+    },
+    {
+      "variant": "levtie",
+      "index": 2,
+      "swapped": false,
+      "out": [],
+      "in": [],
+      "salary": 50000,
+      "proj": 128,
+      "sumOwnPred": 147.06,
+      "players": [
+        {
+          "slot": "QB",
+          "id": 45432221,
+          "name": "Spencer Rattler",
+          "team": "NO",
+          "pos": "QB",
+          "salary": 5300,
+          "proj": 19.24,
+          "own": 13.604
+        },
+        {
+          "slot": "RB",
+          "id": 45432270,
+          "name": "Chuba Hubbard",
+          "team": "CAR",
+          "pos": "RB",
+          "salary": 8200,
+          "proj": 20.14,
+          "own": 20.448
+        },
+        {
+          "slot": "RB",
+          "id": 45432290,
+          "name": "Sean Tucker",
+          "team": "TB",
+          "pos": "RB",
+          "salary": 5900,
+          "proj": 15.12,
+          "own": 18.153
+        },
+        {
+          "slot": "WR",
+          "id": 45432474,
+          "name": "Chris Olave",
+          "team": "NO",
+          "pos": "WR",
+          "salary": 6900,
+          "proj": 15.9,
+          "own": 29.957
+        },
+        {
+          "slot": "WR",
+          "id": 45432536,
+          "name": "Mack Hollins",
+          "team": "NE",
+          "pos": "WR",
+          "salary": 4000,
+          "proj": 8.13,
+          "own": 4.249
+        },
+        {
+          "slot": "WR",
+          "id": 45432550,
+          "name": "Ja'Kobi Lane",
+          "team": "BAL",
+          "pos": "WR",
+          "salary": 3700,
+          "proj": 8.61,
+          "own": 8.523
+        },
+        {
+          "slot": "TE",
+          "id": 45432780,
+          "name": "Trey McBride",
+          "team": "ARI",
+          "pos": "TE",
+          "salary": 6500,
+          "proj": 15.6,
+          "own": 14.467
+        },
+        {
+          "slot": "FLEX",
+          "id": 45432280,
+          "name": "Ashton Jeanty",
+          "team": "LV",
+          "pos": "RB",
+          "salary": 6400,
+          "proj": 17.76,
+          "own": 28.946
+        },
+        {
+          "slot": "DST",
+          "id": 45432965,
+          "name": "Buccaneers",
+          "team": "TB",
+          "pos": "DST",
+          "salary": 3100,
+          "proj": 7.5,
+          "own": 8.716
+        }
+      ]
+    },
+    {
+      "variant": "levtie",
+      "index": 3,
+      "swapped": false,
+      "out": [],
+      "in": [],
+      "salary": 50000,
+      "proj": 122.38,
+      "sumOwnPred": 114.34,
+      "players": [
+        {
+          "slot": "QB",
+          "id": 45432218,
+          "name": "Justin Herbert",
+          "team": "LAC",
+          "pos": "QB",
+          "salary": 5600,
+          "proj": 18.43,
+          "own": 9.115
+        },
+        {
+          "slot": "RB",
+          "id": 45432292,
+          "name": "Travis Etienne Jr.",
+          "team": "NO",
+          "pos": "RB",
+          "salary": 5800,
+          "proj": 13.6,
+          "own": 9.775
+        },
+        {
+          "slot": "RB",
+          "id": 45432268,
+          "name": "Christian McCaffrey",
+          "team": "SF",
+          "pos": "RB",
+          "salary": 8500,
+          "proj": 20.46,
+          "own": 19.211
+        },
+        {
+          "slot": "WR",
+          "id": 45432512,
+          "name": "Quentin Johnston",
+          "team": "LAC",
+          "pos": "WR",
+          "salary": 4600,
+          "proj": 9.56,
+          "own": 7.115
+        },
+        {
+          "slot": "WR",
+          "id": 45432518,
+          "name": "Caleb Douglas",
+          "team": "MIA",
+          "pos": "WR",
+          "salary": 4400,
+          "proj": 10.18,
+          "own": 14.08
+        },
+        {
+          "slot": "WR",
+          "id": 45432540,
+          "name": "Jahan Dotson",
+          "team": "ATL",
+          "pos": "WR",
+          "salary": 3900,
+          "proj": 8.17,
+          "own": 6.494
+        },
+        {
+          "slot": "TE",
+          "id": 45432782,
+          "name": "George Kittle",
+          "team": "SF",
+          "pos": "TE",
+          "salary": 6300,
+          "proj": 15.55,
+          "own": 17.921
+        },
+        {
+          "slot": "FLEX",
+          "id": 45432272,
+          "name": "Kenneth Walker III",
+          "team": "KC",
+          "pos": "RB",
+          "salary": 7700,
+          "proj": 18.73,
+          "own": 22.543
+        },
+        {
+          "slot": "DST",
+          "id": 45432964,
+          "name": "Saints",
+          "team": "NO",
+          "pos": "DST",
+          "salary": 3200,
+          "proj": 7.7,
+          "own": 8.091
+        }
+      ]
+    }
+  ]
+}
