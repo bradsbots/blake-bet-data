@@ -1,7 +1,7 @@
 {
   "sport": "nfl",
   "source": "bovada",
-  "exportedAt": "2026-12-28T05:15:03+00:00",
+  "exportedAt": "2026-12-28T07:15:02+00:00",
   "games": [
     {
       "id": "NYG@DET",
@@ -15,6 +15,188 @@
       },
       "total": {
         "line": 50.0
+      }
+    },
+    {
+      "id": "BAL@CIN",
+      "away": "BAL",
+      "home": "CIN",
+      "kickoff": "2027-01-01T01:15:00+00:00",
+      "spread": -8.0,
+      "moneyline": {
+        "away": "+300",
+        "home": "-390"
+      },
+      "total": {
+        "line": 52.0
+      }
+    },
+    {
+      "id": "KC@LAC",
+      "away": "KC",
+      "home": "LAC",
+      "kickoff": "2027-01-03T01:00:00+00:00",
+      "spread": 7.5,
+      "moneyline": {
+        "away": "-380",
+        "home": "+295"
+      },
+      "total": {
+        "line": 44.0
+      }
+    },
+    {
+      "id": "BUF@MIA",
+      "away": "BUF",
+      "home": "MIA",
+      "kickoff": "2027-01-03T18:00:00+00:00",
+      "spread": 15.0,
+      "moneyline": {
+        "away": "-1500",
+        "home": "+850"
+      },
+      "total": {
+        "line": 46.0
+      }
+    },
+    {
+      "id": "IND@CLE",
+      "away": "IND",
+      "home": "CLE",
+      "kickoff": "2027-01-03T18:00:00+00:00",
+      "spread": -5.0,
+      "moneyline": {
+        "away": "+215",
+        "home": "-260"
+      },
+      "total": {
+        "line": 40.0
+      }
+    },
+    {
+      "id": "LAR@TB",
+      "away": "LAR",
+      "home": "TB",
+      "kickoff": "2027-01-03T18:00:00+00:00",
+      "spread": 3.5,
+      "moneyline": {
+        "away": "-200",
+        "home": "+170"
+      },
+      "total": {
+        "line": 40.0
+      }
+    },
+    {
+      "id": "MIN@NYJ",
+      "away": "MIN",
+      "home": "NYJ",
+      "kickoff": "2027-01-03T18:00:00+00:00",
+      "spread": 3.5,
+      "moneyline": {
+        "away": "-190",
+        "home": "+165"
+      },
+      "total": {
+        "line": 37.5
+      }
+    },
+    {
+      "id": "NO@ATL",
+      "away": "NO",
+      "home": "ATL",
+      "kickoff": "2027-01-03T18:00:00+00:00",
+      "spread": 3.0,
+      "moneyline": {
+        "away": "-165",
+        "home": "+140"
+      },
+      "total": {
+        "line": 45.0
+      }
+    },
+    {
+      "id": "PIT@TEN",
+      "away": "PIT",
+      "home": "TEN",
+      "kickoff": "2027-01-03T18:00:00+00:00",
+      "spread": 1.0,
+      "moneyline": {
+        "away": "-122",
+        "home": "+102"
+      },
+      "total": {
+        "line": 38.0
+      }
+    },
+    {
+      "id": "SEA@CAR",
+      "away": "SEA",
+      "home": "CAR",
+      "kickoff": "2027-01-03T18:00:00+00:00",
+      "spread": 3.5,
+      "moneyline": {
+        "away": "-178",
+        "home": "+153"
+      },
+      "total": {
+        "line": 45.5
+      }
+    },
+    {
+      "id": "LV@ARI",
+      "away": "LV",
+      "home": "ARI",
+      "kickoff": "2027-01-03T21:05:00+00:00",
+      "spread": 6.0,
+      "moneyline": {
+        "away": "-270",
+        "home": "+220"
+      },
+      "total": {
+        "line": 46.5
+      }
+    },
+    {
+      "id": "PHI@SF",
+      "away": "PHI",
+      "home": "SF",
+      "kickoff": "2027-01-03T21:25:00+00:00",
+      "spread": -17.5,
+      "moneyline": {
+        "away": "+950",
+        "home": "-1800"
+      },
+      "total": {
+        "line": 45.0
+      }
+    },
+    {
+      "id": "DEN@NE",
+      "away": "DEN",
+      "home": "NE",
+      "kickoff": "2027-01-04T01:20:00+00:00",
+      "spread": 3.0,
+      "moneyline": {
+        "away": "-165",
+        "home": "+140"
+      },
+      "total": {
+        "line": 38.5
+      }
+    },
+    {
+      "id": "HOU@GB",
+      "away": "HOU",
+      "home": "GB",
+      "kickoff": "2027-01-05T01:15:00+00:00",
+      "spread": -3.5,
+      "moneyline": {
+        "away": "+172",
+        "home": "-205"
+      },
+      "total": {
+        "line": 45.0
       }
     }
   ]
