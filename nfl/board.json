@@ -1,22 +1,8 @@
 {
   "sport": "nfl",
   "source": "bovada",
-  "exportedAt": "2026-12-28T01:15:13+00:00",
+  "exportedAt": "2026-12-28T03:15:02+00:00",
   "games": [
-    {
-      "id": "TEN@LV",
-      "away": "TEN",
-      "home": "LV",
-      "kickoff": "2026-12-27T21:05:00+00:00",
-      "spread": -3.0,
-      "moneyline": {
-        "away": "+135",
-        "home": "-160"
-      },
-      "total": {
-        "line": 51.5
-      }
-    },
     {
       "id": "SF@KC",
       "away": "SF",
@@ -38,8 +24,8 @@
       "kickoff": "2026-12-29T01:15:00+00:00",
       "spread": -6.5,
       "moneyline": {
-        "away": "+230",
-        "home": "-280"
+        "away": "+245",
+        "home": "-295"
       },
       "total": {
         "line": 50.0
