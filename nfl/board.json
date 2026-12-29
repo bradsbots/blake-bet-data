@@ -1,22 +1,8 @@
 {
   "sport": "nfl",
   "source": "bovada",
-  "exportedAt": "2026-12-29T05:15:02+00:00",
+  "exportedAt": "2026-12-29T07:15:03+00:00",
   "games": [
-    {
-      "id": "NYG@DET",
-      "away": "NYG",
-      "home": "DET",
-      "kickoff": "2026-12-29T01:15:00+00:00",
-      "spread": -7.0,
-      "moneyline": {
-        "away": "+275",
-        "home": "-350"
-      },
-      "total": {
-        "line": 50.5
-      }
-    },
     {
       "id": "BAL@CIN",
       "away": "BAL",
