@@ -1,7 +1,7 @@
 {
   "sport": "nfl",
   "source": "bovada",
-  "exportedAt": "2026-12-29T07:15:03+00:00",
+  "exportedAt": "2026-12-29T09:15:02+00:00",
   "games": [
     {
       "id": "BAL@CIN",
@@ -168,7 +168,7 @@
         "home": "-1725"
       },
       "total": {
-        "line": 41.5
+        "line": 41.0
       }
     },
     {
