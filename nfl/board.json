@@ -1,7 +1,7 @@
 {
   "sport": "nfl",
   "source": "bovada",
-  "exportedAt": "2026-12-29T13:15:02+00:00",
+  "exportedAt": "2026-12-29T15:15:02+00:00",
   "games": [
     {
       "id": "BAL@CIN",
@@ -155,6 +155,20 @@
       },
       "total": {
         "line": 46.5
+      }
+    },
+    {
+      "id": "DET@CHI",
+      "away": "DET",
+      "home": "CHI",
+      "kickoff": "2027-01-03T21:25:00+00:00",
+      "spread": -4.0,
+      "moneyline": {
+        "away": "+167",
+        "home": "-195"
+      },
+      "total": {
+        "line": 50.5
       }
     },
     {
