@@ -1,7 +1,7 @@
 {
   "sport": "nfl",
   "source": "bovada",
-  "exportedAt": "2026-12-30T21:15:02+00:00",
+  "exportedAt": "2026-12-30T23:00:54+00:00",
   "games": [
     {
       "id": "BAL@CIN",
@@ -10,8 +10,8 @@
       "kickoff": "2027-01-01T01:15:00+00:00",
       "spread": -11.5,
       "moneyline": {
-        "away": "+450",
-        "home": "-600"
+        "away": "+435",
+        "home": "-585"
       },
       "total": {
         "line": 52.0
@@ -108,11 +108,11 @@
       "kickoff": "2027-01-03T18:00:00+00:00",
       "spread": 2.5,
       "moneyline": {
-        "away": "-142",
-        "home": "+122"
+        "away": "-140",
+        "home": "+120"
       },
       "total": {
-        "line": 45.0
+        "line": 45.5
       }
     },
     {
