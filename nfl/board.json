@@ -1,22 +1,8 @@
 {
   "sport": "nfl",
   "source": "bovada",
-  "exportedAt": "2027-01-01T05:15:03+00:00",
+  "exportedAt": "2027-01-01T07:15:03+00:00",
   "games": [
-    {
-      "id": "BAL@CIN",
-      "away": "BAL",
-      "home": "CIN",
-      "kickoff": "2027-01-01T01:15:00+00:00",
-      "spread": -11.0,
-      "moneyline": {
-        "away": "+425",
-        "home": "-575"
-      },
-      "total": {
-        "line": 51.5
-      }
-    },
     {
       "id": "WAS@JAX",
       "away": "WAS",
