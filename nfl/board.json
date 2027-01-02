@@ -1,7 +1,7 @@
 {
   "sport": "nfl",
   "source": "bovada",
-  "exportedAt": "2027-01-02T09:15:02+00:00",
+  "exportedAt": "2027-01-02T11:00:21+00:00",
   "games": [
     {
       "id": "WAS@JAX",
@@ -154,7 +154,7 @@
         "home": "+210"
       },
       "total": {
-        "line": 46.5
+        "line": 46.0
       }
     },
     {
