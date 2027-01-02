@@ -1,7 +1,7 @@
 {
   "sport": "nfl",
   "source": "bovada",
-  "exportedAt": "2027-01-02T17:15:02+00:00",
+  "exportedAt": "2027-01-02T19:15:03+00:00",
   "games": [
     {
       "id": "WAS@JAX",
@@ -24,8 +24,8 @@
       "kickoff": "2027-01-03T01:00:00+00:00",
       "spread": 7.0,
       "moneyline": {
-        "away": "-400",
-        "home": "+310"
+        "away": "-410",
+        "home": "+315"
       },
       "total": {
         "line": 44.0
@@ -50,10 +50,10 @@
       "away": "IND",
       "home": "CLE",
       "kickoff": "2027-01-03T18:00:00+00:00",
-      "spread": -7.0,
+      "spread": -6.5,
       "moneyline": {
-        "away": "+245",
-        "home": "-295"
+        "away": "+235",
+        "home": "-285"
       },
       "total": {
         "line": 41.5
@@ -80,8 +80,8 @@
       "kickoff": "2027-01-03T18:00:00+00:00",
       "spread": 3.5,
       "moneyline": {
-        "away": "-195",
-        "home": "+167"
+        "away": "-190",
+        "home": "+165"
       },
       "total": {
         "line": 38.0
@@ -122,8 +122,8 @@
       "kickoff": "2027-01-03T18:00:00+00:00",
       "spread": 2.5,
       "moneyline": {
-        "away": "-145",
-        "home": "+125"
+        "away": "-142",
+        "home": "+122"
       },
       "total": {
         "line": 38.0
@@ -168,7 +168,7 @@
         "home": "-245"
       },
       "total": {
-        "line": 48.5
+        "line": 49.0
       }
     },
     {
